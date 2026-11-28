@@ -25,11 +25,11 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 
 ## Deferred feeds — retry after temporary cooldown
 
-- reddit-robloxdev: HTTP 429
 - roblox-dev-scripts: HTTP 429
+- x-ui: HTTP 429
 
 ## Failures (not silently skipped)
 
+- reddit-robloxdev: HTTP 429
 - reddit-robloxstudio: HTTP 404
-- x-ui: HTTP 429
 - youtube-UC1g8RAPLVidtYUzZFFiX2GA: HTTP 404

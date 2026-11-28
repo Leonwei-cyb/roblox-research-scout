@@ -1,20 +1,5 @@
 {
   "seen": [
-    "0140773c799b251d082930e7",
-    "d3d0c9fa3cef0dc965fa7e65",
-    "6c28ad756792f46228be9864",
-    "c12e901c18be471a409ccc40",
-    "a3e0909c9f96e358ab9058da",
-    "b0b193782313ad01027414be",
-    "2a15c0fdd5e3988f167dca1d",
-    "24f8fb937a36c2fc27cccdce",
-    "a2fcd5796354f9d2bc7c8d12",
-    "07ee59f89ed126d67d0a6782",
-    "0ed1633be39759f3f42e434f",
-    "0b462201946ab4d48439495e",
-    "6b3cd904008c137d9cf079ea",
-    "ec692ba7d89c1a183b0c89fb",
-    "8e6933ebadcb95ba918aeb45",
     "592282f0fabcf8e449818b13",
     "576300ee174446c9a72dc604",
     "7c548758c3554df473c0a2bf",
@@ -3999,7 +3984,22 @@
     "1e835828f0a4c40873ef1a4c",
     "3944eae6ede783bb654e2e76",
     "5d39177fa5806d321b333195",
-    "1dc9d02cb74f7cb5eb2b243f"
+    "1dc9d02cb74f7cb5eb2b243f",
+    "e41ac2a1dbc99e05d1c15ba2",
+    "99d03a44d32e3ce839f5396f",
+    "19fccf6f14403546bae51c5f",
+    "11476f7b2d7e987f4e139415",
+    "24c5af3a9c2b3450d169a192",
+    "2b94a1c49e4fed764b3550e1",
+    "c0938ba4b08ec4ad13ddf3e7",
+    "5c31f3ec186b1b0517d7d650",
+    "12eb670a580cdc57a108d296",
+    "1d4c79b92b0d7ebf9d6cd535",
+    "58e22953d7e61aef100cd1df",
+    "1e04344c88d8f1755b821ecf",
+    "689de554dedf36dc848f1716",
+    "7643826d24bd474136b2fd67",
+    "7abe6499182629c830695e21"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "fec6e624f827a1b8e5cd180a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Games often fail to load/replicate",
+      "url": "https://devforum.roblox.com/t/games-often-fail-to-loadreplicate/5008138",
+      "published": "2026-11-28",
+      "excerpt": "Whenever I join any game or teleport to a subplace, most of the time “game” seemingly doesn’t load, leaving me with 0 ping, no roblox ui, nothing. This has been an issue for around a month. I don’t have high ping in games, my internet is fine. The result also varies, sometimes I join the game but ge",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/games-often-fail-to-loadreplicate/5008138.rss",
+      "id": "e41ac2a1dbc99e05d1c15ba2"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4049,6 +4061,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/last-front-zombie/5007754.rss",
       "id": "c49ea5131259202b8994a56e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Server Authority: Climbing with shift lock causes consistent mispredictions",
+      "url": "https://devforum.roblox.com/t/server-authority-climbing-with-shift-lock-causes-consistent-mispredictions/5008023",
+      "published": "2026-11-28",
+      "excerpt": "Climbing with server authority enabled and using shift lock causes lag and consistent misprediction. Here is a video demonstrating it: What I’ve found: This bug only happens when climbing downwards with shift lock. Bug only occurs with client fps set above 60. Bug completely goes away when turning o",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/server-authority-climbing-with-shift-lock-causes-consistent-mispredictions/5008023.rss",
+      "id": "c0938ba4b08ec4ad13ddf3e7"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4113,6 +4137,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Devlog of my Lighthouse game!",
+      "url": "https://devforum.roblox.com/t/devlog-of-my-lighthouse-game/5008091",
+      "published": "2026-11-28",
+      "excerpt": "Hello everyone! I’ve been wanting to make a game for a while now, so I decided to make one. Story (click for more details) Devlog #1 (click for more details) So yeah, that’s my game. Please leave any suggestions 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/devlog-of-my-lighthouse-game/5008091.rss",
+      "id": "99d03a44d32e3ce839f5396f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Roblox Scripter: Bug Fixes, Lag Reduction & Code Review (Small Jobs Welcome)",
       "url": "https://devforum.roblox.com/t/roblox-scripter-bug-fixes-lag-reduction-code-review-small-jobs-welcome/5007285",
       "published": "2026-11-28",
@@ -4134,6 +4170,41 @@
       "id": "8768ae141d8f541d28199fb3"
     },
     {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "dressed for a boss fight",
+      "url": "https://www.youtube.com/shorts/Ju509KWs2vg",
+      "published": "2026-11-28",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "7abe6499182629c830695e21"
+    },
+    {
+      "source": "brock-tiktok",
+      "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "I just added 3 Dragons into Steal an Egg 🐉 #Roblox #StealanEgg - TikTok",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xWmF6UnRuWGJZNGRlajR1TVgzQ2pqUDBKc2tpdy1rZWhRRGRyS0JucnhIY2VEVXdsZmJONzVqSUFPbFhZZExjRWRXaGlfanhRVnAtOE8zVnQ2TjE4N1RCYlhsS1JBNjlyNzVmSA?oc=5",
+      "published": "2026-11-28",
+      "excerpt": "I just added 3 Dragons into Steal an Egg 🐉 #Roblox #StealanEgg TikTok",
+      "creator": "",
+      "publisher": "https://www.tiktok.com",
+      "id": "7643826d24bd474136b2fd67"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "New Secret Admin with Ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xSTVoV1BmSFpVVjhKZURBV3ZNdFdUTXB1a2c3NXYzd3N3TFh6T216OXVDekNEV3E3TmxEaTRGTmFhMGxBMG1iOTUzTnlabURjQko0d01R?oc=5",
+      "published": "2026-11-28",
+      "excerpt": "New Secret Admin with Ben in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "689de554dedf36dc848f1716"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4144,6 +4215,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/enaltcast-super-fast-casting-library-for-all-your-projectile-needs/5007798.rss",
       "id": "5d39177fa5806d321b333195"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback on Dodgeball game poor peformance",
+      "url": "https://devforum.roblox.com/t/feedback-on-dodgeball-game-poor-peformance/5008018",
+      "published": "2026-11-28",
+      "excerpt": "Have made a lot of updates to my Dodgeball Game, it would help a lot if any of you can take the time to go play a round or 2 and identify where the game becomes boring and why people dont play long, thanks. Roblox Dodgeball Strikers Dodge, dash, and style on everyone in a fast-paced arena built arou",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-dodgeball-game-poor-peformance/5008018.rss",
+      "id": "5c31f3ec186b1b0517d7d650"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio Linux Support",
+      "url": "https://devforum.roblox.com/t/studio-linux-support/5007933",
+      "published": "2026-11-28",
+      "excerpt": "There seems to me, that with both the recent advances in engineering efficiency, and increases in the market share of Linux, that there is no serious reason to omit the studio client releasing Linux binaries, in at least some form. Unlike the game client, there should be no concerns of exploiting/ c",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-linux-support/5007933.rss",
+      "id": "58e22953d7e61aef100cd1df"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4197,6 +4292,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Camera Jumping during LockCenter mode while Right Clicking",
+      "url": "https://devforum.roblox.com/t/camera-jumping-during-lockcenter-mode-while-right-clicking/5008049",
+      "published": "2026-11-28",
+      "excerpt": "The title explains the most, and the video of course. If you are wondering what i am doing in the video, i am simply right clicking repeatedly. I specifically made this place to isolate the bug and it seemes like it persists. CODE: game.UserInputService.MouseBehavior = Enum.MouseBehavior.LockCenter ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/camera-jumping-during-lockcenter-mode-while-right-clicking/5008049.rss",
+      "id": "2b94a1c49e4fed764b3550e1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "(Server authority) Rotated parts are slightly different on the client, causing constant rollbacks",
       "url": "https://devforum.roblox.com/t/server-authority-rotated-parts-are-slightly-different-on-the-client-causing-constant-rollbacks/5007756",
       "published": "2026-11-28",
@@ -4221,6 +4328,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Do sponsored ads stop running while the owner's account is suspended?",
+      "url": "https://devforum.roblox.com/t/do-sponsored-ads-stop-running-while-the-owners-account-is-suspended/5008054",
+      "published": "2026-11-28",
+      "excerpt": "Hi, I own a group game and my account is currently on a short suspension. I have an ad campaign running for the game in Ads Manager. Yesterday the game was doing fine, with over 200 players at its peak, even though I was already suspended. Today it dropped to around 70 to 80 players. Almost all of m",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/do-sponsored-ads-stop-running-while-the-owners-account-is-suspended/5008054.rss",
+      "id": "24c5af3a9c2b3450d169a192"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Roblox almost no way to take action against decal description scam! the only way is contact roblox support but 2FA malfunctioned on roblox support",
       "url": "https://devforum.roblox.com/t/roblox-almost-no-way-to-take-action-against-decal-description-scam-the-only-way-is-contact-roblox-support-but-2fa-malfunctioned-on-roblox-support/5007472",
       "published": "2026-11-28",
@@ -4228,6 +4347,42 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-almost-no-way-to-take-action-against-decal-description-scam-the-only-way-is-contact-roblox-support-but-2fa-malfunctioned-on-roblox-support/5007472.rss",
       "id": "1e835828f0a4c40873ef1a4c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Character Controller Library doesn't fully load in-game",
+      "url": "https://devforum.roblox.com/t/character-controller-library-doesnt-fully-load-in-game/5007925",
+      "published": "2026-11-28",
+      "excerpt": "I’m trying out the new Character Controller Library, and it doesn’t fully load in-game, which results in all my custom abilities can not be used by players. The code I use to initialize abilities whenever a player spawns (pretty much the same from the docs): local Players = game:GetService(\"Players\"",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/character-controller-library-doesnt-fully-load-in-game/5007925.rss",
+      "id": "1e04344c88d8f1755b821ecf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Windows 95 and 98 emulated on Roblox",
+      "url": "https://devforum.roblox.com/t/windows-95-and-98-emulated-on-roblox/5007942",
+      "published": "2026-11-28",
+      "excerpt": "Windows 95: Windows 98 SE: Been fiddling around for a little bit with Opus, got bored, and decided to see how it’d go on creating an i486 PC emulator (started off as an 8086 PC emulator at first that was able to run DOS + Windows 1.x and 2.0; however, things started getting more sophisticated as I k",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/windows-95-and-98-emulated-on-roblox/5007942.rss",
+      "id": "1d4c79b92b0d7ebf9d6cd535"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How would i make a filtered announcement system?",
+      "url": "https://devforum.roblox.com/t/how-would-i-make-a-filtered-announcement-system/5008074",
+      "published": "2026-11-28",
+      "excerpt": "hello, i know the title is vague but i didn’t know how to word it (sorry if this is the wrong topic too) So, i have an announcement system, which works via a remote event (remote sends the text to display and then the client displays it in chat via DisplaySystemMessage), but i noticed that it might ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-would-i-make-a-filtered-announcement-system/5008074.rss",
+      "id": "19fccf6f14403546bae51c5f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4252,6 +4407,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-can-i-improve-my-coding-skills/5007468.rss",
       "id": "146da38e19bb2e38a5180ca9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Distribution section not showing up?",
+      "url": "https://devforum.roblox.com/t/distribution-section-not-showing-up/5008001",
+      "published": "2026-11-28",
+      "excerpt": "so i wanna upload a sound for a jjs moveset right, im trying to make it public but the distribution section LITERALLY JUST ISNT THERE? the sound is under 10 seconds and i did the distribution eligibility thing, everything is fine but the distribution section just isnt there on the audio’s for some r",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/distribution-section-not-showing-up/5008001.rss",
+      "id": "12eb670a580cdc57a108d296"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "My DevEx account showed a balance of 13k a few hours ago, but now it’s 0. Is this happening to anyone else?",
+      "url": "https://devforum.roblox.com/t/my-devex-account-showed-a-balance-of-13k-a-few-hours-ago-but-now-it%E2%80%99s-0-is-this-happening-to-anyone-else/5008069",
+      "published": "2026-11-28",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/my-devex-account-showed-a-balance-of-13k-a-few-hours-ago-but-now-it%E2%80%99s-0-is-this-happening-to-anyone-else/5008069.rss",
+      "id": "11476f7b2d7e987f4e139415"
     },
     {
       "source": "roblox-devforum-latest",
@@ -10946,177 +11125,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "347806c40d4d114453ea8f42"
-    },
-    {
-      "source": "brock-tiktok",
-      "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "I just added a Storm Lands Biome into Steal an Egg ⚡️ #StealanEgg #Roblox - TikTok",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jM09rOVpYRHhrRzk0Tl9aZjVYMnFSeThWTi16eHctaC1XQnhZMUV4dFRwakNfSzBiN3lodWZXd1RJRnV3RXVTWHdKaVltcW5HM2Y0c2RST1g5RUM2UnMzV1A5YzJOYU1hQXFhQg?oc=5",
-      "published": "2026-11-15",
-      "excerpt": "I just added a Storm Lands Biome into Steal an Egg ⚡️ #StealanEgg #Roblox TikTok",
-      "creator": "",
-      "publisher": "https://www.tiktok.com",
-      "id": "33f354c34b35ce717c9e550e"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "Players keep leaving my game",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xwjs7f/players_keep_leaving_my_game/",
-      "published": "2026-11-15",
-      "excerpt": "Hello everyone, I recently made a tycoon game with elemental fighting attached to it. Its not a basic tycoon game and I tried adding an intro & tutorial to keep players hooked, but it doesn’t seem to work. I can only maintain a 5-10 ccu count and occasionally jumps up to 10-15 on a 20$ a day ad budg",
-      "creator": "/u/Mammoth_Efficiency66 https://www.reddit.com/user/Mammoth_Efficiency66",
-      "id": "331095b58501b462296276c4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FOR HIRE] Dragon | Lead Scripter @ BEXCO | Systems, UI & Discord Bots | 3+ Years",
-      "url": "https://devforum.roblox.com/t/for-hire-dragon-lead-scripter-bexco-systems-ui-discord-bots-3-years/4992656",
-      "published": "2026-11-15",
-      "excerpt": "About me Hi! I’m Dragon, a Roblox scripter with 3+ years of experience. I’m Lead Scripting & Systems Developer at BEXCO Asset Research Institute, a facility roleplay game, where I built the core systems players use every session. I specialise in complex, server-authoritative systems for roleplay gam",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/for-hire-dragon-lead-scripter-bexco-systems-ui-discord-bots-3-years/4992656.rss",
-      "id": "329c9495cf18b4a3c00e08ff"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Looking for a beginner partner!",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xx2tt3/looking_for_a_beginner_partner/",
-      "published": "2026-11-15",
-      "excerpt": "I'm a scripter with roughly 6 months of experience, and I'm looking for a partner to learn by creating a game together. It's like a motivation for both of us to dedicate time to learn our respective skills. I was the lead scripter for an unreleased game a few months back, and to say I struggle to ke",
-      "creator": "/u/Loose-Mousse6668 https://www.reddit.com/user/Loose-Mousse6668",
-      "id": "311ee3f6f9b3e44babe92884"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "do you guys think this thumbnail gets the point across?",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwly18/do_you_guys_think_this_thumbnail_gets_the_point/",
-      "published": "2026-11-15",
-      "excerpt": "It's a shapeshifter survival horror game inspired by Parasyte the Maxim, i did make others with more direct imagery depicting the monster and its flowery fleshy head bouquet thing submitted by /u/Manlikewafflehouse [link] [comments]",
-      "creator": "/u/Manlikewafflehouse https://www.reddit.com/user/Manlikewafflehouse",
-      "id": "27252b4d23c2aa3e501d5720"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "adventure quest worlds inspired game on Roblox",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwlpcm/adventure_quest_worlds_inspired_game_on_roblox/",
-      "published": "2026-11-15",
-      "excerpt": "game is called Adventure World - hey guys!! my name is Matty:) i first played aqw when i was 11, now im 29 lol... i am a game dev on roblox, and i always wanted to make a 2d mmorpg like aqw, so imade an aqw inspired game on roblox!! i am working on it a lot, currently i have a Christmas event, over ",
-      "creator": "/u/OppositeMental4347 https://www.reddit.com/user/OppositeMental4347",
-      "id": "239a6a4a706c19f914ddb980"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Does it look like ai?",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xww2o7/does_it_look_like_ai/",
-      "published": "2026-11-15",
-      "excerpt": "submitted by /u/Desperate_Strain7 [link] [comments]",
-      "creator": "/u/Desperate_Strain7 https://www.reddit.com/user/Desperate_Strain7",
-      "id": "237994cbe658c6d340a99d50"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "mortar and such",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xwke6g/mortar_and_such/",
-      "published": "2026-11-15",
-      "excerpt": "submitted by /u/peatmossing [link] [comments]",
-      "creator": "/u/peatmossing https://www.reddit.com/user/peatmossing",
-      "id": "1ecf50d21da87d25bf8b6e12"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Beginner animator for hire",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwo127/beginner_animator_for_hire/",
-      "published": "2026-11-15",
-      "excerpt": "Hello! I can animate: -some simple thingd; -walk cycles -I dont know. Minimum 50 robux/animation; Also, I do not think I can be a full-time animator. Good luck! submitted by /u/Rstorirstiktok [link] [comments]",
-      "creator": "/u/Rstorirstiktok https://www.reddit.com/user/Rstorirstiktok",
-      "id": "1d3fbca98781c81cb8d0dd08"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Trying to improve my Pathfinding",
-      "url": "https://devforum.roblox.com/t/trying-to-improve-my-pathfinding/4992274",
-      "published": "2026-11-15",
-      "excerpt": "I have a issue with my pathfinding that it is stuck on walls, im unsure why it does this when the whole thing of a pathfinding is finding a path. Heres my code local pathfindingService = game:GetService(\"PathfindingService\") function GetClosestPlayer(maxDistance,part) local nearestPlayer, nearestDis",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/trying-to-improve-my-pathfinding/4992274.rss",
-      "id": "1ad5eb9929a1a229bce6da3b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Open Cloud Endpoint for listing assets shared with you",
-      "url": "https://devforum.roblox.com/t/open-cloud-endpoint-for-listing-assets-shared-with-you/4991568",
-      "published": "2026-11-15",
-      "excerpt": "The Problem As a Roblox developer, it is currently too hard to automate asset retrieval due to no endpoint existing for listing assets shared with you. Importantly, existing endpoints work with the shared access, but to use them you need to know the asset id. Existing endpoints to fetch assets are l",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/open-cloud-endpoint-for-listing-assets-shared-with-you/4991568.rss",
-      "id": "1a72cd17ee8bec9a4ce2b945"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Pressing and releasing right mouse button makes the camera move upwards when MouseBehavior is set to LockCenter",
-      "url": "https://devforum.roblox.com/t/pressing-and-releasing-right-mouse-button-makes-the-camera-move-upwards-when-mousebehavior-is-set-to-lockcenter/4991775",
-      "published": "2026-11-15",
-      "excerpt": "Whenever I press or release the right mouse button the camera moves upwards. This only happens when the MouseBehavior is set to LockCenter. Note: This only happens in Roblox Studio 3 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/pressing-and-releasing-right-mouse-button-makes-the-camera-move-upwards-when-mousebehavior-is-set-to-lockcenter/4991775.rss",
-      "id": "169093f6beeed555ce8b01e1"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Some gameplay for my (basically) newly released horror game! [Parasytism]",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xx2m3d/some_gameplay_for_my_basically_newly_released/",
-      "published": "2026-11-15",
-      "excerpt": "Sorry for the lack of monster sounds, it broke because we just changed the monster model but it was fixed right after, just that this clip is genuinely perfect with the monster stabbing him at the time it does 😭 Again, it's called Parasytism, and it's meant for 3-4 players so bring your friends if y",
-      "creator": "/u/Manlikewafflehouse https://www.reddit.com/user/Manlikewafflehouse",
-      "id": "15fe281b6aca73ec2f8853b3"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "Any tips on improving the UI or the Lighting?",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xwzmdl/any_tips_on_improving_the_ui_or_the_lighting/",
-      "published": "2026-11-15",
-      "excerpt": "I'm currently doing a rework on my Boss Fight game, where I'm adding this new map, some additional UI as well as changes to the lighting and the Skybox. Any tips or suggestions would be appreciated! submitted by /u/CoffeeTime5610 [link] [comments]",
-      "creator": "/u/CoffeeTime5610 https://www.reddit.com/user/CoffeeTime5610",
-      "id": "13dba5ce37ff399fcc16b456"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "UI elements auto snapping when resizing/positoning",
-      "url": "https://devforum.roblox.com/t/ui-elements-auto-snapping-when-resizingpositoning/4992547",
-      "published": "2026-11-15",
-      "excerpt": "Is there any way to disable ui snapping momentarily to resize elements freely similarly to how you can by using shift when resizing a part? 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ui-elements-auto-snapping-when-resizingpositoning/4992547.rss",
-      "id": "12de5880efd6a86d9b5a0a64"
     }
   ]
 }
