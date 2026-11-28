@@ -2,7 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Fix charset Windows-1252 (#9649).
+- **Unreviewed lead:** [ThatGuySam/doesitarm](https://github.com/ThatGuySam/doesitarm) (3803 stars). 🦾 A list of reported app support for Apple Silicon as well as Apple M4 and M3 Ultra Macs
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
