@@ -186,6 +186,21 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5008833:1",
+      "url": "https://devforum.roblox.com/t/physics-simulator-review/5008833",
+      "title": "Physics Simulator Review",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "genres and successful loops",
+        "player feedback and marketing"
+      ],
+      "score": 9,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:4993577:1",
       "url": "https://devforum.roblox.com/t/server-authority-e-dance-animation-persists-after-character-reset/4993577",
       "title": "Server Authority: /e dance animation persists after character reset",
@@ -2760,6 +2775,45 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5008832:1",
+      "url": "https://devforum.roblox.com/t/leaving-hangs-for-minutes-then-the-client-is-killed-with-thousands-of-createdatamodelcontentasync-files-each-delete-scans-every-file/5008832",
+      "title": "Leaving hangs for minutes, then the client is killed, with thousands of CreateDataModelContentAsync files: each delete scans every file",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5008846:1",
+      "url": "https://devforum.roblox.com/t/studio-takes-anywhere-from-30-seconds-to-5-minutes-to-return-to-edit-mode-after-playtesting/5008846",
+      "title": "Studio takes anywhere from 30 seconds to 5 minutes to return to edit mode after playtesting",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5008856:1",
+      "url": "https://devforum.roblox.com/t/a-showcase-of-my-project-that-i-am-currently-working-on-feedback-would-be-appreciated-criticism-as-well/5008856",
+      "title": "A showcase of my project that i am currently working on. Feedback would be appreciated, criticism as well!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xwi4l7",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xwi4l7/making_a_area_51_game_and_wanted_critique_on_the/",
       "title": "Making a Area 51 game, and wanted critique on the building, what should i improve?",
@@ -2963,20 +3017,6 @@
       "kind": "devforum",
       "signals": [
         "world and visual design",
-        "tools and performance"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4991754:1",
-      "url": "https://devforum.roblox.com/t/custom-window-templates-window-tab/4991754",
-      "title": "Custom window templates (Window tab)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
         "tools and performance"
       ],
       "score": 4,
@@ -3423,19 +3463,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4992583:1",
-      "url": "https://devforum.roblox.com/t/partial-account-restoration-unresolved-after-four-months/4992583",
-      "title": "Partial account restoration unresolved after four months",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4802,17 +4829,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4991883:1",
-      "url": "https://devforum.roblox.com/t/destructuring-syntax-for-tables/4991883",
-      "title": "Destructuring syntax for tables",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4992000:1",
       "url": "https://devforum.roblox.com/t/roblox-freezing-whenever-bluetooth-devices-gets-turn-on-or-off/4992000",
       "title": "Roblox freezing whenever Bluetooth devices gets turn on or off",
@@ -4827,28 +4843,6 @@
       "key": "devforum:4992070:1",
       "url": "https://devforum.roblox.com/t/account-terminated-hours-after-reinstatement-%E2%80%93-same-moderation-id-on-both-actions/4992070",
       "title": "Account terminated hours after reinstatement – Same moderation ID on both actions",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4992084:1",
-      "url": "https://devforum.roblox.com/t/how-to-make-part-go-into-original-colors-despite-colorcorrection-active/4992084",
-      "title": "How to make part go into original colors despite ColorCorrection active?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4992511:1",
-      "url": "https://devforum.roblox.com/t/cant-edit-game-to-fix-the-reason-its-banned/4992511",
-      "title": "Cant edit game to fix the reason its banned",
       "source": "roblox-devforum-latest",
       "published": "2026-11-15",
       "kind": "devforum",
@@ -6716,6 +6710,39 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5008792:1",
+      "url": "https://devforum.roblox.com/t/equipping-avatars-through-in-game-switch-avatar-fails-to-equip-gear/5008792",
+      "title": "Equipping Avatars Through In-Game \"Switch Avatar\" Fails to Equip Gear",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5008871:1",
+      "url": "https://devforum.roblox.com/t/nov2026-complete-garbage-collector-guide/5008871",
+      "title": "[Nov2026] COMPLETE GARBAGE COLLECTOR GUIDE!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5008893:1",
+      "url": "https://devforum.roblox.com/t/request-for-an-increased-avatareditorservice-rate-limit/5008893",
+      "title": "Request for an increased AvatarEditorService rate limit",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xwi8c3",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwi8c3/fix_how_i_solved_roblox_freezing_not_responding/",
       "title": "Fix] How I solved Roblox freezing / \"Not Responding\" on PC (Overlay conflict & Cache)",
@@ -6752,17 +6779,6 @@
       "key": "reddit:1xwygut",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwygut/castle_based_on_the_château_de_vincennes_done_by/",
       "title": "Castle based on the Château de Vincennes done by me.",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-15",
-      "kind": "reddit",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xx3v8a",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xx3v8a/i_remade_my_game_entity_the_one_on_the_right_is/",
-      "title": "I remade my game entity; the one on the right is the old one. I'm not that good with Blender, but there it is.",
       "source": "reddit-robloxstudio",
       "published": "2026-11-15",
       "kind": "reddit",
@@ -7223,20 +7239,6 @@
       "published": "2026-11-19",
       "kind": "index-only",
       "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSHJKRTk3cUU0T2tCY2NzWW9uNkJLU0UtOEVBX3gwcnhPN2MxWTVWdVJoek45YjhWTVI2TEhBNHFUemUxVnZjT1g5cURETU11aTRSYXZn",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSHJKRTk3cUU0T2tCY2NzWW9uNkJLU0UtOEVBX3gwcnhPN2MxWTVWdVJoek45YjhWTVI2TEhBNHFUemUxVnZjT1g5cURETU11aTRSYXZn?oc=5",
-      "title": "How to Make Viral Roblox Animations with AI (FREE Skill) - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-11-15",
-      "kind": "index-only",
-      "signals": [
-        "animation and audio",
         "genres and successful loops"
       ],
       "score": 0,

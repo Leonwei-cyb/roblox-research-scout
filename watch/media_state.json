@@ -1,12 +1,5 @@
 {
   "seen": [
-    "ea6bf55efaa0149e2a6ff21e",
-    "51bb11248376d9c01ad32675",
-    "fc53a2ae278886174fa81d69",
-    "1ec896eebcf79da3e386fe9a",
-    "a6ddc96c191453b7be07fee5",
-    "3a05e0083d8ccb18d05c7be3",
-    "9ed60a9a797192603a7ee7da",
     "9a26124cb8843e30eeedafe1",
     "48a9d3f775dde31cbf0ec3be",
     "1f468ec6c4a749b51d6fdb63",
@@ -3999,7 +3992,14 @@
     "f720067dce48d9009538ad4a",
     "cf17ddbb75c1b088c1cc747a",
     "3c030e3df6288274edae80c5",
-    "fd8f1bff483988bf6e6a0dea"
+    "fd8f1bff483988bf6e6a0dea",
+    "b6e5faf02e44cbc344e835ed",
+    "22db20789a45896ddcedc44a",
+    "7ae80d4b41693c4341e8ee64",
+    "c87c1d8a9977c48ec143796a",
+    "9f747eaf1c1ae6ef328428a9",
+    "c0e24c19e9ed8ac66b10be8e",
+    "e151e40e0b9cf2126bf4d7be"
   ],
   "items": [
     {
@@ -4042,6 +4042,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Equipping Avatars Through In-Game \"Switch Avatar\" Fails to Equip Gear",
+      "url": "https://devforum.roblox.com/t/equipping-avatars-through-in-game-switch-avatar-fails-to-equip-gear/5008792",
+      "published": "2026-11-29",
+      "excerpt": "When you press Switch Avatar in game and select an outfit that has a gear and select it. You will notice on the avatar preview and your profile you will not see the gear you equipped. You can also see before you even switch avatar it won’t be there. Then once the avatar is equipped the gear mysterio",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/equipping-avatars-through-in-game-switch-avatar-fails-to-equip-gear/5008792.rss",
+      "id": "e151e40e0b9cf2126bf4d7be"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "(FREE) 16 starter asset packs - sculpted pets, RPG bosses, 1K PBR materials, UI icons & props",
       "url": "https://devforum.roblox.com/t/free-16-starter-asset-packs-sculpted-pets-rpg-bosses-1k-pbr-materials-ui-icons-props/5008647",
       "published": "2026-11-29",
@@ -4066,6 +4078,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Studio takes anywhere from 30 seconds to 5 minutes to return to edit mode after playtesting",
+      "url": "https://devforum.roblox.com/t/studio-takes-anywhere-from-30-seconds-to-5-minutes-to-return-to-edit-mode-after-playtesting/5008846",
+      "published": "2026-11-29",
+      "excerpt": "I’ve been having a really odd issue with Studio recently. Pretty much every time I end a playtest, it takes anywhere from 30 seconds to 3–5 minutes to load back into the workspace and script editor. During this time, I can’t do anything other than wait for Studio to become responsive again. It’s get",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-takes-anywhere-from-30-seconds-to-5-minutes-to-return-to-edit-mode-after-playtesting/5008846.rss",
+      "id": "c87c1d8a9977c48ec143796a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Legendary Weapon RNG — a hack-and-slash where weapons drop from enemies, not gacha [Solo Dev]",
       "url": "https://devforum.roblox.com/t/legendary-weapon-rng-%E2%80%94-a-hack-and-slash-where-weapons-drop-from-enemies-not-gacha-solo-dev/5008603",
       "published": "2026-11-29",
@@ -4073,6 +4097,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/legendary-weapon-rng-%E2%80%94-a-hack-and-slash-where-weapons-drop-from-enemies-not-gacha-solo-dev/5008603.rss",
       "id": "c7daaeea36a361504f00a68d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Leaving hangs for minutes, then the client is killed, with thousands of CreateDataModelContentAsync files: each delete scans every file",
+      "url": "https://devforum.roblox.com/t/leaving-hangs-for-minutes-then-the-client-is-killed-with-thousands-of-createdatamodelcontentasync-files-each-delete-scans-every-file/5008832",
+      "published": "2026-11-29",
+      "excerpt": "Every Content made by AssetService:CreateDataModelContentAsync is written to disk, in %LOCALAPPDATA%\\Roblox\\rbx-storage-sc\\<pid>\\p24\\ . When the last user of one goes, its file is deleted, and that delete takes about 22 µs times the number of baked files in the folder , with the DataModel stopped. S",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/leaving-hangs-for-minutes-then-the-client-is-killed-with-thousands-of-createdatamodelcontentasync-files-each-delete-scans-every-file/5008832.rss",
+      "id": "c0e24c19e9ed8ac66b10be8e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4090,6 +4126,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Request for an increased AvatarEditorService rate limit",
+      "url": "https://devforum.roblox.com/t/request-for-an-increased-avatareditorservice-rate-limit/5008893",
+      "published": "2026-11-29",
+      "excerpt": "Hello Roblox Team, I would like to request a proactive increase to the experience-wide AvatarEditorService rate limit for my experience, Catalog Avatar Engine. Experience information: - Universe ID: 10765174195 - Place ID: 115910853212591 - Current CCU: 500–800+ - Total visits: Nearly 1 million - Cu",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/request-for-an-increased-avatareditorservice-rate-limit/5008893.rss",
+      "id": "b6e5faf02e44cbc344e835ed"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How to handle \"dimensions\" and space travel / planets",
       "url": "https://devforum.roblox.com/t/how-to-handle-dimensions-and-space-travel-planets/5008428",
       "published": "2026-11-29",
@@ -4102,6 +4150,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Physics Simulator Review",
+      "url": "https://devforum.roblox.com/t/physics-simulator-review/5008833",
+      "published": "2026-11-29",
+      "excerpt": "Hello! I made a game called “Physics Playground”, where you got military vehicles, buildings, cars, electricity, liquids and you can mess around in it. Roblox Physics Playground Build it, blow it up and watch the physics fly! 💥 Physics Playground is a 2D sandbox with over 400 items. Spawn people and",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/physics-simulator-review/5008833.rss",
+      "id": "9f747eaf1c1ae6ef328428a9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Creator Store Pending Revenue dropped without refund and did not move to Available Balance",
       "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-dropped-without-refund-and-did-not-move-to-available-balance/5008411",
       "published": "2026-11-29",
@@ -4109,6 +4169,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/creator-store-pending-revenue-dropped-without-refund-and-did-not-move-to-available-balance/5008411.rss",
       "id": "828e416ded73b4063ec81d56"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "A showcase of my project that i am currently working on. Feedback would be appreciated, criticism as well!",
+      "url": "https://devforum.roblox.com/t/a-showcase-of-my-project-that-i-am-currently-working-on-feedback-would-be-appreciated-criticism-as-well/5008856",
+      "published": "2026-11-29",
+      "excerpt": "Hello there! So, let’s begin simple. Did you ever found all the trains on the platform usually having absent or incomplete suspension, while having at the same time functionality of the classic car and wanted to see the suspension becoming alive (in a good way) and be able to press, open, click and ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/a-showcase-of-my-project-that-i-am-currently-working-on-feedback-would-be-appreciated-criticism-as-well/5008856.rss",
+      "id": "7ae80d4b41693c4341e8ee64"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4193,6 +4265,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/3rd-person-fps-system/5008689.rss",
       "id": "28334453dba83b85a2a0272b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Nov2026] COMPLETE GARBAGE COLLECTOR GUIDE!",
+      "url": "https://devforum.roblox.com/t/nov2026-complete-garbage-collector-guide/5008871",
+      "published": "2026-11-29",
+      "excerpt": "hello everyone again its me longdrives!! sry for not posting for a long time i was busy with making this guide yes the posts will be approximately every week or two. Atleast for now, I’m working on giant optimization project for my portfolio so I’m not sure if I’ll be able to keep the pace. Thus, I’",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/nov2026-complete-garbage-collector-guide/5008871.rss",
+      "id": "22db20789a45896ddcedc44a"
     },
     {
       "source": "brock-ig-reels",
@@ -11052,89 +11136,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/groups-remain-locked-for-over-2-months-after-account-bans-were-reversed/4991850.rss",
       "id": "bdfbec5615879b1014f476a9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Custom window templates (Window tab)",
-      "url": "https://devforum.roblox.com/t/custom-window-templates-window-tab/4991754",
-      "published": "2026-11-15",
-      "excerpt": "As a developer, you may have different roles per project, and as such, would need to have different windows + docking. While I’m very grateful for the Studio UI revamp, especially with the Window tab, as of now we lack the ability to create window templates that we can create and easily switch betwe",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/custom-window-templates-window-tab/4991754.rss",
-      "id": "b7ab71dc3a44d0cf32722ff7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Cant edit game to fix the reason its banned",
-      "url": "https://devforum.roblox.com/t/cant-edit-game-to-fix-the-reason-its-banned/4992511",
-      "published": "2026-11-15",
-      "excerpt": "My game got banned for “Misusing roblox systems”, i cant edit the game as it is banned. I tried to appeal so the game could maybe get unbanned and i could fix the reason its banned, but the appeal was denied I tried to open a local copy and overwrite it and then appeal, but overwriting doesnt work a",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/cant-edit-game-to-fix-the-reason-its-banned/4992511.rss",
-      "id": "b51333234b8eb636d1083894"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How to make part go into original colors despite ColorCorrection active?",
-      "url": "https://devforum.roblox.com/t/how-to-make-part-go-into-original-colors-despite-colorcorrection-active/4992084",
-      "published": "2026-11-15",
-      "excerpt": "Hello everyone. How can i make specific parts go into its original colors despite color correction active? But like parts has to be in it’s original normal colors. Is it even possible? I’ll appreciate the answer. I’m sorry if somewere has mistakes or the question not clear, i’m lowkey in a rush. Tha",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-make-part-go-into-original-colors-despite-colorcorrection-active/4992084.rss",
-      "id": "b498bc1adecf9598c24e357a"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "I remade my game entity; the one on the right is the old one. I'm not that good with Blender, but there it is.",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xx3v8a/i_remade_my_game_entity_the_one_on_the_right_is/",
-      "published": "2026-11-15",
-      "excerpt": "submitted by /u/Sentuva [link] [comments]",
-      "creator": "/u/Sentuva https://www.reddit.com/user/Sentuva",
-      "id": "adc13e3a03f4dbcfe3531dc2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Destructuring syntax for tables",
-      "url": "https://devforum.roblox.com/t/destructuring-syntax-for-tables/4991883",
-      "published": "2026-11-15",
-      "excerpt": "Currently, it is too hard or awkward to destructure tables, especially when they get big: local qux = {1, 2, 3, 5, 8} local qux1, qux2, qux3, qux4, qux5 = table.unpack(qux) local foo = {bar = 3, buz = true} local bar, buz = foo.bar, foo.buz It is also sometimes hard to tell at a glance what somethin",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/destructuring-syntax-for-tables/4991883.rss",
-      "id": "aadfc94bddd2a23b7f8da2a7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Partial account restoration unresolved after four months",
-      "url": "https://devforum.roblox.com/t/partial-account-restoration-unresolved-after-four-months/4992583",
-      "published": "2026-11-15",
-      "excerpt": "On July 7th, I reported unauthorized Limited trades and purchases totaling 1,099,980 Robux under Case 175470181. Roblox restored my Limiteds on August 11th and stated that my other concern remained under Investigation. Under follow-up ticket 186206573, Support denied restoration on October 28th, the",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/partial-account-restoration-unresolved-after-four-months/4992583.rss",
-      "id": "99ce7d85dc8077673351f9bf"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How to Make Viral Roblox Animations with AI (FREE Skill) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSHJKRTk3cUU0T2tCY2NzWW9uNkJLU0UtOEVBX3gwcnhPN2MxWTVWdVJoek45YjhWTVI2TEhBNHFUemUxVnZjT1g5cURETU11aTRSYXZn?oc=5",
-      "published": "2026-11-15",
-      "excerpt": "How to Make Viral Roblox Animations with AI (FREE Skill) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "95f4e7c57593fb3e67f281b8"
     }
   ]
 }
