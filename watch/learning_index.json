@@ -455,6 +455,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5009416:1",
+      "url": "https://devforum.roblox.com/t/requesting-large-server-access-300-players-for-community-events/5009416",
+      "title": "Requesting large server access (300+ players) for community events",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xy8jx6",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy8jx6/free_for_72_hours_i_built_animatorx_a_modern/",
       "title": "[FREE for 72 Hours] I built AnimatorX: A modern animation suite for Roblox Studio with AI MCP Bridge, 200+ Presets, and Multi-Rig scenes!",
@@ -1147,20 +1161,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xwt0ga",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwt0ga/feedback_for_my_game/",
-      "title": "Feedback for my game.",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-15",
-      "kind": "reddit",
-      "signals": [
-        "world and visual design",
-        "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "reddit:1xy1hwz",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy1hwz/development_day_6/",
       "title": "development day #6?",
@@ -1185,32 +1185,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4992182:1",
-      "url": "https://devforum.roblox.com/t/game-testing-and-design-feedback/4992182",
-      "title": "Game Testing and Design Feedback",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4992560:1",
-      "url": "https://devforum.roblox.com/t/server-authority-client-time-in-bindtosimulation-skips-or-repeats-steps-between-regular-callbacks-while-physics-moves-one-step/4992560",
-      "title": "[Server Authority] Client time() in BindToSimulation skips or repeats steps between regular callbacks while physics moves one step",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -2814,6 +2788,84 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5009286:1",
+      "url": "https://devforum.roblox.com/t/averagelua-%E2%80%93-full-stack-roblox-developer-7-years-experience-gameplay-backend-ui-analytics-%E2%80%93-portfolio/5009286",
+      "title": "AverageLua – Full-Stack Roblox Developer / 7+ Years Experience / Gameplay, Backend, UI, Analytics – Portfolio",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5009358:1",
+      "url": "https://devforum.roblox.com/t/follow-up-arcane-fedora-promo-item-still-missing-from-international-gift-card-purchase-unresolved-since-sep-8/5009358",
+      "title": "Follow-up: Arcane Fedora promo item still missing from international gift card purchase (Unresolved since Sep 8)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5009403:1",
+      "url": "https://devforum.roblox.com/t/main-menu-ui-unfinished/5009403",
+      "title": "Main Menu UI (unfinished)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5009407:1",
+      "url": "https://devforum.roblox.com/t/recovery-file-found-modal-problem-blocks-studio-function/5009407",
+      "title": "Recovery file found modal problem blocks studio function",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5009415:1",
+      "url": "https://devforum.roblox.com/t/ads-for-games-stop-themselves-with-no-reason-after-a-random-amount-of-time-of-running-without-the-credit-finishing/5009415",
+      "title": "Ads for games stop themselves with no reason after a random amount of time of running without the credit finishing",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5009418:1",
+      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5009418",
+      "title": "Looking for feedback on my game",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xwi4l7",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xwi4l7/making_a_area_51_game_and_wanted_critique_on_the/",
       "title": "Making a Area 51 game, and wanted critique on the building, what should i improve?",
@@ -2822,45 +2874,6 @@
       "kind": "reddit",
       "signals": [
         "building and purchases"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xwigwt",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xwigwt/looking_for_a_skilled_3d_modeller_for_my_upcoming/",
-      "title": "Looking for a skilled 3D modeller for my upcoming game!",
-      "source": "reddit-robloxdev",
-      "published": "2026-11-15",
-      "kind": "reddit",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xwme42",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwme42/studio_fps_question/",
-      "title": "Studio FPS question",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-15",
-      "kind": "reddit",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xx4mad",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xx4mad/need_players/",
-      "title": "Need players!",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-15",
-      "kind": "reddit",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3006,20 +3019,6 @@
         "world and visual design"
       ],
       "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4991538:1",
-      "url": "https://devforum.roblox.com/t/import-error-cant-import-textures/4991538",
-      "title": "Import Error, cant import textures",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design",
-        "tools and performance"
-      ],
-      "score": 4,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3359,6 +3358,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5009405:1",
+      "url": "https://devforum.roblox.com/t/dahlia-session-replay-for-roblox/5009405",
+      "title": "Dahlia | Session replay for Roblox",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xy2v64",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy2v64/maybe_ull_end_up_needing_it_someday_so_dont_just/",
       "title": "maybe u'll end up needing it someday so don't just overlook it",
@@ -3439,19 +3452,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4991851:1",
-      "url": "https://devforum.roblox.com/t/dead-ante-looking-for-play-testers/4991851",
-      "title": "Dead Ante [Looking for Play Testers]",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4599,14 +4599,14 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xwz84d",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwz84d/thoughts_on_these_thumbnails_for_my_upcoming/",
-      "title": "Thoughts on these thumbnails for my upcoming heist game?",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-15",
-      "kind": "reddit",
+      "key": "devforum:5009327:1",
+      "url": "https://devforum.roblox.com/t/another-roblox-meshrip-method/5009327",
+      "title": "Another Roblox 'Meshrip' Method",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
       "signals": [
-        "world and visual design"
+        "genres and successful loops"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4807,17 +4807,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4991850:1",
-      "url": "https://devforum.roblox.com/t/groups-remain-locked-for-over-2-months-after-account-bans-were-reversed/4991850",
-      "title": "Groups remain locked for over 2 months after account bans were reversed",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4991878:1",
       "url": "https://devforum.roblox.com/t/violations-and-appeals-page-completely-dysfunctional/4991878",
       "title": "Violations and appeals page completely dysfunctional",
@@ -4840,31 +4829,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4992070:1",
-      "url": "https://devforum.roblox.com/t/account-terminated-hours-after-reinstatement-%E2%80%93-same-moderation-id-on-both-actions/4992070",
-      "title": "Account terminated hours after reinstatement – Same moderation ID on both actions",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4992538:1",
       "url": "https://devforum.roblox.com/t/cant-send-robux/4992538",
       "title": "Can't send Robux",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4992641:1",
-      "url": "https://devforum.roblox.com/t/is-this-level-of-goreblood-fine-for-mild-maturity-rating/4992641",
-      "title": "Is this level of gore/blood fine for \"Mild\" Maturity rating?",
       "source": "roblox-devforum-latest",
       "published": "2026-11-15",
       "kind": "devforum",
@@ -6743,6 +6710,39 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5009300:1",
+      "url": "https://devforum.roblox.com/t/devex-eligibility-after-3-day-suspension/5009300",
+      "title": "DevEx eligibility after 3 day suspension",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5009321:1",
+      "url": "https://devforum.roblox.com/t/serious-child-safety-concern-custom-chat-systems-bypassing-age-restrictions-despite-repeated-reports/5009321",
+      "title": "Serious Child Safety Concern: Custom Chat Systems Bypassing Age Restrictions Despite Repeated Reports",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5009412:1",
+      "url": "https://devforum.roblox.com/t/roblox-reporting-a-game-with-no-blood-as-blood-and-making-it-16/5009412",
+      "title": "Roblox reporting a game with no blood as blood and making it 16+",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xwi8c3",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwi8c3/fix_how_i_solved_roblox_freezing_not_responding/",
       "title": "Fix] How I solved Roblox freezing / \"Not Responding\" on PC (Overlay conflict & Cache)",
@@ -6765,31 +6765,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xwx13c",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwx13c/что_за_прикол/",
-      "title": "Что за прикол?",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-15",
-      "kind": "reddit",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "reddit:1xwygut",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwygut/castle_based_on_the_château_de_vincennes_done_by/",
       "title": "Castle based on the Château de Vincennes done by me.",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-15",
-      "kind": "reddit",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xx6dza",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xx6dza/im_recoding_reworking_my_game_any_suggestions/",
-      "title": "i'm recoding / reworking my game. any suggestions / addition ideas? (and more in the body)",
       "source": "reddit-robloxstudio",
       "published": "2026-11-15",
       "kind": "reddit",
@@ -7167,6 +7145,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5telpYTlRROUJzLUtlYmMzYUp3SWhQaGZ6b1JkbjJNZXBocXJXd3dyVG93a3U0cmJZQkx4Wkt5emszVHptdjc4YTE0a1NJVm0tdTFLcGxn",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5telpYTlRROUJzLUtlYmMzYUp3SWhQaGZ6b1JkbjJNZXBocXJXd3dyVG93a3U0cmJZQkx4Wkt5emszVHptdjc4YTE0a1NJVm0tdTFLcGxn?oc=5",
+      "title": "GOODBYE GIANT TURKEY… THE FROZEN BIOME IS HERE! 🦣 🧊 Full Video in YouTube: Yonatan Pattinson #roblox #stealanegg #new #update #biome - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-11-28",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5ueHZ6OHhDMzV6WGZndkRqRGdUNG5Fa19NMmtBZDNnYzY0TjFacTMwV09sNlU4WTdUcWp5cDlMbF93NlhjazQ0OGQ5bGxhWUxqZThYSDJ3",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ueHZ6OHhDMzV6WGZndkRqRGdUNG5Fa19NMmtBZDNnYzY0TjFacTMwV09sNlU4WTdUcWp5cDlMbF93NlhjazQ0OGQ5bGxhWUxqZThYSDJ3?oc=5",
       "title": "Guys today Im here with brockodile in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
@@ -7326,6 +7315,19 @@
       "signals": [
         "genres and successful loops",
         "player feedback and marketing"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBxLW9aWWdmTE44Z3JXLXE1OWY1UnltM2F3QWhuNjBrX2trS1BtOGZVUjhHaDhubW9zNk1JaHRzb094cnUtSXplQVdkcFdGYnoxSVBlbDBR",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxLW9aWWdmTE44Z3JXLXE1OWY1UnltM2F3QWhuNjBrX2trS1BtOGZVUjhHaDhubW9zNk1JaHRzb094cnUtSXplQVdkcFdGYnoxSVBlbDBR?oc=5",
+      "title": "NEW MUTATIONS IN STEAL AN EGG.... #STEALANEGG #UPDATE #NEWDIVINE - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-11-27",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"

@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "ec7c07b17d1507f1caca28ef57497fc074d67922",
-      "head_subject": "Fix charset Windows-1252 (#9649)",
+      "head": "3da447ae666ac69b66693ee688823f2aa6f787ff",
+      "head_subject": "Translate reading actions into Brazilian Portuguese (#9655)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "d571ecff57f590d454a35e88f3abad68be7f592d",
-      "head_subject": "Tests - The HAR recording test allows exactly one check of its watch (#4840)",
+      "head": "c80271a63362f829fd033525a66add618f92a385",
+      "head_subject": "Notifications - File queue with retries, Queued / Failed / Sent pages, failed count in the menu, monitoring API (MVP) (#4838)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.70.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.70.4",
@@ -105,11 +105,11 @@
       "url": "https://github.com/fagemx/gstack-game"
     },
     "huginn/huginn": {
-      "head": "cc0ca45b455e061dc4b70ad712501e9d38a1c3ce",
-      "head_subject": "Reset Chrome when wildcard storage clearing fails",
+      "head": "c769b539642887c6d7b4ac13e474a402d0a925f5",
+      "head_subject": "Merge pull request #3865 from huginn/docs/nov30-release-changes",
       "name": "huginn/huginn",
-      "release_tag": "v2026.11.27",
-      "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.11.27",
+      "release_tag": "v2026.11.30",
+      "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.11.30",
       "url": "https://github.com/huginn/huginn"
     },
     "obra/superpowers": {
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "05414188a752f26d61d5303fce5846fcdd4bc894",
-      "head_subject": "go: update toolchain and dependencies (#19992)",
+      "head": "d0e848237e61ea0b4c2a66f825752103abb12b63",
+      "head_subject": "mlxrunner: keep a chat's restore points unless memory is short (#20012)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.19",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
