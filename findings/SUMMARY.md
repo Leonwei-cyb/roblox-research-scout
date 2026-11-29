@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-11-29T03:56:52Z (local, ok)
+- Last run: 2026-11-29T07:58:17Z (schedule, partial)
 - Repos tracked: 438; adopt 0, needs-test 205, reject 233
 - Actionable backlog: 192
-- Feed health: ok 38
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​bfca2fd, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills/tree/111dd145d1a80a46f9e0838f8d35a58517eb03f6)
   - Pin JasonColapietro/suede-creator-skills@​111dd14, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: open-mercato/cezar #2563 Fix: thread-scroll.e2e.ts jump-pill and scroll-restore cases time out on main \(MAIN targets the wron
-- Issue updated: open-mercato/cezar #826 Update thread-scroll E2E expectations for bounded progressive hydration
-- Issue updated: open-mercato/cezar #2560 Sidebar subtask fold: e2e coverage and small follow-ups from \#2419
-- Issue updated: open-mercato/cezar #2559 Follow-ups for cez usage --live \(\#2538\): switch enforcement, status precision, prompt gating
-- Issue updated: open-mercato/cezar #2558 Quote jump: land on a nested reply when its turn also has a top-level reply
-- Issue updated: obra/superpowers #2757 brainstorming visual companion: one failing request kills the server; start-server.sh emits invalid
-- New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #12573 Bedrock "Too many tokens" throttle is not auto-retried, unlike "Too many requests"
-- Issue updated: earendil-works/pi #7772 Reduce Memory Usage
-- Issue updated: earendil-works/pi #12484 Add OpenCode Go decision models as classifiers
-- Issue updated: ComposioHQ/awesome-claude-skills #2520 Question from a maintainer: skill with an optional companion CLI?
-- Issue updated: ComposioHQ/awesome-claude-skills #2519 Please allow a PR from @​voicehue to add the voicehue-tts skill
-- Issue updated: OpenHands/OpenHands #20097 \[Bug\]: gemini-cli default model gemini-2.5-pro is rerouted by Google from 2026-12-01
-- Issue updated: OpenHands/OpenHands #20102 \[Bug\]: Manage backends modal is a keyboard trap — no close button, no Escape, no backdrop dismiss
-- Issue updated: OpenHands/OpenHands #19274 \[Bug\]: OpenHands Cloud — 401 token\_not\_found\_in\_db with free DeepSeek model
-- Issue updated: OpenHands/OpenHands #18885 \[Bug\]: Agent abandons the current goal, reverts to an older instruction context, and reports prematu
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- Issue updated: openai/codex #64542 unified exec: output printed before streaming starts never arrives as outputDelta
-- Issue updated: openai/codex #64194 Windows Desktop: New GPT Work Conversations Have a Permanently Disabled Send Button
-- Issue updated: openai/codex #44374 Windows Codex blank screen caused by config.toml filled entirely with NUL bytes; reinstall does not
-- Issue updated: openai/codex #51625 Supported external steering into an existing Desktop-owned active turn
-- Issue updated: openai/codex #63249 \[macOS\] ChatGPT Desktop crashes in CFUUIDCreateString around Screens virtual display changes
-- New candidate: creosB/AI-Side-Panel-Extension (reject)
-- New candidate: Robbings/chatgpt-graph-navigator (reject)
-- New candidate: keyonzeng/prompt\_ark (reject)
-- Issue updated: ollama/ollama #19994 MLX: long conversations lose their restore points with free memory, because retention counts the liv
-- Issue updated: ollama/ollama #19900 MLX: inkling-2-mini panics on M2 Pro \(macOS 26.1\) — Unable to load kernel custom\_kernel\_relative\_att
-- Issue updated: ollama/ollama #19989 Windows junction \(symlink\) model storage
-- Issue updated: ollama/ollama #17251 Incorrect VRAM usage shown by ollama ps command
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
