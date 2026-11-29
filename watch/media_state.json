@@ -1,7 +1,5 @@
 {
   "seen": [
-    "1c420d76754e350f0de926b4",
-    "d6a95dd048120e2a0e148983",
     "fe5b3292013edd0355b43dbf",
     "03f08a04fb6836b5bb1bb9cd",
     "9735489d6d4dc9d3269fbe94",
@@ -3999,9 +3997,35 @@
     "2c6814b32d77bcfb4cf7414c",
     "828e416ded73b4063ec81d56",
     "5a77c3ea25921ea86f8ee6ce",
-    "370f99303877bb189b76d301"
+    "370f99303877bb189b76d301",
+    "d78247f892e405af92bd31b4",
+    "bd63fd1a90a014fac1e4cdb3"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "UGC emote validation error CurveAnimation could not be evaluated",
+      "url": "https://devforum.roblox.com/t/ugc-emote-validation-error-curveanimation-could-not-be-evaluated/5008473",
+      "published": "2026-11-29",
+      "excerpt": "I’m having this error pop up when trying to validate a UGC to upload and this seems to be new. If anyone has seen this and know of a solution let me know or at least upvote to get more eyes on this. I’ve only tried reuploading and using different default rigs. Surprise surprise roblox messes somethi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ugc-emote-validation-error-curveanimation-could-not-be-evaluated/5008473.rss",
+      "id": "d78247f892e405af92bd31b4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox Studio Toolbox Inserting failing to insert things",
+      "url": "https://devforum.roblox.com/t/roblox-studio-toolbox-inserting-failing-to-insert-things/5008444",
+      "published": "2026-11-29",
+      "excerpt": "I was recently trying to insert some stuff into my placefile to do some messing around until the toolbox won’t let me insert until 40 seconds later. Output Messages: 18:05:14.822 [Roblox][builtin_Toolbox.rbxm.Toolbox.Src.Util.InsertAsset] Dependency grants timed out after 40 seconds for asset 109888",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-studio-toolbox-inserting-failing-to-insert-things/5008444.rss",
+      "id": "bd63fd1a90a014fac1e4cdb3"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -11107,30 +11131,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/need-feedback-on-my-game/4992053.rss",
       "id": "72eb08c9646c6c372419ae93"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "A Linux desktop on Roblox",
-      "url": "https://devforum.roblox.com/t/a-linux-desktop-on-roblox/4992544",
-      "published": "2026-11-15",
-      "excerpt": "I made a game that lets you play around with a Linux VM in Roblox. You get your own private session with a few apps and build tools (including a bloodless build of Freedoom). As you may guess, it’s not some fancy RISC-V emulator because Roblox wouldn’t handle this and stuff, so it’s a stream, more l",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/a-linux-desktop-on-roblox/4992544.rss",
-      "id": "72783b43f70e1ee33a63452c"
-    },
-    {
-      "source": "automation",
-      "label": "Google News indexed: Claude Code Roblox automation workflow game agent when:7d",
-      "category": "workflows",
-      "title": "Google Stitch Skills: Install for Claude Code & Cursor - explainx.ai",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWttRFM2c3ozblNmR3VNYV9GREt5T0RqZXN2SUNFSVJOeEEyZEFFR2dxM1hCQWh4WTJPeE9VSFA3dnFGaTlsTnp2WWw3TmlRRXhMcHVzU0tPOHdrYWQ0Z3ZQT2JPejlrV0NBbmJUV0xrNGZFQUEyMHJxd3VqTHZ6Yzd2WmpxZk43WlF6WDlNM3Y0eEZuaEVaanJB?oc=5",
-      "published": "2026-11-15",
-      "excerpt": "Google Stitch Skills: Install for Claude Code & Cursor explainx.ai",
-      "creator": "",
-      "publisher": "https://explainx.ai",
-      "id": "712944cc46ff57622e1e757a"
     }
   ]
 }
