@@ -1,5 +1,4 @@
 {
-  "deferred_until": "2026-11-28T20:36:43Z",
   "etags": {
     "https://api.github.com/repos/NateBJones-Projects/OB1/git/trees/238df6cefd307745d1fe49d10b96797903bf25ac?recursive=1": {
       "data": {
@@ -89,39 +88,6 @@
         "truncated": false
       },
       "etag": "\"3e3e30c58e4e4647bf64347b30b4c57d555edf4846b9576073d7c620250b7ffc\""
-    },
-    "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/git/trees/ff2016e6b98a81b92a846f39f7050b7337f81695?recursive=1": {
-      "data": {
-        "manifests": [
-          "advanced_llm_apps/chat-with-tarots/requirements.txt",
-          "advanced_llm_apps/cursor_ai_experiments/requirements.txt",
-          "advanced_llm_apps/excaliflow/package.json",
-          "advanced_llm_apps/gpt_oss_critique_improvement_loop/requirements.txt",
-          "advanced_llm_apps/needle/package.json",
-          "advanced_llm_apps/resume_job_matcher/requirements.txt"
-        ],
-        "readme": [
-          "README.md"
-        ],
-        "sources": [
-          "advanced_llm_apps/cursor_ai_experiments/multi_agent_researcher.py",
-          "always_on_agents/always_on_hn_briefing_agent/agent.py",
-          "always_on_agents/release_radar_agent/agent.py",
-          "mcp_ai_agents/github_mcp_agent/github_agent.py",
-          "mcp_ai_agents/multi_mcp_agent/multi_mcp_agent.py",
-          "mcp_ai_agents/multi_mcp_agent_router/agent_forge.py"
-        ],
-        "tests": 53,
-        "tests_sample": [
-          "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent/test_app.py",
-          "advanced_ai_agents/multi_agent_apps/ai_codebase_migration_agent/test_app_security.py",
-          "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tests/__init__.py",
-          "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tests/agent_agno_test.py",
-          "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tests/embedding_search_test.py"
-        ],
-        "truncated": false
-      },
-      "etag": "\"1b4b7e251f0ba41fa89067c1f58937532f53391fcc952455dc16f2020fc93958\""
     },
     "https://api.github.com/repos/SillySerpent/Dichrome/git/trees/8fac1617d1352f62ecf1e32f3ccc8afe690946b6?recursive=1": {
       "data": {
@@ -296,20 +262,7 @@
       },
       "etag": "\"9021774a22b7e4d69cfc584383578ce86aba7bd59fdd00566d3052d01ef45253\""
     },
-    "https://api.github.com/repos/kyrolabs/awesome-agents/git/trees/f8683ffbf6a9b70ac7ddc2bfc1e4898d0e8b9644?recursive=1": {
-      "data": {
-        "manifests": [],
-        "readme": [
-          "README.md"
-        ],
-        "sources": [],
-        "tests": 0,
-        "tests_sample": [],
-        "truncated": false
-      },
-      "etag": "\"5538496d70f067b379f889473728bae79b007937505bacf43dd99fd576ebcc80\""
-    },
-    "https://api.github.com/repos/ollama/ollama/git/trees/5632619189ab493c70bd3f9435214b8788cc1c80?recursive=1": {
+    "https://api.github.com/repos/ollama/ollama/git/trees/05414188a752f26d61d5303fce5846fcdd4bc894?recursive=1": {
       "data": {
         "manifests": [
           "go.mod"
@@ -335,36 +288,8 @@
         ],
         "truncated": false
       },
-      "etag": "\"cc971f3201ca4d574d84390f366d08d8aac98247e8e149acc9fec1cf7fb3ec5e\""
-    },
-    "https://api.github.com/repos/ollama/ollama/git/trees/d227b7e210b569e9e01c6b4b0c40748e73dcd01a?recursive=1": {
-      "data": {
-        "manifests": [
-          "go.mod"
-        ],
-        "readme": [
-          "README.md"
-        ],
-        "sources": [
-          "integration/max_queue_test.go",
-          "middleware/responses_input_content_test.go",
-          "openai/responses_input_content_test.go",
-          "app/store/database.go",
-          "app/store/database_test.go",
-          "app/tools/browser.go"
-        ],
-        "tests": 22,
-        "tests_sample": [
-          "app/ui/app/src/api.test.ts",
-          "app/ui/app/src/components/ClaudeDesktopModelsSettings.interaction.test.tsx",
-          "app/ui/app/src/components/ClaudeDesktopModelsSettings.test.tsx",
-          "app/ui/app/src/components/CodexConnectedIntro.test.tsx",
-          "app/ui/app/src/components/CodexDesktopModelsSettings.test.tsx"
-        ],
-        "truncated": false
-      },
-      "etag": "\"5bcd4da33207387a147af05be00d8fe9c83f79d96d3dac83fb494efb4d90eddc\""
+      "etag": "\"f7496ee54c7dc32e34a0eb134b34ca3ba36195111b6954b4c3ce2e17478ffa9a\""
     }
   },
-  "last_run": "2026-11-28T20:35:43Z"
+  "last_run": "2026-11-29T03:56:52Z"
 }
