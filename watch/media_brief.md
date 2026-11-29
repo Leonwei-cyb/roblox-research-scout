@@ -5,14 +5,10 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Updates
+## Roblox Creator / Steal An Egg
 
-- **[How to Fix "Failed to initiate transfer request" (30-Day Transfer Cooldown)](https://devforum.roblox.com/t/how-to-fix-failed-to-initiate-transfer-request-30-day-transfer-cooldown/5009481)** · Roblox Developer Forum latest · 2026-11-29
-  - Feed excerpt: Hi everyone! If you are having problems with the “Failed to initiate transfer request” error, I wanted to share how to fix it. My name is Annabel Exposito, my Roblox username is mateobloyha, and my Roblox group is uglyprincessmonster squad.
-- **[My game says its unplayable and to view violation but the page is empty](https://devforum.roblox.com/t/my-game-says-its-unplayable-and-to-view-violation-but-the-page-is-empty/5009443)** · Roblox Developer Forum latest · 2026-11-29
-  - Feed excerpt: Earlier in the year this game kept getting its age rating declined. I never thought much of it and just let it be since no matter what I set it to it would always get declined with a response in broken English written like a child from whoe
-- **[Verified Badge can't be regranted after a payout ended, despite meeting every requirement again](https://devforum.roblox.com/t/verified-badge-cant-be-regranted-after-a-payout-ended-despite-meeting-every-requirement-again/5009490)** · Roblox Developer Forum latest · 2026-11-29
-  - Feed excerpt: I had the Verified Badge through a 10% experience payout on a game I worked on. When that payout ended, the badge was removed. The FAQ treats that as a non-policy reason and says Support can regrant it, but Support replied that my account i
+- **[I helped a player unlock a NEW Divine in Steal an Egg ❄️ #Roblox #StealanEgg - TikTok](https://news.google.com/rss/articles/CBMibEFVX3lxTE1EUUlxMWxpVHlhYmFpLTB6eTJFWkM4QkY5aE5KMDFUcHNySlJBc3BuOW9EaC1rR2FjU18tUlk3MDJ5UUcxb0pYOTFwQm5DY2VIcmwwZEprSDBUMnppZHRRMjVFcUNjbnNkU0E1NA?oc=5)** · Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d · 2026-11-29
+  - Feed excerpt: I helped a player unlock a NEW Divine in Steal an Egg ❄️ #Roblox #StealanEgg TikTok
 
 ---
 
