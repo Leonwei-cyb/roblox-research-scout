@@ -1,6 +1,5 @@
 {
   "seen": [
-    "a11e2cbf20a1e83a5ddcc23f",
     "ea6bf55efaa0149e2a6ff21e",
     "51bb11248376d9c01ad32675",
     "fc53a2ae278886174fa81d69",
@@ -3999,9 +3998,22 @@
     "3b1960ae8b2735b00d289d0e",
     "f720067dce48d9009538ad4a",
     "cf17ddbb75c1b088c1cc747a",
-    "3c030e3df6288274edae80c5"
+    "3c030e3df6288274edae80c5",
+    "fd8f1bff483988bf6e6a0dea"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio audio is extremely quiet in Properties previews and playtests, while Toolbox previews play normally",
+      "url": "https://devforum.roblox.com/t/studio-audio-is-extremely-quiet-in-properties-previews-and-playtests-while-toolbox-previews-play-normally/5008779",
+      "published": "2026-11-29",
+      "excerpt": "Audio in Roblox Studio is extremely quiet when previewing Sounds through the Properties panel or running a playtest. Audio previews inside the Toolbox play at a normal volume. The sounds are not completely silent: increasing a normally loud Sound’s Volume to 5 makes it barely audible. During playtes",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-audio-is-extremely-quiet-in-properties-previews-and-playtests-while-toolbox-previews-play-normally/5008779.rss",
+      "id": "fd8f1bff483988bf6e6a0dea"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -11123,18 +11135,6 @@
       "creator": "",
       "publisher": "https://www.youtube.com",
       "id": "95f4e7c57593fb3e67f281b8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Help with game Map(Solo Developer)",
-      "url": "https://devforum.roblox.com/t/help-with-game-mapsolo-developer/4991553",
-      "published": "2026-11-15",
-      "excerpt": "I’m looking for some feedback on my current map - its incredibly bland and I’m not entirely sure how to make it more exciting? Any observations, suggestions, or criticism will definitely help. I have attached pictures and the link to the game for anyone interested. Roblox sandboxed 🔨 Build your own ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/help-with-game-mapsolo-developer/4991553.rss",
-      "id": "91fa6d3c310fabc0529c1fca"
     }
   ]
 }
