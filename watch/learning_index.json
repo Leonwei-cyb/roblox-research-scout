@@ -599,20 +599,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4992053:1",
-      "url": "https://devforum.roblox.com/t/need-feedback-on-my-game/4992053",
-      "title": "Need feedback on my game",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4992134:1",
       "url": "https://devforum.roblox.com/t/win32-player-0747-deadlocks-and-watchdog-terminates-after-rbxtransport-rx-overflow-on-windows-11-26h2-263009974/4992134",
       "title": "Win32 Player (0.747) deadlocks and watchdog-terminates after RbxTransport RX overflow on Windows 11 26H2 26300.9974",
@@ -3326,6 +3312,20 @@
       "signals": [
         "first-session and mobile",
         "UI and menus"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5008559:1",
+      "url": "https://devforum.roblox.com/t/constraints-being-affected-by-wind/5008559",
+      "title": "Constraints being affected by wind?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "tools and performance"
       ],
       "score": 4,
       "evidence": "UNVIEWED_METADATA"

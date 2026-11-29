@@ -1,6 +1,5 @@
 {
   "seen": [
-    "fe5b3292013edd0355b43dbf",
     "03f08a04fb6836b5bb1bb9cd",
     "9735489d6d4dc9d3269fbe94",
     "dd5caa8ee81010b35d459d37",
@@ -3999,7 +3998,8 @@
     "5a77c3ea25921ea86f8ee6ce",
     "370f99303877bb189b76d301",
     "d78247f892e405af92bd31b4",
-    "bd63fd1a90a014fac1e4cdb3"
+    "bd63fd1a90a014fac1e4cdb3",
+    "407ac7e0e661450395cf7317"
   ],
   "items": [
     {
@@ -4061,6 +4061,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/userinputservice-does-not-work-for-plugin-widgets/5008403.rss",
       "id": "5a77c3ea25921ea86f8ee6ce"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Constraints being affected by wind?",
+      "url": "https://devforum.roblox.com/t/constraints-being-affected-by-wind/5008559",
+      "published": "2026-11-29",
+      "excerpt": "Roblox studio is honestly a very nice place to build in, but when making myself a flag, I was making the rope part, where you can adjust the flag height, and I came into a problem. I wanted to make wind affect the ropes, but it didn’t work because I am pretty sure that Roblox Studio doesn’t support ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/constraints-being-affected-by-wind/5008559.rss",
+      "id": "407ac7e0e661450395cf7317"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11119,18 +11131,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/1099980-robux-still-unresolved-after-partial-account-restoration/4992565.rss",
       "id": "739921e36bb0f585c7950651"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Need feedback on my game",
-      "url": "https://devforum.roblox.com/t/need-feedback-on-my-game/4992053",
-      "published": "2026-11-15",
-      "excerpt": "I would like some feedback on my game . The players are leaving quite fast and are not spending any robux. DapUp Incremental | Play on Roblox 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/need-feedback-on-my-game/4992053.rss",
-      "id": "72eb08c9646c6c372419ae93"
     }
   ]
 }

@@ -7,10 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Roblox Studio Toolbox Inserting failing to insert things](https://devforum.roblox.com/t/roblox-studio-toolbox-inserting-failing-to-insert-things/5008444)** · Roblox Developer Forum latest · 2026-11-29
-  - Feed excerpt: I was recently trying to insert some stuff into my placefile to do some messing around until the toolbox won’t let me insert until 40 seconds later. Output Messages: 18:05:14.822 \[Roblox\]\[builtin_Toolbox.rbxm.Toolbox.Src.Util.InsertAsset\] D
-- **[UGC emote validation error CurveAnimation could not be evaluated](https://devforum.roblox.com/t/ugc-emote-validation-error-curveanimation-could-not-be-evaluated/5008473)** · Roblox Developer Forum latest · 2026-11-29
-  - Feed excerpt: I’m having this error pop up when trying to validate a UGC to upload and this seems to be new. If anyone has seen this and know of a solution let me know or at least upvote to get more eyes on this. I’ve only tried reuploading and using dif
+- **[Constraints being affected by wind?](https://devforum.roblox.com/t/constraints-being-affected-by-wind/5008559)** · Roblox Developer Forum latest · 2026-11-29
+  - Feed excerpt: Roblox studio is honestly a very nice place to build in, but when making myself a flag, I was making the rope part, where you can adjust the flag height, and I came into a problem. I wanted to make wind affect the ropes, but it didn’t work 
 
 ---
 

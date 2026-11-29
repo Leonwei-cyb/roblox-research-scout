@@ -2,6 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
+- **Unreviewed lead:** [mlightcad/awesome-cad-agent](https://github.com/mlightcad/awesome-cad-agent) (12 stars). A curated list of open-source CAD MCP servers, AI agents, agent skills, and harness plugins.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
