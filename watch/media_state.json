@@ -1,8 +1,5 @@
 {
   "seen": [
-    "1601f6f0b0345cd902d9814e",
-    "26cd78b16952f722e3c6ae55",
-    "ffbf1b57d47fb7e5111daca5",
     "e5dab0a29013b1f27c3d8bd9",
     "151206a4d5e9990dd0dc83a5",
     "1255c8ee82dd344f34513f6f",
@@ -3999,7 +3996,10 @@
     "36bbaecff6199499b93164fb",
     "c0d0f44452f8fef2820f45b8",
     "a08b38be13b269e87237e5a4",
-    "2136bc5b5a47afa59e18468f"
+    "2136bc5b5a47afa59e18468f",
+    "7e450ccf7ef6dd6b6b23c7bc",
+    "cc076a25a689571eb14371c1",
+    "c9f8ffeaa3337f9cb9ee9ece"
   ],
   "items": [
     {
@@ -4097,6 +4097,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ugc-emote-validation-error-curveanimation-could-not-be-evaluated/5008473.rss",
       "id": "d78247f892e405af92bd31b4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to Fix \"Failed to initiate transfer request\" (30-Day Transfer Cooldown)",
+      "url": "https://devforum.roblox.com/t/how-to-fix-failed-to-initiate-transfer-request-30-day-transfer-cooldown/5009481",
+      "published": "2026-11-29",
+      "excerpt": "Hi everyone! If you are having problems with the “Failed to initiate transfer request” error, I wanted to share how to fix it. My name is Annabel Exposito, my Roblox username is mateobloyha, and my Roblox group is uglyprincessmonster squad. When you are trying to send a game to another person or gro",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-fix-failed-to-initiate-transfer-request-30-day-transfer-cooldown/5009481.rss",
+      "id": "cc076a25a689571eb14371c1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "My game says its unplayable and to view violation but the page is empty",
+      "url": "https://devforum.roblox.com/t/my-game-says-its-unplayable-and-to-view-violation-but-the-page-is-empty/5009443",
+      "published": "2026-11-29",
+      "excerpt": "Earlier in the year this game kept getting its age rating declined. I never thought much of it and just let it be since no matter what I set it to it would always get declined with a response in broken English written like a child from whoever was checking it. I went to go see if I could open the ga",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/my-game-says-its-unplayable-and-to-view-violation-but-the-page-is-empty/5009443.rss",
+      "id": "c9f8ffeaa3337f9cb9ee9ece"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4253,6 +4277,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/another-roblox-meshrip-method/5009327.rss",
       "id": "801e69d524a0b40423e41a94"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Verified Badge can't be regranted after a payout ended, despite meeting every requirement again",
+      "url": "https://devforum.roblox.com/t/verified-badge-cant-be-regranted-after-a-payout-ended-despite-meeting-every-requirement-again/5009490",
+      "published": "2026-11-29",
+      "excerpt": "I had the Verified Badge through a 10% experience payout on a game I worked on. When that payout ended, the badge was removed. The FAQ treats that as a non-policy reason and says Support can regrant it, but Support replied that my account is “ineligible” and couldn’t tell me why. I meet every requir",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/verified-badge-cant-be-regranted-after-a-payout-ended-despite-meeting-every-requirement-again/5009490.rss",
+      "id": "7e450ccf7ef6dd6b6b23c7bc"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11107,42 +11143,6 @@
       "excerpt": "submitted by /u/Hot-Aspect-116 [link] [comments]",
       "creator": "/u/Hot-Aspect-116 https://www.reddit.com/user/Hot-Aspect-116",
       "id": "e8fcaac28fc5060677e0e6db"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Free-form user creation question",
-      "url": "https://devforum.roblox.com/t/free-form-user-creation-question/4991943",
-      "published": "2026-11-15",
-      "excerpt": "I made a grand strategy game that has a mod editor. As I’m approaching release, I had the revelation that I didn’t know what I should put at the “Free-form user creation” question inside the age questionnaire. The mod process is: Players create the mod I have to personally review it inside the in-ga",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-form-user-creation-question/4991943.rss",
-      "id": "e80878c3da760f4b1c9acce5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "CaptureService compatibility with EditableImages",
-      "url": "https://devforum.roblox.com/t/captureservice-compatibility-with-editableimages/4992613",
-      "published": "2026-11-15",
-      "excerpt": "Continuing the discussion from Captures APIs are now available! : As of now, images taken via CaptureService cannot be written/read by the EditableImage API. The main reason for this is because: Captures APIs are now available! we don’t want to make it possible for you to prompt a user to purchase a",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/captureservice-compatibility-with-editableimages/4992613.rss",
-      "id": "e6746f09d83406757b031ad0"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Win32 Player (0.747) deadlocks and watchdog-terminates after RbxTransport RX overflow on Windows 11 26H2 26300.9974",
-      "url": "https://devforum.roblox.com/t/win32-player-0747-deadlocks-and-watchdog-terminates-after-rbxtransport-rx-overflow-on-windows-11-26h2-263009974/4992134",
-      "published": "2026-11-15",
-      "excerpt": "System & Build Info: Client Version: 0.747.0.7471481 ( Win64 , production ) OS: Windows 11 26H2 (OS Build 26300.9974 ) CPU: AMD Ryzen 5 5600H GPU: NVIDIA GeForce RTX 3050 Laptop GPU ( D3D11.1 ) RAM: 16GB DDR4 & SSD: 512GB NVME PCIe During normal gameplay on the Windows 64-bit desktop client ( 0.747.",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/win32-player-0747-deadlocks-and-watchdog-terminates-after-rbxtransport-rx-overflow-on-windows-11-26h2-263009974/4992134.rss",
-      "id": "e604b9fb63b0c1d465eff755"
     }
   ]
 }
