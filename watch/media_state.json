@@ -1,10 +1,5 @@
 {
   "seen": [
-    "40ceb65de1f83a5f2625251a",
-    "05e4ce889427359b973a0175",
-    "cdf1ca5215f798a269e6e504",
-    "90a48c32af608b02f041c169",
-    "e215b9b13a890b7abb3ad805",
     "1c420d76754e350f0de926b4",
     "d6a95dd048120e2a0e148983",
     "fe5b3292013edd0355b43dbf",
@@ -3999,9 +3994,62 @@
     "d55a0264e3e732799f3de1a5",
     "2ecf1886a5ef1d3320318129",
     "64330625ccf9c09cb9a20f3b",
-    "df461ee7f74def8afc3999e3"
+    "df461ee7f74def8afc3999e3",
+    "b2982c735540ab6df0f1706c",
+    "2c6814b32d77bcfb4cf7414c",
+    "828e416ded73b4063ec81d56",
+    "5a77c3ea25921ea86f8ee6ce",
+    "370f99303877bb189b76d301"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to handle \"dimensions\" and space travel / planets",
+      "url": "https://devforum.roblox.com/t/how-to-handle-dimensions-and-space-travel-planets/5008428",
+      "published": "2026-11-29",
+      "excerpt": "Hi I’m currently working on a game that will involve space travel and other planets. Context; My game is a survival crafting game that starts in neolithic ages and progresses to space travel. It’s save-based, and you can only play with others by inviting them by providing a server code, so it is not",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-handle-dimensions-and-space-travel-planets/5008428.rss",
+      "id": "b2982c735540ab6df0f1706c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Creator Store Pending Revenue dropped without refund and did not move to Available Balance",
+      "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-dropped-without-refund-and-did-not-move-to-available-balance/5008411",
+      "published": "2026-11-29",
+      "excerpt": "On November 28, my Creator Store Pending Revenue went down alot.. Available Balance stayed the same, and there were no refunds, chargebacks, or notifications. Expected behavior: Pending Revenue should stay in the 30-day escrow, or move into Available Balance when the escrow period ends. It should on",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/creator-store-pending-revenue-dropped-without-refund-and-did-not-move-to-available-balance/5008411.rss",
+      "id": "828e416ded73b4063ec81d56"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "UserInputService does not work for plugin widgets",
+      "url": "https://devforum.roblox.com/t/userinputservice-does-not-work-for-plugin-widgets/5008403",
+      "published": "2026-11-29",
+      "excerpt": "As a Roblox developer, it is currently too hard to handle input in a Studio plugin. UserInputService does not work for DockWidgetPluginGuis: InputBegan, InputChanged and InputEnded never fire for input inside a plugin widget. IsKeyDown and GetKeysPressed do not report keys pressed inside a plugin wi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/userinputservice-does-not-work-for-plugin-widgets/5008403.rss",
+      "id": "5a77c3ea25921ea86f8ee6ce"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "UGC Validation error hidden",
+      "url": "https://devforum.roblox.com/t/ugc-validation-error-hidden/5008412",
+      "published": "2026-11-29",
+      "excerpt": "When I’m uploading my character UGC, everything passes the checks: but when I click “pay and publish”, it show’s an error regarding validation failing, without letting me know what’s wrong: How am I suppose to know what to fix?? 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ugc-validation-error-hidden/5008412.rss",
+      "id": "2c6814b32d77bcfb4cf7414c"
+    },
     {
       "source": "brock-ig-reels",
       "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
@@ -4935,6 +4983,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/instanceclone-return-a-map-of-source-to-clone/5006372.rss",
       "id": "44da04d3ecba0b8a2792e721"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "I drew a forbidden egg… and got something INSANE!! - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRV1VPQXFLM2tjdWR3Q1luQ1h3SkFGVVVGdVhNTWhWMlExb0JnaHFfU3Q4M2lQRG9CWEJsMGY3ejVZR2tRaG1HdGxVMTB6ZzBpblgwZGtn?oc=5",
+      "published": "2026-11-27",
+      "excerpt": "I drew a forbidden egg… and got something INSANE!! Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "370f99303877bb189b76d301"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11071,63 +11131,6 @@
       "creator": "",
       "publisher": "https://explainx.ai",
       "id": "712944cc46ff57622e1e757a"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Farmland",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwx2be/farmland/",
-      "published": "2026-11-15",
-      "excerpt": "Farmland (Beta) — a 2D farming and building sandbox on Roblox I’m the developer of Farmland. You can grow trees, harvest blocks, combine seeds to discover new blocks, build your own world, and trade with other players. The game is in beta and currently listed as 16+ on Roblox. Start in the START wor",
-      "creator": "/u/Yakolindie https://www.reddit.com/user/Yakolindie",
-      "id": "710e7579b6d84689c3aeacf9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "False ban by alt account i dont have",
-      "url": "https://devforum.roblox.com/t/false-ban-by-alt-account-i-dont-have/4992115",
-      "published": "2026-11-15",
-      "excerpt": "What do you want to achieve? I would like to get a proper review of my account termination and preferably get unbanned, or at the very least get the termination to be turned into a temporary (6-12 months) ban. What is the issue? On August 13th (literally after my birthday), 2026, a ban was placed on",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/false-ban-by-alt-account-i-dont-have/4992115.rss",
-      "id": "6e6bd35a2feb5b89c031b3d5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Peek - Quickly Peek on anything",
-      "url": "https://devforum.roblox.com/t/peek-quickly-peek-on-anything/4992636",
-      "published": "2026-11-15",
-      "excerpt": "Peek is a plugin that makes it quick and easy to preview instances and assets directly inside Roblox Studio. To use Peek’s Instance preview, all you have to do is select an instance in the explorer, and instantly see an interactive preview inside the plugin widget. Peek has 7 thoughtfully designed p",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/peek-quickly-peek-on-anything/4992636.rss",
-      "id": "6cc563e0dcfc977b5521721b"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Any Tips Regarding the UI or the Lighting?",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwvyz1/any_tips_regarding_the_ui_or_the_lighting/",
-      "published": "2026-11-15",
-      "excerpt": "I'm currently reworking my Boss Fight game where I've added these new UIs as well as did changes to the lighting and the Skybox, so let me know your thoughts on this. submitted by /u/CoffeeTime5610 [link] [comments]",
-      "creator": "/u/CoffeeTime5610 https://www.reddit.com/user/CoffeeTime5610",
-      "id": "6bcaec45cec7e624b36e2229"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "I recreated Liverpool in Roblox",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xx89d0/i_recreated_liverpool_in_roblox/",
-      "published": "2026-11-15",
-      "excerpt": "Been building this for a few months as a hobby. You can do taxi fares, parcel deliveries, bus routes, fire calls, the dock crane, and work your way up from a terraced house to a waterfront penthouse. Landmarks are all there (Liver Building, Albert Dock, Lime Street, the wheel). https://www.roblox.co",
-      "creator": "/u/Virtual_Transition56 https://www.reddit.com/user/Virtual_Transition56",
-      "id": "69e88394730d0fd3aba0e07d"
     }
   ]
 }
