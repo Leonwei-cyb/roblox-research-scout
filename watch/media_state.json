@@ -1,11 +1,5 @@
 {
   "seen": [
-    "416c8fa5ce4f296174370574",
-    "a5c909e6d870dc013f5b6778",
-    "58f4c3e566a3ef9e2fa55b7d",
-    "088b26650178f5addea5a5a7",
-    "7fff73fbdbb935b8df89c3fd",
-    "03b410bb492efa550cf798f6",
     "a11e2cbf20a1e83a5ddcc23f",
     "ea6bf55efaa0149e2a6ff21e",
     "51bb11248376d9c01ad32675",
@@ -3999,9 +3993,27 @@
     "c7daaeea36a361504f00a68d",
     "e9fda66dd4ba4a79f2b37ed0",
     "fe0c2208f9c41796886c5826",
-    "d8c5cf2b23bb0e5f8b55d2c6"
+    "d8c5cf2b23bb0e5f8b55d2c6",
+    "28334453dba83b85a2a0272b",
+    "65e2799e439b238a7c763e81",
+    "3b1960ae8b2735b00d289d0e",
+    "f720067dce48d9009538ad4a",
+    "cf17ddbb75c1b088c1cc747a",
+    "3c030e3df6288274edae80c5"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Cannot close Device Simulator without being forced into automatic graphics quality",
+      "url": "https://devforum.roblox.com/t/cannot-close-device-simulator-without-being-forced-into-automatic-graphics-quality/5008661",
+      "published": "2026-11-29",
+      "excerpt": "This is a really annoying bug/feature, every time I try to close the Device Simulator, it forces me back to automatic graphics quality, then every time I try to change the graphics quality to 21, it then forces the Device Simulator back on. Are there any solutions to this? 1 post - 1 participant Rea",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/cannot-close-device-simulator-without-being-forced-into-automatic-graphics-quality/5008661.rss",
+      "id": "f720067dce48d9009538ad4a"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4090,6 +4102,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Improved Group Payout and Transaction Management for Roblox Developers",
+      "url": "https://devforum.roblox.com/t/improved-group-payout-and-transaction-management-for-roblox-developers/5008674",
+      "published": "2026-11-29",
+      "excerpt": "As a Roblox developer, it is currently too hard to automate group payouts and monitor group transactions through officially supported APIs. Developers who manage Roblox groups, development teams, and compensation systems need reliable ways to distribute Robux to members and maintain accurate transac",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/improved-group-payout-and-transaction-management-for-roblox-developers/5008674.rss",
+      "id": "65e2799e439b238a7c763e81"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "UserInputService does not work for plugin widgets",
       "url": "https://devforum.roblox.com/t/userinputservice-does-not-work-for-plugin-widgets/5008403",
       "published": "2026-11-29",
@@ -4111,6 +4135,30 @@
       "id": "407ac7e0e661450395cf7317"
     },
     {
+      "source": "brock-tiktok",
+      "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "How to unlock the Divine Prismatch Behemoth in Steal an Egg #Roblox #StealanEgg - TikTok",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5VG9HcVdHNmtMd0o3T3NKSW9CTkl4M3J5ZFlxRmthZlRwOXlQYnVlUzhHem1oWGZxMVVUbWR2TjJuQ1FZZ2I4MGhPMXV0YmpoQVZ3b0ZweDBla3FtRkcxSlFlUGh6Qi1RWFdUNg?oc=5",
+      "published": "2026-11-29",
+      "excerpt": "How to unlock the Divine Prismatch Behemoth in Steal an Egg #Roblox #StealanEgg TikTok",
+      "creator": "",
+      "publisher": "https://www.tiktok.com",
+      "id": "3c030e3df6288274edae80c5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Can't join on group games and games with teamcreate",
+      "url": "https://devforum.roblox.com/t/cant-join-on-group-games-and-games-with-teamcreate/5008671",
+      "published": "2026-11-29",
+      "excerpt": "System Information: i7-12700 16GB RAM RTX 3050 W11 Pro 26H2 Hello! This error has been occurring to my games with TeamCreate enabled, games that have invited me, and group games. I tried to restart my PC and reinstalling Studio. After reinstalling Studio, it worked initially on a game I published wi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/cant-join-on-group-games-and-games-with-teamcreate/5008671.rss",
+      "id": "3b1960ae8b2735b00d289d0e"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4121,6 +4169,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ugc-validation-error-hidden/5008412.rss",
       "id": "2c6814b32d77bcfb4cf7414c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "3rd Person FPS System",
+      "url": "https://devforum.roblox.com/t/3rd-person-fps-system/5008689",
+      "published": "2026-11-29",
+      "excerpt": "I am trying to make a 3rd person FPS game similar to Last of us Part One, But have no idea where to start I have made FPS games before all 1st person never played with 3rd also plan on using tools which I don’t use. I am willing to take any advice any videos anything since I recon the project I have",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/3rd-person-fps-system/5008689.rss",
+      "id": "28334453dba83b85a2a0272b"
     },
     {
       "source": "brock-ig-reels",
@@ -4217,6 +4277,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/remote-graph-see-how-every-script-in-your-game-talks-to-each-other/5007791.rss",
       "id": "d06df2d78e9411a1c2d17017"
+    },
+    {
+      "source": "x-ui",
+      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
+      "category": "UI showcases",
+      "title": "Acetul (@_acetul) - X",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zdVdKZG1ieGxiM0pBaFI5WXBfaFJiYkZ5d0RPOVlHLUo5RktER1E3c193V01SbkZJVnZrX0huLTNnX3g1aE8taUpB?oc=5",
+      "published": "2026-11-28",
+      "excerpt": "Acetul (@_acetul) X",
+      "creator": "",
+      "publisher": "https://x.com",
+      "id": "cf17ddbb75c1b088c1cc747a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11063,76 +11135,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/help-with-game-mapsolo-developer/4991553.rss",
       "id": "91fa6d3c310fabc0529c1fca"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "Progression of my lake in my story-survival game :)",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xwke5m/progression_of_my_lake_in_my_storysurvival_game/",
-      "published": "2026-11-15",
-      "excerpt": "The progression stages for an area on the map for Sonoran Struggle. tried to be as realistic and accurate to the real life environment the game is inspired from and definitely has had major improvements. if anyone has any tips or suggestions for realism and overall design please let me know!! submit",
-      "creator": "/u/celothadev https://www.reddit.com/user/celothadev",
-      "id": "8fd70cafc34b6a161ac4f7ad"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Soccer system w/Custom Physics & Animation",
-      "url": "https://devforum.roblox.com/t/soccer-system-wcustom-physics-animation/4992645",
-      "published": "2026-11-15",
-      "excerpt": "I’m making an arcade football/soccer game. I custom made the physics engine, the 100% procedural IK animations, controls, etc. It took many hours to get here but I’m liking it! Watch the video to see: drive.google.com 2026-11-15 17-45-18.mp4 Google Drive file. All the movement in game is stride & ga",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/soccer-system-wcustom-physics-animation/4992645.rss",
-      "id": "8d6ce78ab5a128e87f1990af"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Do I keep engagement ads or do I switch to plays ads now?",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xx6loc/do_i_keep_engagement_ads_or_do_i_switch_to_plays/",
-      "published": "2026-11-15",
-      "excerpt": "And how long would I have to run the ads to reach home recs? submitted by /u/Cyberspace_Sorcerer [link] [comments]",
-      "creator": "/u/Cyberspace_Sorcerer https://www.reddit.com/user/Cyberspace_Sorcerer",
-      "id": "8c729730f134e88a3acfe809"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "All locations of the new divine in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPRnpTTlpCRzQ2U1B6VzhFRHNvQW1IQmpVMU5QTlNnMHNROG5XYkxvWVQ5bjZTX203OUlqMlM5eHN2a01jMnd4eFJzQWtuaXNoYlctYm13?oc=5",
-      "published": "2026-11-15",
-      "excerpt": "All locations of the new divine in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "88693fca61984ab64113ab26"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Groups still locked 2 moths after my account got unterminated after getting false detected by moderation",
-      "url": "https://devforum.roblox.com/t/groups-still-locked-2-moths-after-my-account-got-unterminated-after-getting-false-detected-by-moderation/4991922",
-      "published": "2026-11-15",
-      "excerpt": "2 months ago i got false banned and got unbanned shortly after but my groups are still locked and i cant get them unlocked, can you check it out, group ids: 473185864 345068967 33201688 Expected behavior I expect to my groups 473185864 , 345068967 and 33201688 get unlocked because groups are still l",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/groups-still-locked-2-moths-after-my-account-got-unterminated-after-getting-false-detected-by-moderation/4991922.rss",
-      "id": "881ee11a3af5b00e01b0c1f4"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Discipline ☠️ Steal an egg #roblox #stealanegg #usa #robloxshorts - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRU3l5ZzJPdzZOQXBnMDZabFZiMkpHZkJFVHV5ZlhsSnFhVnVCUThtdF9BbzVBenJrUnBEMTBTVFZYVFdYV2F1R2hrWHJiX2piZkFFOEFB?oc=5",
-      "published": "2026-11-15",
-      "excerpt": "Discipline ☠️ Steal an egg #roblox #stealanegg #usa #robloxshorts Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "87781af0ab13f7f0d0aae814"
     }
   ]
 }

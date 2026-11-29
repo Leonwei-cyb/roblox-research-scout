@@ -28,11 +28,11 @@ Google News redirect links are not resolved: the current article format needs Go
 
 | Publisher | Redirects |
 |---|---:|
-| www.instagram.com | 22 |
+| www.instagram.com | 20 |
 | www.youtube.com | 9 |
-| www.tiktok.com | 7 |
+| www.tiktok.com | 8 |
+| x.com | 3 |
 | shattered.io | 2 |
-| x.com | 2 |
 | cwibc.co.id | 1 |
 | explainx.ai | 1 |
 | gamedev.net | 1 |

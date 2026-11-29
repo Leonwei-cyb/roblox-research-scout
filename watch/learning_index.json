@@ -1200,19 +1200,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4992645:1",
-      "url": "https://devforum.roblox.com/t/soccer-system-wcustom-physics-animation/4992645",
-      "title": "Soccer system w/Custom Physics & Animation",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4992944:1",
       "url": "https://devforum.roblox.com/t/scp-blackout-official-teaser-feedback/4992944",
       "title": "SCP: Blackout | Official Teaser - Feedback",
@@ -2746,6 +2733,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5008661:1",
+      "url": "https://devforum.roblox.com/t/cannot-close-device-simulator-without-being-forced-into-automatic-graphics-quality/5008661",
+      "title": "Cannot close Device Simulator without being forced into automatic graphics quality",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xwi4l7",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xwi4l7/making_a_area_51_game_and_wanted_critique_on_the/",
       "title": "Making a Area 51 game, and wanted critique on the building, what should i improve?",
@@ -2788,19 +2788,6 @@
       "key": "reddit:1xx4mad",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xx4mad/need_players/",
       "title": "Need players!",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-15",
-      "kind": "reddit",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xx6loc",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xx6loc/do_i_keep_engagement_ads_or_do_i_switch_to_plays/",
-      "title": "Do I keep engagement ads or do I switch to plays ads now?",
       "source": "reddit-robloxstudio",
       "published": "2026-11-15",
       "kind": "reddit",
@@ -4572,14 +4559,14 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xwke5m",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xwke5m/progression_of_my_lake_in_my_storysurvival_game/",
-      "title": "Progression of my lake in my story-survival game :)",
-      "source": "reddit-robloxdev",
-      "published": "2026-11-15",
-      "kind": "reddit",
+      "key": "devforum:5008671:1",
+      "url": "https://devforum.roblox.com/t/cant-join-on-group-games-and-games-with-teamcreate/5008671",
+      "title": "Can't join on group games and games with teamcreate",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
       "signals": [
-        "world and visual design"
+        "tools and performance"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4818,17 +4805,6 @@
       "key": "devforum:4991883:1",
       "url": "https://devforum.roblox.com/t/destructuring-syntax-for-tables/4991883",
       "title": "Destructuring syntax for tables",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4991922:1",
-      "url": "https://devforum.roblox.com/t/groups-still-locked-2-moths-after-my-account-got-unterminated-after-getting-false-detected-by-moderation/4991922",
-      "title": "Groups still locked 2 moths after my account got unterminated after getting false detected by moderation",
       "source": "roblox-devforum-latest",
       "published": "2026-11-15",
       "kind": "devforum",
@@ -6718,6 +6694,28 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5008674:1",
+      "url": "https://devforum.roblox.com/t/improved-group-payout-and-transaction-management-for-roblox-developers/5008674",
+      "title": "Improved Group Payout and Transaction Management for Roblox Developers",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5008689:1",
+      "url": "https://devforum.roblox.com/t/3rd-person-fps-system/5008689",
+      "title": "3rd Person FPS System",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xwi8c3",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwi8c3/fix_how_i_solved_roblox_freezing_not_responding/",
       "title": "Fix] How I solved Roblox freezing / \"Not Responding\" on PC (Overlay conflict & Cache)",
@@ -6954,6 +6952,17 @@
       "title": "Infadier - X",
       "source": "x-ui",
       "published": "2026-11-20",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiSkFVX3lxTE5zdVdKZG1ieGxiM0pBaFI5WXBfaFJiYkZ5d0RPOVlHLUo5RktER1E3c193V01SbkZJVnZrX0huLTNnX3g1aE8taUpB",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zdVdKZG1ieGxiM0pBaFI5WXBfaFJiYkZ5d0RPOVlHLUo5RktER1E3c193V01SbkZJVnZrX0huLTNnX3g1aE8taUpB?oc=5",
+      "title": "Acetul (@_acetul) - X",
+      "source": "x-ui",
+      "published": "2026-11-28",
       "kind": "index-only",
       "signals": [],
       "score": 0,
@@ -7271,37 +7280,11 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBPRnpTTlpCRzQ2U1B6VzhFRHNvQW1IQmpVMU5QTlNnMHNROG5XYkxvWVQ5bjZTX203OUlqMlM5eHN2a01jMnd4eFJzQWtuaXNoYlctYm13",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPRnpTTlpCRzQ2U1B6VzhFRHNvQW1IQmpVMU5QTlNnMHNROG5XYkxvWVQ5bjZTX203OUlqMlM5eHN2a01jMnd4eFJzQWtuaXNoYlctYm13?oc=5",
-      "title": "All locations of the new divine in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-11-15",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBPa3pMb2p1TzcyS1llQlZ2MHBFcmp6Z3ZJN19lX21lUkdZcW03SVc4bTkzZERJNnhKN3dweWhucEc2b0wwV3dhQlhHN2stTnR3eExRMjZn",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPa3pMb2p1TzcyS1llQlZ2MHBFcmp6Z3ZJN19lX21lUkdZcW03SVc4bTkzZERJNnhKN3dweWhucEc2b0wwV3dhQlhHN2stTnR3eExRMjZn?oc=5",
       "title": "Only today with ben and brockodile in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-11-21",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBRU3l5ZzJPdzZOQXBnMDZabFZiMkpHZkJFVHV5ZlhsSnFhVnVCUThtdF9BbzVBenJrUnBEMTBTVFZYVFdYV2F1R2hrWHJiX2piZkFFOEFB",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRU3l5ZzJPdzZOQXBnMDZabFZiMkpHZkJFVHV5ZlhsSnFhVnVCUThtdF9BbzVBenJrUnBEMTBTVFZYVFdYV2F1R2hrWHJiX2piZkFFOEFB?oc=5",
-      "title": "Discipline ☠️ Steal an egg #roblox #stealanegg #usa #robloxshorts - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-11-15",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
@@ -7426,6 +7409,19 @@
       "title": "I added a Turkey Boss into Steal an Egg 🦃 #Roblox #StealanEgg - TikTok",
       "source": "brock-tiktok",
       "published": "2026-11-21",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMibEFVX3lxTFA5VG9HcVdHNmtMd0o3T3NKSW9CTkl4M3J5ZFlxRmthZlRwOXlQYnVlUzhHem1oWGZxMVVUbWR2TjJuQ1FZZ2I4MGhPMXV0YmpoQVZ3b0ZweDBla3FtRkcxSlFlUGh6Qi1RWFdUNg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5VG9HcVdHNmtMd0o3T3NKSW9CTkl4M3J5ZFlxRmthZlRwOXlQYnVlUzhHem1oWGZxMVVUbWR2TjJuQ1FZZ2I4MGhPMXV0YmpoQVZ3b0ZweDBla3FtRkcxSlFlUGh6Qi1RWFdUNg?oc=5",
+      "title": "How to unlock the Divine Prismatch Behemoth in Steal an Egg #Roblox #StealanEgg - TikTok",
+      "source": "brock-tiktok",
+      "published": "2026-11-29",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"

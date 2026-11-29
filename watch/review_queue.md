@@ -6,7 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[(FREE) 16 starter asset packs - sculpted pets, RPG bosses, 1K PBR materials, UI icons & props](https://devforum.roblox.com/t/free-16-starter-asset-packs-sculpted-pets-rpg-bosses-1k-pbr-materials-ui-icons-props/5008647)** — Public text/page, video not confirmed
+- **[Cannot close Device Simulator without being forced into automatic graphics quality](https://devforum.roblox.com/t/cannot-close-device-simulator-without-being-forced-into-automatic-graphics-quality/5008661)** — Public text/page, video not confirmed
 - **[Roblox Ads Strategy !](https://www.reddit.com/r/robloxgamedev/comments/1xxn5nc/roblox_ads_strategy/)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
@@ -22,6 +22,6 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Claude / automation / testing
 
-- **[Roblox Studio Toolbox Inserting failing to insert things](https://devforum.roblox.com/t/roblox-studio-toolbox-inserting-failing-to-insert-things/5008444)** — Public text/page, video not confirmed
+- **[Cannot close Device Simulator without being forced into automatic graphics quality](https://devforum.roblox.com/t/cannot-close-device-simulator-without-being-forced-into-automatic-graphics-quality/5008661)** — Public text/page, video not confirmed
 - **[Studio MCP Server Updates: Video Capture, save_place, and submit_feedback](https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177)** — Public text/page, video not confirmed
 - **[\[FREE for 72 Hours\] I built AnimatorX: A modern animation suite for Roblox Studio with AI MCP Bridge, 200+ Presets, and Multi-Rig scenes!](https://www.reddit.com/r/ROBLOXStudio/comments/1xy8jx6/free_for_72_hours_i_built_animatorx_a_modern/)** — Public text/page, video not confirmed
