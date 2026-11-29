@@ -2,6 +2,7 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Unreviewed lead:** [mlightcad/awesome-cad-agent](https://github.com/mlightcad/awesome-cad-agent) (12 stars). A curated list of open-source CAD MCP servers, AI agents, agent skills, and harness plugins.
+- **Unreviewed lead:** [rippelz/rustudio](https://github.com/rippelz/rustudio) (129 stars). A native Linux Roblox Studio, written in Rust
+- **Unreviewed lead:** [mary-ext/bluesky-labeler-scraping](https://github.com/mary-ext/bluesky-labeler-scraping) (71 stars). Git scraping of Bluesky labelers/label providers
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
