@@ -6,7 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[My first game – Build a Fun Park Tycoon, looking for honest feedback](https://devforum.roblox.com/t/my-first-game-%E2%80%93-build-a-fun-park-tycoon-looking-for-honest-feedback/5004639)** — Public text/page, video not confirmed
+- **[(FREE) 16 starter asset packs - sculpted pets, RPG bosses, 1K PBR materials, UI icons & props](https://devforum.roblox.com/t/free-16-starter-asset-packs-sculpted-pets-rpg-bosses-1k-pbr-materials-ui-icons-props/5008647)** — Public text/page, video not confirmed
 - **[Roblox Ads Strategy !](https://www.reddit.com/r/robloxgamedev/comments/1xxn5nc/roblox_ads_strategy/)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
