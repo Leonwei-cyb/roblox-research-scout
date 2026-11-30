@@ -7,10 +7,10 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[KeepBlox \| Player data that survives crashes, outages and rollouts](https://devforum.roblox.com/t/keepblox-player-data-that-survives-crashes-outages-and-rollouts/5009887)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: KeepBlox Player data for Roblox that loses nothing, fails loudly, and never stutters a frame. GitHub · Documentation · Quick start I built it for my own game, maybe it will be useful to someone else. This is not a fork. KeepBlox keeps Profi
-- **[Impossible to report off-site black market trading & website scams due to reporting dead-ends](https://devforum.roblox.com/t/impossible-to-report-off-site-black-market-trading-website-scams-due-to-reporting-dead-ends/5009872)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: Currently, there is no valid way to report users for buying or selling virtual items on off-platform black market sites, conducting fraudulent website trades, or scamming players and immediately un-adding them. Because of recent changes to 
+- **[Limited items appear invisible for some odd reason until purchasing an item from the Marketplace](https://devforum.roblox.com/t/limited-items-appear-invisible-for-some-odd-reason-until-purchasing-an-item-from-the-marketplace/5009922)** · Roblox Developer Forum latest · 2026-11-30
+  - Feed excerpt: Hello Roblox Staff, For the past few months, the platform has been undergoing across this weird issue where a user is unable to see and trade any of their limited collectible items despite having an active Roblox Plus subscription and meeti
+- **[Not receiving 2 step verification email](https://devforum.roblox.com/t/not-receiving-2-step-verification-email/5009927)** · Roblox Developer Forum latest · 2026-11-30
+  - Feed excerpt: Hey, I’m not receiving a 2 step verification login code email under some specific conditions: iPad/Safari Use „Switch account“ and „add an existing account“ Try to log into a account with 2 step enabled It will ask for the passkey, click on
 
 ---
 

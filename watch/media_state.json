@@ -1,7 +1,5 @@
 {
   "seen": [
-    "d23e3a8e39988cf193ce06c7",
-    "037f079dceeda547684acb0d",
     "09d21366a056c508f166e105",
     "452940360c2f6e0ec50ea106",
     "9ea90e50d57c1c80d488adc6",
@@ -3999,7 +3997,9 @@
     "a0bca83d88d3e7fbb00e67e5",
     "d73d319c1daed9235496f31a",
     "6461413b3ae348342d43d285",
-    "7635e395b041161d98604cc9"
+    "7635e395b041161d98604cc9",
+    "4b9c7521676544080cd9e082",
+    "1806896ba3a86503f2515780"
   ],
   "items": [
     {
@@ -4138,6 +4138,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Not receiving 2 step verification email",
+      "url": "https://devforum.roblox.com/t/not-receiving-2-step-verification-email/5009927",
+      "published": "2026-11-30",
+      "excerpt": "Hey, I’m not receiving a 2 step verification login code email under some specific conditions: iPad/Safari Use „Switch account“ and „add an existing account“ Try to log into a account with 2 step enabled It will ask for the passkey, click on another method instead Click on via email I won‘t recive an",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/not-receiving-2-step-verification-email/5009927.rss",
+      "id": "4b9c7521676544080cd9e082"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Black and white + Color masking",
       "url": "https://devforum.roblox.com/t/black-and-white-color-masking/5009737",
       "published": "2026-11-30",
@@ -4145,6 +4157,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/black-and-white-color-masking/5009737.rss",
       "id": "3ca0ad2a9bbd22ac55ee3f9a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Limited items appear invisible for some odd reason until purchasing an item from the Marketplace",
+      "url": "https://devforum.roblox.com/t/limited-items-appear-invisible-for-some-odd-reason-until-purchasing-an-item-from-the-marketplace/5009922",
+      "published": "2026-11-30",
+      "excerpt": "Hello Roblox Staff, For the past few months, the platform has been undergoing across this weird issue where a user is unable to see and trade any of their limited collectible items despite having an active Roblox Plus subscription and meeting the trading eligibility requirements The trading eligibil",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/limited-items-appear-invisible-for-some-odd-reason-until-purchasing-an-item-from-the-marketplace/5009922.rss",
+      "id": "1806896ba3a86503f2515780"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11130,28 +11154,6 @@
       "excerpt": "is there anything I can improve on? submitted by /u/Cyberspace_Sorcerer [link] [comments]",
       "creator": "/u/Cyberspace_Sorcerer https://www.reddit.com/user/Cyberspace_Sorcerer",
       "id": "2ee2ef6e07ef918831fca985"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Bedwars-style advice",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy3zgk/bedwarsstyle_advice/",
-      "published": "2026-11-16",
-      "excerpt": "Why are there no other popular Bedwars-style games on Roblox besides easy.gg's? Is there a legal or competitive reason for the monopoly? I'm working on a team-based PvP game that integrates battlegrounds-style combat mechanics and abilities. Could someone experienced in the industry tell me whether ",
-      "creator": "/u/Chubby_Chicken08 https://www.reddit.com/user/Chubby_Chicken08",
-      "id": "2e563d0cfe2b7cbfdb7b1bc5"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "[PAID] 4,000 Robux (15 USD equivalent) - Thumbnail",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxuts8/paid_4000_robux_15_usd_equivalent_thumbnail/",
-      "published": "2026-11-16",
-      "excerpt": "15 USD or 4,000 Robux if it hits 3% CTR + 2,000 Robux for every 1% over that I need a thumbnail for my Roblox basketball game. Pay: 4,000 Robux Goal: at least 3% CTR in Roblox Ads Manager within 48 hours of the ad going live How it works: You make the thumbnail (1920×1080). Use any method you want, ",
-      "creator": "/u/BoredUse https://www.reddit.com/user/BoredUse",
-      "id": "29cff7428ace1752bf4c1ca0"
     }
   ]
 }
