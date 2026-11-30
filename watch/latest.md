@@ -2,7 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
-- **Unreviewed lead:** [IrtezaAsadRizvi/ai-megalist](https://github.com/IrtezaAsadRizvi/ai-megalist) (103 stars). Curated index of 200+ AI tools, one writeup per tool with hands-on takes. Covers coding, design, research, video, voice, agents, music, local LLMs. Compare alternatives, see real p
+- **Unreviewed lead:** [rustudio-org/rustudio](https://github.com/rustudio-org/rustudio) (132 stars). A native Linux Roblox Studio, written in Rust
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

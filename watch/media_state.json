@@ -1,6 +1,5 @@
 {
   "seen": [
-    "724b47e1a8df9ab2cf6bd766",
     "97836833ea05c47a6ff55dc3",
     "2b7acc7bb6033aa3baf59bf3",
     "d23e3a8e39988cf193ce06c7",
@@ -3999,7 +3998,8 @@
     "9428f0f098a9130fc1ad1e9b",
     "77b1166b10f1740e3da9f51b",
     "fe8d5dde4c031a3f474159ce",
-    "a0bca83d88d3e7fbb00e67e5"
+    "a0bca83d88d3e7fbb00e67e5",
+    "d73d319c1daed9235496f31a"
   ],
   "items": [
     {
@@ -4049,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/home-recommendations-dropped-by-72-after-a-two-day-ban/5009621.rss",
       "id": "e0401e4ac64a5753f62b639b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[% / Volunteer] Looking for R15 Animator, VFX Artist and builder for a multiverse JoJo stand/spec game",
+      "url": "https://devforum.roblox.com/t/volunteer-looking-for-r15-animator-vfx-artist-and-builder-for-a-multiverse-jojo-standspec-game/5009838",
+      "published": "2026-11-30",
+      "excerpt": "About The Project: This game is meant to be a remaster/iteration of those old A Bizzare Day Modded-like games around 2020 (especially a game called Extraordinary Adventure). But, with advanced modern features and is built from scratch instead of copying, see these below. Game has complete design doc",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/volunteer-looking-for-r15-animator-vfx-artist-and-builder-for-a-multiverse-jojo-standspec-game/5009838.rss",
+      "id": "d73d319c1daed9235496f31a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11138,18 +11150,6 @@
       "excerpt": "I am a developer with beginner-intermediate skills and recently started developing a arena weapon combat game, inspired by rivals, big paintball and murderer mystery 2. I decided to start with a simple gun system, so i made a basic pistol model, turned it into a tool and made it shoot. But i noticed",
       "creator": "/u/gigaking15 https://www.reddit.com/user/gigaking15",
       "id": "25949140c78ae64eb5e4f8ee"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Team Create stopped autosaving and wiped out two days work",
-      "url": "https://devforum.roblox.com/t/team-create-stopped-autosaving-and-wiped-out-two-days-work/4993582",
-      "published": "2026-11-16",
-      "excerpt": "I’ve been working on a private game for a few weeks and have had Studio open for the last two days, communicating with Claude over MCP to do a lot of work. Claude then said that “multi_edit keeps timing out”, and that Studio was no longer responding. So I closed the place and reopened it - when I di",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/team-create-stopped-autosaving-and-wiped-out-two-days-work/4993582.rss",
-      "id": "2244cbca17fe29984d290223"
     }
   ]
 }
