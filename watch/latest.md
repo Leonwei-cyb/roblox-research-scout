@@ -2,6 +2,7 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Unreviewed lead:** [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) (52 stars). 🧊 Evergreen 300+ source-backed 3D prompts for GPT-6 / 6.2 Astra, Claude Opus 5.6 & Gemini 4 Krypton — Blender, Three.js, WebGL, games, CAD & agents by BeatAPI.
+- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
+- **Unreviewed lead:** [stefanofa/awesome](https://github.com/stefanofa/awesome) (31 stars). 💡 A collection of my starred repos, organized by language. Find inspiration and tools quickly!
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
