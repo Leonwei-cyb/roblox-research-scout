@@ -1,8 +1,5 @@
 {
   "seen": [
-    "e97bed4879d73547a6f41766",
-    "eb52f98c8e2d060f53e9d411",
-    "22d7c20357b9c02a8618e084",
     "ebcd4635c8b48c9c9c676a13",
     "bdad809a7a1817f73e820779",
     "1ad8d44314d1f597deda6462",
@@ -3999,7 +3996,10 @@
     "e44e80cdc9b48a5ab83a9b7c",
     "e776087ac67bdc4eed694a92",
     "a1d69dc79a08c5a3c5ee1d70",
-    "687bb77bcc6ae02a17e5d1fd"
+    "687bb77bcc6ae02a17e5d1fd",
+    "3ca0ad2a9bbd22ac55ee3f9a",
+    "0a6a16dd4619aeb8dfcadf57",
+    "facf8a064a75e79e14a90ecc"
   ],
   "items": [
     {
@@ -4073,6 +4073,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-main-thread-hang-parser-stack-overflow-sharedtable-issues/5009684.rss",
       "id": "687bb77bcc6ae02a17e5d1fd"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Black and white + Color masking",
+      "url": "https://devforum.roblox.com/t/black-and-white-color-masking/5009737",
+      "published": "2026-11-30",
+      "excerpt": "Hello everyone. I am looking for anyone who has a better idea to get a similar effect. I am currently getting the effect by adding the objects I want to show their color into a viewport frame. However as you know with viewport frames, they are are always a frontmost UI layer, so other geometry can n",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/black-and-white-color-masking/5009737.rss",
+      "id": "3ca0ad2a9bbd22ac55ee3f9a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Dead Ante | First Solo Project - Looking for Feedback & Playtesters",
+      "url": "https://devforum.roblox.com/t/dead-ante-first-solo-project-looking-for-feedback-playtesters/5009703",
+      "published": "2026-11-30",
+      "excerpt": "I’ve spent the past month working on Dead Ante , my first project developed entirely solo, and I’m finally looking to get people in-game to test it out! Discord Link I’ve put a lot of time into the atmosphere, mechanics, and overall experience, but there’s only so much you can test on your own. I wa",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/dead-ante-first-solo-project-looking-for-feedback-playtesters/5009703.rss",
+      "id": "0a6a16dd4619aeb8dfcadf57"
     },
     {
       "source": "roblox-devforum-latest",
@@ -8762,6 +8786,18 @@
       "id": "ff91d1f8f471897708917c30"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "Stop Making AI SLOP in Roblox (Claude Code Tutorial) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVzNqRUY4SU9xT1dGQ3ZZZHJVVjZKRWYzRW10cE1oczMtbkZfa1RfWl9qVk0zLWNJTzhyeFI0emR2dGgzN3BMNDg0WXM3dmV0RTVUTnV3?oc=5",
+      "published": "2026-11-19",
+      "excerpt": "Stop Making AI SLOP in Roblox (Claude Code Tutorial) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "facf8a064a75e79e14a90ecc"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -11112,40 +11148,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/scp-blackout-official-teaser-feedback/4992944.rss",
       "id": "09882e596bef56f540499ca3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Friends chat disabled for saying how",
-      "url": "https://devforum.roblox.com/t/friends-chat-disabled-for-saying-how/4993547",
-      "published": "2026-11-16",
-      "excerpt": "Hi there, this is a serious message about how bad the roblox moderation works. So basically i was exchanging yt names so me and my friend could subscribe to eachother, but i got my chat disabled for giving PII? i am gonna be brutally honest i did deserve it but what even is a PII? so yeah, after sen",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/friends-chat-disabled-for-saying-how/4993547.rss",
-      "id": "002229cfc2791998b0e91c6f"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Castle based on the Château de Vincennes done by me.",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwygut/castle_based_on_the_château_de_vincennes_done_by/",
-      "published": "2026-11-15",
-      "excerpt": "submitted by /u/qesnu [link] [comments]",
-      "creator": "/u/qesnu https://www.reddit.com/user/qesnu",
-      "id": "fda899c7ff22b6fd1507f6fd"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "RoTanks: Gameplay Dev Showcase",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxa8ul/rotanks_gameplay_dev_showcase/",
-      "published": "2026-11-15",
-      "excerpt": "submitted by /u/IKOHCEPBATOP [link] [comments]",
-      "creator": "/u/IKOHCEPBATOP https://www.reddit.com/user/IKOHCEPBATOP",
-      "id": "fc0bdc9851e5a4ba2cc86a62"
     }
   ]
 }

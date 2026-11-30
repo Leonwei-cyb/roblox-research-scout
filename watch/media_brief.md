@@ -5,12 +5,17 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Ai Development
+
+- **[Stop Making AI SLOP in Roblox (Claude Code Tutorial) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVzNqRUY4SU9xT1dGQ3ZZZHJVVjZKRWYzRW10cE1oczMtbkZfa1RfWl9qVk0zLWNJTzhyeFI0emR2dGgzN3BMNDg0WXM3dmV0RTVUTnV3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-19
+  - Feed excerpt: Stop Making AI SLOP in Roblox (Claude Code Tutorial) YouTube
+
 ## Roblox Updates
 
-- **[Studio Main-Thread Hang, Parser Stack Overflow & SharedTable Issues](https://devforum.roblox.com/t/studio-main-thread-hang-parser-stack-overflow-sharedtable-issues/5009684)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: Four reproduction cases covering engine/runtime hangs, a parser stack overflow, a SharedTable deadlock, and shallow freeze behavior: DraggerService Main-Thread Hang ( NaN Color3) Context: Studio Edit mode (or a Script) via execute_luau . St
-- **[Feedbacks for my monster game](https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: Hello, I worked since a long time on a game where the player must find an exit and avoid the monster & impostor. The game feature special skills as well that can be unlocked/upgraded later with coins. And there also special gamemodes. If th
+- **[Dead Ante \| First Solo Project - Looking for Feedback & Playtesters](https://devforum.roblox.com/t/dead-ante-first-solo-project-looking-for-feedback-playtesters/5009703)** · Roblox Developer Forum latest · 2026-11-30
+  - Feed excerpt: I’ve spent the past month working on Dead Ante , my first project developed entirely solo, and I’m finally looking to get people in-game to test it out! Discord Link I’ve put a lot of time into the atmosphere, mechanics, and overall experie
+- **[Black and white + Color masking](https://devforum.roblox.com/t/black-and-white-color-masking/5009737)** · Roblox Developer Forum latest · 2026-11-30
+  - Feed excerpt: Hello everyone. I am looking for anyone who has a better idea to get a similar effect. I am currently getting the effect by adding the objects I want to show their color into a viewport frame. However as you know with viewport frames, they 
 
 ---
 

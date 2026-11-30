@@ -2882,6 +2882,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5009703:1",
+      "url": "https://devforum.roblox.com/t/dead-ante-first-solo-project-looking-for-feedback-playtesters/5009703",
+      "title": "Dead Ante | First Solo Project - Looking for Feedback & Playtesters",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xxbb1h",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxbb1h/my_friends_and_i_have_been_working_on_our_first/",
       "title": "My friends and I have been working on our first Roblox game, and we’d genuinely appreciate some feedback!",
@@ -4603,6 +4616,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5009737:1",
+      "url": "https://devforum.roblox.com/t/black-and-white-color-masking/5009737",
+      "title": "Black and white + Color masking",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xxbkc1",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxbkc1/how_are_games_ported_into_roblox/",
       "title": "how are games \"ported\" into roblox",
@@ -4900,17 +4926,6 @@
       "key": "devforum:4993528:1",
       "url": "https://devforum.roblox.com/t/allow-deleting-entire-ordereddatastores-%E2%80%94-open-cloud-data-stores-manager/4993528",
       "title": "Allow deleting entire OrderedDataStores — Open Cloud & Data Stores Manager",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4993547:1",
-      "url": "https://devforum.roblox.com/t/friends-chat-disabled-for-saying-how/4993547",
-      "title": "Friends chat disabled for saying how",
       "source": "roblox-devforum-latest",
       "published": "2026-11-16",
       "kind": "devforum",
@@ -6745,28 +6760,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xwygut",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xwygut/castle_based_on_the_château_de_vincennes_done_by/",
-      "title": "Castle based on the Château de Vincennes done by me.",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-15",
-      "kind": "reddit",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xxa8ul",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxa8ul/rotanks_gameplay_dev_showcase/",
-      "title": "RoTanks: Gameplay Dev Showcase",
-      "source": "reddit-robloxdev",
-      "published": "2026-11-15",
-      "kind": "reddit",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "reddit:1xxb7x1",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxb7x1/how_do_you_use_ai_to_make_assets_and_gui/",
       "title": "How Do You Use AI to Make Assets and GUI?",
@@ -7245,6 +7238,19 @@
       "published": "2026-11-28",
       "kind": "index-only",
       "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBBVzNqRUY4SU9xT1dGQ3ZZZHJVVjZKRWYzRW10cE1oczMtbkZfa1RfWl9qVk0zLWNJTzhyeFI0emR2dGgzN3BMNDg0WXM3dmV0RTVUTnV3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVzNqRUY4SU9xT1dGQ3ZZZHJVVjZKRWYzRW10cE1oczMtbkZfa1RfWl9qVk0zLWNJTzhyeFI0emR2dGgzN3BMNDg0WXM3dmV0RTVUTnV3?oc=5",
+      "title": "Stop Making AI SLOP in Roblox (Claude Code Tutorial) - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-11-19",
+      "kind": "index-only",
+      "signals": [
+        "first-session and mobile"
+      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
