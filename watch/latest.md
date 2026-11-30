@@ -2,8 +2,7 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — Merge pull request #112684 from anthropics/stale-notice-from-sweep.
-- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — Notifications - File queue copes with files that are busy for a moment (Windows, NFS/SMB) (#4843).
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Document how to back up FreshRSS settings only (#9662).
+- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — fix(add-watch-ui): omit non-visual system default from browser list (#4844).
+- **Unreviewed lead:** [cccakeee/awesome-dsh-plugins](https://github.com/cccakeee/awesome-dsh-plugins) (10 stars). A curated, evidence-led directory of DeepSeek Harness (DSH) plugins: verified loadable extensions, skills, and permission-aware installation guidance.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

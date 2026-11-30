@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "6036e8e953327dfb645b2e7c5223e831fa091aee",
-      "head_subject": "Notifications - File queue copes with files that are busy for a moment (Windows, NFS/SMB) (#4843)",
+      "head": "619b59c9cc572a110a474435df7072257bdad322",
+      "head_subject": "fix(add-watch-ui): omit non-visual system default from browser list (#4844)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.70.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.70.4",
@@ -224,6 +224,7 @@
     "bishwajitiisc/rblx-core-utils",
     "buriedsignals/scoutpost-os",
     "c78576331-art/auto-aim-heads-hub",
+    "cccakeee/awesome-dsh-plugins",
     "chandtheblues99-ai/studio-bridge-mcp",
     "cherrypath0/tuxblox",
     "chiragmangaldev3112/agent-playbooks",
