@@ -1,7 +1,5 @@
 {
   "seen": [
-    "5242b1ca6ed9dac44379dadf",
-    "e5bedd179363a67b1f6c0e40",
     "8b1aecfd3da596d4e5b8d519",
     "6c54dd980101fad31f8eaff8",
     "b7e5b20673dd687633b20cc1",
@@ -3999,7 +3997,9 @@
     "5b747ae2772c88d2294a8b8b",
     "b250abc15614c3b7cd11eda6",
     "104e15dca4897ba64e6fd734",
-    "8942ea947dc8f7e7227d24b3"
+    "8942ea947dc8f7e7227d24b3",
+    "d75ef90f5dcc308985a3a9ef",
+    "73e8ed041656869495dd76f0"
   ],
   "items": [
     {
@@ -4085,6 +4085,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/home-recommendations-dropped-by-72-after-a-two-day-ban/5009621.rss",
       "id": "e0401e4ac64a5753f62b639b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "workspace.ReplicationFrequency and workspace.ReplicationThroughput are completely missing from Documentation",
+      "url": "https://devforum.roblox.com/t/workspacereplicationfrequency-and-workspacereplicationthroughput-are-completely-missing-from-documentation/5010455",
+      "published": "2026-11-30",
+      "excerpt": "Missing links: https://create.roblox.com/docs/reference/engine/classes/Workspace#ReplicationFrequency and https://create.roblox.com/docs/reference/engine/classes/Workspace#ReplicationThroughput In the 742 release notes it states, “When Workspace.NextGenerationReplication is enabled (Server Authority",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/workspacereplicationfrequency-and-workspacereplicationthroughput-are-completely-missing-from-documentation/5010455.rss",
+      "id": "d75ef90f5dcc308985a3a9ef"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4217,6 +4229,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/impossible-to-report-off-site-black-market-trading-website-scams-due-to-reporting-dead-ends/5009872.rss",
       "id": "7635e395b041161d98604cc9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Split \"Moderate Experiences\" Community Permission",
+      "url": "https://devforum.roblox.com/t/split-moderate-experiences-community-permission/5010445",
+      "published": "2026-11-30",
+      "excerpt": "As a Roblox developer, it is currently too hard to limit permissions for moderating experiences to moderators. The “Moderate experiences” permission is required to access the read-only chat, but it also grants banning in all experiences. There are a couple cases where this is a problem. You only gra",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/split-moderate-experiences-community-permission/5010445.rss",
+      "id": "73e8ed041656869495dd76f0"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11146,30 +11170,6 @@
       "creator": "",
       "publisher": "https://www.youtube.com",
       "id": "a695210ff7eacbd2cda3879d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Are wedding games against roblox tos?",
-      "url": "https://devforum.roblox.com/t/are-wedding-games-against-roblox-tos/4993001",
-      "published": "2026-11-16",
-      "excerpt": "I am seeing a lot of these in the shadows The roblox community standards say any romantic content is prohibited. Though i still don’t know so if you’re an expert and read the entire roblox tos feel free to help me out and explain. Finally: Is this allowed or is it just sketchy return of those evil d",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/are-wedding-games-against-roblox-tos/4993001.rss",
-      "id": "a3ddc0613f4a73a5dcff0939"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Request for Assistance: Group Payout Access After Account Ban i think games",
-      "url": "https://devforum.roblox.com/t/request-for-assistance-group-payout-access-after-account-ban-i-think-games/4993663",
-      "published": "2026-11-16",
-      "excerpt": "Hello Roblox Staff and Developers, I’m reaching out because I’ve been trying to resolve an issue with my Roblox account and my group for over 1 month and 2 days, and my appeal is getting close to 2 months without a proper resolution. Group: i think games I am the original owner of this group. My Rob",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/request-for-assistance-group-payout-access-after-account-ban-i-think-games/4993663.rss",
-      "id": "a334081293bc218c95cba2f9"
     }
   ]
 }
