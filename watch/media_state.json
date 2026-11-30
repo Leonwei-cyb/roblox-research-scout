@@ -1,7 +1,5 @@
 {
   "seen": [
-    "151206a4d5e9990dd0dc83a5",
-    "1255c8ee82dd344f34513f6f",
     "d533ce0d57c9ecfb6c9e4cd3",
     "b08b43e28d9589f8e1ccfe99",
     "4748e2dedd9221af36ab96ba",
@@ -3999,9 +3997,23 @@
     "7e450ccf7ef6dd6b6b23c7bc",
     "cc076a25a689571eb14371c1",
     "c9f8ffeaa3337f9cb9ee9ece",
-    "9236a324f9ebdaff17ab9ef6"
+    "9236a324f9ebdaff17ab9ef6",
+    "6967a3fd1e286f8223d15b94",
+    "d3c56afd1d82572e862093eb"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Should carrying bricks in a co-op building game ever cost you bricks?",
+      "url": "https://devforum.roblox.com/t/should-carrying-bricks-in-a-co-op-building-game-ever-cost-you-bricks/5009585",
+      "published": "2026-11-30",
+      "excerpt": "Hi! I just opened a small co-op building game. Everyone on a server digs clay, presses it into bricks and carries them to one shared monument, which grows layer by layer. Every finished layer pays all its builders, and a finished monument pays everyone who helped. Here’s what I can’t decide alone. Y",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/should-carrying-bricks-in-a-co-op-building-game-ever-cost-you-bricks/5009585.rss",
+      "id": "6967a3fd1e286f8223d15b94"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4097,6 +4109,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ugc-emote-validation-error-curveanimation-could-not-be-evaluated/5008473.rss",
       "id": "d78247f892e405af92bd31b4"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "The Only Video You Need to Make Roblox Games With AI - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TMzA2TllEY0wzajljODV3aXFvMVFBRmZtWjZoS1JqNHR4S1N6QVN1MVFnNzB3TEtFQTRfUW1qOUdMNGtkVld3N0JqRzJNWndqNGtkVlF3?oc=5",
+      "published": "2026-11-29",
+      "excerpt": "The Only Video You Need to Make Roblox Games With AI YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "d3c56afd1d82572e862093eb"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11120,30 +11144,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cant-send-robux/4992538.rss",
       "id": "ef6ac8e1e50cb6dd8a03de43"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Violations and appeals page completely dysfunctional",
-      "url": "https://devforum.roblox.com/t/violations-and-appeals-page-completely-dysfunctional/4991878",
-      "published": "2026-11-15",
-      "excerpt": "Whenever I attempt to appeal a ban or view past moderation history taken against my account I cannot as of a few days ago the “Violations and appeals” page is just broken completely on arlit. I have tried on alts of mine and they all seem to work just fine. Expected behavior When visiting Violations",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/violations-and-appeals-page-completely-dysfunctional/4991878.rss",
-      "id": "ec78afab3ab769820f3b7332"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox freezing whenever Bluetooth devices gets turn on or off",
-      "url": "https://devforum.roblox.com/t/roblox-freezing-whenever-bluetooth-devices-gets-turn-on-or-off/4992000",
-      "published": "2026-11-15",
-      "excerpt": "Since the new Microsoft update, there is a bug whenever you turn on / off your bluetooth device. Roblox will instantly freeze, it does not matter if you use the browser or the app from the Microsoft store. After multiple attempts of reinstalling the Roblox app this does not solve this problem. First",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-freezing-whenever-bluetooth-devices-gets-turn-on-or-off/4992000.rss",
-      "id": "eb27e7c044cf39a2249d8bad"
     }
   ]
 }
