@@ -56,8 +56,8 @@ Account provenance: [https://socialblade.com/youtube/channel/UCl-BrQMfynC7mpPDsg
 **Account links** (public profile URLs, not guaranteed feed access):
 - [youtube](https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ) — channel ID in public channel stats; direct posts: YouTube RSS
 
-**Collected media leads:** 1 matched metadata records.
-- [Paying REAL Artists Is a Waste of Money... Right?](https://www.youtube.com/watch?v=huJ266j1d38) — verified channel upload · 2026-11-16
+**Collected media leads:** 0 matched metadata records.
+- None verified in currently collected public feeds.
 
 ## GnomeCode — Roblox game systems
 

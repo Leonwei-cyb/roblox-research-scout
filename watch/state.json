@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "f6954526d4a0feda74e94091482042d17fd878d9",
-      "head_subject": "Document how to back up FreshRSS settings only (#9662)",
+      "head": "0abfe20385b7e87eedad4198629b537ade245886",
+      "head_subject": "Fix: corriger les statistiques PostgreSQL (#9659)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -49,8 +49,8 @@
       "url": "https://github.com/Roblox/creator-docs"
     },
     "Roblox/luau": {
-      "head": "97b2f4bf9cd935bed666f3e643a3b749b4d22f38",
-      "head_subject": "Fix class type forward references (#3151)",
+      "head": "48dedaff5ade47b47443f17075c4d070077687e4",
+      "head_subject": "Narrow select's first argument to number \\| \"#\" (#3081)",
       "name": "Roblox/luau",
       "release_tag": "0.748",
       "release_url": "https://github.com/luau-lang/luau/releases/tag/0.748",
@@ -73,8 +73,8 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "bb943d7bd0ac586da95b1ad9ae8765d5bedd2555",
-      "head_subject": "Merge pull request #112684 from anthropics/stale-notice-from-sweep",
+      "head": "28dadce8836f9240a90b0482337dc3198c44a26a",
+      "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.332",
       "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "e193e7d75c28651065bac40070994009e6d26f0e",
-      "head_subject": "0.71.1",
+      "head": "54ab7cd6106b51cba3446525678ca93774a5f6af",
+      "head_subject": "Notifications - The sender's log is kept for delivered sends too, without passwords and tokens, and each notification says which check job made it (#4849)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.1",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.1",

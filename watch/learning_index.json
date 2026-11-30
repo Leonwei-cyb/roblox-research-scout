@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 599,
+  "unique_posts": 598,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -198,20 +198,6 @@
         "player feedback and marketing"
       ],
       "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4993577:1",
-      "url": "https://devforum.roblox.com/t/server-authority-e-dance-animation-persists-after-character-reset/4993577",
-      "title": "Server Authority: /e dance animation persists after character reset",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio",
-        "tools and performance"
-      ],
-      "score": 8,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1192,16 +1178,31 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4993101:1",
-      "url": "https://devforum.roblox.com/t/newly-uploaded-images-intermittently-fail-with-http-502-on-surfaceappearance-and-the-failure-persists-for-the-studio-session/4993101",
-      "title": "Newly uploaded images intermittently fail with HTTP 502 on SurfaceAppearance, and the failure persists for the Studio session",
+      "key": "devforum:5010086:1",
+      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels-in-3d-render-view/5010086",
+      "title": "Dynamic Resolution Scaling - Pixels in 3D Render View",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
+      "published": "2026-11-30",
       "kind": "devforum",
       "signals": [
+        "world and visual design",
         "tools and performance"
       ],
-      "score": 5,
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010323:1",
+      "url": "https://devforum.roblox.com/t/curveanimation-with-only-a-rotation-curve-halves-another-animationtracks-translation/5010323",
+      "title": "CurveAnimation with only a Rotation curve halves another AnimationTrack's translation",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "animation and audio"
+      ],
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -2920,6 +2921,45 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5010302:1",
+      "url": "https://devforum.roblox.com/t/instancedestroy-on-deep-hierarchies-scales-cubically-on3-bypasses-script-timeout-and-crashes-with-stack-overflow-at-depth-10k/5010302",
+      "title": "Instance:Destroy() on deep hierarchies scales cubically O(N^3), bypasses Script Timeout, and crashes with stack overflow at depth 10k",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010324:1",
+      "url": "https://devforum.roblox.com/t/basepartcolor-wraps-modulo-256-when-tweenservice-easingstylebackelastic-overshoots-1-flashing-black-decalcolor3-does-not/5010324",
+      "title": "BasePart.Color wraps modulo 256 when TweenService EasingStyle.Back/Elastic overshoots > 1, flashing black (Decal.Color3 does not)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010330:1",
+      "url": "https://devforum.roblox.com/t/add-total-line-to-impressions-by-thumbnail-graph/5010330",
+      "title": "Add 'Total' line to Impressions by thumbnail Graph",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xxbb1h",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxbb1h/my_friends_and_i_have_been_working_on_our_first/",
       "title": "My friends and I have been working on our first Roblox game, and we’d genuinely appreciate some feedback!",
@@ -2928,19 +2968,6 @@
       "kind": "reddit",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xxlffj",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxlffj/made_in_eclipse_animator/",
-      "title": "Made in eclipse animator",
-      "source": "reddit-robloxdev",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [
-        "animation and audio"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3375,14 +3402,14 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5010086:1",
-      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels/5010086",
-      "title": "Dynamic Resolution Scaling Pixels",
+      "key": "devforum:5010196:1",
+      "url": "https://devforum.roblox.com/t/benevocon-ai-%E2%80%94-ai-thumbnails-icons-and-growth-advice-for-roblox-games/5010196",
+      "title": "BeneVocon AI — AI thumbnails, icons and growth advice for Roblox games",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
       "signals": [
-        "world and visual design",
+        "building and purchases",
         "tools and performance"
       ],
       "score": 4,
@@ -3397,20 +3424,6 @@
       "kind": "reddit",
       "signals": [
         "world and visual design",
-        "tools and performance"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xy3tem",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy3tem/hide_quickly_horror_game_i_made/",
-      "title": "Hide Quickly! [Horror game I made]",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [
-        "player feedback and marketing",
         "tools and performance"
       ],
       "score": 4,
@@ -3458,30 +3471,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "youtube:huJ266j1d38",
-      "url": "https://www.youtube.com/watch?v=huJ266j1d38",
-      "title": "Paying REAL Artists Is a Waste of Money... Right?",
-      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
-      "published": "2026-11-16",
-      "kind": "youtube",
-      "signals": [],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4992892:1",
-      "url": "https://devforum.roblox.com/t/thumbnails-dont-get-changed-when-updating-a-ugc-item/4992892",
-      "title": "Thumbnails don't get changed when updating a UGC item",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4603,6 +4592,58 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5010161:1",
+      "url": "https://devforum.roblox.com/t/mouse-is-stuck-when-trying-to-move-the-camera/5010161",
+      "title": "Mouse is stuck when trying to move the camera",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010301:1",
+      "url": "https://devforum.roblox.com/t/getanimationclipasync-returns-a-shared-cached-instance-destroy-poisons-future-calls-and-hangs-forever-if-archivable-false/5010301",
+      "title": "GetAnimationClipAsync returns a shared cached instance (Destroy poisons future calls) and hangs forever if Archivable = false",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010321:1",
+      "url": "https://devforum.roblox.com/t/setting-collisionfidelity-tunable-and-collisionprecision-in-the-same-frame-overwrites-collisionprecision-a-frame-later/5010321",
+      "title": "Setting CollisionFidelity = Tunable and CollisionPrecision in the same frame overwrites CollisionPrecision a frame later",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010359:1",
+      "url": "https://devforum.roblox.com/t/funnels-load-very-slow/5010359",
+      "title": "Funnels load very slow",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xxbkc1",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxbkc1/how_are_games_ported_into_roblox/",
       "title": "how are games \"ported\" into roblox",
@@ -4624,19 +4665,6 @@
       "kind": "reddit",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xxgdb4",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxgdb4/which_ai_is_best_to_help_me_write_code/",
-      "title": "Which Ai is best to help me write code?",
-      "source": "reddit-robloxdev",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [
-        "animation and audio"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4668,19 +4696,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xxjwjk",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxjwjk/help_for_gun_system/",
-      "title": "Help for gun system",
-      "source": "reddit-robloxdev",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "reddit:1xxlncc",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxlncc/de_robloxanfänger_sucht_deutsche_zum_gemeinsamen/",
       "title": "[DE] Roblox-Anfänger sucht Deutsche zum gemeinsamen Lernen & erfolgreich sein",
@@ -4697,19 +4712,6 @@
       "key": "reddit:1xxs68q",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxs68q/help_me_with_idea_for_my_pack/",
       "title": "Help me with idea for my pack",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xxwhp3",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxwhp3/weird_thing/",
-      "title": "Weird thing.",
       "source": "reddit-robloxstudio",
       "published": "2026-11-16",
       "kind": "reddit",
@@ -4772,28 +4774,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4992870:1",
-      "url": "https://devforum.roblox.com/t/roblox-client-crashes-after-10-seconds-on-first-open-after-each-computer-boot/4992870",
-      "title": "Roblox Client Crashes after ~10 seconds on first open after each computer boot",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4992940:1",
-      "url": "https://devforum.roblox.com/t/my-experiences-received-reduced-exposure-universe-id-10774896436-universe-id-10773933653/4992940",
-      "title": "My experiences received reduced exposure (Universe ID: 10774896436) (Universe ID: 10773933653)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4992967:1",
       "url": "https://devforum.roblox.com/t/rejected-appeal-re-applies-a-permanent-ban-that-staff-already-corrected-to-a-7-day-suspension-same-incident/4992967",
       "title": "Rejected appeal re-applies a permanent ban that staff already corrected to a 7-day suspension (same incident)",
@@ -4805,53 +4785,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4992973:1",
-      "url": "https://devforum.roblox.com/t/monetization-analytics-show-zero-on-october-19-and-november-3-2026/4992973",
-      "title": "Monetization analytics show zero on October 19 and November 3, 2026",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4993001:1",
       "url": "https://devforum.roblox.com/t/are-wedding-games-against-roblox-tos/4993001",
       "title": "Are wedding games against roblox tos?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4993407:1",
-      "url": "https://devforum.roblox.com/t/experience-removed-for-ip-content-fixed-support-tickets-auto-closing/4993407",
-      "title": "Experience removed for IP, content fixed, support tickets auto-closing",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4993468:1",
-      "url": "https://devforum.roblox.com/t/need-help-on-what-to-add/4993468",
-      "title": "Need help on what to add",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4993497:1",
-      "url": "https://devforum.roblox.com/t/automatic-friend-request-decliner/4993497",
-      "title": "Automatic Friend Request Decliner",
       "source": "roblox-devforum-latest",
       "published": "2026-11-16",
       "kind": "devforum",
@@ -6741,6 +6677,94 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5010156:1",
+      "url": "https://devforum.roblox.com/t/particleemitter-with-shape-sphere-spawns-particles-in-15-horizontal-bands-and-clumps-them-at-the-center-and-rim/5010156",
+      "title": "ParticleEmitter with Shape = Sphere spawns particles in 15 horizontal bands and clumps them at the center and rim",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010158:1",
+      "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-decreased-without-notice-and-didnt-move-to-available-balance/5010158",
+      "title": "Creator Store Pending Revenue decreased without notice and didn't move to Available Balance",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010236:1",
+      "url": "https://devforum.roblox.com/t/verified-badge-removed-after-payout-change-support-says-%E2%80%9Cineligible%E2%80%9D-with-no-reason/5010236",
+      "title": "Verified Badge removed after payout change, support says “ineligible” with no reason",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010299:1",
+      "url": "https://devforum.roblox.com/t/velocityperpendicular-particleemitter-renders-nothing-when-emissiondirection-front-points-straight-up-or-down-back-works/5010299",
+      "title": "VelocityPerpendicular ParticleEmitter renders nothing when EmissionDirection = Front points straight up or down (Back works)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010300:1",
+      "url": "https://devforum.roblox.com/t/automaticsize-guiobject-in-scrollingframe-is-culled-at-canvasposition-0-0-when-its-center-is-below-viewport-reappears-at-0-1/5010300",
+      "title": "AutomaticSize GuiObject in ScrollingFrame is culled at CanvasPosition = (0, 0) when its center is below viewport, reappears at (0, 1)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010306:1",
+      "url": "https://devforum.roblox.com/t/hiring-gfx-designer-%E2%80%94-richwood-prison-roleplay/5010306",
+      "title": "Hiring | GFX designer — Richwood Prison Roleplay",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010322:1",
+      "url": "https://devforum.roblox.com/t/raycastparamsfilterdescendantsinstances-mutates-the-filter-list-before-throwing-on-an-invalid-element-or-non-table-write/5010322",
+      "title": "RaycastParams.FilterDescendantsInstances mutates the filter list before throwing on an invalid element or non-table write",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010325:1",
+      "url": "https://devforum.roblox.com/t/statsphysicssteptime-docs-omit-units-seconds-while-deprecated-physicssteptimems-documents-milliseconds/5010325",
+      "title": "Stats.PhysicsStepTime docs omit units (seconds), while deprecated PhysicsStepTimeMs documents milliseconds",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xxdspy",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxdspy/como_mejoro_las_texturas/",
       "title": "COMO MEJORO LAS TEXTURAS",
@@ -6766,39 +6790,6 @@
       "key": "reddit:1xxh40g",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxh40g/i_need_idea_for_weapons/",
       "title": "I need idea for weapons",
-      "source": "reddit-robloxdev",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xxkbhn",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxkbhn/ai_or_human_which_is_it/",
-      "title": "Ai or Human? Which is it.",
-      "source": "reddit-robloxdev",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xxlxy6",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxlxy6/couldnt_find_anything_on_sand_physics_so_i_made/",
-      "title": "Couldn't find anything on sand physics so I made my own",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xxmlpr",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxmlpr/need_help_on_a_doors_fangame/",
-      "title": "Need help on a doors fangame",
       "source": "reddit-robloxdev",
       "published": "2026-11-16",
       "kind": "reddit",
@@ -6884,6 +6875,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE10RFY3bVNIdEhBYmNOamJMZ05hTjlEUWU2SmEtZUVBRm5WVGhVb1VsTWw1ZS1ZVUg3TWhwemt3MFpqSFptUk9tX1E4MEU5ZE16RkxCcnh3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10RFY3bVNIdEhBYmNOamJMZ05hTjlEUWU2SmEtZUVBRm5WVGhVb1VsTWw1ZS1ZVUg3TWhwemt3MFpqSFptUk9tX1E4MEU5ZE16RkxCcnh3?oc=5",
+      "title": "I Tried Making a Viral Roblox Game With AI in Just 3 Prompts! - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-11-21",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE13LWpjdXI2QkMya1dUOHRsM2RqTzVocDNDMDBHUWRDeTkzWW5jcEU0MEptYmFWQXhBYzlRaGxuTDc4QnVya3FhNGltMElxMnNWbW5kemlR",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13LWpjdXI2QkMya1dUOHRsM2RqTzVocDNDMDBHUWRDeTkzWW5jcEU0MEptYmFWQXhBYzlRaGxuTDc4QnVya3FhNGltMElxMnNWbW5kemlR?oc=5",
       "title": "Owner Brockodile Spawned This For Me in Lucky Server! #stealanegg #roblox #robloxgaming #funny #game - Instagram",
@@ -6941,19 +6945,6 @@
       "title": "Leak for upcoming update new Tundra Biome in Steal an Egg - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-11-27",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE1YQmVjdnpqTVpsQ0Nmdi1xMllCSTVUaVJYbnBwUWQ3UWpjNl9PNUZnalBLN1AtZ1NGbmVKdVZNZ083U2xEOGVMRVczZnEzV091cWZCb2N3",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YQmVjdnpqTVpsQ0Nmdi1xMllCSTVUaVJYbnBwUWQ3UWpjNl9PNUZnalBLN1AtZ1NGbmVKdVZNZ083U2xEOGVMRVczZnEzV091cWZCb2N3?oc=5",
-      "title": "I Found Huge Divine Stormlord Light in Steal an egg #roblox #game #gaming #funny #robloxgaming - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-11-16",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
@@ -7031,19 +7022,6 @@
       "title": "Today with Ben in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-11-20",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5GeTlXYWV4Qk40bU0xejVQbU9oaWtYQzV4c1I4cWkzUW52RVdibWtCY2dmSXlKbE0tLU5qc0ZHbXVRSVpiWERXSkdweFAwbUVNQ2FuOFZn",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GeTlXYWV4Qk40bU0xejVQbU9oaWtYQzV4c1I4cWkzUW52RVdibWtCY2dmSXlKbE0tLU5qc0ZHbXVRSVpiWERXSkdweFAwbUVNQ2FuOFZn?oc=5",
-      "title": "Im Ben owner of Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-11-16",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
@@ -7235,6 +7213,19 @@
       "kind": "index-only",
       "signals": [
         "first-session and mobile"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBGWWVZUzhyQmVWN1U2N0pDTXZPSTVzOGhmZnBiMm1TUUp3LXB3UW5lcWdoRi1XUWpLeHhIU3EyVjA4cWxXLTBKaU9aSmNhcUY4S1ZxbTR3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGWWVZUzhyQmVWN1U2N0pDTXZPSTVzOGhmZnBiMm1TUUp3LXB3UW5lcWdoRi1XUWpLeHhIU3EyVjA4cWxXLTBKaU9aSmNhcUY4S1ZxbTR3?oc=5",
+      "title": "😱הקוד הסודי לדלת הסודית ב-Steal an Egg! - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-11-28",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
