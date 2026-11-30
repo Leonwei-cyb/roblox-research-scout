@@ -1,9 +1,5 @@
 {
   "seen": [
-    "8b1aecfd3da596d4e5b8d519",
-    "6c54dd980101fad31f8eaff8",
-    "b7e5b20673dd687633b20cc1",
-    "545612d0da60664163bba9c9",
     "2ddfbd98a9c7de0f296efa83",
     "05de7709ea251d7c985aa4d8",
     "e456038585a96941f7bdce2b",
@@ -3999,7 +3995,11 @@
     "104e15dca4897ba64e6fd734",
     "8942ea947dc8f7e7227d24b3",
     "d75ef90f5dcc308985a3a9ef",
-    "73e8ed041656869495dd76f0"
+    "73e8ed041656869495dd76f0",
+    "c6d0fbc9a688a3c44fda91e9",
+    "a4b7de1612eb5ca4920732f1",
+    "f09da1444dde3279fcadbd89",
+    "4cddd858daffab6e38745f48"
   ],
   "items": [
     {
@@ -4037,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/setting-collisionfidelity-tunable-and-collisionprecision-in-the-same-frame-overwrites-collisionprecision-a-frame-later/5010321.rss",
       "id": "f2864d21254f9e7ffec09ad6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "The December Giftcard Items Not Uploaded!",
+      "url": "https://devforum.roblox.com/t/the-december-giftcard-items-not-uploaded/5010510",
+      "published": "2026-11-30",
+      "excerpt": "It came to my attention that the Roblox December giftcard items have not been uploaded yet knowing December is tomorrow. I don’t know whether the upload times have changed but I just wanted to make sure that Roblox did not forget that December exists and that without the new giftcard items, there’s ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/the-december-giftcard-items-not-uploaded/5010510.rss",
+      "id": "f09da1444dde3279fcadbd89"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4114,6 +4126,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Moderation Systems Falsely Terminating Users",
+      "url": "https://devforum.roblox.com/t/moderation-systems-falsely-terminating-users/5010623",
+      "published": "2026-11-30",
+      "excerpt": "On October 28th of 2026 my account (@ FIorilegia | User ID: 105243084 ) was permanently terminated on Roblox by automated systems I believe to have been falsely terminated, especially after reviewing crucial chatlog evidence. I believe this bug may be happening due to the unfiltered private chat bet",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/moderation-systems-falsely-terminating-users/5010623.rss",
+      "id": "c6d0fbc9a688a3c44fda91e9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Dynamic Resolution Scaling Pixels",
       "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels/5010086",
       "published": "2026-11-30",
@@ -4145,6 +4169,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/curveanimation-with-only-a-rotation-curve-halves-another-animationtracks-translation/5010323.rss",
       "id": "adb9f34b2ca1d3f58a4cf06d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Code: a Luau editor for Studio and your game, with live type checking and StyLua",
+      "url": "https://devforum.roblox.com/t/code-a-luau-editor-for-studio-and-your-game-with-live-type-checking-and-stylua/5010603",
+      "published": "2026-11-30",
+      "excerpt": "Code is a script editor that runs inside Studio. It opens your place’s own scripts, checks them with Luau’s real type checker while you type, and formats them with StyLua. It does all of that without a second app or a sync server. Get it on the Creator Store · Free · Earlier thread with the dev hist",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/code-a-luau-editor-for-studio-and-your-game-with-live-type-checking-and-stylua/5010603.rss",
+      "id": "a4b7de1612eb5ca4920732f1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4313,6 +4349,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/verified-badge-removed-after-payout-change-support-says-%E2%80%9Cineligible%E2%80%9D-with-no-reason/5010236.rss",
       "id": "4f23c4ea50169772afdcb026"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "UIScale under a ScreenGui causes incorrect AutomaticSizing with UIListLayout.Wraps",
+      "url": "https://devforum.roblox.com/t/uiscale-under-a-screengui-causes-incorrect-automaticsizing-with-uilistlayoutwraps/5010505",
+      "published": "2026-11-30",
+      "excerpt": "My game utilizes UIScale s under ScreenGui s to adjust the size of my interfaces for various screen sizes. However, I’ve realized that this causes incorrect sizing for frames with AutomaticSizing and UIListLayout.Wraps enabled. This includes the Frame holding the UIListLayout, as well as the Frame s",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/uiscale-under-a-screengui-causes-incorrect-automaticsizing-with-uilistlayoutwraps/5010505.rss",
+      "id": "4cddd858daffab6e38745f48"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11123,53 +11171,6 @@
       "excerpt": "soo guys, Im making 3d models for pack where im doing survival things. (example bandage or smth) so give me ideas for this pack. submitted by /u/Frosty-Newt4463 [link] [comments]",
       "creator": "/u/Frosty-Newt4463 https://www.reddit.com/user/Frosty-Newt4463",
       "id": "abaf75667b4f903037089569"
-    },
-    {
-      "source": "automation",
-      "label": "Google News indexed: Claude Code Roblox automation workflow game agent when:7d",
-      "category": "workflows",
-      "title": "The Unity CLI 1.0 is here! - GameDev.net",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMERtRFZjVEJjRXRYelp0VGhzaTVqZk9mbjdwNzVMZmprQmZPS1NSaHVBaHdtYmZVVjY1NFI3cGstTzd2SEV1d1B4eERNeXVFeHZ0YlhpdmNBV3RWckpmZ2tWQVVRZw?oc=5",
-      "published": "2026-11-16",
-      "excerpt": "The Unity CLI 1.0 is here! GameDev.net",
-      "creator": "",
-      "publisher": "https://gamedev.net",
-      "id": "a9afb34547efd0bd4bf0d3a6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Allow deleting entire OrderedDataStores — Open Cloud & Data Stores Manager",
-      "url": "https://devforum.roblox.com/t/allow-deleting-entire-ordereddatastores-%E2%80%94-open-cloud-data-stores-manager/4993528",
-      "published": "2026-11-16",
-      "excerpt": "As a Roblox developer, it is currently too hard to comply with data deletion requests because my game has a lot of OrderedDataStores, and there’s no way to delete an entire OrderedDataStore, only individual keys. Use case My game used to create a new OrderedDataStore every day for a daily leaderboar",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/allow-deleting-entire-ordereddatastores-%E2%80%94-open-cloud-data-stores-manager/4993528.rss",
-      "id": "a7c514559fcfad07d9479c82"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "Roblox dev (Can do building, modeling, scripting, ui)",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxckhe/roblox_dev_can_do_building_modeling_scripting_ui/",
-      "published": "2026-11-16",
-      "excerpt": "If you wanna team up or need a cheap (100-500 robux per task) developer to create you high quality stuff then hmu I can create high quality ui’s and objects and can script the main gameplay loop submitted by /u/Able_Wish_9797 [link] [comments]",
-      "creator": "/u/Able_Wish_9797 https://www.reddit.com/user/Able_Wish_9797",
-      "id": "a79647e0028bf958cad5f41d"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How to Use Claude AI in Roblox Studio! (Easy Setup) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9leXV6SFNqLWFmUU8ycGJtN0NhTkZlM0NJa0ktTWZvck9zOUgxMzR2U0k2N2RrZW9tY3BYQU1jU20zaE9GdHNEWXhuTExuRE9LTXpDX25B?oc=5",
-      "published": "2026-11-16",
-      "excerpt": "How to Use Claude AI in Roblox Studio! (Easy Setup) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "a695210ff7eacbd2cda3879d"
     }
   ]
 }
