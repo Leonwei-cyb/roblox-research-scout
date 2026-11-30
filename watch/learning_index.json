@@ -1177,22 +1177,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xy1hwz",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy1hwz/development_day_6/",
-      "title": "development day #6?",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [
-        "building and purchases",
-        "UI and menus",
-        "animation and audio",
-        "world and visual design"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4993101:1",
       "url": "https://devforum.roblox.com/t/newly-uploaded-images-intermittently-fail-with-http-502-on-surfaceappearance-and-the-failure-persists-for-the-studio-session/4993101",
       "title": "Newly uploaded images intermittently fail with HTTP 502 on SurfaceAppearance, and the failure persists for the Studio session",
@@ -4655,19 +4639,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xxbuz0",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxbuz0/what_ai_can_assist_me_in_making_a_roblox_game/",
-      "title": "What ai can assist me in making a roblox game?",
-      "source": "reddit-robloxdev",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "reddit:1xxdula",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxdula/anyone_ever_get_this/",
       "title": "anyone ever get this?",
@@ -6762,6 +6733,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5009795:1",
+      "url": "https://devforum.roblox.com/t/editor-quality-level-no-longer-works-without-device-emulator/5009795",
+      "title": "\"Editor Quality Level\" no longer works without device emulator",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xxb7x1",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxb7x1/how_do_you_use_ai_to_make_assets_and_gui/",
       "title": "How Do You Use AI to Make Assets and GUI?",
@@ -7178,6 +7160,17 @@
         "first-session and mobile",
         "tools and performance"
       ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE94LWlZcXZIWGJtVW45TmFPeHZMM0JReTBsR3o2UXFSWkt5bHRrZ3pKZExELWdkU0tickR2eVFCLUxabFBfNi1YNWZhSHRVbS1DWV9oUnZ3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94LWlZcXZIWGJtVW45TmFPeHZMM0JReTBsR3o2UXFSWkt5bHRrZ3pKZExELWdkU0tickR2eVFCLUxabFBfNi1YNWZhSHRVbS1DWV9oUnZ3?oc=5",
+      "title": "Claude + Obsidian for Roblox Development Explained Like You’re 5 - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-11-19",
+      "kind": "index-only",
+      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

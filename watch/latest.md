@@ -3,6 +3,6 @@
 Automated GitHub metadata observations, **not** verified recommendations.
 
 - **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
-- **Unreviewed lead:** [stefanofa/awesome](https://github.com/stefanofa/awesome) (31 stars). 💡 A collection of my starred repos, organized by language. Find inspiration and tools quickly!
+- **Unreviewed lead:** [IrtezaAsadRizvi/ai-megalist](https://github.com/IrtezaAsadRizvi/ai-megalist) (103 stars). Curated index of 200+ AI tools, one writeup per tool with hands-on takes. Covers coding, design, research, video, voice, agents, music, local LLMs. Compare alternatives, see real p
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

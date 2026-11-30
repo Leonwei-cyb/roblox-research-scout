@@ -1,9 +1,5 @@
 {
   "seen": [
-    "1ad8d44314d1f597deda6462",
-    "56b224bbc01311c68f49de3e",
-    "3ca42941aa64f9f3e32727ba",
-    "2621d59921d173cef7ba06cd",
     "724b47e1a8df9ab2cf6bd766",
     "97836833ea05c47a6ff55dc3",
     "2b7acc7bb6033aa3baf59bf3",
@@ -3999,7 +3995,11 @@
     "0a6a16dd4619aeb8dfcadf57",
     "facf8a064a75e79e14a90ecc",
     "02927f87593340a63aaf53a1",
-    "f61e30936cc7e45b2086d402"
+    "f61e30936cc7e45b2086d402",
+    "9428f0f098a9130fc1ad1e9b",
+    "77b1166b10f1740e3da9f51b",
+    "fe8d5dde4c031a3f474159ce",
+    "a0bca83d88d3e7fbb00e67e5"
   ],
   "items": [
     {
@@ -4061,6 +4061,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693.rss",
       "id": "a1d69dc79a08c5a3c5ee1d70"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "\"Editor Quality Level\" no longer works without device emulator",
+      "url": "https://devforum.roblox.com/t/editor-quality-level-no-longer-works-without-device-emulator/5009795",
+      "published": "2026-11-30",
+      "excerpt": "Setting ‘Editor Quality Level’ forcefully enables the new Device Emulator, and turning it off sets the editor quality back to Automatic. This makes it much more difficult to properly test the graphics for my project. Expected behavior Editor Quality Level should be detached from the device emulator.",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/editor-quality-level-no-longer-works-without-device-emulator/5009795.rss",
+      "id": "9428f0f098a9130fc1ad1e9b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -8813,6 +8825,18 @@
       "source": "syphodev-claude",
       "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
       "category": "Roblox creator / AI development",
+      "title": "Claude + Obsidian for Roblox Development Explained Like You’re 5 - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94LWlZcXZIWGJtVW45TmFPeHZMM0JReTBsR3o2UXFSWkt5bHRrZ3pKZExELWdkU0tickR2eVFCLUxabFBfNi1YNWZhSHRVbS1DWV9oUnZ3?oc=5",
+      "published": "2026-11-19",
+      "excerpt": "Claude + Obsidian for Roblox Development Explained Like You’re 5 YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "fe8d5dde4c031a3f474159ce"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
       "title": "Stop Making AI SLOP in Roblox (Claude Code Tutorial) - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVzNqRUY4SU9xT1dGQ3ZZZHJVVjZKRWYzRW10cE1oczMtbkZfa1RfWl9qVk0zLWNJTzhyeFI0emR2dGgzN3BMNDg0WXM3dmV0RTVUTnV3?oc=5",
       "published": "2026-11-19",
@@ -11126,28 +11150,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/team-create-stopped-autosaving-and-wiped-out-two-days-work/4993582.rss",
       "id": "2244cbca17fe29984d290223"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "development day #6?",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy1hwz/development_day_6/",
-      "published": "2026-11-16",
-      "excerpt": "3D Clothings;Better Map;Cutscenes (unfortunately forgot to record);Game menu;New Animations and etc its hard to balance school and this game, solo working is much harder than i thought, if someone feel like helping with like animating;building for free for now please dm me or comment under this post",
-      "creator": "/u/Ir1n_ https://www.reddit.com/user/Ir1n_",
-      "id": "2234f436cae37c00e632c925"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "What ai can assist me in making a roblox game?",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxbuz0/what_ai_can_assist_me_in_making_a_roblox_game/",
-      "published": "2026-11-16",
-      "excerpt": "I want to create a Roblox game, but I'm not sure which AI tools I can use to help me with game development. Can you recommend some free AI tools that I can use as assistants throughout the process of making a Roblox game? I'm mainly looking for AI that can help with scripting, debugging, game design",
-      "creator": "/u/Samantha_Kim https://www.reddit.com/user/Samantha_Kim",
-      "id": "186ecc8d5666ed86b0dbaedd"
     }
   ]
 }
