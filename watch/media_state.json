@@ -1,11 +1,5 @@
 {
   "seen": [
-    "d3ca639b83c2890933499284",
-    "c39bb64e3b563437b27e4dd6",
-    "c1f6ed046201ce47b13f0531",
-    "445ce123872224e81350b431",
-    "093f6782aff2a775cd65cd97",
-    "6261464af0f9ee494d6debf4",
     "2513eef7ac10795895d7a150",
     "3349f35cc0e2aba49fa50ae4",
     "210a10305b6c68d282416b50",
@@ -3999,7 +3993,13 @@
     "8965efc56482eb2f81bb9090",
     "23bd14fa293a70ad202e3454",
     "69cc2d8edb0dc450854b74c4",
-    "6937ff25b2720df06eff0906"
+    "6937ff25b2720df06eff0906",
+    "4f23c4ea50169772afdcb026",
+    "0284e230038e871289f4a34c",
+    "1698286c47372390dfb09fd3",
+    "ef92c58e298499c2bc0e8a75",
+    "2ae11a449e0371693cec73b8",
+    "3f582661ed2271ac597ecff0"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ads-manager-upcharging-ad-cost/5009753.rss",
       "id": "f61e30936cc7e45b2086d402"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Creator Store Pending Revenue decreased without notice and didn't move to Available Balance",
+      "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-decreased-without-notice-and-didnt-move-to-available-balance/5010158",
+      "published": "2026-11-30",
+      "excerpt": "On November 29, my Creator Store Pending Revenue went down considerably. Available Balance stayed the same and there were no refunds, chargebacks or notifications. Expected behavior: Pending Revenue should stay in the 30-day escrow, or move into Available Balance when the escrow period ends. It shou",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/creator-store-pending-revenue-decreased-without-notice-and-didnt-move-to-available-balance/5010158.rss",
+      "id": "ef92c58e298499c2bc0e8a75"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4162,6 +4174,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Verified Badge removed after payout change, support says “ineligible” with no reason",
+      "url": "https://devforum.roblox.com/t/verified-badge-removed-after-payout-change-support-says-%E2%80%9Cineligible%E2%80%9D-with-no-reason/5010236",
+      "published": "2026-11-30",
+      "excerpt": "I’m trying to get the Verified Badge reinstated. It was revoked on Nov 25 after my payout share dropped below 10% due to team restructuring — this wasn’t a policy violation on my part. I’ve always met all eligibility requirements: ID verified, 2SV enabled, username and display name unchanged, accoun",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/verified-badge-removed-after-payout-change-support-says-%E2%80%9Cineligible%E2%80%9D-with-no-reason/5010236.rss",
+      "id": "4f23c4ea50169772afdcb026"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Not receiving 2 step verification email",
       "url": "https://devforum.roblox.com/t/not-receiving-2-step-verification-email/5009927",
       "published": "2026-11-30",
@@ -4169,6 +4193,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/not-receiving-2-step-verification-email/5009927.rss",
       "id": "4b9c7521676544080cd9e082"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Dynamic Resolution Scaling - Pixels in 3D Render View",
+      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels-in-3d-render-view/5010086",
+      "published": "2026-11-30",
+      "excerpt": "Description Few weeks ago or something, I couldn’t tell if I was going crazy but it looks like Roblox released some sort of dynamic resolution scaling that downscales some portions of the 3D World Rendering Viewport so it is less sharp. This is even present in Studio, and how do you even turn it off",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels-in-3d-render-view/5010086.rss",
+      "id": "3f582661ed2271ac597ecff0"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4198,6 +4234,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "ParticleEmitter with Shape = Sphere spawns particles in 15 horizontal bands and clumps them at the center and rim",
+      "url": "https://devforum.roblox.com/t/particleemitter-with-shape-sphere-spawns-particles-in-15-horizontal-bands-and-clumps-them-at-the-center-and-rim/5010156",
+      "published": "2026-11-30",
+      "excerpt": "Summary When a ParticleEmitter has Shape = Enum.ParticleEmitterShape.Sphere , particles are not distributed uniformly across the sphere’s surface or volume: Horizontal latitude banding ( Surface & Volume ): ~52% of all spawned particles collapse onto 15 discrete horizontal rings around EmissionDirec",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/particleemitter-with-shape-sphere-spawns-particles-in-15-horizontal-bands-and-clumps-them-at-the-center-and-rim/5010156.rss",
+      "id": "2ae11a449e0371693cec73b8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Limited items appear invisible for some odd reason until purchasing an item from the Marketplace",
       "url": "https://devforum.roblox.com/t/limited-items-appear-invisible-for-some-odd-reason-until-purchasing-an-item-from-the-marketplace/5009922",
       "published": "2026-11-30",
@@ -4205,6 +4253,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/limited-items-appear-invisible-for-some-odd-reason-until-purchasing-an-item-from-the-marketplace/5009922.rss",
       "id": "1806896ba3a86503f2515780"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Mouse is stuck when trying to move the camera",
+      "url": "https://devforum.roblox.com/t/mouse-is-stuck-when-trying-to-move-the-camera/5010161",
+      "published": "2026-11-30",
+      "excerpt": "Hi there, if anyone can help, ill need it. i was trying to move my camera after claude finished with something, and now when i try to move my mouse it goes for 1 frame and then it go’s back to the original spot. The video is Sell Clouds - Roblox Studio 2026-11-30 17-19-52 - Jumpshare What i have tri",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/mouse-is-stuck-when-trying-to-move-the-camera/5010161.rss",
+      "id": "1698286c47372390dfb09fd3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4229,6 +4289,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/script-failing-to-get-child-of-object/5009756.rss",
       "id": "02927f87593340a63aaf53a1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "BeneVocon AI — AI thumbnails, icons and growth advice for Roblox games",
+      "url": "https://devforum.roblox.com/t/benevocon-ai-%E2%80%94-ai-thumbnails-icons-and-growth-advice-for-roblox-games/5010196",
+      "published": "2026-11-30",
+      "excerpt": "The picture decides the click. If you can’t draw and can’t book a GFX artist for every update, that picture usually ends up being a screenshot with text on it. We’re BeneVocon, a studio that works on Roblox games, and this is the tool we’ve been building: BeneVocon AI . You describe your game in one",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/benevocon-ai-%E2%80%94-ai-thumbnails-icons-and-growth-advice-for-roblox-games/5010196.rss",
+      "id": "0284e230038e871289f4a34c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11090,74 +11162,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/automatic-friend-request-decliner/4993497.rss",
       "id": "604a930ad16446e9028a785a"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "Help for gun system",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxjwjk/help_for_gun_system/",
-      "published": "2026-11-16",
-      "excerpt": "I am a developer with beginner-intermediate skills and recently started developing a arena weapon combat game, inspired by rivals, big paintball and murderer mystery 2. I decided to start with a simple gun system, so i made a basic pistol model, turned it into a tool and made it shoot. But i noticed",
-      "creator": "/u/gigaking15 https://www.reddit.com/user/gigaking15",
-      "id": "5dd0631bc69af463778ff622"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Hide Quickly! [Horror game I made]",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy3tem/hide_quickly_horror_game_i_made/",
-      "published": "2026-11-16",
-      "excerpt": "I made a Roblox horror game where you and your friends have to hide from a monster until the timer runs out. The monster can either be controlled by another player or by the game itself. You can check security cameras while hiding to track the monster's location, or even betray your friends by calli",
-      "creator": "/u/TemperatureMaterial4 https://www.reddit.com/user/TemperatureMaterial4",
-      "id": "58937367d95e43cb095184fb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Client Crashes after ~10 seconds on first open after each computer boot",
-      "url": "https://devforum.roblox.com/t/roblox-client-crashes-after-10-seconds-on-first-open-after-each-computer-boot/4992870",
-      "published": "2026-11-16",
-      "excerpt": "For the past few months, the Roblox client crashes after ~10 seconds when you open it for the first time after the computer boot. When the client crashes, it immediately closes it out with no error or crash dialog. CPU: Intel(R) Core™ i7-10700KF CPU @ 3.80GHz GPU: NVIDIA GeForce RTX 4060 Ti OS: Wind",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-client-crashes-after-10-seconds-on-first-open-after-each-computer-boot/4992870.rss",
-      "id": "56bd040ac35683ba952869cc"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Server Authority: /e dance animation persists after character reset",
-      "url": "https://devforum.roblox.com/t/server-authority-e-dance-animation-persists-after-character-reset/4993577",
-      "published": "2026-11-16",
-      "excerpt": "I’ve noticed a strange bug with animation when Server Authority is enabled. If I type /e dance in chat, my character starts dancing normally. But when I reset my character, the animation doesn’t stop. It keeps playing even after the reset. I’ve attached two recordings showing the issue: R15: Dropbox",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/server-authority-e-dance-animation-persists-after-character-reset/4993577.rss",
-      "id": "566ba238cb9b1e0be84c53e0"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "Ai or Human? Which is it.",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxkbhn/ai_or_human_which_is_it/",
-      "published": "2026-11-16",
-      "excerpt": "submitted by /u/GoalIllustrious2883 [link] [comments]",
-      "creator": "/u/GoalIllustrious2883 https://www.reddit.com/user/GoalIllustrious2883",
-      "id": "4fb99acf81ff0f1af6ca0828"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "Need help on a doors fangame",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxmlpr/need_help_on_a_doors_fangame/",
-      "published": "2026-11-16",
-      "excerpt": "For the past few months, I have been trying to create a doors fangame/recreation with me and two of my friends. One of them lost interest and the other’s computer stopped working well. I have decent progress on a lobby and a few assets and have had to restart multiple times because of issues I had w",
-      "creator": "/u/AdThis609 https://www.reddit.com/user/AdThis609",
-      "id": "4844b6e59a9123eb9dcb3da8"
     }
   ]
 }
