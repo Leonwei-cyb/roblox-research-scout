@@ -1,7 +1,5 @@
 {
   "seen": [
-    "97836833ea05c47a6ff55dc3",
-    "2b7acc7bb6033aa3baf59bf3",
     "d23e3a8e39988cf193ce06c7",
     "037f079dceeda547684acb0d",
     "09d21366a056c508f166e105",
@@ -3999,7 +3997,9 @@
     "77b1166b10f1740e3da9f51b",
     "fe8d5dde4c031a3f474159ce",
     "a0bca83d88d3e7fbb00e67e5",
-    "d73d319c1daed9235496f31a"
+    "d73d319c1daed9235496f31a",
+    "6461413b3ae348342d43d285",
+    "7635e395b041161d98604cc9"
   ],
   "items": [
     {
@@ -4090,6 +4090,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Impossible to report off-site black market trading & website scams due to reporting dead-ends",
+      "url": "https://devforum.roblox.com/t/impossible-to-report-off-site-black-market-trading-website-scams-due-to-reporting-dead-ends/5009872",
+      "published": "2026-11-30",
+      "excerpt": "Currently, there is no valid way to report users for buying or selling virtual items on off-platform black market sites, conducting fraudulent website trades, or scamming players and immediately un-adding them. Because of recent changes to both the profile report menu and the Roblox Support form, re",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/impossible-to-report-off-site-black-market-trading-website-scams-due-to-reporting-dead-ends/5009872.rss",
+      "id": "7635e395b041161d98604cc9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Should carrying bricks in a co-op building game ever cost you bricks?",
       "url": "https://devforum.roblox.com/t/should-carrying-bricks-in-a-co-op-building-game-ever-cost-you-bricks/5009585",
       "published": "2026-11-30",
@@ -4109,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-main-thread-hang-parser-stack-overflow-sharedtable-issues/5009684.rss",
       "id": "687bb77bcc6ae02a17e5d1fd"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "KeepBlox | Player data that survives crashes, outages and rollouts",
+      "url": "https://devforum.roblox.com/t/keepblox-player-data-that-survives-crashes-outages-and-rollouts/5009887",
+      "published": "2026-11-30",
+      "excerpt": "KeepBlox Player data for Roblox that loses nothing, fails loudly, and never stutters a frame. GitHub · Documentation · Quick start I built it for my own game, maybe it will be useful to someone else. This is not a fork. KeepBlox keeps ProfileStore’s on-disk format and lock protocol, so a game can sw",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/keepblox-player-data-that-survives-crashes-outages-and-rollouts/5009887.rss",
+      "id": "6461413b3ae348342d43d285"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11128,28 +11152,6 @@
       "excerpt": "15 USD or 4,000 Robux if it hits 3% CTR + 2,000 Robux for every 1% over that I need a thumbnail for my Roblox basketball game. Pay: 4,000 Robux Goal: at least 3% CTR in Roblox Ads Manager within 48 hours of the ad going live How it works: You make the thumbnail (1920×1080). Use any method you want, ",
       "creator": "/u/BoredUse https://www.reddit.com/user/BoredUse",
       "id": "29cff7428ace1752bf4c1ca0"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "How Do You Use AI to Make Assets and GUI?",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxb7x1/how_do_you_use_ai_to_make_assets_and_gui/",
-      "published": "2026-11-16",
-      "excerpt": "Hello everyone! My biggest problem in game development is that my assets all are AI generated, because they are. How do I use AI to make assets and GUI? I have Claude and ChatGPT subscriptions. I plan to use assets and GUI to make my game and test it out with AI as I don’t want to spend a lot of mon",
-      "creator": "/u/VanillaStarzz https://www.reddit.com/user/VanillaStarzz",
-      "id": "27704116451352dd6ddf0450"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Help with gun system",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxk8sv/help_with_gun_system/",
-      "published": "2026-11-16",
-      "excerpt": "I am a developer with beginner-intermediate skills and recently started developing a arena weapon combat game, inspired by rivals, big paintball and murderer mystery 2. I decided to start with a simple gun system, so i made a basic pistol model, turned it into a tool and made it shoot. But i noticed",
-      "creator": "/u/gigaking15 https://www.reddit.com/user/gigaking15",
-      "id": "25949140c78ae64eb5e4f8ee"
     }
   ]
 }

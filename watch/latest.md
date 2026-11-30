@@ -2,6 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Unreviewed lead:** [rustudio-org/rustudio](https://github.com/rustudio-org/rustudio) (132 stars). A native Linux Roblox Studio, written in Rust
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Keep the errors filter after removing a feed (#9656).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
