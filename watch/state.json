@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "cb522a8dbf1976d4c1208838c460c69397ff6811",
-      "head_subject": "Keep the errors filter after removing a feed (#9656)",
+      "head": "f6954526d4a0feda74e94091482042d17fd878d9",
+      "head_subject": "Document how to back up FreshRSS settings only (#9662)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,8 +73,8 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "4bac1f5489fbef3c7c769d55e16cce2ea06d9e3c",
-      "head_subject": "chore: Update mods/",
+      "head": "bb943d7bd0ac586da95b1ad9ae8765d5bedd2555",
+      "head_subject": "Merge pull request #112684 from anthropics/stale-notice-from-sweep",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.332",
       "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "2755a5fa56e776c9b6d4c014dd3073e781113811",
-      "head_subject": "Third-party licences - regenerate docs/THIRD-PARTY-LICENSES.md: a package was added, removed or changed its licence (weekly check) (#4842)",
+      "head": "6036e8e953327dfb645b2e7c5223e831fa091aee",
+      "head_subject": "Notifications - File queue copes with files that are busy for a moment (Windows, NFS/SMB) (#4843)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.70.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.70.4",

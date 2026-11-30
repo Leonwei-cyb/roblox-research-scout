@@ -10,9 +10,9 @@ Records processed: 600; unique posts: 599; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 501
-- index-only: 51
-- reddit: 40
+- devforum: 502
+- index-only: 54
+- reddit: 36
 - youtube: 7
 
 ## First-Session And Mobile
@@ -31,8 +31,8 @@ Records processed: 600; unique posts: 599; fully reviewed: 0.
 
 ## Economy And Income
 
-- [Wild West Game Testing Feedback](https://devforum.roblox.com/t/wild-west-game-testing-feedback/4992916) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 - [Feedbacks for my monster game](https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Do you know about *lua*? Get a certificate](https://devforum.roblox.com/t/do-you-know-about-lua-get-a-certificate/4995406) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Ui And Menus
 

@@ -1,12 +1,5 @@
 {
   "seen": [
-    "09d21366a056c508f166e105",
-    "452940360c2f6e0ec50ea106",
-    "9ea90e50d57c1c80d488adc6",
-    "3027b11f72f3129cf3aaa843",
-    "547484770d9ce8200208d873",
-    "26b941908b2f30e002a8263b",
-    "93aa8ad0262ffd61468a89bc",
     "d3ca639b83c2890933499284",
     "c39bb64e3b563437b27e4dd6",
     "c1f6ed046201ce47b13f0531",
@@ -3999,7 +3992,14 @@
     "6461413b3ae348342d43d285",
     "7635e395b041161d98604cc9",
     "4b9c7521676544080cd9e082",
-    "1806896ba3a86503f2515780"
+    "1806896ba3a86503f2515780",
+    "c27d77debb927d7cf0c0765d",
+    "967248945acceec6171fcb14",
+    "3c9596d7be46524688248aea",
+    "8965efc56482eb2f81bb9090",
+    "23bd14fa293a70ad202e3454",
+    "69cc2d8edb0dc450854b74c4",
+    "6937ff25b2720df06eff0906"
   ],
   "items": [
     {
@@ -4066,6 +4066,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Dynamic Resolution Scaling Pixels",
+      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels/5010086",
+      "published": "2026-11-30",
+      "excerpt": "Description Few weeks ago or something, I couldn’t tell if I was going crazy but it looks like Roblox released some sort of dynamic resolution scaling that downscales some portions of the 3D World Rendering Viewport so it is less sharp. This is even present in Studio, and how do you even turn it off",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels/5010086.rss",
+      "id": "c27d77debb927d7cf0c0765d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Feedbacks for my monster game",
       "url": "https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693",
       "published": "2026-11-30",
@@ -4073,6 +4085,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693.rss",
       "id": "a1d69dc79a08c5a3c5ee1d70"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Portfolio] Sunvli | Roblox QA & Bug Analysis",
+      "url": "https://devforum.roblox.com/t/portfolio-sunvli-roblox-qa-bug-analysis/5010072",
+      "published": "2026-11-30",
+      "excerpt": "I’m currently focused on Roblox Quality Assurance and looking to collaborate with developers on Roblox projects. I’ve been part of the Roblox community since 2016, exploring different aspects of game development, including scripting, building, UI/UX design, and quality assurance. I previously worked",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/portfolio-sunvli-roblox-qa-bug-analysis/5010072.rss",
+      "id": "967248945acceec6171fcb14"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4093,7 +4117,7 @@
       "title": "Impossible to report off-site black market trading & website scams due to reporting dead-ends",
       "url": "https://devforum.roblox.com/t/impossible-to-report-off-site-black-market-trading-website-scams-due-to-reporting-dead-ends/5009872",
       "published": "2026-11-30",
-      "excerpt": "Currently, there is no valid way to report users for buying or selling virtual items on off-platform black market sites, conducting fraudulent website trades, or scamming players and immediately un-adding them. Because of recent changes to both the profile report menu and the Roblox Support form, re",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/impossible-to-report-off-site-black-market-trading-website-scams-due-to-reporting-dead-ends/5009872.rss",
       "id": "7635e395b041161d98604cc9"
@@ -4157,6 +4181,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/black-and-white-color-masking/5009737.rss",
       "id": "3ca0ad2a9bbd22ac55ee3f9a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Style Editor unnecessarily truncating token names & token suggestions not working",
+      "url": "https://devforum.roblox.com/t/style-editor-unnecessarily-truncating-token-names-token-suggestions-not-working/5010019",
+      "published": "2026-11-30",
+      "excerpt": "When linking a token to a properly in the style editor a list of compatible tokens appears, but this list is stupidly truncated and I can’t tell the difference between any of the options due to my preferred naming scheme: As you can see there is plenty of space to the right, the size of this list sh",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/style-editor-unnecessarily-truncating-token-names-token-suggestions-not-working/5010019.rss",
+      "id": "3c9596d7be46524688248aea"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4529,6 +4565,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/dahlia-session-replay-for-roblox/5009405.rss",
       "id": "6cffc237399952bcd9d6d7ab"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "I got Nightflame in just 30 seconds!!! 🔥😱 Steal an egg #stealanegg #stealegg #roblox #robloxedit #robloxfyp - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3MXJuMU0wNktwbzEtUmJlYndrREhMLVM5RDR3XzRib0FKdkF5YURaT0VwRm1yTTV6MFlhSXQ4LW9pajlOSE9jZVplYm1saHpyMVkxeXBn?oc=5",
+      "published": "2026-11-29",
+      "excerpt": "I got Nightflame in just 30 seconds!!! 🔥😱 Steal an egg #stealanegg #stealegg #roblox #robloxedit #robloxfyp Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "69cc2d8edb0dc450854b74c4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -5717,6 +5765,18 @@
       "id": "24d3aeeed6f4e9ffeaa04509"
     },
     {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "Leak for upcoming update new Tundra Biome in Steal an Egg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PZlRtMTQwV1c5RU04TGF4M1E0eDI5ZVdIT25pR0MwOWpVcHZoQjBCRFpWd1NvZkkxX2stempIc25SQUV1b0taVWRSNUZia1V0OWZKLU9n?oc=5",
+      "published": "2026-11-27",
+      "excerpt": "Leak for upcoming update new Tundra Biome in Steal an Egg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "23bd14fa293a70ad202e3454"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -6398,6 +6458,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-do-i-add-my-roblox-games-to-discord-game-selection/5004599.rss",
       "id": "7412aa669313b9c8ce22283e"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How to Make Better Roblox Models (the 1 to 3% Rule) | Day 3 Vibe Coding With Claude - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIdGZ1b0xfVFR5ZVhmTXBGMnBPMWNnZjduVER3X2R4SllJNjdtWmd1elJxQzB0OXBqVDNmU29WZlRvLXdzRE9pRDRZMTlzZEYxWVd5OTZ3?oc=5",
+      "published": "2026-11-25",
+      "excerpt": "How to Make Better Roblox Models (the 1 to 3% Rule) | Day 3 Vibe Coding With Claude YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "6937ff25b2720df06eff0906"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11086,74 +11158,6 @@
       "excerpt": "For the past few months, I have been trying to create a doors fangame/recreation with me and two of my friends. One of them lost interest and the other’s computer stopped working well. I have decent progress on a lobby and a few assets and have had to restart multiple times because of issues I had w",
       "creator": "/u/AdThis609 https://www.reddit.com/user/AdThis609",
       "id": "4844b6e59a9123eb9dcb3da8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Wild West Game Testing Feedback",
-      "url": "https://devforum.roblox.com/t/wild-west-game-testing-feedback/4992916",
-      "published": "2026-11-16",
-      "excerpt": "Hi everyone! I’m a solo developer and I just opened the beta of my game. I’d love honest feedback before I start advertising it. Build a Wild West Town Roblox Build a Wild West Town 🤠 🤠 Build your own Wild West town tycoon, then race the Money Train for cash! 🏪 Build shops that make money for you 🚂 ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/wild-west-game-testing-feedback/4992916.rss",
-      "id": "41fc668c9ac25fc98535a464"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Hi, does anyone know the RGB for the old placeholder text? Specifically the one here. Thanks!",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxw0h3/hi_does_anyone_know_the_rgb_for_the_old/",
-      "published": "2026-11-16",
-      "excerpt": "submitted by /u/canihavachezburgerpl [link] [comments]",
-      "creator": "/u/canihavachezburgerpl https://www.reddit.com/user/canihavachezburgerpl",
-      "id": "3c98d8eb9e8dd43bb62da320"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "[Hiring] Need scripter for my Avatar: The Last Airbender inspired Roblox fighting game",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxw8wb/hiring_need_scripter_for_my_avatar_the_last/",
-      "published": "2026-11-16",
-      "excerpt": "I want to create a fighting game heavily based off of ATLA. I need someone who is good at scripting things such as combat submitted by /u/YoshiPC [link] [comments]",
-      "creator": "/u/YoshiPC https://www.reddit.com/user/YoshiPC",
-      "id": "39d93919634a691605b08b52"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Watertight Mesh Validation for UGCs happens after Purchasing for In-experience ugc",
-      "url": "https://devforum.roblox.com/t/watertight-mesh-validation-for-ugcs-happens-after-purchasing-for-in-experience-ugc/4993455",
-      "published": "2026-11-16",
-      "excerpt": "When uploading a non watertight Mesh through In-experience UGC games, it prompts the Purchase screen, lets you pick the title & Description, same for the second purchase confirmation prompt, it lets you buy it, but after a few seconds a very LONG validation error will appear (i included it in the pr",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/watertight-mesh-validation-for-ugcs-happens-after-purchasing-for-in-experience-ugc/4993455.rss",
-      "id": "3457b6905c6a87c77ed925d2"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "a little kingdom game im building up",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxd4io/a_little_kingdom_game_im_building_up/",
-      "published": "2026-11-16",
-      "excerpt": "submitted by /u/Budget_Touch_9304 [link] [comments]",
-      "creator": "/u/Budget_Touch_9304 https://www.reddit.com/user/Budget_Touch_9304",
-      "id": "331e4498ba3e0477de6509c9"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Made in eclipse animator",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxlfz1/made_in_eclipse_animator/",
-      "published": "2026-11-16",
-      "excerpt": "is there anything I can improve on? submitted by /u/Cyberspace_Sorcerer [link] [comments]",
-      "creator": "/u/Cyberspace_Sorcerer https://www.reddit.com/user/Cyberspace_Sorcerer",
-      "id": "2ee2ef6e07ef918831fca985"
     }
   ]
 }

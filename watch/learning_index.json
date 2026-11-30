@@ -511,21 +511,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4992916:1",
-      "url": "https://devforum.roblox.com/t/wild-west-game-testing-feedback/4992916",
-      "title": "Wild West Game Testing Feedback",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "economy and income",
-        "player feedback and marketing"
-      ],
-      "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4994011:1",
       "url": "https://devforum.roblox.com/t/visual-vibration-in-review-issues-modal-during-mesh-export/4994011",
       "title": "Visual vibration in \"Review Issues\" modal during mesh export",
@@ -1191,6 +1176,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5010072:1",
+      "url": "https://devforum.roblox.com/t/portfolio-sunvli-roblox-qa-bug-analysis/5010072",
+      "title": "[Portfolio] Sunvli | Roblox QA & Bug Analysis",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "building and purchases",
+        "UI and menus",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:4993101:1",
       "url": "https://devforum.roblox.com/t/newly-uploaded-images-intermittently-fail-with-http-502-on-surfaceappearance-and-the-failure-persists-for-the-studio-session/4993101",
       "title": "Newly uploaded images intermittently fail with HTTP 502 on SurfaceAppearance, and the failure persists for the Studio session",
@@ -1199,19 +1200,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4993455:1",
-      "url": "https://devforum.roblox.com/t/watertight-mesh-validation-for-ugcs-happens-after-purchasing-for-in-experience-ugc/4993455",
-      "title": "Watertight Mesh Validation for UGCs happens after Purchasing for In-experience ugc",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-16",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -2945,36 +2933,10 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xxd4io",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxd4io/a_little_kingdom_game_im_building_up/",
-      "title": "a little kingdom game im building up",
-      "source": "reddit-robloxdev",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [
-        "building and purchases"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "reddit:1xxlffj",
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxlffj/made_in_eclipse_animator/",
       "title": "Made in eclipse animator",
       "source": "reddit-robloxdev",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xxlfz1",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxlfz1/made_in_eclipse_animator/",
-      "title": "Made in eclipse animator",
-      "source": "reddit-robloxstudio",
       "published": "2026-11-16",
       "kind": "reddit",
       "signals": [
@@ -3005,19 +2967,6 @@
       "kind": "reddit",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xxw8wb",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxw8wb/hiring_need_scripter_for_my_avatar_the_last/",
-      "title": "[Hiring] Need scripter for my Avatar: The Last Airbender inspired Roblox fighting game",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [
-        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3426,15 +3375,15 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5009872:1",
-      "url": "https://devforum.roblox.com/t/impossible-to-report-off-site-black-market-trading-website-scams-due-to-reporting-dead-ends/5009872",
-      "title": "Impossible to report off-site black market trading & website scams due to reporting dead-ends",
+      "key": "devforum:5010086:1",
+      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels/5010086",
+      "title": "Dynamic Resolution Scaling Pixels",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
       "signals": [
-        "UI and menus",
-        "player feedback and marketing"
+        "world and visual design",
+        "tools and performance"
       ],
       "score": 4,
       "evidence": "UNVIEWED_METADATA"
@@ -6759,9 +6708,31 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5009872:1",
+      "url": "https://devforum.roblox.com/t/impossible-to-report-off-site-black-market-trading-website-scams-due-to-reporting-dead-ends/5009872",
+      "title": "Impossible to report off-site black market trading & website scams due to reporting dead-ends",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5009927:1",
       "url": "https://devforum.roblox.com/t/not-receiving-2-step-verification-email/5009927",
       "title": "Not receiving 2 step verification email",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010019:1",
+      "url": "https://devforum.roblox.com/t/style-editor-unnecessarily-truncating-token-names-token-suggestions-not-working/5010019",
+      "title": "Style Editor unnecessarily truncating token names & token suggestions not working",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
@@ -6829,17 +6800,6 @@
       "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxmlpr/need_help_on_a_doors_fangame/",
       "title": "Need help on a doors fangame",
       "source": "reddit-robloxdev",
-      "published": "2026-11-16",
-      "kind": "reddit",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "reddit:1xxw0h3",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxw0h3/hi_does_anyone_know_the_rgb_for_the_old/",
-      "title": "Hi, does anyone know the RGB for the old placeholder text? Specifically the one here. Thanks!",
-      "source": "reddit-robloxstudio",
       "published": "2026-11-16",
       "kind": "reddit",
       "signals": [],
@@ -6968,6 +6928,19 @@
       "title": "Best owners in Steal an egg? #roblox #robloxfyp #stealanegg - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-11-16",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE1PZlRtMTQwV1c5RU04TGF4M1E0eDI5ZVdIT25pR0MwOWpVcHZoQjBCRFpWd1NvZkkxX2stempIc25SQUV1b0taVWRSNUZia1V0OWZKLU9n",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PZlRtMTQwV1c5RU04TGF4M1E0eDI5ZVdIT25pR0MwOWpVcHZoQjBCRFpWd1NvZkkxX2stempIc25SQUV1b0taVWRSNUZia1V0OWZKLU9n?oc=5",
+      "title": "Leak for upcoming update new Tundra Biome in Steal an Egg - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-11-27",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
@@ -7241,6 +7214,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFB3MXJuMU0wNktwbzEtUmJlYndrREhMLVM5RDR3XzRib0FKdkF5YURaT0VwRm1yTTV6MFlhSXQ4LW9pajlOSE9jZVplYm1saHpyMVkxeXBn",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3MXJuMU0wNktwbzEtUmJlYndrREhMLVM5RDR3XzRib0FKdkF5YURaT0VwRm1yTTV6MFlhSXQ4LW9pajlOSE9jZVplYm1saHpyMVkxeXBn?oc=5",
+      "title": "I got Nightflame in just 30 seconds!!! 🔥😱 Steal an egg #stealanegg #stealegg #roblox #robloxedit #robloxfyp - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-11-29",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBBVzNqRUY4SU9xT1dGQ3ZZZHJVVjZKRWYzRW10cE1oczMtbkZfa1RfWl9qVk0zLWNJTzhyeFI0emR2dGgzN3BMNDg0WXM3dmV0RTVUTnV3",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVzNqRUY4SU9xT1dGQ3ZZZHJVVjZKRWYzRW10cE1oczMtbkZfa1RfWl9qVk0zLWNJTzhyeFI0emR2dGgzN3BMNDg0WXM3dmV0RTVUTnV3?oc=5",
       "title": "Stop Making AI SLOP in Roblox (Claude Code Tutorial) - YouTube",
@@ -7249,6 +7235,19 @@
       "kind": "index-only",
       "signals": [
         "first-session and mobile"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBIdGZ1b0xfVFR5ZVhmTXBGMnBPMWNnZjduVER3X2R4SllJNjdtWmd1elJxQzB0OXBqVDNmU29WZlRvLXdzRE9pRDRZMTlzZEYxWVd5OTZ3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIdGZ1b0xfVFR5ZVhmTXBGMnBPMWNnZjduVER3X2R4SllJNjdtWmd1elJxQzB0OXBqVDNmU29WZlRvLXdzRE9pRDRZMTlzZEYxWVd5OTZ3?oc=5",
+      "title": "How to Make Better Roblox Models (the 1 to 3% Rule) | Day 3 Vibe Coding With Claude - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-11-25",
+      "kind": "index-only",
+      "signals": [
+        "world and visual design"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
