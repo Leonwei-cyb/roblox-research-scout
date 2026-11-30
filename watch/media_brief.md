@@ -7,10 +7,10 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Lead Modeller in Nexa Works Train Sim For Hire!](https://devforum.roblox.com/t/lead-modeller-in-nexa-works-train-sim-for-hire/5009641)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: I recently created my own Website (Portfolio) Link http://oddmesh3d.com/ Hey! Versatile 3D Modeller here, 5Y+ Experience in blender&Studio, Age 21 My Time Zone IST Roblox Id for work experiences - EarthsGreatest1 Availability: Im usually av
-- **[Mouse leave fires only when the cursor is far from the surfaceGui](https://devforum.roblox.com/t/mouse-leave-fires-only-when-the-cursor-is-far-from-the-surfacegui/5009649)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: You can write your topic however you want, but you need to answer these questions: What do you want to achieve? Keep it simple and clear! --I want MouseLeave to fire when the mouse ACTUALLY leaves What is the issue? Include screenshots / vi
+- **[Studio Main-Thread Hang, Parser Stack Overflow & SharedTable Issues](https://devforum.roblox.com/t/studio-main-thread-hang-parser-stack-overflow-sharedtable-issues/5009684)** · Roblox Developer Forum latest · 2026-11-30
+  - Feed excerpt: Four reproduction cases covering engine/runtime hangs, a parser stack overflow, a SharedTable deadlock, and shallow freeze behavior: DraggerService Main-Thread Hang ( NaN Color3) Context: Studio Edit mode (or a Script) via execute_luau . St
+- **[Feedbacks for my monster game](https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693)** · Roblox Developer Forum latest · 2026-11-30
+  - Feed excerpt: Hello, I worked since a long time on a game where the player must find an exit and avoid the monster & impostor. The game feature special skills as well that can be unlocked/upgraded later with coins. And there also special gamemodes. If th
 
 ---
 
