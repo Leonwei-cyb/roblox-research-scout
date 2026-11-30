@@ -1,9 +1,5 @@
 {
   "seen": [
-    "381dd34babf891928cf37506",
-    "ec534d3e6a5db986e90b148b",
-    "6af4dbaaff8e88267f3c9187",
-    "d19579c3240b0d29d3b692e9",
     "5242b1ca6ed9dac44379dadf",
     "e5bedd179363a67b1f6c0e40",
     "8b1aecfd3da596d4e5b8d519",
@@ -3999,7 +3995,11 @@
     "3a78cecb65528044d0a162af",
     "2d1e730b6889fbef2f776509",
     "6a1dc00590f9eec1bd117c84",
-    "89b56087127539b1aa6d77d0"
+    "89b56087127539b1aa6d77d0",
+    "5b747ae2772c88d2294a8b8b",
+    "b250abc15614c3b7cd11eda6",
+    "104e15dca4897ba64e6fd734",
+    "8942ea947dc8f7e7227d24b3"
   ],
   "items": [
     {
@@ -4114,6 +4114,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Top bar never shows on iOS",
+      "url": "https://devforum.roblox.com/t/top-bar-never-shows-on-ios/5010419",
+      "published": "2026-11-30",
+      "excerpt": "Sometimes when I join a game on iPhone the top bar never shows after I joined the game. I am not sure if this can happen on other platforms but I know it is a iOS bug. Expected behavior The top bar should show once you join the game so that you can access chat, leave the game, etc. 1 post - 1 partic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/top-bar-never-shows-on-ios/5010419.rss",
+      "id": "b250abc15614c3b7cd11eda6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "CurveAnimation with only a Rotation curve halves another AnimationTrack's translation",
       "url": "https://devforum.roblox.com/t/curveanimation-with-only-a-rotation-curve-halves-another-animationtracks-translation/5010323",
       "published": "2026-11-30",
@@ -4169,6 +4181,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/editor-quality-level-no-longer-works-without-device-emulator/5009795.rss",
       "id": "9428f0f098a9130fc1ad1e9b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Why is everyone leaving so quickly?",
+      "url": "https://devforum.roblox.com/t/why-is-everyone-leaving-so-quickly/5010389",
+      "published": "2026-11-30",
+      "excerpt": "Hello everyone. I just released my game PROPHECY and started running sponsored ads. Basically my funnels are showing 50% of players are leaving before they get their first kill, and I’m not sure why. No one joining from ad’s is becoming a daily player and my D1 retention is 0%. Need some support and",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/why-is-everyone-leaving-so-quickly/5010389.rss",
+      "id": "8942ea947dc8f7e7227d24b3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4241,6 +4265,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/keepblox-player-data-that-survives-crashes-outages-and-rollouts/5009887.rss",
       "id": "6461413b3ae348342d43d285"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Transferring Group Ownership Before Verification",
+      "url": "https://devforum.roblox.com/t/transferring-group-ownership-before-verification/5010425",
+      "published": "2026-11-30",
+      "excerpt": "Hello everyone! I had some questions involving group ownership transfer and verification, since Roblox Support nor official documentation answered my queries sufficiently. I own a group on a separate business account (seainaru) to separate business from my personal account. However, I would like to ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/transferring-group-ownership-before-verification/5010425.rss",
+      "id": "5b747ae2772c88d2294a8b8b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4409,6 +4445,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/mouse-is-stuck-when-trying-to-move-the-camera/5010161.rss",
       "id": "1698286c47372390dfb09fd3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "URGENT! The \"edit in studio\" button does not work on the creator hub on mac. I need this to edit specific places in our game",
+      "url": "https://devforum.roblox.com/t/urgent-the-edit-in-studio-button-does-not-work-on-the-creator-hub-on-mac-i-need-this-to-edit-specific-places-in-our-game/5010406",
+      "published": "2026-11-30",
+      "excerpt": "I can NOT click the edit in studio button for a specific place in the creator hub. I have a game with multiple places and I can not edit them now. Please fix ASAP! When I click it, it says there is no app to open the url. In the second screeny I covered up some numbers because I wasn’t sure if they ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/urgent-the-edit-in-studio-button-does-not-work-on-the-creator-hub-on-mac-i-need-this-to-edit-specific-places-in-our-game/5010406.rss",
+      "id": "104e15dca4897ba64e6fd734"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11122,51 +11170,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/request-for-assistance-group-payout-access-after-account-ban-i-think-games/4993663.rss",
       "id": "a334081293bc218c95cba2f9"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "I need idea for weapons",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxh40g/i_need_idea_for_weapons/",
-      "published": "2026-11-16",
-      "excerpt": "I need some interesting ideas for the creation and design of weapons. submitted by /u/Agreeable-Author-383 [link] [comments]",
-      "creator": "/u/Agreeable-Author-383 https://www.reddit.com/user/Agreeable-Author-383",
-      "id": "a1717012c06a99b89819cdc1"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "[DE] Roblox-Anfänger sucht Deutsche zum gemeinsamen Lernen & erfolgreich sein",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxlncc/de_robloxanfänger_sucht_deutsche_zum_gemeinsamen/",
-      "published": "2026-11-16",
-      "excerpt": "Hey zusammen! 👋 Ich fange gerade mit Roblox Studio an und suche Leute aus Deutschland, die auch Spiele entwickeln, egal ob Anfänger oder schon weiter. Ich würde gerne: zusammen lernen und uns gegenseitig helfen parallel an eigenen Projekten arbeiten vielleicht später gemeinsam ein Spiel bauen Wenn d",
-      "creator": "/u/Creative_Speed9997 https://www.reddit.com/user/Creative_Speed9997",
-      "id": "9c2424a8c011ea99121d466f"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Best owners in Steal an egg? #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LU1ZHTTBuZFk2TkFsWktXejF6UEtsc0Jud1JkQ3VMcjIzODNNTnRxcEZUd21QMUVQRlVLdkxxLThrTGMtVnA3RHQycUxvREZ5SWRzRzVB?oc=5",
-      "published": "2026-11-16",
-      "excerpt": "Best owners in Steal an egg? #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "93882da2dfe44e825f709904"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "My game CTR reach 3% yet the CPP very sucks, any feedback or tips",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxlwcd/my_game_ctr_reach_3_yet_the_cpp_very_sucks_any/",
-      "published": "2026-11-16",
-      "excerpt": "I will give my game link in the comment submitted by /u/ZealousidealPitch528 [link] [comments]",
-      "creator": "/u/ZealousidealPitch528 https://www.reddit.com/user/ZealousidealPitch528",
-      "id": "8b0fabda192f28813dee0ece"
     }
   ]
 }
