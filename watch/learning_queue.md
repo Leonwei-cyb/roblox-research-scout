@@ -6,19 +6,19 @@ Active game: **Colonists**.
 Every captured public lead was triaged and deduplicated; this is NOT every post
 on X, Instagram, TikTok or the wider internet. Inaccessible sources stay UNKNOWN.
 
-Records processed: 600; unique posts: 598; fully reviewed: 0.
+Records processed: 600; unique posts: 597; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 523
+- devforum: 527
 - index-only: 50
-- reddit: 18
+- reddit: 13
 - youtube: 7
 
 ## First-Session And Mobile
 
 - [\[OPEN\] Roblox UI/UX Designer | Front-Page Experience / 1B+ Visits](https://devforum.roblox.com/t/open-roblox-uiux-designer-front-page-experience-1b-visits/4996994) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
-- [Stopping mobile joystick movement in my UI?](https://devforum.roblox.com/t/stopping-mobile-joystick-movement-in-my-ui/4998717) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
+- [\[Server Authority\] Character repeatedly corrected/shoved and phantom jump inputs on mobile, until a camera input is given](https://devforum.roblox.com/t/server-authority-character-repeatedly-correctedshoved-and-phantom-jump-inputs-on-mobile-until-a-camera-input-is-given/5010795) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
 
 ## Board Game And Turn Flow
 
@@ -57,7 +57,7 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 ## Player Feedback And Marketing
 
 - [\[Studio Beta\] UI Particles](https://devforum.roblox.com/t/studio-beta-ui-particles/4996850) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Many new players leave my storm chasing game before the first storm ends. Looking for playtesters and honest feedback](https://devforum.roblox.com/t/many-new-players-leave-my-storm-chasing-game-before-the-first-storm-ends-looking-for-playtesters-and-honest-feedback/5000460) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Stopping mobile joystick movement in my UI?](https://devforum.roblox.com/t/stopping-mobile-joystick-movement-in-my-ui/4998717) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Tools And Performance
 
