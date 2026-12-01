@@ -10,9 +10,9 @@ Records processed: 600; unique posts: 596; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 532
-- index-only: 50
-- reddit: 6
+- devforum: 534
+- index-only: 51
+- reddit: 3
 - youtube: 8
 
 ## First-Session And Mobile
@@ -27,7 +27,7 @@ Records processed: 600; unique posts: 596; fully reviewed: 0.
 ## Building And Purchases
 
 - [\[% / Volunteer\] Looking for Modeler, VFX Artist, Animator, Builder, UI Designer & SFX Artist for a multiverse JoJo stand/spec game](https://devforum.roblox.com/t/volunteer-looking-for-modeler-vfx-artist-animator-builder-ui-designer-sfx-artist-for-a-multiverse-jojo-standspec-game/4997557) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Making a co-op One Piece crew game (not a bandit beater!) — looking for a chill scripter, animator & builder \[Rev-Share\]](https://www.reddit.com/r/ROBLOXStudio/comments/1xyexe6/making_a_coop_one_piece_crew_game_not_a_bandit/) — reddit; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Simulator UI Generator: Design glossy simulator buttons & panels with a Live Preview, 1 Click](https://devforum.roblox.com/t/simulator-ui-generator-design-glossy-simulator-buttons-panels-with-a-live-preview-1-click/4997223) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Economy And Income
 
@@ -36,8 +36,8 @@ Records processed: 600; unique posts: 596; fully reviewed: 0.
 
 ## Ui And Menus
 
-- [Simulator UI Generator: Design glossy simulator buttons & panels with a Live Preview, 1 Click](https://devforum.roblox.com/t/simulator-ui-generator-design-glossy-simulator-buttons-panels-with-a-live-preview-1-click/4997223) — devforum; **unviewed metadata**. Proposed test: Is the hand/build/dice bar readable at full desktop viewport without covering the board?
 - [Need feedback on explorer layout](https://devforum.roblox.com/t/need-feedback-on-explorer-layout/4995740) — devforum; **unviewed metadata**. Proposed test: Is the hand/build/dice bar readable at full desktop viewport without covering the board?
+- [\[Studio Beta\] UI Particles](https://devforum.roblox.com/t/studio-beta-ui-particles/4996850) — devforum; **unviewed metadata**. Proposed test: Is the hand/build/dice bar readable at full desktop viewport without covering the board?
 
 ## Animation And Audio
 
@@ -56,8 +56,8 @@ Records processed: 600; unique posts: 596; fully reviewed: 0.
 
 ## Player Feedback And Marketing
 
-- [\[Studio Beta\] UI Particles](https://devforum.roblox.com/t/studio-beta-ui-particles/4996850) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 - [Stopping mobile joystick movement in my UI?](https://devforum.roblox.com/t/stopping-mobile-joystick-movement-in-my-ui/4998717) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Many new players leave my storm chasing game before the first storm ends. Looking for playtesters and honest feedback](https://devforum.roblox.com/t/many-new-players-leave-my-storm-chasing-game-before-the-first-storm-ends-looking-for-playtesters-and-honest-feedback/5000460) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Tools And Performance
 

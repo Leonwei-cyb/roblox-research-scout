@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "ad9904a35d65320482198ea8d22c35b8fb89257c",
-      "head_subject": "Clarify the feed content selector in Brazilian Portuguese (#9670)",
+      "head": "df15f6d973e9239aeaf2b50c7c9d05c71989b5fb",
+      "head_subject": "chore(deps-dev): bump the bundler group in /docs with 4 updates (#9676)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "e554e538e046016d458e77af9215ec31878a555b",
-      "head_subject": "chore: Update mods/",
+      "head": "7b7ce75d2c64d7ec3d4119baaefa92e85bb5b38e",
+      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.333",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "release_tag": "v2.1.334",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "2a52799af64afa8aed9b5f037046d10480c5eabb",
-      "head_subject": "mlxrunner: stabilize cache and decoder unit tests (#20053)",
+      "head": "ed4347b21f081d65ff680466408084c498d05216",
+      "head_subject": "launch: stabilize ChatGPT process timeout tests (#20073)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.19",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
