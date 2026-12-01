@@ -2,8 +2,7 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — mlx: speed up batched Inkling target verification on Metal (#20016).
-- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — Translations - The "Watch" button has its own translation, separate from the noun "Watch" (#4860).
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Clarify the feed content selector in Brazilian Portuguese (#9670).
+- **Source updated:** [Roblox/creator-docs](https://github.com/Roblox/creator-docs) — Update publish-games-and-places.md (#1595).
+- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — API - an unknown boolean query parameter is a 400, not a 500 (#4851).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

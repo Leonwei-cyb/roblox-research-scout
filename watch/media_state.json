@@ -1,10 +1,5 @@
 {
   "seen": [
-    "5c37aa3724a4ad24fc252856",
-    "d01c565f554be9458827275b",
-    "a221f7ed953e3a7e7fab42e7",
-    "f5b16378025e6606252b0b71",
-    "edda1e85347b32a89013f953",
     "0b2d6220511e4308ec90e582",
     "c233663908ce2376dce7b1f5",
     "7a4353ba000e22cc1f77b866",
@@ -3999,9 +3994,26 @@
     "a97b59600a253693feeab90c",
     "c08b6f76f744fcfcca5889d8",
     "d95844db91b8b28794ce4852",
-    "4a4a3d6bc2b92a269ba17ad2"
+    "4a4a3d6bc2b92a269ba17ad2",
+    "5751b09be9722815a2cc50ff",
+    "ae8ec03e014d11629948bc04",
+    "fb3d41a37bd9d76b67de849f",
+    "dd30b1b20a41c1f19516c69a",
+    "7e3c9ed5e8352fa90e8f282e"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Add a 7-Day Grace Period Before Permanent Account Deletion",
+      "url": "https://devforum.roblox.com/t/add-a-7-day-grace-period-before-permanent-account-deletion/5011377",
+      "published": "2026-12-01",
+      "excerpt": "As a Roblox developer, it is currently too risky to manage account settings on the Roblox website because the account deletion flow executes an immediate, irreversible wipe with no recovery buffer. Currently, navigating to Settings > Privacy & Content Restrictions > Account Deactivation & Deletion >",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/add-a-7-day-grace-period-before-permanent-account-deletion/5011377.rss",
+      "id": "fb3d41a37bd9d76b67de849f"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4037,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/established-games-with-stable-retention-are-losing-most-home-recommendations-since-augsept/5011239.rss",
       "id": "dda0cd8fdce838cbaa37375b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Visual bug with EditableMeshes within studio testing",
+      "url": "https://devforum.roblox.com/t/visual-bug-with-editablemeshes-within-studio-testing/5011363",
+      "published": "2026-12-01",
+      "excerpt": "When playtesting in studio, EditableMeshes have severe artifacts and freak out over different camera distances. I published the game and tried it in-game and the EditableMeshes were fine. This just started happening recently, We have not made any asset/code changes recently regarding EditableMesh 1 ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/visual-bug-with-editablemeshes-within-studio-testing/5011363.rss",
+      "id": "dd30b1b20a41c1f19516c69a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4162,6 +4186,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "RoProfile — Free All-in-One Roblox Developer Toolkit",
+      "url": "https://devforum.roblox.com/t/roprofile-%E2%80%94-free-all-in-one-roblox-developer-toolkit/5011378",
+      "published": "2026-12-01",
+      "excerpt": "Hey developers! I’d like to introduce RoProfile , a free, all-in-one web toolkit designed for Roblox developers, creators, and the wider Roblox community. My goal is to bring useful Roblox exploration tools and developer calculators together in one accessible place. Website: https://roprofile.fun/ R",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roprofile-%E2%80%94-free-all-in-one-roblox-developer-toolkit/5011378.rss",
+      "id": "ae8ec03e014d11629948bc04"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Rain Weather Effect",
       "url": "https://devforum.roblox.com/t/rain-weather-effect/5011170",
       "published": "2026-12-01",
@@ -4219,6 +4255,17 @@
       "id": "823426369dac0b0a14cea7be"
     },
     {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "mark your calendar for plus days, dec 3–7, with limited-time items dropping every single day.",
+      "url": "https://www.youtube.com/shorts/q_UHPXdgW4k",
+      "published": "2026-12-01",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "7e3c9ed5e8352fa90e8f282e"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4265,6 +4312,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-would-i-play-animations-with-motor6d-as-a-char-mover/5011295.rss",
       "id": "598e92ed44642172cc2b9663"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Shift camera speed modifier stops working outside viewport focus while WASD remains functional",
+      "url": "https://devforum.roblox.com/t/shift-camera-speed-modifier-stops-working-outside-viewport-focus-while-wasd-remains-functional/5011394",
+      "published": "2026-12-01",
+      "excerpt": "When interacting with Studio panels such as Explorer or Properties, holding Shift to slow down camera movement stops working, even though WASD camera movement remains fully functional. The camera continues moving at its normal speed regardless of whether Shift is held. To restore the Shift speed mod",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/shift-camera-speed-modifier-stops-working-outside-viewport-focus-while-wasd-remains-functional/5011394.rss",
+      "id": "5751b09be9722815a2cc50ff"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11127,66 +11186,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/package-properties-visible-through-properties-window-are-invisible-to-agents-through-studio-mcp/4994584.rss",
       "id": "6fab474990e57092f35799d7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How to get your Game into Algorithm",
-      "url": "https://devforum.roblox.com/t/how-to-get-your-game-into-algorithm/4994170",
-      "published": "2026-11-17",
-      "excerpt": "Hello Everyone, I’ve spent quite a lot of money on Roblox ads, and honestly, the results haven’t been bad. However, I’m struggling to get my game into Roblox’s organic recommendations. Whenever I run ads, I get a good number of players, but as soon as the campaign ends, my player count drops back to",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-get-your-game-into-algorithm/4994170.rss",
-      "id": "6a7f6ca5d7d5ddacf0901ea0"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Release Notes for 748",
-      "url": "https://devforum.roblox.com/t/release-notes-for-748/4994771",
-      "published": "2026-11-17",
-      "excerpt": "Hi everyone! Here’s the [release notes for 748( Introduced in version 748 | Documentation - Roblox Creator Hub ). Can’t believe it’s almost Thanksgiving! I hope you all have a great holiday. I’m very excited to eat aaall the mashed potatoes and mac and cheese (I’m more of a side-dish gal, personally",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/release-notes-for-748/4994771.rss",
-      "id": "5f5937aab0534cafe3d93636"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Studio keeps crashing everytime I keep opening it because I changed a device simulation aspect ratio",
-      "url": "https://devforum.roblox.com/t/studio-keeps-crashing-everytime-i-keep-opening-it-because-i-changed-a-device-simulation-aspect-ratio/4994122",
-      "published": "2026-11-17",
-      "excerpt": "Describe the issue Hello, Every time I open a game in studio, studio keeps freezing on me and eating up my memory. Pretty sure I changed a device simulation aspect ratio setting, wish I could see what setting it was but I legit cannot open a studio place as a whole. Visual Aids System Information In",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-keeps-crashing-everytime-i-keep-opening-it-because-i-changed-a-device-simulation-aspect-ratio/4994122.rss",
-      "id": "547d99726012344f537fcd6a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Community Role Bugged",
-      "url": "https://devforum.roblox.com/t/community-role-bugged/4994161",
-      "published": "2026-11-17",
-      "excerpt": "I have a community role that is bugged and acting like a duplicate “Guest” role. I am unable to reorder the “MAIN CHAIN” role, change permissions, etc. It’s the exact same behavior as the “Guest” role. Group link: Mojave Highway Patrol - Roblox The role does not show up on the main website, and cann",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/community-role-bugged/4994161.rss",
-      "id": "522448e0c57fc4a1dbdfb1d3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Expand experience A/B tests: detail page media, title and description",
-      "url": "https://devforum.roblox.com/t/expand-experience-ab-tests-detail-page-media-title-and-description/4993813",
-      "published": "2026-11-17",
-      "excerpt": "As a Roblox developer, it is currently too hard to find out which parts of my experience’s listing help or hurt acquisition. Only Home thumbnails can be tested. The title, the description, and the thumbnails and videos on the detail page can only be changed for everyone, then judged by comparing day",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/expand-experience-ab-tests-detail-page-media-title-and-description/4993813.rss",
-      "id": "51ea85fe2caef418697f7c5d"
     }
   ]
 }
