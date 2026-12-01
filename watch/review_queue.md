@@ -21,6 +21,6 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Claude / automation / testing
 
-- **[Studio audio is extremely quiet in Properties previews and playtests, while Toolbox previews play normally](https://devforum.roblox.com/t/studio-audio-is-extremely-quiet-in-properties-previews-and-playtests-while-toolbox-previews-play-normally/5008779)** — Public text/page, video not confirmed
+- **[(Studio MCP) crashes Studio with STATUS_STACK_OVERFLOW on deeply nested Luau source](https://devforum.roblox.com/t/studio-mcp-crashes-studio-with-statusstackoverflow-on-deeply-nested-luau-source/5010839)** — Public text/page, video not confirmed
 - **[Studio MCP Server Updates: Video Capture, save_place, and submit_feedback](https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177)** — Public text/page, video not confirmed
 - **[\[FREE for 72 Hours\] I built AnimatorX: A modern animation suite for Roblox Studio with AI MCP Bridge, 200+ Presets, and Multi-Rig scenes!](https://www.reddit.com/r/ROBLOXStudio/comments/1xy8jx6/free_for_72_hours_i_built_animatorx_a_modern/)** — Public text/page, video not confirmed

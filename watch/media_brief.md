@@ -5,28 +5,24 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Ai Development
+
+- **[Claude Opus 5.5 In Roblox Studio Is Just Absurd - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFTUc4dk5PY3U0M0lNRzdNbVczazFhR003cU1UNE40RlZfQV8tUHBYakZCYVF3ZWEtQkUyTXpoOWVMZEtEcUxleUdHanJSVldrVndFZ1J3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-09
+  - Feed excerpt: Claude Opus 5.5 In Roblox Studio Is Just Absurd YouTube
+
+## Roblox Creator / Steal An Egg
+
+- **[DIVINENYA MANA BEN!? HUFT #roblox #stealanegg #adminabuse #update #steal #egg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnb0J4Vk1RbERoMjVGekpudmNpUUMteFNqTWYzemtHdEdJckVyamhmYWtleF85S2RVUTBhSHBjQUI4MGVVMWgyeWpYaUZVUkpFcl9sbWpn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-11-08
+  - Feed excerpt: DIVINENYA MANA BEN!? HUFT #roblox #stealanegg #adminabuse #update #steal #egg Instagram
+
 ## Roblox Updates
 
-- **[QA Testers + Feedback for New Game - Smash a Safe](https://devforum.roblox.com/t/qa-testers-feedback-for-new-game-smash-a-safe/5010854)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: Looking for Playtesters! We’re looking for active playtesters to help test our upcoming Roblox simulator, Smash a Safe! , ahead of its release, it is currently a work in progress, notably awaiting the map to be completed, there is a lot of 
-- **[Luau parser stack overflow (0xC00000FD) crashes Studio on deeply nested parentheses](https://devforum.roblox.com/t/luau-parser-stack-overflow-0xc00000fd-crashes-studio-on-deeply-nested-parentheses/5010839)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: Compiling Luau source that contains deeply nested expressions overflows the native stack and crashes Studio with STATUS_STACK_OVERFLOW ( 0xC00000FD , Windows Event ID 1000). This only happens when the nesting is in the source text . Buildin
-- **[SharedTable.update deadlocks the VM thread when the callback modifies the same table](https://devforum.roblox.com/t/sharedtableupdate-deadlocks-the-vm-thread-when-the-callback-modifies-the-same-table/5010840)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: Calling another SharedTable operation on the same table from inside a SharedTable.update callback (e.g. SharedTable.clear ) re-enters a non-reentrant lock that update is still holding. The VM thread deadlocks permanently. Reproduction Steps
-- **[Cframe knowers and or math enjoyers, help me please](https://devforum.roblox.com/t/cframe-knowers-and-or-math-enjoyers-help-me-please/5010844)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: Okay, so – to clarify – I’m working on a game with movement that allows the player to walk up and down walls and ceilings, and I had some help on a previous post with the calculations for the player’s Move Direction (so the player Isn’t loc
-- **[Help me, every image is blurry](https://devforum.roblox.com/t/help-me-every-image-is-blurry/5010815)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: Hello everyone, this issue started for me since they released those 4k textures n streaming this year. zoom in to see how blurry the avatar n game thumbnails are, also look at the boblox logo In game textures are like that too, recently i t
-- **[Payouts from some groups I own are subject to a 10 day hold when I pay myself](https://devforum.roblox.com/t/payouts-from-some-groups-i-own-are-subject-to-a-10-day-hold-when-i-pay-myself/5010812)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: When I pay myself from some of the groups I own, the payout is subject to a 10-day hold. As recently as last month, I paid myself from a newly created group and received the Robux without any delay. This is the first time I’ve encountered t
-- **[Setting DraggerService.GeometrySnapColor to a NaN Color3 hangs the Studio main thread](https://devforum.roblox.com/t/setting-draggerservicegeometrysnapcolor-to-a-nan-color3-hangs-the-studio-main-thread/5010837)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: Setting DraggerService.GeometrySnapColor to a Color3 with any NaN component permanently hangs Studio’s main thread. The process stays alive as “Not Responding” and has to be force-closed. This is specific to DraggerService. Assigning NaN to
-- **[SharedTable.freeze is shallow: nested SharedTables remain mutable](https://devforum.roblox.com/t/sharedtablefreeze-is-shallow-nested-sharedtables-remain-mutable/5010843)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: (topic deleted by author) 1 post - 1 participant Read full topic
-- **[\[Free UI Plugin\] Pixel Perfect Lite \| Measure, snap, and panning right on the canvas](https://devforum.roblox.com/t/free-ui-plugin-pixel-perfect-lite-measure-snap-and-panning-right-on-the-canvas/5010687)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: # #Pixel Perfect Lite: UI design tools Pixel Perfect Lite is the free version of Pixel Perfect . It puts real pixel distances on the canvas, selects exactly what you click and snaps your UI into place. No setup, no panels to learn: turn on 
-- **[\[Server Authority\] Character repeatedly corrected/shoved and phantom jump inputs on mobile, until a camera input is given](https://devforum.roblox.com/t/server-authority-character-repeatedly-correctedshoved-and-phantom-jump-inputs-on-mobile-until-a-camera-input-is-given/5010795)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: My game uses server authority (Workspace.AuthorityMode = Server). In live servers, the local player’s character gets stuck in a correction loop (shoved/rubber banded around the map from ordinary movement). In happens on and off throughout a
+- **[(Studio MCP) crashes Studio with STATUS_STACK_OVERFLOW on deeply nested Luau source](https://devforum.roblox.com/t/studio-mcp-crashes-studio-with-statusstackoverflow-on-deeply-nested-luau-source/5010839)** · Roblox Developer Forum latest · 2026-12-01
+  - Feed excerpt: The Studio MCP server’s execute_luau tool compiles its code argument without the parser’s recursion-depth guard. Deeply nested source that the DataModel compile paths (Command Bar, Script / ModuleScript source, require() ) reject with a cle
+- **[Destructible pillars by me and CanyonJack](https://devforum.roblox.com/t/destructible-pillars-by-me-and-canyonjack/5010869)** · Roblox Developer Forum latest · 2026-12-01
+  - Feed excerpt: Lobby Shootout but Roblox Enjoy! 3 posts - 3 participants Read full topic
+- **[Kids & Select "Final review in progress" stuck since Nov 20 (11 days), Universe ID 10773728704](https://devforum.roblox.com/t/kids-select-final-review-in-progress-stuck-since-nov-20-11-days-universe-id-10773728704/5010899)** · Roblox Developer Forum latest · 2026-12-01
+  - Feed excerpt: Since November 20, 2026 , the Manage audience page of my experience has shown “ Final review in progress. We’re confirming your game is appropriate for players under 16. This can take up to 48 hours.” It has now been 11 days, and the experi
 
 ---
 

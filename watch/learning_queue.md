@@ -6,13 +6,13 @@ Active game: **Colonists**.
 Every captured public lead was triaged and deduplicated; this is NOT every post
 on X, Instagram, TikTok or the wider internet. Inaccessible sources stay UNKNOWN.
 
-Records processed: 600; unique posts: 597; fully reviewed: 0.
+Records processed: 600; unique posts: 596; fully reviewed: 0.
 
 ## Saved source coverage
 
 - devforum: 527
 - index-only: 50
-- reddit: 13
+- reddit: 12
 - youtube: 7
 
 ## First-Session And Mobile

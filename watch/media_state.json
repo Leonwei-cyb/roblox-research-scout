@@ -1,10 +1,5 @@
 {
   "seen": [
-    "e0015ca26636db277a0282b4",
-    "86be1a519315d1d8920672ca",
-    "256dc530e8e5464dea12d8e1",
-    "47d9f99efa820bec950da09b",
-    "48cd55c60ec016e3c4f7d7c8",
     "c237d11e5fb03a7608690d86",
     "d505abf54a5852970ed207da",
     "f6e07091ae9f6af0837e69b3",
@@ -3999,7 +3994,12 @@
     "3d9d483f95a1060335f1abe3",
     "effb5b90a5001460cdb3f52a",
     "4050c03f27b8ce2289339dc9",
-    "3943e7eea9288fe258fb5df7"
+    "3943e7eea9288fe258fb5df7",
+    "7133e7b96cc89c4c643ee8ea",
+    "be4b335e26735132bda32452",
+    "823426369dac0b0a14cea7be",
+    "032f370a9cb48b03e78a39d3",
+    "44579acabd48cf6590df791b"
   ],
   "items": [
     {
@@ -4037,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/worldbuilding-narrative-architect-rpg-mmo-partner/5010669.rss",
       "id": "ca12610b5206767244eae0f1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Destructible pillars by me and CanyonJack",
+      "url": "https://devforum.roblox.com/t/destructible-pillars-by-me-and-canyonjack/5010869",
+      "published": "2026-12-01",
+      "excerpt": "Lobby Shootout but Roblox Enjoy! 3 posts - 3 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/destructible-pillars-by-me-and-canyonjack/5010869.rss",
+      "id": "be4b335e26735132bda32452"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4085,6 +4097,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/qa-testers-feedback-for-new-game-smash-a-safe/5010854.rss",
       "id": "83a4019a56b05e8c10af6f64"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "(Studio MCP) crashes Studio with STATUS_STACK_OVERFLOW on deeply nested Luau source",
+      "url": "https://devforum.roblox.com/t/studio-mcp-crashes-studio-with-statusstackoverflow-on-deeply-nested-luau-source/5010839",
+      "published": "2026-12-01",
+      "excerpt": "The Studio MCP server’s execute_luau tool compiles its code argument without the parser’s recursion-depth guard. Deeply nested source that the DataModel compile paths (Command Bar, Script / ModuleScript source, require() ) reject with a clean error instead overflows the native stack and crashes Stud",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-mcp-crashes-studio-with-statusstackoverflow-on-deeply-nested-luau-source/5010839.rss",
+      "id": "823426369dac0b0a14cea7be"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Kids & Select \"Final review in progress\" stuck since Nov 20 (11 days), Universe ID 10773728704",
+      "url": "https://devforum.roblox.com/t/kids-select-final-review-in-progress-stuck-since-nov-20-11-days-universe-id-10773728704/5010899",
+      "published": "2026-12-01",
+      "excerpt": "Since November 20, 2026 , the Manage audience page of my experience has shown “ Final review in progress. We’re confirming your game is appropriate for players under 16. This can take up to 48 hours.” It has now been 11 days, and the experience is still available to players ages 16+ only. Experience",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/kids-select-final-review-in-progress-stuck-since-nov-20-11-days-universe-id-10773728704/5010899.rss",
+      "id": "7133e7b96cc89c4c643ee8ea"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11146,41 +11182,6 @@
       "excerpt": "let me know what all think please! submitted by /u/OacKrulcifer [link] [comments]",
       "creator": "/u/OacKrulcifer https://www.reddit.com/user/OacKrulcifer",
       "id": "01f7b4e2381eda73ec311359"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Looking for someone to design an ASYM map loadout",
-      "url": "https://devforum.roblox.com/t/looking-for-someone-to-design-an-asym-map-loadout/4993701",
-      "published": "2026-11-16",
-      "excerpt": "Need help designing an Asym map layout About The Project Hello! I’m a solo dev hoping to make an Asym map for one of my favorite games; however I usually design FPS maps and thus I can’t really wrap my head around Asym map design and its unique challenges all that well. I’m looking for someone to de",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/looking-for-someone-to-design-an-asym-map-loadout/4993701.rss",
-      "id": "fe8d1280567b490b8d808238"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "c00lkidd doing that one Sheldon meme",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xxylal/c00lkidd_doing_that_one_sheldon_meme/",
-      "published": "2026-11-16",
-      "excerpt": "Got bored and proceeded to make this. submitted by /u/FireBoy909 [link] [comments]",
-      "creator": "/u/FireBoy909 https://www.reddit.com/user/FireBoy909",
-      "id": "fb45918ec8de4f4c2a1107b1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "16+ game, Plays goal, $54 across 3 small campaigns: my real numbers. What are yours?",
-      "url": "https://devforum.roblox.com/t/16-game-plays-goal-54-across-3-small-campaigns-my-real-numbers-what-are-yours/4993062",
-      "published": "2026-11-16",
-      "excerpt": "I could not find many real Ads Manager numbers for 16+ experiences, so here are mine. Three small campaigns for a crystal-stealing simulator, $54 in total, 386 plays in the report. The same thumbnails went from 1.0% to 1.7% CTR and from $0.142 to $0.129 per play between two runs, and I am trying to ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/16-game-plays-goal-54-across-3-small-campaigns-my-real-numbers-what-are-yours/4993062.rss",
-      "id": "f9e8c07250e51de7df0b3f51"
     }
   ]
 }
