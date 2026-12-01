@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "d0e848237e61ea0b4c2a66f825752103abb12b63",
-      "head_subject": "mlxrunner: keep a chat's restore points unless memory is short (#20012)",
+      "head": "07798c63ed74a0ec8bfec0d825b01df8350f9bdc",
+      "head_subject": "mlxrunner: fake host memory in TestAdmissionReclaimsIdleHistory (#20052)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.19",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
@@ -213,6 +213,7 @@
     "agentskillexchange/skills",
     "aliammari1/awesome-ai-tools",
     "amanbolat/awesome-rust-with-stars",
+    "anbeime/skill",
     "andrew/ultimate-awesome",
     "andrian-syh/roblox-best-practices-skill",
     "aneasystone/github-trending",

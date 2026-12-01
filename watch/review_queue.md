@@ -6,7 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[Cannot close Device Simulator without being forced into automatic graphics quality](https://devforum.roblox.com/t/cannot-close-device-simulator-without-being-forced-into-automatic-graphics-quality/5008661)** — Public text/page, video not confirmed
+- **[Feedback on my tycoon where monsters raid your tower](https://devforum.roblox.com/t/feedback-on-my-tycoon-where-monsters-raid-your-tower/5010711)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 

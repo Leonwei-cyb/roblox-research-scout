@@ -1,7 +1,5 @@
 {
   "seen": [
-    "e53fdf15d3d5da90b895dae0",
-    "4caa8e6ec3914b0c4d580ac3",
     "2cbbe3f9c174eb378f1dfacb",
     "d7c3b66841c98e7eb9f90a05",
     "d1db860f5ebde075784e9569",
@@ -3999,7 +3997,9 @@
     "496b3877c448713cd79e06ae",
     "2cbb3735d2ef0a490f3dffe5",
     "48944b7aadbe2f6cdaae7c06",
-    "0c3879e3ca28f73717807a51"
+    "0c3879e3ca28f73717807a51",
+    "b5e9d76875fc54a3b9bc0f4b",
+    "332338b0d098c4c3fa35b4e7"
   ],
   "items": [
     {
@@ -4018,6 +4018,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Meshpart Too Shiny",
+      "url": "https://devforum.roblox.com/t/meshpart-too-shiny/5010755",
+      "published": "2026-12-01",
+      "excerpt": "I’ve been making a Tower Defense game, and instead of using humanoids I used a custom rig made of mesh parts, and for some reason it’s really shiny. I’ve already tried to make a material varient for smooth plastic with the roughness map set to white and the metalness map set to black. This does work",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/meshpart-too-shiny/5010755.rss",
+      "id": "b5e9d76875fc54a3b9bc0f4b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[Free Plugin] Pixel Perfect Lite | Measure, snap, and panning right on the canvas",
       "url": "https://devforum.roblox.com/t/free-plugin-pixel-perfect-lite-measure-snap-and-panning-right-on-the-canvas/5010687",
       "published": "2026-12-01",
@@ -4025,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/free-plugin-pixel-perfect-lite-measure-snap-and-panning-right-on-the-canvas/5010687.rss",
       "id": "48944b7aadbe2f6cdaae7c06"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback on my tycoon where monsters raid your tower",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-tycoon-where-monsters-raid-your-tower/5010711",
+      "published": "2026-12-01",
+      "excerpt": "Hello, I’m working on a game called Sky Raid Tycoon and I’m looking for honest feedback. It’s a classic-styled tycoon on a tower in the sky. Most button tycoons are walled-off doll houses where nothing can go wrong. In this one, monsters and other players can climb the ladder to your tycoon and stea",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-my-tycoon-where-monsters-raid-your-tower/5010711.rss",
+      "id": "332338b0d098c4c3fa35b4e7"
     },
     {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
@@ -4116,7 +4140,7 @@
       "title": "Stuck on Parsing file",
       "url": "https://devforum.roblox.com/t/stuck-on-parsing-file/5010659",
       "published": "2026-11-30",
-      "excerpt": "cant upload a mesh. it is stuck on Parsing file. 2 posts - 2 participants Read full topic",
+      "excerpt": "cant upload a mesh. it is stuck on Parsing file. 3 posts - 3 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/stuck-on-parsing-file/5010659.rss",
       "id": "e500b3c6338513f6a8787e23"
@@ -11152,28 +11176,6 @@
       "excerpt": "https://preview.redd.it/7p8n5cf0zv1i1.png?width=1919&format=png&auto=webp&s=432fb39757e864e8a2efbc54635c158896b4f109 https://preview.redd.it/ssy2voqnyv1i1.png?width=1899&format=png&auto=webp&s=5fd0745d2115a903c5985dfbcb0468b1a979d47a https://preview.redd.it/xjvl1hboyv1i1.png?width=1892&format=png&au",
       "creator": "/u/Normal-End1169 https://www.reddit.com/user/Normal-End1169",
       "id": "c307006c1f0b5f892a9d5dbf"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "I NEED HELP WITH MY GAME THUMBNAIL ( i dont have money or robux to pay sorry)",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy0r79/i_need_help_with_my_game_thumbnail_i_dont_have/",
-      "published": "2026-11-16",
-      "excerpt": "THIS ARE THE INSPIRATION SORRY IM NOT GOOD AT DRAWING submitted by /u/Gabii_Plays [link] [comments]",
-      "creator": "/u/Gabii_Plays https://www.reddit.com/user/Gabii_Plays",
-      "id": "c2ce7319952e718e081fd541"
-    },
-    {
-      "source": "reddit-robloxdev",
-      "label": "Reddit r/robloxgamedev public RSS",
-      "category": "community",
-      "title": "My friends and I have been working on our first Roblox game, and we’d genuinely appreciate some feedback!",
-      "url": "https://www.reddit.com/r/robloxgamedev/comments/1xxbb1h/my_friends_and_i_have_been_working_on_our_first/",
-      "published": "2026-11-16",
-      "excerpt": "Hey everyone! I’m a college student, and recently I’ve been working on a Roblox game called DISASTERPROOF! with my roommate and one of our friends. We’re a small team of three working under our group, CAPS LOCK GAMING, and it’s been a really fun experience learning how much actually goes into making",
-      "creator": "/u/BodybuilderOdd8070 https://www.reddit.com/user/BodybuilderOdd8070",
-      "id": "c12cb6794ad0b5d29fffdb99"
     }
   ]
 }
