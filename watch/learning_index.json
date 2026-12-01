@@ -3096,20 +3096,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4994181:1",
-      "url": "https://devforum.roblox.com/t/games-getting-pigeonholed-as-russian-only-massively-hurting-monetisation-and-wider-discovery/4994181",
-      "title": "Games getting pigeonholed as Russian-only massively hurting monetisation and wider discovery",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
-        "genres and successful loops",
-        "player feedback and marketing"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4994750:1",
       "url": "https://devforum.roblox.com/t/404-on-experience-and-profile-web-pages/4994750",
       "title": "404 on experience and profile web pages",
@@ -4813,17 +4799,6 @@
       "key": "devforum:4994333:1",
       "url": "https://devforum.roblox.com/t/wrong-ugc-ai-moderation-keeps-deleting-my-emote-after-being-restored/4994333",
       "title": "Wrong Ugc AI Moderation Keeps Deleting My Emote After Being Restored",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994359:1",
-      "url": "https://devforum.roblox.com/t/custom-normals-removed-on-avatar/4994359",
-      "title": "Custom normals removed on avatar",
       "source": "roblox-devforum-latest",
       "published": "2026-11-17",
       "kind": "devforum",
@@ -6834,20 +6809,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xy8j7c",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy8j7c/how_do_i_make_r6_for_roblox_vr/",
-      "title": "how do i make r6 for roblox vr",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-17",
-      "kind": "reddit",
+      "key": "devforum:5011026:1",
+      "url": "https://devforum.roblox.com/t/marketplace-search-returns-irrelevant-results-when-using-sort-filters/5011026",
+      "title": "Marketplace search returns irrelevant results when using sort filters",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
       "signals": [],
       "score": 2,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xya7a9",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xya7a9/done_for_now_but_i_feel_like_for_my_first_map_its/",
-      "title": "Done for now! but i feel like for my first map its ok",
+      "key": "reddit:1xy8j7c",
+      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy8j7c/how_do_i_make_r6_for_roblox_vr/",
+      "title": "how do i make r6 for roblox vr",
       "source": "reddit-robloxstudio",
       "published": "2026-11-17",
       "kind": "reddit",
@@ -6896,6 +6871,19 @@
       "published": "2026-11-28",
       "kind": "index-only",
       "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE02ZmlOUnROSjh6N2RFZ3ZKazZ2TTlFSDg2UmxkV1JKQ1JBZl9rWTg4R2MwQlJ6dmJFM1JCOWoxbmVlOGlxWGExMXM2dW9Vb1BNYkROQmJR",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02ZmlOUnROSjh6N2RFZ3ZKazZ2TTlFSDg2UmxkV1JKQ1JBZl9rWTg4R2MwQlJ6dmJFM1JCOWoxbmVlOGlxWGExMXM2dW9Vb1BNYkROQmJR?oc=5",
+      "title": "Can You Copy A Roblox Game with AI And Go VIRAL? - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-11-25",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
@@ -7051,6 +7039,20 @@
       "signals": [
         "genres and successful loops",
         "player feedback and marketing"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5XQ0tjTlhCaXFQdnFvbWxXVFFkSEZoa0V0RGROZ0Zfcm5BYWFURUZ6ZmYtRjhiVjNOMy0xWnVUWXYxaGRfMHNDeXpuT1lFTzJ4Y1FibXpn",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQ0tjTlhCaXFQdnFvbWxXVFFkSEZoa0V0RGROZ0Zfcm5BYWFURUZ6ZmYtRjhiVjNOMy0xWnVUWXYxaGRfMHNDeXpuT1lFTzJ4Y1FibXpn?oc=5",
+      "title": "Make INSANE 3D ROBLOX Assets with Claude! [Blender MCP Tutorial] - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-11-22",
+      "kind": "index-only",
+      "signals": [
+        "first-session and mobile",
+        "world and visual design"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"

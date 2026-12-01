@@ -1,8 +1,5 @@
 {
   "seen": [
-    "d505abf54a5852970ed207da",
-    "f6e07091ae9f6af0837e69b3",
-    "bc1827cdfb4403f84914b475",
     "df6c45ec0de4e7788427400c",
     "54da3eec96c5f62a290cf939",
     "532b829ed52bfc09ad617954",
@@ -3999,7 +3996,10 @@
     "823426369dac0b0a14cea7be",
     "032f370a9cb48b03e78a39d3",
     "44579acabd48cf6590df791b",
-    "821aa3c6af59dddb70fe85a6"
+    "821aa3c6af59dddb70fe85a6",
+    "4d8106cb2e88d84045823299",
+    "fe4cfd89753a646f6c45885a",
+    "f868dace0ff749c424196628"
   ],
   "items": [
     {
@@ -4045,7 +4045,7 @@
       "title": "Destructible pillars by me and CanyonJack",
       "url": "https://devforum.roblox.com/t/destructible-pillars-by-me-and-canyonjack/5010869",
       "published": "2026-12-01",
-      "excerpt": "Lobby Shootout but Roblox Enjoy! 3 posts - 3 participants Read full topic",
+      "excerpt": "Lobby Shootout but Roblox Enjoy! 4 posts - 4 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/destructible-pillars-by-me-and-canyonjack/5010869.rss",
       "id": "be4b335e26735132bda32452"
@@ -4121,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/kids-select-final-review-in-progress-stuck-since-nov-20-11-days-universe-id-10773728704/5010899.rss",
       "id": "7133e7b96cc89c4c643ee8ea"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Marketplace search returns irrelevant results when using sort filters",
+      "url": "https://devforum.roblox.com/t/marketplace-search-returns-irrelevant-results-when-using-sort-filters/5011026",
+      "published": "2026-12-01",
+      "excerpt": "Browser information: bug happens on both chrome 158 and edge 158 for me Additional info: only affects certain words When applying any sort other than “relevant” and searching for a term, the results aren’t relevant. It happens for the word “hime” or “shoujo”, there could be other words affected, the",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/marketplace-search-returns-irrelevant-results-when-using-sort-filters/5011026.rss",
+      "id": "4d8106cb2e88d84045823299"
     },
     {
       "source": "roblox-devforum-latest",
@@ -6856,6 +6868,18 @@
       "id": "fea12a7fe6a37f0dd8dde088"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "Can You Copy A Roblox Game with AI And Go VIRAL? - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02ZmlOUnROSjh6N2RFZ3ZKazZ2TTlFSDg2UmxkV1JKQ1JBZl9rWTg4R2MwQlJ6dmJFM1JCOWoxbmVlOGlxWGExMXM2dW9Vb1BNYkROQmJR?oc=5",
+      "published": "2026-11-25",
+      "excerpt": "Can You Copy A Roblox Game with AI And Go VIRAL? YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "fe4cfd89753a646f6c45885a"
+    },
+    {
       "source": "brock-ig-reels",
       "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
       "category": "Roblox creator / Steal An Egg",
@@ -8016,6 +8040,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/calculating-the-camera-position-needed-to-fit-an-arraygroupfolder-of-parts-into-the-viewport/5000255.rss",
       "id": "fd0ef6d919ccb0265242d097"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "Make INSANE 3D ROBLOX Assets with Claude! [Blender MCP Tutorial] - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQ0tjTlhCaXFQdnFvbWxXVFFkSEZoa0V0RGROZ0Zfcm5BYWFURUZ6ZmYtRjhiVjNOMy0xWnVUWXYxaGRfMHNDeXpuT1lFTzJ4Y1FibXpn?oc=5",
+      "published": "2026-11-22",
+      "excerpt": "Make INSANE 3D ROBLOX Assets with Claude! [Blender MCP Tutorial] YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "f868dace0ff749c424196628"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11147,41 +11183,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/moderated-video-assets-created-by-random-player-show-up-in-my-asset-manager/4994863.rss",
       "id": "14d7e4133da009319e614d24"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Games getting pigeonholed as Russian-only massively hurting monetisation and wider discovery",
-      "url": "https://devforum.roblox.com/t/games-getting-pigeonholed-as-russian-only-massively-hurting-monetisation-and-wider-discovery/4994181",
-      "published": "2026-11-17",
-      "excerpt": "I launched my newest game Hatch a Penguin! last week and ran some ads with it. When I first ran ads most of the players that clicked the ad were from Russia. A few days later the game was picked up by the algorithm (to about 250 ccu), and ever since has rapidly become dominated by Russian players. T",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/games-getting-pigeonholed-as-russian-only-massively-hurting-monetisation-and-wider-discovery/4994181.rss",
-      "id": "06bfe4a790db7b73bd637b16"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Custom normals removed on avatar",
-      "url": "https://devforum.roblox.com/t/custom-normals-removed-on-avatar/4994359",
-      "published": "2026-11-17",
-      "excerpt": "Hi! I’ve found an issue that keeps happening whenever I import my dress into Roblox. Whenever it’s attached to an avatar the normals change from custom into.. whatever this is. This is completely messing up the fur and looks horrific. Mind you they work perfectly fine on the boots I created. Expecte",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/custom-normals-removed-on-avatar/4994359.rss",
-      "id": "057638b3bd56ec2e924a69ce"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Done for now! but i feel like for my first map its ok",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xya7a9/done_for_now_but_i_feel_like_for_my_first_map_its/",
-      "published": "2026-11-17",
-      "excerpt": "let me know what all think please! submitted by /u/OacKrulcifer [link] [comments]",
-      "creator": "/u/OacKrulcifer https://www.reddit.com/user/OacKrulcifer",
-      "id": "01f7b4e2381eda73ec311359"
     }
   ]
 }

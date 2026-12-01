@@ -7,8 +7,15 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Creator / Ai Development
 
-- **[How to Build a Roblox Game With AI in 12 Days \| Makko + Codex (GPT Astra & Sol) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NXzVuajNpSkM0cU9Qa0I4S0pUcWEtMkFvUmxrcldHN1dENnlZZnN2aGw0QkVJRUJZZC1tSFpFLWp3S1Y4Vlg3bkt3ZGFQQ29XamN3QnhR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-16
-  - Feed excerpt: How to Build a Roblox Game With AI in 12 Days \| Makko + Codex (GPT Astra & Sol) YouTube
+- **[Make INSANE 3D ROBLOX Assets with Claude! \[Blender MCP Tutorial\] - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQ0tjTlhCaXFQdnFvbWxXVFFkSEZoa0V0RGROZ0Zfcm5BYWFURUZ6ZmYtRjhiVjNOMy0xWnVUWXYxaGRfMHNDeXpuT1lFTzJ4Y1FibXpn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-22
+  - Feed excerpt: Make INSANE 3D ROBLOX Assets with Claude! \[Blender MCP Tutorial\] YouTube
+- **[Can You Copy A Roblox Game with AI And Go VIRAL? - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE02ZmlOUnROSjh6N2RFZ3ZKazZ2TTlFSDg2UmxkV1JKQ1JBZl9rWTg4R2MwQlJ6dmJFM1JCOWoxbmVlOGlxWGExMXM2dW9Vb1BNYkROQmJR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-25
+  - Feed excerpt: Can You Copy A Roblox Game with AI And Go VIRAL? YouTube
+
+## Roblox Updates
+
+- **[Marketplace search returns irrelevant results when using sort filters](https://devforum.roblox.com/t/marketplace-search-returns-irrelevant-results-when-using-sort-filters/5011026)** · Roblox Developer Forum latest · 2026-12-01
+  - Feed excerpt: Browser information: bug happens on both chrome 158 and edge 158 for me Additional info: only affects certain words When applying any sort other than “relevant” and searching for a term, the results aren’t relevant. It happens for the word 
 
 ---
 
