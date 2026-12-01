@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "73c7bd6fae369805f1298a1c590d9ce16a330850",
+      "head": "e554e538e046016d458e77af9215ec31878a555b",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.333",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "97e8bebfda77801b03675b916e1cd7fe0c11184e",
-      "head_subject": "mlx: speed up batched Inkling target verification on Metal (#20016)",
+      "head": "2a52799af64afa8aed9b5f037046d10480c5eabb",
+      "head_subject": "mlxrunner: stabilize cache and decoder unit tests (#20053)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.19",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",

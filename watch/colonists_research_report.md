@@ -3,7 +3,7 @@
 **Current stage: metadata triage only. No video watched, game tested, model inspected, or verified design finding.**
 This is a bounded reading queue, not an instruction to copy assets or automatically edit a Roblox game.
 
-Indexed entries: 596; direct candidates: 545;
+Indexed entries: 596; direct candidates: 546;
 Inspected videos: **0**; verified gameplay findings: **0**.
 
 On hold, NOT current work: Cat Magic. Their older report files are historical only.
@@ -14,14 +14,13 @@ On hold, NOT current work: Cat Magic. Their older report files are historical on
   - devforum · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
 - **P1 · UI and menus:** [\[HIRING\] UI/UX Designer for Football X \|Madden-Inspired Sports UI \|](https://devforum.roblox.com/t/hiring-uiux-designer-for-football-x-madden-inspired-sports-ui/4999594)
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?
-- **P1 · world and visual design:** [Good 3D Roblox Units models](https://www.reddit.com/r/ROBLOXStudio/comments/1xyjb9t/good_3d_roblox_units_models/)
-  - reddit · **UNVIEWED_METADATA** · Check: Does the board read as one restrained 2D Colonist-style board (tiles, numbers, ports, pieces), not an asset collage?
 - **P1 · animation and audio:** [\[Full Release\] State Machines and Luau Expressions in Animation Graphs](https://devforum.roblox.com/t/full-release-state-machines-and-luau-expressions-in-animation-graphs/4997058)
   - devforum · **UNVIEWED_METADATA** · Check: Do dice, resource gains and robber moves give short feedback tied to the real action, with no decorative motion?
 
 ## Research gaps
 
 - board game and turn flow: no qualifying original/source-linked candidate
+- world and visual design: no qualifying original/source-linked candidate
 
 ## Required before a verified improvement
 

@@ -1,13 +1,5 @@
 {
   "seen": [
-    "0b2d6220511e4308ec90e582",
-    "c233663908ce2376dce7b1f5",
-    "7a4353ba000e22cc1f77b866",
-    "2cb5f10893f6b75c87807aef",
-    "2f352368df9f67e69a86217a",
-    "c3a4e6a9e4307ccf3321631d",
-    "58789205b55ea5ccf484916f",
-    "5d53b4e7a67698b0fe5abc48",
     "4e135d275471d4ee2a4c059a",
     "39c24fb8490f2fad7ecd3074",
     "40cdb09f68d021cb505a7d65",
@@ -3999,9 +3991,29 @@
     "ae8ec03e014d11629948bc04",
     "fb3d41a37bd9d76b67de849f",
     "dd30b1b20a41c1f19516c69a",
-    "7e3c9ed5e8352fa90e8f282e"
+    "7e3c9ed5e8352fa90e8f282e",
+    "66ac5eddb65b603faf9c3e12",
+    "13925bd8633193263ecb6a3e",
+    "4fe915d407775cf75b05138c",
+    "5ff4d5cd1c0fd56d34bf57a6",
+    "ff3ccfcfff33e2132e97da17",
+    "086f19dd8be7363081a60f1d",
+    "d4d332dc80feb05cf7c25e23",
+    "f5b16378025e6606252b0b71"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Vector library and Vector3 are incompatible types in strict mode",
+      "url": "https://devforum.roblox.com/t/vector-library-and-vector3-are-incompatible-types-in-strict-mode/5011459",
+      "published": "2026-12-01",
+      "excerpt": "--!strict local a = Vector3.new(1, 2, 3) local c: Vector3 = vector.lerp(a, vector.create(4, 5, 6), 0.5) local d: vector = a Type Error: (3, 20) Expected this to be ‘Vector3’, but got ‘vector’ Type Error: (3, 32) Expected this to be ‘vector’, but got ‘Vector3’ Type Error: (4, 19) Expected this to be ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/vector-library-and-vector3-are-incompatible-types-in-strict-mode/5011459.rss",
+      "id": "ff3ccfcfff33e2132e97da17"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4057,7 +4069,7 @@
       "title": "Visual bug with EditableMeshes within studio testing",
       "url": "https://devforum.roblox.com/t/visual-bug-with-editablemeshes-within-studio-testing/5011363",
       "published": "2026-12-01",
-      "excerpt": "When playtesting in studio, EditableMeshes have severe artifacts and freak out over different camera distances. I published the game and tried it in-game and the EditableMeshes were fine. This just started happening recently, We have not made any asset/code changes recently regarding EditableMesh 1 ",
+      "excerpt": "When playtesting in studio, EditableMeshes have severe artifacts and freak out over different camera distances. I published the game and tried it in-game and the EditableMeshes were fine. This just started happening recently, We have not made any asset/code changes recently regarding EditableMesh 4 ",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/visual-bug-with-editablemeshes-within-studio-testing/5011363.rss",
       "id": "dd30b1b20a41c1f19516c69a"
@@ -4085,6 +4097,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sharedtablefreeze-is-shallow-nested-sharedtables-remain-mutable/5010843.rss",
       "id": "d7c813340c15af2dc0af9379"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio places do not render in, I am met with a black screen upon opening any place",
+      "url": "https://devforum.roblox.com/t/studio-places-do-not-render-in-i-am-met-with-a-black-screen-upon-opening-any-place/5011444",
+      "published": "2026-12-01",
+      "excerpt": "Expected behavior I have reinstalled everything multiple times, and cleared studio from my system entirely, aswell as changing render and beta settings to trouble shoot. None of this is making the viewport or the missing ui actually appear. 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-places-do-not-render-in-i-am-met-with-a-black-screen-upon-opening-any-place/5011444.rss",
+      "id": "d4d332dc80feb05cf7c25e23"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4293,6 +4317,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Cloud's Autocomplete Plugin",
+      "url": "https://devforum.roblox.com/t/clouds-autocomplete-plugin/5011486",
+      "published": "2026-12-01",
+      "excerpt": "Link: https://create.roblox.com/store/asset/86682897215164/ A tool for faster script writing. 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/clouds-autocomplete-plugin/5011486.rss",
+      "id": "66ac5eddb65b603faf9c3e12"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Should I advertise my game? (Revolver Game)",
+      "url": "https://devforum.roblox.com/t/should-i-advertise-my-game-revolver-game/5011461",
+      "published": "2026-12-01",
+      "excerpt": "I recently released my game Revolver Game | Play on Roblox into alpha. I don’t know if i should advertise it lightly now or just leave it until i got a full more polish release out. I will link it again below Roblox Revolver Game (Alpha Release) Revolver game is a rounds based fps, you get only a fe",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/should-i-advertise-my-game-revolver-game/5011461.rss",
+      "id": "5ff4d5cd1c0fd56d34bf57a6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Hide Like Ratios Until a Minimum Number of Ratings Is Reached",
       "url": "https://devforum.roblox.com/t/hide-like-ratios-until-a-minimum-number-of-ratings-is-reached/5011222",
       "published": "2026-12-01",
@@ -4324,6 +4372,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/shift-camera-speed-modifier-stops-working-outside-viewport-focus-while-wasd-remains-functional/5011394.rss",
       "id": "5751b09be9722815a2cc50ff"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "[Action Required] Avatar Joint Upgrade on February 18",
+      "url": "https://devforum.roblox.com/t/action-required-avatar-joint-upgrade-on-february-18/5011479",
+      "published": "2026-12-01",
+      "excerpt": "Key Takeaways Avatar Joint Upgrade (AJU) will be enabled for all R15 games starting February 18, 2027. This changes how avatar joints work, so custom animation, ragdoll, accessory, and weapon systems may need updates. Find migration guidance in the Studio notification. Hi Creators, On February 18, 2",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/action-required-avatar-joint-upgrade-on-february-18/5011479.rss",
+      "id": "4fe915d407775cf75b05138c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4422,6 +4482,18 @@
       "id": "192eef52d45b9b751709f36a"
     },
     {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "Release Notes for 749",
+      "url": "https://devforum.roblox.com/t/release-notes-for-749/5011481",
+      "published": "2026-12-01",
+      "excerpt": "Howdy! I hope you all are having a great Tuesday. Here are the release notes: Version 749: Introduced in version 749 Weekly update: Week of November 30, 2026 6 posts - 6 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/release-notes-for-749/5011481.rss",
+      "id": "13925bd8633193263ecb6a3e"
+    },
+    {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
       "category": "youtube",
@@ -4443,6 +4515,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cframe-knowers-and-or-math-enjoyers-help-me-please/5010844.rss",
       "id": "099b5d91c6de44eb5870aa12"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Plugin] Camera Timeline Pro — Cinematic Camera Paths, Transitions & Effects for Roblox Studio",
+      "url": "https://devforum.roblox.com/t/plugin-camera-timeline-pro-%E2%80%94-cinematic-camera-paths-transitions-effects-for-roblox-studio/5011450",
+      "published": "2026-12-01",
+      "excerpt": "Camera Timeline Pro is a Roblox Studio plugin for authoring cinematic camera sequences directly in the viewport. You place camera parts and points, drag a timeline, and preview the shot in real time — no scripting required. All data is stored on the CameraRig instance attributes, so it survives save",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/plugin-camera-timeline-pro-%E2%80%94-cinematic-camera-paths-transitions-effects-for-roblox-studio/5011450.rss",
+      "id": "086f19dd8be7363081a60f1d"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11103,89 +11187,6 @@
       "excerpt": "Hey everyone! I'm building a co-op One Piece inspired game focused on actual crew roles instead of grinding bandits for hours. The Idea: When you sail with friends, everyone picks a real job on the ship with its own skill tree and abilities: Captain, Swordsman, Navigator, Cook, and Shipwright . (Sav",
       "creator": "/u/Appropriate-Tap5101 https://www.reddit.com/user/Appropriate-Tap5101",
       "id": "953d5dc51681886399813f17"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Good 3D Roblox Units models",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xyjb9t/good_3d_roblox_units_models/",
-      "published": "2026-11-17",
-      "excerpt": "Im trying to make like an Anime Ranger X or Anime Squadron thing on Roblox, taking inspiration in games like this and Anime Vanguards or even Anime Crusaders X, but Claude with Blender cant seem to get and replicate the quality of the models it makes, in general in 3D, so Im asking if theres is some",
-      "creator": "/u/schizomiko https://www.reddit.com/user/schizomiko",
-      "id": "92f043b8affdce55107fa724"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "All Roblox experiences show a 404 Page",
-      "url": "https://devforum.roblox.com/t/all-roblox-experiences-show-a-404-page/4994753",
-      "published": "2026-11-17",
-      "excerpt": "When I try to join any Roblox experience, I get the following error: 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/all-roblox-experiences-show-a-404-page/4994753.rss",
-      "id": "8583efec541b8492bd3386ad"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "All players can join my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iMXhUUUpRVDB0Wk5JOUFYdE41dXl5YWhCLWFFMDVNaHRnZUVOOTdqLUR1V2gydlBDQUFDT0pFRnZDS0JPQUE5SC0tM2JNRFU0TjlwajNR?oc=5",
-      "published": "2026-11-17",
-      "excerpt": "All players can join my game Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "8458cdd930861cf25ccbb449"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Game stuck in 48 hours final review",
-      "url": "https://devforum.roblox.com/t/game-stuck-in-48-hours-final-review/4994383",
-      "published": "2026-11-17",
-      "excerpt": "Hi, we paid the 50,000 Robux expedited review fee over 48 hours ago, but the experience is still showing “Pending Approval” with no updates. The experience was initially private, but we made it public early in case that was affecting the review. We were planning to launch the game and start running ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/game-stuck-in-48-hours-final-review/4994383.rss",
-      "id": "78c8122c72c561c2fa1bb3f8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "50,000 Robux Deposit Not Refunded from 100,000 Robux Expedited Review Fee",
-      "url": "https://devforum.roblox.com/t/50000-robux-deposit-not-refunded-from-100000-robux-expedited-review-fee/4994851",
-      "published": "2026-11-17",
-      "excerpt": "I believe there is an issue with the refund system for the Expedited Age Rating Review fee. On July 16, 2026, I paid 100,000 Robux for the expedited review fee for my experience (ID: 73216840963620). However, I have not received the remaining 50,000 Robux, despite more than 90 days having passed sin",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/50000-robux-deposit-not-refunded-from-100000-robux-expedited-review-fee/4994851.rss",
-      "id": "78c67c844dfe266c94eb437e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Ad Creatives Added By Other Users Have Broken Previews",
-      "url": "https://devforum.roblox.com/t/ad-creatives-added-by-other-users-have-broken-previews/4994382",
-      "published": "2026-11-17",
-      "excerpt": "Whenever ad creatives are added to an ongoing ad campaign by other group members they show as broken previews for the member that started the ad campaign. This makes it impossible to see what creatives other user’s have added or to evaluate their stats. Page URL: https://create.roblox.com/advertise/",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ad-creatives-added-by-other-users-have-broken-previews/4994382.rss",
-      "id": "711b4a70a4fd6cd7641e97e1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Package properties visible through Properties window are invisible to agents through Studio MCP",
-      "url": "https://devforum.roblox.com/t/package-properties-visible-through-properties-window-are-invisible-to-agents-through-studio-mcp/4994584",
-      "published": "2026-11-17",
-      "excerpt": "My agent (Claude Code) cannot read certain properties of packages that are visible to me from the Properties window: Each of the following properties from the image above cannot be read by my agent through Studio MCP: Creator PackageAssetName PermissionLevel AutoUpdate Status Expected behavior I exp",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/package-properties-visible-through-properties-window-are-invisible-to-agents-through-studio-mcp/4994584.rss",
-      "id": "6fab474990e57092f35799d7"
     }
   ]
 }

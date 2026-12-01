@@ -6,6 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
+- **[\[Action Required\] Avatar Joint Upgrade on February 18](https://devforum.roblox.com/t/action-required-avatar-joint-upgrade-on-february-18/5011479)** — Public text/page, video not confirmed
 - **[Feedback on my tycoon where monsters raid your tower](https://devforum.roblox.com/t/feedback-on-my-tycoon-where-monsters-raid-your-tower/5010711)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
