@@ -1,6 +1,5 @@
 {
   "seen": [
-    "54da3eec96c5f62a290cf939",
     "532b829ed52bfc09ad617954",
     "e977fa8311b98a8dcd480684",
     "f75f5075090df5322daa9d9b",
@@ -3999,7 +3998,8 @@
     "4d8106cb2e88d84045823299",
     "fe4cfd89753a646f6c45885a",
     "f868dace0ff749c424196628",
-    "34feddb52bb89a139d7bf9f3"
+    "34feddb52bb89a139d7bf9f3",
+    "cc22a8e496337c9f39bd65e0"
   ],
   "items": [
     {
@@ -4025,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sharedtablefreeze-is-shallow-nested-sharedtables-remain-mutable/5010843.rss",
       "id": "d7c813340c15af2dc0af9379"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Manage audience stuck on \"Final review in progress\" for 5+ days (says up to 48 hours)",
+      "url": "https://devforum.roblox.com/t/manage-audience-stuck-on-final-review-in-progress-for-5-days-says-up-to-48-hours/5011094",
+      "published": "2026-12-01",
+      "excerpt": "@BetterHashbrowns My game’s under-16 review has been stuck on “Final review in progress” for more than 5 days since I submitted the content rating questionnaire and paid the expedited review fee. Manage audience says this “can take up to 48 hours,” but I still don’t have a decision or an explanation",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/manage-audience-stuck-on-final-review-in-progress-for-5-days-says-up-to-48-hours/5011094.rss",
+      "id": "cc22a8e496337c9f39bd65e0"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11172,17 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/display-scaling-not-affect-3d-rendering-resolution/4994714.rss",
       "id": "1966f2db4be11a839052944e"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Help for my friend about his game",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xykaln/help_for_my_friend_about_his_game/",
-      "published": "2026-11-17",
-      "excerpt": "My Friend create a hangout for polish community to defeat one game that have same things but with almost 10 milion visits is there any idea why my friends game isn't like you know getting players? I know that the first game with milions visits is on top, but any other things why my friend cant get e",
-      "creator": "/u/MaciekTheHelper https://www.reddit.com/user/MaciekTheHelper",
-      "id": "159491910c8f0357039ce282"
     }
   ]
 }

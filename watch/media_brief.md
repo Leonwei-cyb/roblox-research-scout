@@ -7,8 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Manage audience stuck on "Final review in progress" for 5+ days (says up to 48 hours)](https://devforum.roblox.com/t/manage-audience-stuck-on-final-review-in-progress-for-5-days-says-up-to-48-hours/5011041)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: Tags: @BetterHashbrowns My game’s under-16 review has been stuck on “Final review in progress” for more than 5 days since I submitted the content rating questionnaire and paid the expedited review fee. Manage audience says this “can take up
+- **[Manage audience stuck on "Final review in progress" for 5+ days (says up to 48 hours)](https://devforum.roblox.com/t/manage-audience-stuck-on-final-review-in-progress-for-5-days-says-up-to-48-hours/5011094)** · Roblox Developer Forum latest · 2026-12-01
+  - Feed excerpt: @BetterHashbrowns My game’s under-16 review has been stuck on “Final review in progress” for more than 5 days since I submitted the content rating questionnaire and paid the expedited review fee. Manage audience says this “can take up to 48
 
 ---
 
