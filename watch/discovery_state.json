@@ -1,5 +1,4 @@
 {
-  "deferred_until": "2026-12-01T03:13:53Z",
   "etags": {
     "https://api.github.com/repos/NateBJones-Projects/OB1/git/trees/238df6cefd307745d1fe49d10b96797903bf25ac?recursive=1": {
       "data": {
@@ -250,20 +249,7 @@
       },
       "etag": "\"518e0f0b7921e1bec497e1303f75d9cd2dd637ffc85477c64ef5af4861edac00\""
     },
-    "https://api.github.com/repos/kyrolabs/awesome-agents/git/trees/331d917f93d2ec1a031c9e6422561e6be3bc4de8?recursive=1": {
-      "data": {
-        "manifests": [],
-        "readme": [
-          "README.md"
-        ],
-        "sources": [],
-        "tests": 0,
-        "tests_sample": [],
-        "truncated": false
-      },
-      "etag": "\"9021774a22b7e4d69cfc584383578ce86aba7bd59fdd00566d3052d01ef45253\""
-    },
-    "https://api.github.com/repos/ollama/ollama/git/trees/d0e848237e61ea0b4c2a66f825752103abb12b63?recursive=1": {
+    "https://api.github.com/repos/ollama/ollama/git/trees/07798c63ed74a0ec8bfec0d825b01df8350f9bdc?recursive=1": {
       "data": {
         "manifests": [
           "go.mod"
@@ -289,8 +275,38 @@
         ],
         "truncated": false
       },
-      "etag": "\"427c10464a791d4a94c78b9272fac40df1f284dbdb7bed859eeced7698b0f6fc\""
+      "etag": "\"4d33143cd7f95d5541f52425fbf14860c929736fcce7bca4213c7bfbbc2dc90a\""
+    },
+    "https://api.github.com/repos/rajarshidattapy/contextboss/git/trees/959ba97fe4f06970ddbde12de635166f0d18f01b?recursive=1": {
+      "data": {
+        "manifests": [
+          "extension/manifest.json",
+          "extension/package.json",
+          "terminal/pyproject.toml"
+        ],
+        "readme": [
+          "README.md"
+        ],
+        "sources": [
+          "extension/src/background.js",
+          "extension/src/chatContextPanel.js",
+          "extension/src/content.js",
+          "extension/src/pinnedContextPanel.js",
+          "extension/src/sidepanel.js",
+          "extension/src/services/adapter.js"
+        ],
+        "tests": 26,
+        "tests_sample": [
+          "bench/test_bench.py",
+          "extension/test/chatContext.test.js",
+          "extension/test/injection.test.js",
+          "extension/test/interceptor.test.js",
+          "terminal/tests/capsules/conftest.py"
+        ],
+        "truncated": false
+      },
+      "etag": "\"de4520f99fd9f37fb527ff015b74bd9507323cf8c4c3604b35cde0df717988d1\""
     }
   },
-  "last_run": "2026-12-01T03:12:55Z"
+  "last_run": "2026-12-01T09:38:30Z"
 }
