@@ -7,7 +7,6 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 ## Game loops / progression
 
 - **[Cannot close Device Simulator without being forced into automatic graphics quality](https://devforum.roblox.com/t/cannot-close-device-simulator-without-being-forced-into-automatic-graphics-quality/5008661)** — Public text/page, video not confirmed
-- **[Roblox Ads Strategy !](https://www.reddit.com/r/robloxgamedev/comments/1xxn5nc/roblox_ads_strategy/)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 

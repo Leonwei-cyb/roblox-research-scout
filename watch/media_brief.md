@@ -7,14 +7,14 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Code: a Luau editor for Studio and your game, with live type checking and StyLua](https://devforum.roblox.com/t/code-a-luau-editor-for-studio-and-your-game-with-live-type-checking-and-stylua/5010603)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: Code is a script editor that runs inside Studio. It opens your place’s own scripts, checks them with Luau’s real type checker while you type, and formats them with StyLua. It does all of that without a second app or a sync server. Get it on
-- **[Moderation Systems Falsely Terminating Users](https://devforum.roblox.com/t/moderation-systems-falsely-terminating-users/5010623)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: On October 28th of 2026 my account (@ FIorilegia \| User ID: 105243084 ) was permanently terminated on Roblox by automated systems I believe to have been falsely terminated, especially after reviewing crucial chatlog evidence. I believe this
-- **[The December Giftcard Items Not Uploaded!](https://devforum.roblox.com/t/the-december-giftcard-items-not-uploaded/5010510)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: It came to my attention that the Roblox December giftcard items have not been uploaded yet knowing December is tomorrow. I don’t know whether the upload times have changed but I just wanted to make sure that Roblox did not forget that Decem
-- **[UIScale under a ScreenGui causes incorrect AutomaticSizing with UIListLayout.Wraps](https://devforum.roblox.com/t/uiscale-under-a-screengui-causes-incorrect-automaticsizing-with-uilistlayoutwraps/5010505)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: My game utilizes UIScale s under ScreenGui s to adjust the size of my interfaces for various screen sizes. However, I’ve realized that this causes incorrect sizing for frames with AutomaticSizing and UIListLayout.Wraps enabled. This include
+- **[Spinning-top battler: should the first fight come before or after the farming tutorial?](https://devforum.roblox.com/t/spinning-top-battler-should-the-first-fight-come-before-or-after-the-farming-tutorial/5010658)** · Roblox Developer Forum latest · 2026-11-30
+  - Feed excerpt: Hi! In Spinner Arena you build a spinning top from three parts (attack ring, weight core and tip) and fight other tops in a small arena with Attack and Block. If nobody else is waiting, Bauer Grimm, the first of five rivals, shows up after 
+- **[Active 2D Particles crash studio if a play session starts from a Script Editor](https://devforum.roblox.com/t/active-2d-particles-crash-studio-if-a-play-session-starts-from-a-script-editor/5010657)** · Roblox Developer Forum latest · 2026-11-30
+  - Feed excerpt: Pretty self explanatory but, If you have any sort of 2D UI Particle Enabled and you start a play session from a script editor window open, it’ll simply just crash. If you start it from the regular world overview it works just fine, and if y
+- **[Stuck on Parsing file](https://devforum.roblox.com/t/stuck-on-parsing-file/5010659)** · Roblox Developer Forum latest · 2026-11-30
+  - Feed excerpt: cant upload a mesh. it is stuck on Parsing file. 1 post - 1 participant Read full topic
+- **[Worldbuilding & Narrative Architect (RPG / MMO Partner)](https://devforum.roblox.com/t/worldbuilding-narrative-architect-rpg-mmo-partner/5010669)** · Roblox Developer Forum latest · 2026-12-01
+  - Feed excerpt: About Us We’re building a fantasy action RPG/MMO. The core engine and combat systems are up and running, so now comes the fun part, bringing the world to life with cool factions, fun quests, memorable NPCs and places players actually want t
 
 ---
 

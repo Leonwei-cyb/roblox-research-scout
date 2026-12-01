@@ -10,9 +10,9 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 517
+- devforum: 521
 - index-only: 51
-- reddit: 24
+- reddit: 20
 - youtube: 6
 
 ## First-Session And Mobile
@@ -31,8 +31,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Economy And Income
 
+- [Spinning-top battler: should the first fight come before or after the farming tutorial?](https://devforum.roblox.com/t/spinning-top-battler-should-the-first-fight-come-before-or-after-the-farming-tutorial/5010658) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 - [Feedbacks for my monster game](https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Do you know about *lua*? Get a certificate](https://devforum.roblox.com/t/do-you-know-about-lua-get-a-certificate/4995406) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Ui And Menus
 
