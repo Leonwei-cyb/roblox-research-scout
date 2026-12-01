@@ -7,14 +7,12 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Spinning-top battler: should the first fight come before or after the farming tutorial?](https://devforum.roblox.com/t/spinning-top-battler-should-the-first-fight-come-before-or-after-the-farming-tutorial/5010658)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: Hi! In Spinner Arena you build a spinning top from three parts (attack ring, weight core and tip) and fight other tops in a small arena with Attack and Block. If nobody else is waiting, Bauer Grimm, the first of five rivals, shows up after 
-- **[Active 2D Particles crash studio if a play session starts from a Script Editor](https://devforum.roblox.com/t/active-2d-particles-crash-studio-if-a-play-session-starts-from-a-script-editor/5010657)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: Pretty self explanatory but, If you have any sort of 2D UI Particle Enabled and you start a play session from a script editor window open, it’ll simply just crash. If you start it from the regular world overview it works just fine, and if y
-- **[Stuck on Parsing file](https://devforum.roblox.com/t/stuck-on-parsing-file/5010659)** · Roblox Developer Forum latest · 2026-11-30
-  - Feed excerpt: cant upload a mesh. it is stuck on Parsing file. 1 post - 1 participant Read full topic
-- **[Worldbuilding & Narrative Architect (RPG / MMO Partner)](https://devforum.roblox.com/t/worldbuilding-narrative-architect-rpg-mmo-partner/5010669)** · Roblox Developer Forum latest · 2026-12-01
-  - Feed excerpt: About Us We’re building a fantasy action RPG/MMO. The core engine and combat systems are up and running, so now comes the fun part, bringing the world to life with cool factions, fun quests, memorable NPCs and places players actually want t
+- **[\[Free Plugin\] Pixel Perfect Lite \| Measure, snap, and panning right on the canvas](https://devforum.roblox.com/t/free-plugin-pixel-perfect-lite-measure-snap-and-panning-right-on-the-canvas/5010687)** · Roblox Developer Forum latest · 2026-12-01
+  - Feed excerpt: # #Pixel Perfect Lite: UI design tools Pixel Perfect Lite is the free version of Pixel Perfect . It puts real pixel distances on the canvas, selects exactly what you click and snaps your UI into place. No setup, no panels to learn: turn on 
+
+## Youtube
+
+- **[over 21 million messages of gratitude make a tall tower. thanks to everyone who helped stack it up.](https://www.youtube.com/shorts/93msxnfbzAs)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-01
 
 ---
 
