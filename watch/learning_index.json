@@ -646,6 +646,21 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5011274:1",
+      "url": "https://devforum.roblox.com/t/roblox-creator-dashboard-mobile-app/5011274",
+      "title": "Roblox Creator Dashboard Mobile App",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "building and purchases",
+        "player feedback and marketing"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:8JvpFu8saDw",
       "url": "https://www.youtube.com/shorts/8JvpFu8saDw",
       "title": "we’re building something tall. like, really tall. The Great Build starts 11.25",
@@ -1250,19 +1265,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4993817:1",
-      "url": "https://devforum.roblox.com/t/how-to-make-npc-detect-players-if-there-inside-or-outside-without-raycast/4993817",
-      "title": "How to make npc detect players if there inside or outside without raycast",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4993865:1",
       "url": "https://devforum.roblox.com/t/memorystoreservice-degraded-performance/4993865",
       "title": "MemoryStoreService degraded performance",
@@ -1297,19 +1299,6 @@
       "kind": "devforum",
       "signals": [
         "building and purchases"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994001:1",
-      "url": "https://devforum.roblox.com/t/how-to-disable-device-emulator-ui-thingy/4994001",
-      "title": "How to disable device emulator ui thingy",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -1396,32 +1385,6 @@
       "key": "devforum:4994584:1",
       "url": "https://devforum.roblox.com/t/package-properties-visible-through-properties-window-are-invisible-to-agents-through-studio-mcp/4994584",
       "title": "Package properties visible through Properties window are invisible to agents through Studio MCP",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994714:1",
-      "url": "https://devforum.roblox.com/t/display-scaling-not-affect-3d-rendering-resolution/4994714",
-      "title": "Display Scaling not Affect 3d Rendering Resolution",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994775:1",
-      "url": "https://devforum.roblox.com/t/studio-mcp-datastore-and-memorystore-writes-in-edit-fail-with-%E2%80%9Caccess-forbidden%E2%80%9D%E2%80%9Cinternal-error%E2%80%9D-instead-of-the-write-confirmation-prompt/4994775",
-      "title": "Studio MCP: DataStore and MemoryStore writes in Edit fail with “Access forbidden”/“Internal Error” instead of the write-confirmation prompt",
       "source": "roblox-devforum-latest",
       "published": "2026-11-17",
       "kind": "devforum",
@@ -3082,6 +3045,58 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5011239:1",
+      "url": "https://devforum.roblox.com/t/established-games-with-stable-retention-are-losing-most-home-recommendations-since-augsept/5011239",
+      "title": "Established games with stable retention are losing most Home recommendations since Aug/Sept",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011256:1",
+      "url": "https://devforum.roblox.com/t/qptr-collapsed-to-05-on-every-thumbnail-and-has-killed-my-game/5011256",
+      "title": "QPTR collapsed to ~0.5% on every thumbnail and has killed my game",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011263:1",
+      "url": "https://devforum.roblox.com/t/studio-draggers-no-longer-align-parts-to-dragged-surface-after-most-recent-update-074907491426/5011263",
+      "title": "Studio draggers no longer align parts to dragged surface after most recent update (0.749.0.7491426)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011295:1",
+      "url": "https://devforum.roblox.com/t/how-would-i-play-animations-with-motor6d-as-a-char-mover/5011295",
+      "title": "How would i play animations with Motor6D as a char mover",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xyb46r",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xyb46r/genshin_inspired_vfx/",
       "title": "Genshin inspired vfx",
@@ -3105,20 +3120,6 @@
         "world and visual design"
       ],
       "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994750:1",
-      "url": "https://devforum.roblox.com/t/404-on-experience-and-profile-web-pages/4994750",
-      "title": "404 on experience and profile web pages",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "UI and menus"
-      ],
-      "score": 4,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3472,6 +3473,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5011301:1",
+      "url": "https://devforum.roblox.com/t/onclientevent-not-working/5011301",
+      "title": ".OnClientEvent() not working?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:93msxnfbzAs",
       "url": "https://www.youtube.com/shorts/93msxnfbzAs",
       "title": "over 21 million messages of gratitude make a tall tower. thanks to everyone who helped stack it up.",
@@ -3540,19 +3555,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4993883:1",
-      "url": "https://devforum.roblox.com/t/memorystoreservice-internalerror/4993883",
-      "title": "MemoryStoreService: InternalError",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4993892:1",
       "url": "https://devforum.roblox.com/t/would-this-be-against-tos/4993892",
       "title": "Would this be against tos?",
@@ -3587,19 +3589,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994834:1",
-      "url": "https://devforum.roblox.com/t/my-group-doesn%E2%80%99t-appear-in-the-%E2%80%9Cgames-by%E2%80%9D-dropdown-so-i-can%E2%80%99t-register-ip-for-my-game/4994834",
-      "title": "My group doesn’t appear in the “Games by” dropdown, so I can’t register IP for my game",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4723,14 +4712,40 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xy8s4x",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy8s4x/good_evening_reddit/",
-      "title": "Good evening reddit :)",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-17",
-      "kind": "reddit",
+      "key": "devforum:5011170:1",
+      "url": "https://devforum.roblox.com/t/rain-weather-effect/5011170",
+      "title": "Rain Weather Effect",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
       "signals": [
         "world and visual design"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011181:1",
+      "url": "https://devforum.roblox.com/t/how-to-make-typewrite-effects-ex-shake/5011181",
+      "title": "How to make Typewrite effects? ( EX: Shake )",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011288:1",
+      "url": "https://devforum.roblox.com/t/i-have-recieved-a-false-right-to-be-forgotten-request-for-2-of-my-games-what-do-i-do/5011288",
+      "title": "I have recieved a false Right To Be Forgotten request for 2 of my games, what do I do?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4749,33 +4764,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xyh3ir",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xyh3ir/looking_for_a_code_buddy_16m_usa/",
-      "title": "Looking for a code buddy [16M] [USA]",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-17",
-      "kind": "reddit",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4993813:1",
       "url": "https://devforum.roblox.com/t/expand-experience-ab-tests-detail-page-media-title-and-description/4993813",
       "title": "Expand experience A/B tests: detail page media, title and description",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4993929:1",
-      "url": "https://devforum.roblox.com/t/is-my-gear-fighting-game-tuff/4993929",
-      "title": "Is my gear fighting game tuff?",
       "source": "roblox-devforum-latest",
       "published": "2026-11-17",
       "kind": "devforum",
@@ -6819,20 +6810,42 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xy8j7c",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy8j7c/how_do_i_make_r6_for_roblox_vr/",
-      "title": "how do i make r6 for roblox vr",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-17",
-      "kind": "reddit",
+      "key": "devforum:5011158:1",
+      "url": "https://devforum.roblox.com/t/provide-a-way-to-change-country-for-priced-assets-payouts/5011158",
+      "title": "Provide a way to change country for priced assets payouts",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
       "signals": [],
       "score": 2,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xyfv7g",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xyfv7g/my_roblox_openworld_rpg_is_now_available/",
-      "title": "🎮 My Roblox Open-World RPG is NOW AVAILABLE! 🌌🐉",
+      "key": "devforum:5011162:1",
+      "url": "https://devforum.roblox.com/t/i-need-answers-about-appeals/5011162",
+      "title": "I Need Answers About Appeals",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011222:1",
+      "url": "https://devforum.roblox.com/t/hide-like-ratios-until-a-minimum-number-of-ratings-is-reached/5011222",
+      "title": "Hide Like Ratios Until a Minimum Number of Ratings Is Reached",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "reddit:1xy8j7c",
+      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy8j7c/how_do_i_make_r6_for_roblox_vr/",
+      "title": "how do i make r6 for roblox vr",
       "source": "reddit-robloxstudio",
       "published": "2026-11-17",
       "kind": "reddit",
@@ -7225,19 +7238,6 @@
       "kind": "index-only",
       "signals": [
         "world and visual design"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBPNjFsLXp3UmtzaVNmeU1SMkhfc3lyTHduT2p6SlJpc05uVk9uSVNKNDlyQjlIV0E5Q0tJQ0plR25KRmRvaUp0YnFlOU0xR1J0bHdmWml3",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPNjFsLXp3UmtzaVNmeU1SMkhfc3lyTHduT2p6SlJpc05uVk9uSVNKNDlyQjlIV0E5Q0tJQ0plR25KRmRvaUp0YnFlOU0xR1J0bHdmWml3?oc=5",
-      "title": "How to Use Claude AI with Roblox Studio | Create Games with AI! - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-11-17",
-      "kind": "index-only",
-      "signals": [
-        "tools and performance"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"

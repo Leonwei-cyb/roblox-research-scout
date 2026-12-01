@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "0abfe20385b7e87eedad4198629b537ade245886",
-      "head_subject": "Fix: corriger les statistiques PostgreSQL (#9659)",
+      "head": "ad9904a35d65320482198ea8d22c35b8fb89257c",
+      "head_subject": "Clarify the feed content selector in Brazilian Portuguese (#9670)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "1ba45a8e843218f6cb5339ea17a56c47097063e4",
-      "head_subject": "Translations - Chinese (Simplified and Traditional): fill in the missing strings (#4858)",
+      "head": "b9e59961b4f9ceb692f07e822153049aecba1015",
+      "head_subject": "Translations - The \"Watch\" button has its own translation, separate from the noun \"Watch\" (#4860)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.1",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.1",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "07798c63ed74a0ec8bfec0d825b01df8350f9bdc",
-      "head_subject": "mlxrunner: fake host memory in TestAdmissionReclaimsIdleHistory (#20052)",
+      "head": "97e8bebfda77801b03675b916e1cd7fe0c11184e",
+      "head_subject": "mlx: speed up batched Inkling target verification on Metal (#20016)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.19",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",

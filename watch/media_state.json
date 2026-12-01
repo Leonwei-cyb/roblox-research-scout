@@ -1,18 +1,5 @@
 {
   "seen": [
-    "532b829ed52bfc09ad617954",
-    "e977fa8311b98a8dcd480684",
-    "f75f5075090df5322daa9d9b",
-    "6022239f221d1ddfde9f3e1c",
-    "ae6c0555370d5c97bad8bece",
-    "8800c28dc84ba1f1862f12cb",
-    "dce12687c31a96be465fcac0",
-    "d0fee80443c82d1ea17f7929",
-    "e0c8851d729f2cd8a6a60182",
-    "d14bb3d4756559fdfbb80b2d",
-    "e4198bb4f6589f50921a30f7",
-    "078814477064a9af4d8b69ac",
-    "2cca3fcba8cafaa6f7e81857",
     "5c37aa3724a4ad24fc252856",
     "d01c565f554be9458827275b",
     "a221f7ed953e3a7e7fab42e7",
@@ -3999,7 +3986,20 @@
     "fe4cfd89753a646f6c45885a",
     "f868dace0ff749c424196628",
     "34feddb52bb89a139d7bf9f3",
-    "cc22a8e496337c9f39bd65e0"
+    "cc22a8e496337c9f39bd65e0",
+    "960e9c0b4e9dd159cb0ac6f9",
+    "598e92ed44642172cc2b9663",
+    "bfc2569bc562af34cca7d9a4",
+    "c050fe58c8c02e14ac6abc71",
+    "edf6bb764b34cc0640f00d75",
+    "07d33fa23eddc0396e0de4b5",
+    "dda0cd8fdce838cbaa37375b",
+    "5ecef5730026c5ed3baba9f6",
+    "7c3e85ab0e7ccc2b1c495d11",
+    "a97b59600a253693feeab90c",
+    "c08b6f76f744fcfcca5889d8",
+    "d95844db91b8b28794ce4852",
+    "4a4a3d6bc2b92a269ba17ad2"
   ],
   "items": [
     {
@@ -4013,6 +4013,42 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/payouts-from-some-groups-i-own-are-subject-to-a-10-day-hold-when-i-pay-myself/5010812.rss",
       "id": "effb5b90a5001460cdb3f52a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio draggers no longer align parts to dragged surface after most recent update (0.749.0.7491426)",
+      "url": "https://devforum.roblox.com/t/studio-draggers-no-longer-align-parts-to-dragged-surface-after-most-recent-update-074907491426/5011263",
+      "published": "2026-12-01",
+      "excerpt": "Immediately after updating studio, I noticed the draggers don’t behave like they used to. All my settings have been unchanged. The only difference is the newer version. Say you have a part like this: If you drag it, the rotation does not snap: Expected behavior Rotation snaps. The final result shoul",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-draggers-no-longer-align-parts-to-dragged-surface-after-most-recent-update-074907491426/5011263.rss",
+      "id": "edf6bb764b34cc0640f00d75"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Established games with stable retention are losing most Home recommendations since Aug/Sept",
+      "url": "https://devforum.roblox.com/t/established-games-with-stable-retention-are-losing-most-home-recommendations-since-augsept/5011239",
+      "published": "2026-12-01",
+      "excerpt": "As a Roblox developer, it is currently too hard to keep an established game discoverable, even when its retention stays stable. What’s happening Since Aug/Sept, my long-running games lost most of their Home recommendations Avg CCU dropped 55-77% Retention and playtime didn’t change Not seasonal, and",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/established-games-with-stable-retention-are-losing-most-home-recommendations-since-augsept/5011239.rss",
+      "id": "dda0cd8fdce838cbaa37375b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Provide a way to change country for priced assets payouts",
+      "url": "https://devforum.roblox.com/t/provide-a-way-to-change-country-for-priced-assets-payouts/5011158",
+      "published": "2026-12-01",
+      "excerpt": "The Problem When a creator permanently relocates to another country, they are required by law to keep their tax and residency information accurate. Roblox uses Stripe to fulfill Creator Store payouts, however Stripe does not allow changing the country on an activated connected account. In Stripe’s o",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/provide-a-way-to-change-country-for-priced-assets-payouts/5011158.rss",
+      "id": "d95844db91b8b28794ce4852"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4054,6 +4090,42 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "I Need Answers About Appeals",
+      "url": "https://devforum.roblox.com/t/i-need-answers-about-appeals/5011162",
+      "published": "2026-12-01",
+      "excerpt": "Nombre de Usuario : 31qxtn terminación de la cuenta: mi cuenta fue baneada inicialmente como “Other”. Cambio de Categoría: Aproximadamente 10 Días antes de que cierre la ventana de apelación, mi ban fue modificado automáticamente a “Child Safety” . Actualmente figura Child Safety. Falta de Pruebas: ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/i-need-answers-about-appeals/5011162.rss",
+      "id": "c08b6f76f744fcfcca5889d8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox Creator Dashboard Mobile App",
+      "url": "https://devforum.roblox.com/t/roblox-creator-dashboard-mobile-app/5011274",
+      "published": "2026-12-01",
+      "excerpt": "Roblox should introduce a dedicated mobile app for the Creator Dashboard, allowing developers to conveniently monitor experience analytics, concurrent players, retention, revenue, advertising campaigns and other statistics on the go. Considering that Roblox has already developed Roblox Build, essent",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-creator-dashboard-mobile-app/5011274.rss",
+      "id": "c050fe58c8c02e14ac6abc71"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "I have recieved a false Right To Be Forgotten request for 2 of my games, what do I do?",
+      "url": "https://devforum.roblox.com/t/i-have-recieved-a-false-right-to-be-forgotten-request-for-2-of-my-games-what-do-i-do/5011288",
+      "published": "2026-12-01",
+      "excerpt": "The games in question, I have checked have no datstores or player data processing in them whatsoever. [Important] Right to be Forgotten - Action Requested External Image Roblox @Roblox Tuesday, December 1, 2026 Note: If your games store user data using Data Stores, you may configure RTBF templates t",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/i-have-recieved-a-false-right-to-be-forgotten-request-for-2-of-my-games-what-do-i-do/5011288.rss",
+      "id": "bfc2569bc562af34cca7d9a4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Destructible pillars by me and CanyonJack",
       "url": "https://devforum.roblox.com/t/destructible-pillars-by-me-and-canyonjack/5010869",
       "published": "2026-12-01",
@@ -4085,6 +4157,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/luau-parser-stack-overflow-0xc00000fd-crashes-studio-on-deeply-nested-parentheses/5010839.rss",
       "id": "b07bd21cc464c4edb8cc7bba"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Rain Weather Effect",
+      "url": "https://devforum.roblox.com/t/rain-weather-effect/5011170",
+      "published": "2026-12-01",
+      "excerpt": "Recently I came across a game just called RainTest21. I opened it and wow there rain affects the character model and the accessories how in the world have they done that then. I really wanna figure out how this effect is achieved for a project I am working on. If someone can help that would be much ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/rain-weather-effect/5011170.rss",
+      "id": "a97b59600a253693feeab90c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": ".OnClientEvent() not working?",
+      "url": "https://devforum.roblox.com/t/onclientevent-not-working/5011301",
+      "published": "2026-12-01",
+      "excerpt": "Helo! I am currently trying to make a character loader for teams, so currently in the code the server prepares and sets the players character to the rig which is the teams uniform, body and accesories. The current issue am facing is the camera, right now i am using the server to fire the client afte",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/onclientevent-not-working/5011301.rss",
+      "id": "960e9c0b4e9dd159cb0ac6f9"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4126,6 +4222,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "How to make Typewrite effects? ( EX: Shake )",
+      "url": "https://devforum.roblox.com/t/how-to-make-typewrite-effects-ex-shake/5011181",
+      "published": "2026-12-01",
+      "excerpt": "I wanna know how to improve my dialog systems, and i want to add some shake effect to my dialogs. The problem is: I have NO idea how to do it. Do i need to seperate EACH letter? Or theres a simplier way to do it? Also, would be cool if i will see only shake/text animation functions instead of change",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-make-typewrite-effects-ex-shake/5011181.rss",
+      "id": "7c3e85ab0e7ccc2b1c495d11"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Kids & Select \"Final review in progress\" stuck since Nov 20 (11 days), Universe ID 10773728704",
       "url": "https://devforum.roblox.com/t/kids-select-final-review-in-progress-stuck-since-nov-20-11-days-universe-id-10773728704/5010899",
       "published": "2026-12-01",
@@ -4133,6 +4241,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/kids-select-final-review-in-progress-stuck-since-nov-20-11-days-universe-id-10773728704/5010899.rss",
       "id": "7133e7b96cc89c4c643ee8ea"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Hide Like Ratios Until a Minimum Number of Ratings Is Reached",
+      "url": "https://devforum.roblox.com/t/hide-like-ratios-until-a-minimum-number-of-ratings-is-reached/5011222",
+      "published": "2026-12-01",
+      "excerpt": "Roblox should consider hiding the public like ratio of experiences until they have received a statistically meaningful number of ratings (e.g. 100–1,000 votes). Currently, a single negative vote can have a disproportionately large impact on the displayed rating of a newly launched experience. For in",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/hide-like-ratios-until-a-minimum-number-of-ratings-is-reached/5011222.rss",
+      "id": "5ecef5730026c5ed3baba9f6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How would i play animations with Motor6D as a char mover",
+      "url": "https://devforum.roblox.com/t/how-would-i-play-animations-with-motor6d-as-a-char-mover/5011295",
+      "published": "2026-12-01",
+      "excerpt": "Simulating thousands of moving NPCs with humanoids/physics performantly Community Tutorials been months since i touched my npc system, just implemented the delta encoding + using UnreliableRemoteEvent but it now limits me to 50 NPC cuz once i passed more than 53, it’ll start to throw warnings and st",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-would-i-play-animations-with-motor6d-as-a-char-mover/5011295.rss",
+      "id": "598e92ed44642172cc2b9663"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4252,6 +4384,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cframe-knowers-and-or-math-enjoyers-help-me-please/5010844.rss",
       "id": "099b5d91c6de44eb5870aa12"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "QPTR collapsed to ~0.5% on every thumbnail and has killed my game",
+      "url": "https://devforum.roblox.com/t/qptr-collapsed-to-05-on-every-thumbnail-and-has-killed-my-game/5011256",
+      "published": "2026-12-01",
+      "excerpt": "My game’s QPTR has collapsed and I can’t find anything that explains it. It started around 4%, then held around 2% for a while nicely within benchmark, then Roblox increased my Home impressions and it fell off a cliff (I assumed due to a wider audience). I’ve tested over twenty new varied thumbnails",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/qptr-collapsed-to-05-on-every-thumbnail-and-has-killed-my-game/5011256.rss",
+      "id": "07d33fa23eddc0396e0de4b5"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11043,147 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/expand-experience-ab-tests-detail-page-media-title-and-description/4993813.rss",
       "id": "51ea85fe2caef418697f7c5d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "404 on experience and profile web pages",
-      "url": "https://devforum.roblox.com/t/404-on-experience-and-profile-web-pages/4994750",
-      "published": "2026-11-17",
-      "excerpt": "Hey, Many links show 404, including Game pages, profiles and more. Example: Roblox 🏐 Dodgeball Party Gamemodes: [5] Classic, Juggernaut, Hot Potato, Jail Break, and Squeeze. Dodgeballs: 24 Shop Items: 90 Update: 🏐 All new gamemodes. 🏐 New Lobby Music by BSlick! 🏐 Tutorial in the Dojo. 🏐 New Dodgebal",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/404-on-experience-and-profile-web-pages/4994750.rss",
-      "id": "50706110e3f493bf01e99d63"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How to disable device emulator ui thingy",
-      "url": "https://devforum.roblox.com/t/how-to-disable-device-emulator-ui-thingy/4994001",
-      "published": "2026-11-17",
-      "excerpt": "this thing(the ui on the top) suddenly appeared. I understood what it does but it is soooo annoying how to remove this. 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-disable-device-emulator-ui-thingy/4994001.rss",
-      "id": "4f14199132a1eff39396ad60"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "My group doesn’t appear in the “Games by” dropdown, so I can’t register IP for my game",
-      "url": "https://devforum.roblox.com/t/my-group-doesn%E2%80%99t-appear-in-the-%E2%80%9Cgames-by%E2%80%9D-dropdown-so-i-can%E2%80%99t-register-ip-for-my-game/4994834",
-      "published": "2026-11-17",
-      "excerpt": "The “Games by” dropdown only lists my personal account (MnTest6). My group Afternoon Studio (group ID: 929986487) is not listed, so I can’t choose it. I created the group about 3 weeks ago and have waited about a week since then. Expected behavior It should be listing my group, which was created ove",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/my-group-doesn%E2%80%99t-appear-in-the-%E2%80%9Cgames-by%E2%80%9D-dropdown-so-i-can%E2%80%99t-register-ip-for-my-game/4994834.rss",
-      "id": "4901f08651862178c86c17f2"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How to Use Claude AI with Roblox Studio | Create Games with AI! - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPNjFsLXp3UmtzaVNmeU1SMkhfc3lyTHduT2p6SlJpc05uVk9uSVNKNDlyQjlIV0E5Q0tJQ0plR25KRmRvaUp0YnFlOU0xR1J0bHdmWml3?oc=5",
-      "published": "2026-11-17",
-      "excerpt": "How to Use Claude AI with Roblox Studio | Create Games with AI! YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "46641a6f4bbfa19e81263f5a"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Good evening reddit :)",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy8s4x/good_evening_reddit/",
-      "published": "2026-11-17",
-      "excerpt": "I have a question, does my lobby feel open or to claustrophobic the foliage is something you can walk through(except rocks) and sorry for my use of free models(the trees and maybe grass meshes unsure) I just want to know if you guys like it or you don't? Thanks! submitted by /u/Cultural_Ad2565 [link",
-      "creator": "/u/Cultural_Ad2565 https://www.reddit.com/user/Cultural_Ad2565",
-      "id": "45d469c31cda1c3328d0d659"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How to make npc detect players if there inside or outside without raycast",
-      "url": "https://devforum.roblox.com/t/how-to-make-npc-detect-players-if-there-inside-or-outside-without-raycast/4993817",
-      "published": "2026-11-17",
-      "excerpt": "Im not sure how im able to make this since i have a lot of npcs and i don’t want to use ray cast since…it’ll be VERY laggy. ive tried to come up with ways but im not sure if they’ll work, Like if a player walks in a part that makes then not visible to npcs, the only problem is that how would the npc",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-make-npc-detect-players-if-there-inside-or-outside-without-raycast/4993817.rss",
-      "id": "4262a41bb41793c39de63c3c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Is my gear fighting game tuff?",
-      "url": "https://devforum.roblox.com/t/is-my-gear-fighting-game-tuff/4993929",
-      "published": "2026-11-17",
-      "excerpt": "Please consider using the “What are you working on currently?” topic! So uhm click the link and tell me if my game is good 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/is-my-gear-fighting-game-tuff/4993929.rss",
-      "id": "407bd7d5b39f36e053cb6a5e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "MemoryStoreService: InternalError",
-      "url": "https://devforum.roblox.com/t/memorystoreservice-internalerror/4993883",
-      "published": "2026-11-17",
-      "excerpt": "This is happening in my game non-stop in 77015585171376 Universe Id: 10765071785 Is Roblox Memory Store Down? 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/memorystoreservice-internalerror/4993883.rss",
-      "id": "27f04453d1d2b493f3db53f4"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Looking for a code buddy [16M] [USA]",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xyh3ir/looking_for_a_code_buddy_16m_usa/",
-      "published": "2026-11-17",
-      "excerpt": "[before continuing, know I am not completely new to scripting] [And please read all of it, have had a few individuals who lack the ability to read past the title...] As the previous text mentions, I am not completely new to scripting, BUT I'd say I'm still a beginner ( mostly ). I was introduced to ",
-      "creator": "/u/Loose-Mousse6668 https://www.reddit.com/user/Loose-Mousse6668",
-      "id": "2309711904fbbfd7f2f0e0b1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Studio MCP: DataStore and MemoryStore writes in Edit fail with “Access forbidden”/“Internal Error” instead of the write-confirmation prompt",
-      "url": "https://devforum.roblox.com/t/studio-mcp-datastore-and-memorystore-writes-in-edit-fail-with-%E2%80%9Caccess-forbidden%E2%80%9D%E2%80%9Cinternal-error%E2%80%9D-instead-of-the-write-confirmation-prompt/4994775",
-      "published": "2026-11-17",
-      "excerpt": "I ran into this today while setting up a test place for a Studio plugin I make. Since the new “Dangerous Command Detected” confirmation, any DataStore or MemoryStore write that goes through Studio’s MCP server fails, and the error makes it look like a permissions problem instead of what’s actually h",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-mcp-datastore-and-memorystore-writes-in-edit-fail-with-%E2%80%9Caccess-forbidden%E2%80%9D%E2%80%9Cinternal-error%E2%80%9D-instead-of-the-write-confirmation-prompt/4994775.rss",
-      "id": "1d96b0f49892f6f618be59b6"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "🎮 My Roblox Open-World RPG is NOW AVAILABLE! 🌌🐉",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xyfv7g/my_roblox_openworld_rpg_is_now_available/",
-      "published": "2026-11-17",
-      "excerpt": "Salut tout le monde ! 👋🇫🇷 Je suis un développeur solo français et je viens de sortir mon jeu Roblox, LEGENDE UNIVERS ! 🌍 Explorez un monde ouvert magique rempli d'îles flottantes, de dragons, de créatures mystérieuses, de combats épiques et de secrets cachés ! ✨ Le jeu est actuellement en bêta ! Il ",
-      "creator": "/u/SpecialistMention864 https://www.reddit.com/user/SpecialistMention864",
-      "id": "1b57c6c84ba9045a6a1eff22"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Display Scaling not Affect 3d Rendering Resolution",
-      "url": "https://devforum.roblox.com/t/display-scaling-not-affect-3d-rendering-resolution/4994714",
-      "published": "2026-11-17",
-      "excerpt": "Around a week ago, my frame rates have dropped by nearly 2-3x. After some testing, I think the issue has to do with Window’s display scaling not affecting Roblox’s 3D rendering resolution recently, which is what is supposed to happen. My laptop is running 2880x1800 with 200% scaling. Despite Roblox ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/display-scaling-not-affect-3d-rendering-resolution/4994714.rss",
-      "id": "1966f2db4be11a839052944e"
     }
   ]
 }
