@@ -233,12 +233,7 @@
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /repos/rajarshidattapy/contextboss/git/trees/959ba97fe4f06970ddbde12de635166f0d18f01b?recursive=1"
-      },
-      {
-        "kind": "rest",
-        "outcome": "200",
-        "what": "GET /repos/ollama/ollama/git/trees/07798c63ed74a0ec8bfec0d825b01df8350f9bdc?recursive=1"
+        "what": "GET /repos/ollama/ollama/git/trees/97e8bebfda77801b03675b916e1cd7fe0c11184e?recursive=1"
       },
       {
         "kind": "rest",
@@ -249,6 +244,11 @@
         "kind": "rest",
         "outcome": "304",
         "what": "GET /repos/e2b-dev/awesome-ai-agents/git/trees/9596ab1e69fbbb6c95291141c8dab5c181083216?recursive=1"
+      },
+      {
+        "kind": "rest",
+        "outcome": "200",
+        "what": "GET /repos/kyrolabs/awesome-agents/git/trees/331d917f93d2ec1a031c9e6422561e6be3bc4de8?recursive=1"
       },
       {
         "kind": "graphql",
@@ -411,59 +411,6 @@
       ],
       "audited_elsewhere": null,
       "browser_evidence": [
-        "browser extension manifest targets chat sites (extension/manifest.json)",
-        "references chat web apps: chat.openai.com, chatgpt.com, claude.ai, gemini.google.com",
-        "content scripts on chat sites",
-        "extension host permissions",
-        "persistent browser profile",
-        "chrome tabs/scripting API"
-      ],
-      "days_since_commit": 0,
-      "evidence": [
-        "https://github.com/rajarshidattapy/contextboss/tree/959ba97fe4f06970ddbde12de635166f0d18f01b",
-        "https://github.com/rajarshidattapy/contextboss/blob/959ba97fe4f06970ddbde12de635166f0d18f01b/README.md",
-        "https://github.com/rajarshidattapy/contextboss/blob/959ba97fe4f06970ddbde12de635166f0d18f01b/extension/manifest.json",
-        "https://github.com/rajarshidattapy/contextboss/blob/959ba97fe4f06970ddbde12de635166f0d18f01b/extension/package.json",
-        "https://github.com/rajarshidattapy/contextboss/blob/959ba97fe4f06970ddbde12de635166f0d18f01b/extension/src/background.js"
-      ],
-      "files_inspected": [
-        "README.md",
-        "extension/manifest.json",
-        "extension/package.json",
-        "extension/src/background.js",
-        "extension/src/chatContextPanel.js",
-        "extension/src/content.js",
-        "extension/src/pinnedContextPanel.js",
-        "extension/src/services/adapter.js",
-        "extension/src/sidepanel.js",
-        "terminal/pyproject.toml"
-      ],
-      "found_by": [
-        "s1",
-        "s2"
-      ],
-      "inspection_error": null,
-      "license": "MIT",
-      "mode": "mixed",
-      "pack_reason": "drives browser sessions but also calls model APIs; check which path Leon would reuse",
-      "pack_verdict": "needs-test",
-      "rank_score": 95,
-      "repo": "rajarshidattapy/contextboss",
-      "repo_id": 1470192556,
-      "search_rank": 44,
-      "sha": "959ba97fe4f06970ddbde12de635166f0d18f01b",
-      "stars": 5,
-      "suggested_owner": "Wheel",
-      "tests_found": 26,
-      "url": "https://github.com/rajarshidattapy/contextboss",
-      "version": "head"
-    },
-    {
-      "api_evidence": [
-        "needs a model API key"
-      ],
-      "audited_elsewhere": null,
-      "browser_evidence": [
         "browser automation dependency: @playwright/test",
         "browser extension manifest targets chat sites (manifest.json)",
         "references chat web apps: chat.openai.com, chatgpt.com",
@@ -520,7 +467,7 @@
         "content scripts on chat sites",
         "extension host permissions"
       ],
-      "days_since_commit": 195,
+      "days_since_commit": 196,
       "evidence": [
         "https://github.com/Veverke/bAInder/tree/ed22774951480303c8abfd79a6eb882b793c7411",
         "https://github.com/Veverke/bAInder/blob/ed22774951480303c8abfd79a6eb882b793c7411/README.md",
@@ -758,7 +705,7 @@
       "repo_id": 793375104,
       "search_rank": 1,
       "sha": "416f8569c805fcde6125a2531760637be690f678",
-      "stars": 146461,
+      "stars": 146489,
       "suggested_owner": "Wheel",
       "tests_found": 54,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
@@ -770,11 +717,11 @@
       "browser_evidence": [],
       "days_since_commit": 0,
       "evidence": [
-        "https://github.com/ollama/ollama/tree/07798c63ed74a0ec8bfec0d825b01df8350f9bdc",
-        "https://github.com/ollama/ollama/blob/07798c63ed74a0ec8bfec0d825b01df8350f9bdc/README.md",
-        "https://github.com/ollama/ollama/blob/07798c63ed74a0ec8bfec0d825b01df8350f9bdc/app/store/database.go",
-        "https://github.com/ollama/ollama/blob/07798c63ed74a0ec8bfec0d825b01df8350f9bdc/app/store/database_test.go",
-        "https://github.com/ollama/ollama/blob/07798c63ed74a0ec8bfec0d825b01df8350f9bdc/app/tools/browser.go"
+        "https://github.com/ollama/ollama/tree/97e8bebfda77801b03675b916e1cd7fe0c11184e",
+        "https://github.com/ollama/ollama/blob/97e8bebfda77801b03675b916e1cd7fe0c11184e/README.md",
+        "https://github.com/ollama/ollama/blob/97e8bebfda77801b03675b916e1cd7fe0c11184e/app/store/database.go",
+        "https://github.com/ollama/ollama/blob/97e8bebfda77801b03675b916e1cd7fe0c11184e/app/store/database_test.go",
+        "https://github.com/ollama/ollama/blob/97e8bebfda77801b03675b916e1cd7fe0c11184e/app/tools/browser.go"
       ],
       "files_inspected": [
         "README.md",
@@ -800,12 +747,45 @@
       "repo": "ollama/ollama",
       "repo_id": 658928958,
       "search_rank": 0,
-      "sha": "07798c63ed74a0ec8bfec0d825b01df8350f9bdc",
-      "stars": 188696,
+      "sha": "97e8bebfda77801b03675b916e1cd7fe0c11184e",
+      "stars": 188732,
       "suggested_owner": null,
       "tests_found": 22,
       "url": "https://github.com/ollama/ollama",
       "version": "v0.40.19"
+    },
+    {
+      "api_evidence": [],
+      "audited_elsewhere": null,
+      "browser_evidence": [],
+      "days_since_commit": 3,
+      "evidence": [
+        "https://github.com/kyrolabs/awesome-agents/tree/331d917f93d2ec1a031c9e6422561e6be3bc4de8",
+        "https://github.com/kyrolabs/awesome-agents/blob/331d917f93d2ec1a031c9e6422561e6be3bc4de8/README.md"
+      ],
+      "files_inspected": [
+        "README.md"
+      ],
+      "found_by": [
+        "b",
+        "c",
+        "e"
+      ],
+      "inspection_error": null,
+      "license": "NONE",
+      "mode": "unknown",
+      "pack_reason": "no license: all rights reserved, ideas only, no code reuse",
+      "pack_verdict": "reject",
+      "rank_score": 40,
+      "repo": "kyrolabs/awesome-agents",
+      "repo_id": 661283123,
+      "search_rank": 4,
+      "sha": "331d917f93d2ec1a031c9e6422561e6be3bc4de8",
+      "stars": 3026,
+      "suggested_owner": null,
+      "tests_found": 0,
+      "url": "https://github.com/kyrolabs/awesome-agents",
+      "version": "head"
     },
     {
       "api_evidence": [],
@@ -834,7 +814,7 @@
       "repo_id": 655459367,
       "search_rank": 3,
       "sha": "9596ab1e69fbbb6c95291141c8dab5c181083216",
-      "stars": 31143,
+      "stars": 31152,
       "suggested_owner": null,
       "tests_found": 0,
       "url": "https://github.com/e2b-dev/awesome-ai-agents",
@@ -842,7 +822,7 @@
     }
   ],
   "coverage_note": "GitHub search relevance, one page per query; not full GitHub coverage.",
-  "distinct_repos_found": 270,
+  "distinct_repos_found": 271,
   "known_relevant": [
     {
       "found_by": [
@@ -939,7 +919,7 @@
       "words": "agent session manager"
     }
   ],
-  "run_at": "2026-12-01T09:36:23Z",
+  "run_at": "2026-12-01T15:53:49Z",
   "schema": 1,
   "searches": [
     {
