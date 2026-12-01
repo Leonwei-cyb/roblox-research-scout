@@ -233,7 +233,7 @@
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /repos/ollama/ollama/git/trees/97e8bebfda77801b03675b916e1cd7fe0c11184e?recursive=1"
+        "what": "GET /repos/ollama/ollama/git/trees/ed4347b21f081d65ff680466408084c498d05216?recursive=1"
       },
       {
         "kind": "rest",
@@ -247,7 +247,7 @@
       },
       {
         "kind": "rest",
-        "outcome": "200",
+        "outcome": "304",
         "what": "GET /repos/kyrolabs/awesome-agents/git/trees/331d917f93d2ec1a031c9e6422561e6be3bc4de8?recursive=1"
       },
       {
@@ -324,7 +324,7 @@
         "extension host permissions",
         "chrome tabs/scripting API"
       ],
-      "days_since_commit": 173,
+      "days_since_commit": 174,
       "evidence": [
         "https://github.com/axtonliu/ai-roundtable/tree/210a212f8c9111cea01201187fa94d1c9ad54338",
         "https://github.com/axtonliu/ai-roundtable/blob/210a212f8c9111cea01201187fa94d1c9ad54338/README.md",
@@ -666,7 +666,7 @@
         "browser automation dependency: playwright",
         "authenticated web session wording"
       ],
-      "days_since_commit": 1,
+      "days_since_commit": 2,
       "evidence": [
         "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678",
         "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/416f8569c805fcde6125a2531760637be690f678/README.md",
@@ -705,7 +705,7 @@
       "repo_id": 793375104,
       "search_rank": 1,
       "sha": "416f8569c805fcde6125a2531760637be690f678",
-      "stars": 146489,
+      "stars": 146511,
       "suggested_owner": "Wheel",
       "tests_found": 54,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
@@ -717,11 +717,11 @@
       "browser_evidence": [],
       "days_since_commit": 0,
       "evidence": [
-        "https://github.com/ollama/ollama/tree/97e8bebfda77801b03675b916e1cd7fe0c11184e",
-        "https://github.com/ollama/ollama/blob/97e8bebfda77801b03675b916e1cd7fe0c11184e/README.md",
-        "https://github.com/ollama/ollama/blob/97e8bebfda77801b03675b916e1cd7fe0c11184e/app/store/database.go",
-        "https://github.com/ollama/ollama/blob/97e8bebfda77801b03675b916e1cd7fe0c11184e/app/store/database_test.go",
-        "https://github.com/ollama/ollama/blob/97e8bebfda77801b03675b916e1cd7fe0c11184e/app/tools/browser.go"
+        "https://github.com/ollama/ollama/tree/ed4347b21f081d65ff680466408084c498d05216",
+        "https://github.com/ollama/ollama/blob/ed4347b21f081d65ff680466408084c498d05216/README.md",
+        "https://github.com/ollama/ollama/blob/ed4347b21f081d65ff680466408084c498d05216/app/store/database.go",
+        "https://github.com/ollama/ollama/blob/ed4347b21f081d65ff680466408084c498d05216/app/store/database_test.go",
+        "https://github.com/ollama/ollama/blob/ed4347b21f081d65ff680466408084c498d05216/app/tools/browser.go"
       ],
       "files_inspected": [
         "README.md",
@@ -747,8 +747,8 @@
       "repo": "ollama/ollama",
       "repo_id": 658928958,
       "search_rank": 0,
-      "sha": "97e8bebfda77801b03675b916e1cd7fe0c11184e",
-      "stars": 188732,
+      "sha": "ed4347b21f081d65ff680466408084c498d05216",
+      "stars": 188756,
       "suggested_owner": null,
       "tests_found": 22,
       "url": "https://github.com/ollama/ollama",
@@ -791,7 +791,7 @@
       "api_evidence": [],
       "audited_elsewhere": null,
       "browser_evidence": [],
-      "days_since_commit": 101,
+      "days_since_commit": 102,
       "evidence": [
         "https://github.com/e2b-dev/awesome-ai-agents/tree/9596ab1e69fbbb6c95291141c8dab5c181083216",
         "https://github.com/e2b-dev/awesome-ai-agents/blob/9596ab1e69fbbb6c95291141c8dab5c181083216/README.md"
@@ -814,7 +814,7 @@
       "repo_id": 655459367,
       "search_rank": 3,
       "sha": "9596ab1e69fbbb6c95291141c8dab5c181083216",
-      "stars": 31152,
+      "stars": 31162,
       "suggested_owner": null,
       "tests_found": 0,
       "url": "https://github.com/e2b-dev/awesome-ai-agents",
@@ -919,7 +919,7 @@
       "words": "agent session manager"
     }
   ],
-  "run_at": "2026-12-01T15:53:49Z",
+  "run_at": "2026-12-01T22:18:30Z",
   "schema": 1,
   "searches": [
     {

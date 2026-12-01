@@ -262,7 +262,7 @@
       },
       "etag": "\"9021774a22b7e4d69cfc584383578ce86aba7bd59fdd00566d3052d01ef45253\""
     },
-    "https://api.github.com/repos/ollama/ollama/git/trees/07798c63ed74a0ec8bfec0d825b01df8350f9bdc?recursive=1": {
+    "https://api.github.com/repos/ollama/ollama/git/trees/ed4347b21f081d65ff680466408084c498d05216?recursive=1": {
       "data": {
         "manifests": [
           "go.mod"
@@ -288,66 +288,8 @@
         ],
         "truncated": false
       },
-      "etag": "\"4d33143cd7f95d5541f52425fbf14860c929736fcce7bca4213c7bfbbc2dc90a\""
-    },
-    "https://api.github.com/repos/ollama/ollama/git/trees/97e8bebfda77801b03675b916e1cd7fe0c11184e?recursive=1": {
-      "data": {
-        "manifests": [
-          "go.mod"
-        ],
-        "readme": [
-          "README.md"
-        ],
-        "sources": [
-          "integration/max_queue_test.go",
-          "middleware/responses_input_content_test.go",
-          "openai/responses_input_content_test.go",
-          "app/store/database.go",
-          "app/store/database_test.go",
-          "app/tools/browser.go"
-        ],
-        "tests": 22,
-        "tests_sample": [
-          "app/ui/app/src/api.test.ts",
-          "app/ui/app/src/components/ClaudeDesktopModelsSettings.interaction.test.tsx",
-          "app/ui/app/src/components/ClaudeDesktopModelsSettings.test.tsx",
-          "app/ui/app/src/components/CodexConnectedIntro.test.tsx",
-          "app/ui/app/src/components/CodexDesktopModelsSettings.test.tsx"
-        ],
-        "truncated": false
-      },
-      "etag": "\"4085e5b42c448c7ddf04f93db8dff40a73073822a61d7cb49adfd6957ee44776\""
-    },
-    "https://api.github.com/repos/rajarshidattapy/contextboss/git/trees/959ba97fe4f06970ddbde12de635166f0d18f01b?recursive=1": {
-      "data": {
-        "manifests": [
-          "extension/manifest.json",
-          "extension/package.json",
-          "terminal/pyproject.toml"
-        ],
-        "readme": [
-          "README.md"
-        ],
-        "sources": [
-          "extension/src/background.js",
-          "extension/src/chatContextPanel.js",
-          "extension/src/content.js",
-          "extension/src/pinnedContextPanel.js",
-          "extension/src/sidepanel.js",
-          "extension/src/services/adapter.js"
-        ],
-        "tests": 26,
-        "tests_sample": [
-          "bench/test_bench.py",
-          "extension/test/chatContext.test.js",
-          "extension/test/injection.test.js",
-          "extension/test/interceptor.test.js",
-          "terminal/tests/capsules/conftest.py"
-        ],
-        "truncated": false
-      },
-      "etag": "\"de4520f99fd9f37fb527ff015b74bd9507323cf8c4c3604b35cde0df717988d1\""
+      "etag": "\"acfd2aa17b2e758c60da5ba49c579e1ac3579b3f87d28d242864fd9f9cea2bf8\""
     }
   },
-  "last_run": "2026-12-01T15:56:09Z"
+  "last_run": "2026-12-01T22:20:56Z"
 }
