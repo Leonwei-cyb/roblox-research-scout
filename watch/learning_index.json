@@ -67,21 +67,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4995740:1",
-      "url": "https://devforum.roblox.com/t/need-feedback-on-explorer-layout/4995740",
-      "title": "Need feedback on explorer layout",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4996850:1",
       "url": "https://devforum.roblox.com/t/studio-beta-ui-particles/4996850",
       "title": "[Studio Beta] UI Particles",
@@ -6897,6 +6882,17 @@
       "title": "Infadier - X",
       "source": "x-ui",
       "published": "2026-11-20",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiRkFVX3lxTE41Yy1DclEtNExza18tZXdKY0NuNGJuMXZIckZ6bVFMZDh0U1pPUUI4c3JJdFc4RHF3Ul84Z2FYaTVRQzRIN1E",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE41Yy1DclEtNExza18tZXdKY0NuNGJuMXZIckZ6bVFMZDh0U1pPUUI4c3JJdFc4RHF3Ul84Z2FYaTVRQzRIN1E?oc=5",
+      "title": "Dynabroth - Roblox Trivia - X",
+      "source": "x-ui",
+      "published": "2026-11-30",
       "kind": "index-only",
       "signals": [],
       "score": 0,

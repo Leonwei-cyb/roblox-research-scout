@@ -1,6 +1,5 @@
 {
   "seen": [
-    "93b080c17a8f31af234ad458",
     "f69edca607df046456c688ad",
     "aed2d13d64b6fc7fe09e0225",
     "21a500220f18d1192386111f",
@@ -3999,7 +3998,8 @@
     "182766e01414b521ec8642ff",
     "ef7740ee5ad179f69a0e78f9",
     "96a151466b9a14ab157abb54",
-    "902ca2d29ab29d755c113c16"
+    "902ca2d29ab29d755c113c16",
+    "8a3f80df9b1d2d8e19d3da9c"
   ],
   "items": [
     {
@@ -5209,6 +5209,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/editor-quality-level-no-longer-works-without-device-emulator/5009795.rss",
       "id": "9428f0f098a9130fc1ad1e9b"
+    },
+    {
+      "source": "x-ui",
+      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
+      "category": "UI showcases",
+      "title": "Dynabroth - Roblox Trivia - X",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE41Yy1DclEtNExza18tZXdKY0NuNGJuMXZIckZ6bVFMZDh0U1pPUUI4c3JJdFc4RHF3Ul84Z2FYaTVRQzRIN1E?oc=5",
+      "published": "2026-11-30",
+      "excerpt": "Dynabroth - Roblox Trivia X",
+      "creator": "",
+      "publisher": "https://x.com",
+      "id": "8a3f80df9b1d2d8e19d3da9c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11179,18 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-to-stop-your-work-from-being-used-to-train-ai/4996004.rss",
       "id": "4b956e69ba97e93cc849fa58"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Need feedback on explorer layout",
-      "url": "https://devforum.roblox.com/t/need-feedback-on-explorer-layout/4995740",
-      "published": "2026-11-18",
-      "excerpt": "is this a good explorer layout for my asym game the `` Input `` script detects whenever a player presses a button from a localscript and if they’re on the killer team or survivor team, and triggers an ability from the moveset/character they’re using no other modules besides the sprint one yet, gonna",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/need-feedback-on-explorer-layout/4995740.rss",
-      "id": "4727b07d108bd8d41401eb24"
     }
   ]
 }
