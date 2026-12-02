@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-01T22:20:56Z (local, ok)
+- Last run: 2026-12-02T03:37:04Z (schedule, partial)
 - Repos tracked: 419; adopt 0, needs-test 211, reject 208
 - Actionable backlog: 197
-- Feed health: ok 38
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​bfca2fd, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills/tree/111dd145d1a80a46f9e0838f8d35a58517eb03f6)
   - Pin JasonColapietro/suede-creator-skills@​111dd14, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #10256 0.99.x: terminal color query replies leak into the prompt and BEL opens the external editor \(mintty
-- Issue updated: earendil-works/pi #11921 tool\_search answers "No matching tools found" for a declared direct MCP tool; direct servers are nev
-- Issue updated: earendil-works/pi #12586 Support opt-in automaticContinuation \(Long Decode\) for Gemini 4 in Google adapters
-- Issue updated: earendil-works/pi #10386 Durable: host coding-agent extensions \(AgentSession-backed runtime or hook parity\)
-- Issue updated: earendil-works/pi #12711 Support automated recipe hosting via /llama-setup extension
-- Issue updated: OpenHands/OpenHands #19713 \[Bug\]: Embedded VS Code broken settings / syntax highlighting, from 1.38 through 1.47
-- Issue updated: OpenHands/OpenHands #20209 \[Feature\]: Improve Automation Templates for full page initial setup
-- Issue updated: OpenHands/OpenHands #20050 \[Feature\]: Unify Customize into a Marketplace for multiple kinds and repositories
-- Issue updated: OpenHands/OpenHands #16766 \[localstorage\] Per-conversation workspace/repo metadata is stored in localStorage — use backend meta
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- Issue updated: openai/codex #63267 macOS desktop dictation times out after 10 seconds with AirPods despite receiving audio frames
-- Issue updated: openai/codex #62938 Stop the December shared ChatGPT/Codex limits: protect paying users and address rising usage costs
-- Issue updated: openai/codex #60530 GPT-6.1 Sol Usage Limits Depleting Much Faster Than Before
-- Issue updated: openai/codex #65096 \[App\] Codex crashes on every file upload attempt
-- Issue updated: openai/codex #64716 \[Windows\]\[WSL\] Five existing projects show "No chats" after Desktop storage-path split; history reco
-- New candidate: creosB/AI-Side-Panel-Extension (reject)
-- New candidate: Robbings/chatgpt-graph-navigator (reject)
-- New candidate: keyonzeng/prompt\_ark (reject)
-- Issue updated: ollama/ollama #20078 \[Ollama Cloud\] gemma4:31b often reports zero cached tokens after a transient suffix is removed, desp
-- Issue updated: ollama/ollama #19818 Inkling 2: prefix cache recomputes up to 2k tokens per turn because restores must match the cold pre
-- Issue updated: ollama/ollama #20074 Inkling 2 Mini \(GGUF, 'inkling2\_loop' architecture\) loads but returns empty responses
-- Issue updated: ollama/ollama #19696 Windows: /api/chat intermittently returns 500 "chat prompt error" \(wsarecv reset\) after \~19 s on lon
-- Issue updated: ollama/ollama #18530 qwen3-coder: tool call silently lost when the model puts reasoning before it \(model omits  tool\_call
-- New candidate: e2b-dev/awesome-ai-agents (reject)
-- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
-- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
-- Release: midasmatterhorn/artcraft-skills v1.0.6 to v2.1.2
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
