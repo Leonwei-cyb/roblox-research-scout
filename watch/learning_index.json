@@ -3543,19 +3543,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4995021:1",
-      "url": "https://devforum.roblox.com/t/unable-to-join-team-create-sessions/4995021",
-      "title": "Unable to Join Team Create Sessions",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4995106:1",
       "url": "https://devforum.roblox.com/t/when-roblox-moderation-gets-it-wrong-the-appeals-system-should-be-able-to-correct-it/4995106",
       "title": "When Roblox Moderation Gets It Wrong, the Appeals System Should Be Able to Correct It",
@@ -4765,6 +4752,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5012111:1",
+      "url": "https://devforum.roblox.com/t/buffer-vector-operations-unavailable-despite-being-marked-as-live/5012111",
+      "title": "Buffer vector operations unavailable despite being marked as Live",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-02",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:4995398:1",
       "url": "https://devforum.roblox.com/t/wedgepart-inaccurate-navmesh/4995398",
       "title": "WedgePart inaccurate NavMesh",
@@ -4812,17 +4812,6 @@
       "key": "devforum:4995903:1",
       "url": "https://devforum.roblox.com/t/rbxnative-an-open-source-roblox-editor-for-linux-macos-and-windows/4995903",
       "title": "RbxNative: an open source Roblox editor for Linux, macOS and Windows",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996004:1",
-      "url": "https://devforum.roblox.com/t/how-to-stop-your-work-from-being-used-to-train-ai/4996004",
-      "title": "How To Stop Your Work From Being Used To Train AI",
       "source": "roblox-devforum-latest",
       "published": "2026-11-18",
       "kind": "devforum",
@@ -7032,6 +7021,20 @@
       "published": "2026-11-20",
       "kind": "index-only",
       "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5LYThoUGNKMmhkNGpWYWlZenQ3N0Rka2dxVlJqb29oVEFBYjBkSVJyNzBZQS1kbnlDSWtYNi15SnRSakRWXzZ0VFpOamJmNUg3U1RiQlln",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LYThoUGNKMmhkNGpWYWlZenQ3N0Rka2dxVlJqb29oVEFBYjBkSVJyNzBZQS1kbnlDSWtYNi15SnRSakRWXzZ0VFpOamJmNUg3U1RiQlln?oc=5",
+      "title": "How to Make Viral Roblox Games With AI and Earn Money (No Coding) (ForgeGUI) - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-11-21",
+      "kind": "index-only",
+      "signals": [
+        "economy and income",
         "genres and successful loops"
       ],
       "score": 0,

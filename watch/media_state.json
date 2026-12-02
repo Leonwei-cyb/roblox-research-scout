@@ -1,7 +1,5 @@
 {
   "seen": [
-    "f69edca607df046456c688ad",
-    "aed2d13d64b6fc7fe09e0225",
     "21a500220f18d1192386111f",
     "7fab2db3088d32f7374c1432",
     "d5e66a59aa71a3bb0082d5fb",
@@ -3999,7 +3997,9 @@
     "ef7740ee5ad179f69a0e78f9",
     "96a151466b9a14ab157abb54",
     "902ca2d29ab29d755c113c16",
-    "8a3f80df9b1d2d8e19d3da9c"
+    "8a3f80df9b1d2d8e19d3da9c",
+    "e2ab81d610ecb563ffd9277a",
+    "675e168a7fc08341930598d6"
   ],
   "items": [
     {
@@ -4036,6 +4036,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/i-need-to-run-ads-for-this-game-of-mine-but-i-cant-find-it-in-the-list/5012028.rss",
       "id": "ef7740ee5ad179f69a0e78f9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Buffer vector operations unavailable despite being marked as Live",
+      "url": "https://devforum.roblox.com/t/buffer-vector-operations-unavailable-despite-being-marked-as-live/5012111",
+      "published": "2026-12-02",
+      "excerpt": "hello my little rubber baby buggy bumpers! I’ve been working on automating benchmarks for a networking library using Open Cloud’s Luau Execution API, specifically looking to compare the performance of the new buffer vector operations against their scalar equivalents. much to my surprise, all four op",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/buffer-vector-operations-unavailable-despite-being-marked-as-live/5012111.rss",
+      "id": "e2ab81d610ecb563ffd9277a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -9683,6 +9695,18 @@
       "id": "6898bf58bb02f5e6e9e67a44"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How to Make Viral Roblox Games With AI and Earn Money (No Coding) (ForgeGUI) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LYThoUGNKMmhkNGpWYWlZenQ3N0Rka2dxVlJqb29oVEFBYjBkSVJyNzBZQS1kbnlDSWtYNi15SnRSakRWXzZ0VFpOamJmNUg3U1RiQlln?oc=5",
+      "published": "2026-11-21",
+      "excerpt": "How to Make Viral Roblox Games With AI and Earn Money (No Coding) (ForgeGUI) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "675e168a7fc08341930598d6"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -11167,30 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/copy-and-paste-instances-as-json-in-studio/4996012.rss",
       "id": "4e0a5a5400774d7f37d7a20c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Unable to Join Team Create Sessions",
-      "url": "https://devforum.roblox.com/t/unable-to-join-team-create-sessions/4995021",
-      "published": "2026-11-18",
-      "excerpt": "Since yesterday, I haven’t been able to connect to any Roblox studio team create projects, for some reason I can over wifi but not when connected with ethernet. I was also having a lot of trouble even playing a Roblox game, but today it works after a long wait. But with Roblox Studio, it gets stuck ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/unable-to-join-team-create-sessions/4995021.rss",
-      "id": "4dc8dd249e89bf0c5c50443b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How To Stop Your Work From Being Used To Train AI",
-      "url": "https://devforum.roblox.com/t/how-to-stop-your-work-from-being-used-to-train-ai/4996004",
-      "published": "2026-11-18",
-      "excerpt": "Making this because not many people seem to know but, when publishing any asset or code in your Roblox game, your work is being fed to the Roblox AI to train, unless you disable Data Sharing or uncheck the game instance from the list given by Roblox. From what we don't know it may be possible that i",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-stop-your-work-from-being-used-to-train-ai/4996004.rss",
-      "id": "4b956e69ba97e93cc849fa58"
     }
   ]
 }
