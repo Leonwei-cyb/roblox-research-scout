@@ -1,7 +1,5 @@
 {
   "seen": [
-    "f5266b387615769067c01917",
-    "7a9d7149eeb2f7778b988999",
     "e91356cbbc9c0936fb0a3f65",
     "01a47019d68021176e9e75ac",
     "d862271dc584bdf46a706a94",
@@ -3999,7 +3997,9 @@
     "bfd9aa9144e456853b00f3fd",
     "0349c3082eee24d7156e769a",
     "0c4576008c3d36c5f19a35dc",
-    "3edbde3fc0d28c740ad5c4d5"
+    "3edbde3fc0d28c740ad5c4d5",
+    "0e0ac9f8bf5fb029cee550b8",
+    "182766e01414b521ec8642ff"
   ],
   "items": [
     {
@@ -4167,6 +4167,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/need-help-for-my-2007-roblox-replica/5011943.rss",
       "id": "228a4e1b259b57c3de22ddfe"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Call to TeleportService:TeleportAsync only works after 2 minutes",
+      "url": "https://devforum.roblox.com/t/call-to-teleportserviceteleportasync-only-works-after-2-minutes/5011986",
+      "published": "2026-12-02",
+      "excerpt": "Reproduce the issue: Join “ СБЕГИ ОТ САХАРКА! ” Try teleporting a player with username @renTheTruth to another universe via a client or server script using TeleportService:TeleportAsync() The teleport will only work after 2 minutes or will fail with an error Attempting to teleport using a client scr",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/call-to-teleportserviceteleportasync-only-works-after-2-minutes/5011986.rss",
+      "id": "182766e01414b521ec8642ff"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback on Rainbow Pet & Dino Tower Obby [Sky Slides!] — Bezier 360° Glass Slides, Parachute Hoops & Plaza Redesign",
+      "url": "https://devforum.roblox.com/t/feedback-on-rainbow-pet-dino-tower-obby-sky-slides-%E2%80%94-bezier-360%C2%B0-glass-slides-parachute-hoops-plaza-redesign/5011992",
+      "published": "2026-12-02",
+      "excerpt": "Hi everyone! I just finished v11 of my kid-friendly theme-park Obby, Rainbow Pet & Dino Tower Obby [Sky Slides!] , and would love feedback from fellow developers on the map layout, movement feel, and UI clarity. Gameplay Trailer (Recorded Live in Play Mode) Rainbow Pet & Dino Tower Obby [Sky Slides!",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-rainbow-pet-dino-tower-obby-sky-slides-%E2%80%94-bezier-360%C2%B0-glass-slides-parachute-hoops-plaza-redesign/5011992.rss",
+      "id": "0e0ac9f8bf5fb029cee550b8"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4858,7 +4882,7 @@
       "title": "Release Notes for 749",
       "url": "https://devforum.roblox.com/t/release-notes-for-749/5011481",
       "published": "2026-12-01",
-      "excerpt": "Howdy! I hope you all are having a great Tuesday. Here are the release notes: Version 749: Introduced in version 749 Weekly update: Week of November 30, 2026 21 posts - 18 participants Read full topic",
+      "excerpt": "Howdy! I hope you all are having a great Tuesday. Here are the release notes: Version 749: Introduced in version 749 Weekly update: Week of November 30, 2026 22 posts - 19 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/release-notes-for-749/5011481.rss",
       "id": "13925bd8633193263ecb6a3e"
@@ -11167,30 +11191,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "36668749f859a8276b99b492"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Only today for new players in my game steal an egg #roblox #robloxfyp #stealanegg #usa #usareels - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TSnFNTnEycGs3TXVZZWo2N0h5ZGxHYmhXLWRya0FxMnRDZmc4RDFiRFJZTFZSZDN6TzJleUlaYU9HWDBpUUZJYlNUUG1YcWE4X1RvVFJn?oc=5",
-      "published": "2026-11-18",
-      "excerpt": "Only today for new players in my game steal an egg #roblox #robloxfyp #stealanegg #usa #usareels Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "307e286a2845e4f9178f783c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Editable Meshes Alpha not applying",
-      "url": "https://devforum.roblox.com/t/editable-meshes-alpha-not-applying/4995078",
-      "published": "2026-11-18",
-      "excerpt": "When Applying an Alpha to a ColorID there is no visual appearance change. All color Alpha’s set to fully Opaque (1) All color Alpha’s set to fully transparent (0) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/editable-meshes-alpha-not-applying/4995078.rss",
-      "id": "2e2b9fc5e2e841117577795d"
     }
   ]
 }

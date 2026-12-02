@@ -6,8 +6,8 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
+- **[Feedback on Rainbow Pet & Dino Tower Obby \[Sky Slides!\] — Bezier 360° Glass Slides, Parachute Hoops & Plaza Redesign](https://devforum.roblox.com/t/feedback-on-rainbow-pet-dino-tower-obby-sky-slides-%E2%80%94-bezier-360%C2%B0-glass-slides-parachute-hoops-plaza-redesign/5011992)** — Public text/page, video not confirmed
 - **[\[Action Required\] Avatar Joint Upgrade on February 18](https://devforum.roblox.com/t/action-required-avatar-joint-upgrade-on-february-18/5011479)** — Public text/page, video not confirmed
-- **[Feedback on my tycoon where monsters raid your tower](https://devforum.roblox.com/t/feedback-on-my-tycoon-where-monsters-raid-your-tower/5010711)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 
