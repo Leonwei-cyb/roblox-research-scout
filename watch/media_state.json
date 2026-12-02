@@ -1,6 +1,5 @@
 {
   "seen": [
-    "21a500220f18d1192386111f",
     "7fab2db3088d32f7374c1432",
     "d5e66a59aa71a3bb0082d5fb",
     "ee92bade9507c57459a382d6",
@@ -3999,7 +3998,8 @@
     "902ca2d29ab29d755c113c16",
     "8a3f80df9b1d2d8e19d3da9c",
     "e2ab81d610ecb563ffd9277a",
-    "675e168a7fc08341930598d6"
+    "675e168a7fc08341930598d6",
+    "252a62d5dc0eb5c048138aab"
   ],
   "items": [
     {
@@ -4203,6 +4203,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/display-mcp-connection-and-activity-status-in-the-collaboration-widget/5011815.rss",
       "id": "3c2e2ec469d6ca1402ba9ac4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Low Priority Animation Overrides High Priority Animation",
+      "url": "https://devforum.roblox.com/t/low-priority-animation-overrides-high-priority-animation/5012166",
+      "published": "2026-12-02",
+      "excerpt": "Hello everyone, hope you have a great day! I am having issues with animations overriding each other. I have a Tool with an Idle animation , and I set its animation priority to Action. After some time, I added Emotes (dance animations, etc.). I set their animation priority to Action4. After testing, ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/low-priority-animation-overrides-high-priority-animation/5012166.rss",
+      "id": "252a62d5dc0eb5c048138aab"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11179,18 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/add-blendshapes-to-meshparts/4995894.rss",
       "id": "588fa71cbb8a862a015cdde5"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Copy and Paste Instances as JSON in Studio",
-      "url": "https://devforum.roblox.com/t/copy-and-paste-instances-as-json-in-studio/4996012",
-      "published": "2026-11-18",
-      "excerpt": "Key Takeaways You can now copy and paste Instances, properties, attributes, and tags as plain-text JSON representations directly into Roblox Studio. Easily duplicate objects or batch-update properties across multiple selected Instances by simply pasting a JSON payload. Find it in Roblox Studio via s",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/copy-and-paste-instances-as-json-in-studio/4996012.rss",
-      "id": "4e0a5a5400774d7f37d7a20c"
     }
   ]
 }
