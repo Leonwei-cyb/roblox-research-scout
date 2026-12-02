@@ -4,8 +4,8 @@ Counts only attempted feed failures. Deferred rate-limited sources retain their 
 
 | Source | Consecutive observed failures | What to do |
 |---|---:|---|
-| youtube-UC1g8RAPLVidtYUzZFFiX2GA (HTTP 404) | 302 | Investigate public URL and source schema. |
-| reddit-robloxstudio (HTTP 404) | 74 | Investigate public URL and source schema. |
+| youtube-UC1g8RAPLVidtYUzZFFiX2GA (HTTP 404) | 303 | Investigate public URL and source schema. |
+| reddit-robloxstudio (HTTP 404) | 75 | Investigate public URL and source schema. |
 | reddit-robloxdev [cooling down — not retried] (HTTP 429) | 35 | Rate limited: reduce frequency; do not retry immediately. |
 
 Never assume a Google News result is original media or that a 200 response proves content quality.

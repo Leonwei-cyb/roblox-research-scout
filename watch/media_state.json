@@ -1,7 +1,5 @@
 {
   "seen": [
-    "01a47019d68021176e9e75ac",
-    "d862271dc584bdf46a706a94",
     "93b080c17a8f31af234ad458",
     "f69edca607df046456c688ad",
     "aed2d13d64b6fc7fe09e0225",
@@ -3999,7 +3997,9 @@
     "3edbde3fc0d28c740ad5c4d5",
     "0e0ac9f8bf5fb029cee550b8",
     "182766e01414b521ec8642ff",
-    "ef7740ee5ad179f69a0e78f9"
+    "ef7740ee5ad179f69a0e78f9",
+    "96a151466b9a14ab157abb54",
+    "902ca2d29ab29d755c113c16"
   ],
   "items": [
     {
@@ -4110,6 +4110,30 @@
       "id": "9e585640f2bac777b796be0f"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "River Valley Scene in Studio",
+      "url": "https://devforum.roblox.com/t/river-valley-scene-in-studio/5012072",
+      "published": "2026-12-02",
+      "excerpt": "River Valley scene in Roblox Studio. Trees are free models but I modeled the other stuff like the road and guardrails. I mostly wanted to practice my terrain and environmental atmosphere work. 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/river-valley-scene-in-studio/5012072.rss",
+      "id": "96a151466b9a14ab157abb54"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Thief game | Devlog | Looking for feedback",
+      "url": "https://devforum.roblox.com/t/thief-game-devlog-looking-for-feedback/5012055",
+      "published": "2026-12-02",
+      "excerpt": "Hello! I am making a Thief style game, the idea is to steal from other houses and make sure the homeowners don’t hear you, see you, or find broken things (windows) Progress so far (click for more details) Some images and videos of the game. (click for more details) But you can see that the npcs are ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/thief-game-devlog-looking-for-feedback/5012055.rss",
+      "id": "902ca2d29ab29d755c113c16"
+    },
+    {
       "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
       "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
       "category": "Roblox build / 3D examples",
@@ -4175,7 +4199,7 @@
       "title": "Need help for my 2007 roblox replica",
       "url": "https://devforum.roblox.com/t/need-help-for-my-2007-roblox-replica/5011943",
       "published": "2026-12-02",
-      "excerpt": "I’d like to know what I can change to make it look more accurate to the real thing! 1 post - 1 participant Read full topic",
+      "excerpt": "I’d like to know what I can change to make it look more accurate to the real thing! 2 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/need-help-for-my-2007-roblox-replica/5011943.rss",
       "id": "228a4e1b259b57c3de22ddfe"
@@ -4894,7 +4918,7 @@
       "title": "Release Notes for 749",
       "url": "https://devforum.roblox.com/t/release-notes-for-749/5011481",
       "published": "2026-12-01",
-      "excerpt": "Howdy! I hope you all are having a great Tuesday. Here are the release notes: Version 749: Introduced in version 749 Weekly update: Week of November 30, 2026 24 posts - 19 participants Read full topic",
+      "excerpt": "Howdy! I hope you all are having a great Tuesday. Here are the release notes: Version 749: Introduced in version 749 Weekly update: Week of November 30, 2026 26 posts - 19 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/release-notes-for-749/5011481.rss",
       "id": "13925bd8633193263ecb6a3e"
@@ -11167,30 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/need-feedback-on-explorer-layout/4995740.rss",
       "id": "4727b07d108bd8d41401eb24"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Countering resolution penalty on roblox studio for render photos is now real! (Nvidia)",
-      "url": "https://devforum.roblox.com/t/countering-resolution-penalty-on-roblox-studio-for-render-photos-is-now-real-nvidia/4995785",
-      "published": "2026-11-18",
-      "excerpt": "Hey, folks. Now I found myself some good way to make a roblox renders on roblox studio without losing resolution. (if you don’t know how to use blender like me) Lemme explain: What is a resolution penalty? You’re losing resolution of your photo because of roblox studio windows as properties, command",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/countering-resolution-penalty-on-roblox-studio-for-render-photos-is-now-real-nvidia/4995785.rss",
-      "id": "43e76b060a3f662d23af6da9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "ScopedCollection - collectionService w/ ancestry checks",
-      "url": "https://devforum.roblox.com/t/scopedcollection-collectionservice-w-ancestry-checks/4995230",
-      "published": "2026-11-18",
-      "excerpt": "Scoped Collection Source Code | Documentation | Wally CollectionService wrapper for managing tagged instances under certain ancestor roots . https://create.roblox.com/store/asset/124528202406990/ScopedCollection Purpose ScopedCollection combines CollectionService with ancestry checks. This allows ta",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/scopedcollection-collectionservice-w-ancestry-checks/4995230.rss",
-      "id": "3bd9e33a439949f33bc55406"
     }
   ]
 }

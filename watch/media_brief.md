@@ -7,8 +7,10 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[I need to run ads for this game of mine, but I can't find it in the list](https://devforum.roblox.com/t/i-need-to-run-ads-for-this-game-of-mine-but-i-cant-find-it-in-the-list/5012028)** · Roblox Developer Forum latest · 2026-12-02
-  - Feed excerpt: I need to run an advertisement for my game, but I cannot find the game I want to promote in the list of experiences. I’m using the group owner’s account， All permissions are available experience link: 【UPD】+1 Speed Skibidi Escape \| Play on 
+- **[River Valley Scene in Studio](https://devforum.roblox.com/t/river-valley-scene-in-studio/5012072)** · Roblox Developer Forum latest · 2026-12-02
+  - Feed excerpt: River Valley scene in Roblox Studio. Trees are free models but I modeled the other stuff like the road and guardrails. I mostly wanted to practice my terrain and environmental atmosphere work. 1 post - 1 participant Read full topic
+- **[Thief game \| Devlog \| Looking for feedback](https://devforum.roblox.com/t/thief-game-devlog-looking-for-feedback/5012055)** · Roblox Developer Forum latest · 2026-12-02
+  - Feed excerpt: Hello! I am making a Thief style game, the idea is to steal from other houses and make sure the homeowners don’t hear you, see you, or find broken things (windows) Progress so far (click for more details) Some images and videos of the game.
 
 ---
 
