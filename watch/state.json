@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "df15f6d973e9239aeaf2b50c7c9d05c71989b5fb",
-      "head_subject": "chore(deps-dev): bump the bundler group in /docs with 4 updates (#9676)",
+      "head": "f29edf01a8fbd6d1ef969b5f518abbd488f6ce59",
+      "head_subject": "Avoid some warnings in CI/CD (#9661)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,8 +73,8 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "7b7ce75d2c64d7ec3d4119baaefa92e85bb5b38e",
-      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
+      "head": "cd0d917542f2e5047352fc0bd7a1a488605d039a",
+      "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.334",
       "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "ed4347b21f081d65ff680466408084c498d05216",
-      "head_subject": "launch: stabilize ChatGPT process timeout tests (#20073)",
+      "head": "834f7f2ef15711f234c85408b821123d8e2c717e",
+      "head_subject": "Merge pull request #20049 from ollama/gemma4-repair-unclosed-object-in-array",
       "name": "ollama/ollama",
       "release_tag": "v0.40.19",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",

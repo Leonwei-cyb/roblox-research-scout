@@ -483,32 +483,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xycx2f",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xycx2f/i_released_my_first_roblox_game_but_players_keep/",
-      "title": "I released my first Roblox game but players keep leaving, any advice?",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-17",
-      "kind": "reddit",
-      "signals": [
-        "first-session and mobile",
-        "player feedback and marketing"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994011:1",
-      "url": "https://devforum.roblox.com/t/visual-vibration-in-review-issues-modal-during-mesh-export/4994011",
-      "title": "Visual vibration in \"Review Issues\" modal during mesh export",
+      "key": "devforum:5011649:1",
+      "url": "https://devforum.roblox.com/t/free-building-system-snapping-stacking-paint-undoredo-a-placement-animation-that-feels-good/5011649",
+      "title": "[FREE] Building System: snapping, stacking, paint, undo/redo + a placement animation that feels good",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
+      "published": "2026-12-01",
       "kind": "devforum",
       "signals": [
-        "world and visual design",
-        "player feedback and marketing",
-        "tools and performance"
+        "building and purchases",
+        "animation and audio"
       ],
-      "score": 7,
+      "score": 8,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1265,68 +1250,31 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4993865:1",
-      "url": "https://devforum.roblox.com/t/memorystoreservice-degraded-performance/4993865",
-      "title": "MemoryStoreService degraded performance",
+      "key": "devforum:5011647:1",
+      "url": "https://devforum.roblox.com/t/open-kai-portoflio-modeler-builder-rig-textures/5011647",
+      "title": "OPEN Kai Portoflio [MODELER] [BUILDER] - [RIG] - [TEXTURES]",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
+      "published": "2026-12-01",
       "kind": "devforum",
       "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994116:1",
-      "url": "https://devforum.roblox.com/t/kids-select-final-review-in-progress-stuck-for-3-days/4994116",
-      "title": "Kids & Select \"Final review in progress\" stuck for 3+ days",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994136:1",
-      "url": "https://devforum.roblox.com/t/terrain-lod-streaming-bug/4994136",
-      "title": "Terrain LOD streaming bug",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
+        "building and purchases",
         "world and visual design"
       ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4994228:1",
-      "url": "https://devforum.roblox.com/t/i-made-72-r15-fantasy-rpg-animations-using-robloxs-built-in-clip-editor/4994228",
-      "title": "I Made 72 R15 Fantasy RPG Animations Using Roblox's Built-in Clip Editor",
+      "key": "devforum:5011722:1",
+      "url": "https://devforum.roblox.com/t/feature-request-custom-sky-spheres-animated-clouds-and-planet-systems/5011722",
+      "title": "Feature Request: Custom Sky Spheres, Animated Clouds, and Planet Systems",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
+      "published": "2026-12-01",
       "kind": "devforum",
       "signals": [
-        "animation and audio"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994813:1",
-      "url": "https://devforum.roblox.com/t/studio-crashes-when-pasting-a-camera/4994813",
-      "title": "Studio Crashes when pasting a camera",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
+        "animation and audio",
         "tools and performance"
       ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3058,6 +3006,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5011700:1",
+      "url": "https://devforum.roblox.com/t/team-create-place-fails-to-open-since-studio-0749-%E2%80%93-disconnected-from-game-please-reconnect-1029-rbxtransport-errinternal/5011700",
+      "title": "Team Create place fails to open since Studio 0.749 – \"Disconnected from game, please reconnect\" (1029), RbxTransport ERR_INTERNAL",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011760:1",
+      "url": "https://devforum.roblox.com/t/an-animationtrack-paused-with-adjustspeed0-still-costs-the-animator-60-of-a-playing-tracks-frame-time/5011760",
+      "title": "An AnimationTrack paused with AdjustSpeed(0) still costs the Animator 60% of a playing track's frame time",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-02",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:4995241:1",
       "url": "https://devforum.roblox.com/t/gui-for-bee-swarm-inspired-game/4995241",
       "title": "GUI for bee swarm inspired game",
@@ -3436,6 +3410,34 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5011791:1",
+      "url": "https://devforum.roblox.com/t/extremely-compressed-sounding-audio-during-web-play/5011791",
+      "title": "Extremely compressed sounding audio during web play",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-02",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011815:1",
+      "url": "https://devforum.roblox.com/t/display-mcp-connection-and-activity-status-in-the-collaboration-widget/5011815",
+      "title": "Display MCP Connection and Activity Status in the Collaboration Widget",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-02",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:93msxnfbzAs",
       "url": "https://www.youtube.com/shorts/93msxnfbzAs",
       "title": "over 21 million messages of gratitude make a tall tower. thanks to everyone who helped stack it up.",
@@ -3499,32 +3501,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4993892:1",
-      "url": "https://devforum.roblox.com/t/would-this-be-against-tos/4993892",
-      "title": "Would this be against tos?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994728:1",
-      "url": "https://devforum.roblox.com/t/question-on-policyservice/4994728",
-      "title": "Question on PolicyService",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4750,6 +4726,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5011667:1",
+      "url": "https://devforum.roblox.com/t/web-play-public-beta-now-rolling-out/5011667",
+      "title": "Web Play Public Beta Now Rolling Out",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "reddit:1xycuxt",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xycuxt/tips_for_new_roblox_developer/",
       "title": "Tips for new Roblox developer",
@@ -4760,17 +4749,6 @@
         "tools and performance"
       ],
       "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4994890:1",
-      "url": "https://devforum.roblox.com/t/i-need-a-reset-for-the-translation-table/4994890",
-      "title": "I need a reset for the translation table",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-17",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -6842,12 +6820,45 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "reddit:1xy8j7c",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xy8j7c/how_do_i_make_r6_for_roblox_vr/",
-      "title": "how do i make r6 for roblox vr",
-      "source": "reddit-robloxstudio",
-      "published": "2026-11-17",
-      "kind": "reddit",
+      "key": "devforum:5011697:1",
+      "url": "https://devforum.roblox.com/t/long-display-names-overflow-friend-cards-horizontally-without-truncation/5011697",
+      "title": "Long display names overflow friend cards horizontally without truncation",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011702:1",
+      "url": "https://devforum.roblox.com/t/portals-zair-system-free/5011702",
+      "title": "Portals (Zair System) [FREE]",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-01",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011780:1",
+      "url": "https://devforum.roblox.com/t/is-it-possible-to-join-logs-crash-dumps-other-log-files-group/5011780",
+      "title": "Is it possible to join Logs / Crash Dumps / Other Log Files group?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-02",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011835:1",
+      "url": "https://devforum.roblox.com/t/statmodifire-simple-stat-manager-class/5011835",
+      "title": "StatModifire - simple stat manager class",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-02",
+      "kind": "devforum",
       "signals": [],
       "score": 2,
       "evidence": "UNVIEWED_METADATA"
@@ -7285,20 +7296,6 @@
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBzdF9Fd0VlQXBQbkZ6cmxSTXhoaXVYeDVKOXpzOERsY0VOUDdqVm9zNzc4S2pwcXRKOERvTFR0UkdVNzFtWUxwMlpQWkxpUENuMTI4dG1n",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzdF9Fd0VlQXBQbkZ6cmxSTXhoaXVYeDVKOXpzOERsY0VOUDdqVm9zNzc4S2pwcXRKOERvTFR0UkdVNzFtWUxwMlpQWkxpUENuMTI4dG1n?oc=5",
-      "title": "How to join Ben's server in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-11-17",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops",
-        "tools and performance"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
