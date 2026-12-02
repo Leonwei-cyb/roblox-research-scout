@@ -2,6 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — llama.cpp: version bump b12910 (#20086).
+- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — MLX: version bump (#20088).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

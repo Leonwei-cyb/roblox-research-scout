@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 596,
+  "unique_posts": 595,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -1300,19 +1300,6 @@
       "kind": "devforum",
       "signals": [
         "UI and menus"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4995102:1",
-      "url": "https://devforum.roblox.com/t/expedited-review-stuck-on-%E2%80%9Cfinal-review-in-progress%E2%80%9D-past-48-hours-universe-10776692340/4995102",
-      "title": "Expedited review stuck on “Final review in progress” past 48 hours (Universe 10776692340)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3020,20 +3007,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4995241:1",
-      "url": "https://devforum.roblox.com/t/gui-for-bee-swarm-inspired-game/4995241",
-      "title": "GUI for bee swarm inspired game",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "player feedback and marketing"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4995406:1",
       "url": "https://devforum.roblox.com/t/do-you-know-about-lua-get-a-certificate/4995406",
       "title": "Do you know about *lua*? Get a certificate",
@@ -3562,19 +3535,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4995451:1",
-      "url": "https://devforum.roblox.com/t/roblox-algorithm-is-very-broken-at-the-moment/4995451",
-      "title": "Roblox Algorithm is very broken at the moment",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4750,6 +4710,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5011901:1",
+      "url": "https://devforum.roblox.com/t/advice-on-how-to-generally-structure-framework/5011901",
+      "title": "Advice on how to generally structure framework",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-02",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:4995078:1",
       "url": "https://devforum.roblox.com/t/editable-meshes-alpha-not-applying/4995078",
       "title": "Editable Meshes Alpha not applying",
@@ -4761,31 +4734,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4995111:1",
-      "url": "https://devforum.roblox.com/t/transfer-limit-stuck-at-500d-and-1000mo/4995111",
-      "title": "Transfer limit stuck at 500/d and 1000/mo",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4995230:1",
       "url": "https://devforum.roblox.com/t/scopedcollection-collectionservice-w-ancestry-checks/4995230",
       "title": "ScopedCollection - collectionService w/ ancestry checks",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4995314:1",
-      "url": "https://devforum.roblox.com/t/motionfx-layered-camera-effects-module/4995314",
-      "title": "MotionFX: Layered Camera Effects Module",
       "source": "roblox-devforum-latest",
       "published": "2026-11-18",
       "kind": "devforum",
@@ -4841,17 +4792,6 @@
       "key": "devforum:4995903:1",
       "url": "https://devforum.roblox.com/t/rbxnative-an-open-source-roblox-editor-for-linux-macos-and-windows/4995903",
       "title": "RbxNative: an open source Roblox editor for Linux, macOS and Windows",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4995999:1",
-      "url": "https://devforum.roblox.com/t/what-do-you-call-this-type-of-character-movementphysics/4995999",
-      "title": "What do you call this type of character movement/physics?",
       "source": "roblox-devforum-latest",
       "published": "2026-11-18",
       "kind": "devforum",
@@ -6873,6 +6813,39 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5011916:1",
+      "url": "https://devforum.roblox.com/t/creator-store-transactions-are-missing-buyer-country-information-so-sellers-cannot-meet-their-gstvat-obligations/5011916",
+      "title": "Creator Store transactions are missing buyer country information, so sellers cannot meet their GST/VAT obligations",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-02",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011943:1",
+      "url": "https://devforum.roblox.com/t/need-help-for-my-2007-roblox-replica/5011943",
+      "title": "Need help for my 2007 roblox replica",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-02",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5011945:1",
+      "url": "https://devforum.roblox.com/t/how-to-make-pathfinding-be-more-accurate/5011945",
+      "title": "How to make pathfinding be more accurate?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-02",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn?oc=5",
       "title": "YorusDevs - X",
@@ -7042,6 +7015,19 @@
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5Lb09fMkhzYzkyRFpZQ3FRMm81VjBXRGNOZk1Bc25Hdk1POUxXUmNaR2xjQnhwSk5qWHhpR2d4VDJEalJfSW9jYlVxYVZlMGlMc1hiOElR",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Lb09fMkhzYzkyRFpZQ3FRMm81VjBXRGNOZk1Bc25Hdk1POUxXUmNaR2xjQnhwSk5qWHhpR2d4VDJEalJfSW9jYlVxYVZlMGlMc1hiOElR?oc=5",
+      "title": "20 Roblox Studio AI Tips (Beginner to INSANE) - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-11-29",
+      "kind": "index-only",
+      "signals": [
+        "tools and performance"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"

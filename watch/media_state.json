@@ -1,11 +1,5 @@
 {
   "seen": [
-    "9f10b5f89ddb9a121809ab4d",
-    "e3a1619da316ef50bd07316c",
-    "85754d7743c6beb2d6924bb8",
-    "8380d5f415a48a24fbae35e9",
-    "52ef65d6154ee5283e933d2e",
-    "2dedf6a6aba14bfb67da7055",
     "f5266b387615769067c01917",
     "7a9d7149eeb2f7778b988999",
     "e91356cbbc9c0936fb0a3f65",
@@ -3999,7 +3993,13 @@
     "9e585640f2bac777b796be0f",
     "fac2932e4b24804cf61725cc",
     "8b1f5f13b31ef15b65f940a8",
-    "f167339e880d13dff9254138"
+    "f167339e880d13dff9254138",
+    "bdad2e073945558f1a63fcf5",
+    "228a4e1b259b57c3de22ddfe",
+    "bfd9aa9144e456853b00f3fd",
+    "0349c3082eee24d7156e769a",
+    "0c4576008c3d36c5f19a35dc",
+    "3edbde3fc0d28c740ad5c4d5"
   ],
   "items": [
     {
@@ -4048,6 +4048,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/is-it-possible-to-join-logs-crash-dumps-other-log-files-group/5011780.rss",
       "id": "d2eb7ce0636980bc966a3826"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Creator Store transactions are missing buyer country information, so sellers cannot meet their GST/VAT obligations",
+      "url": "https://devforum.roblox.com/t/creator-store-transactions-are-missing-buyer-country-information-so-sellers-cannot-meet-their-gstvat-obligations/5011916",
+      "published": "2026-12-02",
+      "excerpt": "Creator Store sellers are not given the information needed to handle GST/VAT on their sales, and it’s unclear whether Stripe/Roblox already handles it for us. The Creator Store Terms state that Roblox facilitates transactions between the creator and the buyer, and that reporting and paying applicabl",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/creator-store-transactions-are-missing-buyer-country-information-so-sellers-cannot-meet-their-gstvat-obligations/5011916.rss",
+      "id": "bfd9aa9144e456853b00f3fd"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to make pathfinding be more accurate?",
+      "url": "https://devforum.roblox.com/t/how-to-make-pathfinding-be-more-accurate/5011945",
+      "published": "2026-12-02",
+      "excerpt": "Hello, I’m working on making a zombie AI for my game and so far I’ve done pretty good with doing the pathfinding for it as it’s my first time using the PathFindingService, however, I’m coming across an issue that I can’t seem to figure out how to solve. My zombie moves good and all but the problem I",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-make-pathfinding-be-more-accurate/5011945.rss",
+      "id": "bdad2e073945558f1a63fcf5"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4131,6 +4155,42 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/display-mcp-connection-and-activity-status-in-the-collaboration-widget/5011815.rss",
       "id": "3c2e2ec469d6ca1402ba9ac4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Need help for my 2007 roblox replica",
+      "url": "https://devforum.roblox.com/t/need-help-for-my-2007-roblox-replica/5011943",
+      "published": "2026-12-02",
+      "excerpt": "I’d like to know what I can change to make it look more accurate to the real thing! 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/need-help-for-my-2007-roblox-replica/5011943.rss",
+      "id": "228a4e1b259b57c3de22ddfe"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "StatModifier - simple stat manager class",
+      "url": "https://devforum.roblox.com/t/statmodifier-simple-stat-manager-class/5011835",
+      "published": "2026-12-02",
+      "excerpt": "Hi guys! I made a pure and simple stat manager class for my project, and I’m making it open source. Features Add , Mul , and Override modifiers Priority and application-order handling for overrides Minimum and maximum (clamped) values Timed modifiers with refresh and extension support Pausable modif",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/statmodifier-simple-stat-manager-class/5011835.rss",
+      "id": "0c4576008c3d36c5f19a35dc"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Advice on how to generally structure framework",
+      "url": "https://devforum.roblox.com/t/advice-on-how-to-generally-structure-framework/5011901",
+      "published": "2026-12-02",
+      "excerpt": "Hello! I’ve recently begun to learn and improve my knowledge with luau and have begun work on various different fields of interest, but one thing i’ve struggled to really flesh out is how I structure a lot of the work. By structure and framework I mainly mean things such as modules and such. My curr",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/advice-on-how-to-generally-structure-framework/5011901.rss",
+      "id": "0349c3082eee24d7156e769a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4798,7 +4858,7 @@
       "title": "Release Notes for 749",
       "url": "https://devforum.roblox.com/t/release-notes-for-749/5011481",
       "published": "2026-12-01",
-      "excerpt": "Howdy! I hope you all are having a great Tuesday. Here are the release notes: Version 749: Introduced in version 749 Weekly update: Week of November 30, 2026 20 posts - 17 participants Read full topic",
+      "excerpt": "Howdy! I hope you all are having a great Tuesday. Here are the release notes: Version 749: Introduced in version 749 Weekly update: Week of November 30, 2026 21 posts - 18 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/release-notes-for-749/5011481.rss",
       "id": "13925bd8633193263ecb6a3e"
@@ -5857,6 +5917,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/requesting-large-server-access-300-players-for-community-events/5009416.rss",
       "id": "3f5801fc3e4cd21872826d2e"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "20 Roblox Studio AI Tips (Beginner to INSANE) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Lb09fMkhzYzkyRFpZQ3FRMm81VjBXRGNOZk1Bc25Hdk1POUxXUmNaR2xjQnhwSk5qWHhpR2d4VDJEalJfSW9jYlVxYVZlMGlMc1hiOElR?oc=5",
+      "published": "2026-11-29",
+      "excerpt": "20 Roblox Studio AI Tips (Beginner to INSANE) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "3edbde3fc0d28c740ad5c4d5"
     },
     {
       "source": "brock-tiktok",
@@ -11119,78 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/editable-meshes-alpha-not-applying/4995078.rss",
       "id": "2e2b9fc5e2e841117577795d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Expedited review stuck on “Final review in progress” past 48 hours (Universe 10776692340)",
-      "url": "https://devforum.roblox.com/t/expedited-review-stuck-on-%E2%80%9Cfinal-review-in-progress%E2%80%9D-past-48-hours-universe-10776692340/4995102",
-      "published": "2026-11-18",
-      "excerpt": "Our game Wingsuit has been on “Final review in progress. We’re confirming your game is appropriate for players under 16. This can take up to 48 hours.” for 3+ days. Universe ID: 10776692340 Place ID: 119895719026159 Expedited review fee has been paid already. The game is public and currently availab",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/expedited-review-stuck-on-%E2%80%9Cfinal-review-in-progress%E2%80%9D-past-48-hours-universe-10776692340/4995102.rss",
-      "id": "2db96cc408c42820b4a57a91"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "What do you call this type of character movement/physics?",
-      "url": "https://devforum.roblox.com/t/what-do-you-call-this-type-of-character-movementphysics/4995999",
-      "published": "2026-11-18",
-      "excerpt": "Hey guys, what do you call this type of movement system in games? I’m referring to the kind of movement where characters retain momentum when jumping, can still freely move and control themselves mid-air, and their limbs naturally swing or react to their movement instead of being locked into a fixed",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/what-do-you-call-this-type-of-character-movementphysics/4995999.rss",
-      "id": "25741a7e06e34e60a37b3cd8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Algorithm is very broken at the moment",
-      "url": "https://devforum.roblox.com/t/roblox-algorithm-is-very-broken-at-the-moment/4995451",
-      "published": "2026-11-18",
-      "excerpt": "I am trying to be as nice as possible because this issue costed me nearly everything. So, i recently released this game : Regrowth Incremental | Play on Roblox And its dying very fast because i just lost 3x active players in 4 days , and your first thought is horrible benchmarks that should cause su",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-algorithm-is-very-broken-at-the-moment/4995451.rss",
-      "id": "1ffbdefb1c0bbba902bcfb72"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "MotionFX: Layered Camera Effects Module",
-      "url": "https://devforum.roblox.com/t/motionfx-layered-camera-effects-module/4995314",
-      "published": "2026-11-18",
-      "excerpt": "MotionFX is a camera effects layer where you can play any sort of effects, whether it’s camera shakes, explosions, blood on the screen, and even more niche ones that will make your game stand out in its genre. It can be horror, an RPG, an action game, or anything in between. The limit is your imagin",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/motionfx-layered-camera-effects-module/4995314.rss",
-      "id": "18fe0a5687e0e972e4087cfa"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Transfer limit stuck at 500/d and 1000/mo",
-      "url": "https://devforum.roblox.com/t/transfer-limit-stuck-at-500d-and-1000mo/4995111",
-      "published": "2026-11-18",
-      "excerpt": "How do you increase the Plus robux transfer limit to 5000 per day and 10000 per month? It still says I’m not eligible to get higher limits because “my account is still new”. I wanted to send robux to a friend for an avatar but I thought I had a 5k/d limit. Idk why I am still not eligible given that ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/transfer-limit-stuck-at-500d-and-1000mo/4995111.rss",
-      "id": "14aa1b74caa15274fae4cb04"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "GUI for bee swarm inspired game",
-      "url": "https://devforum.roblox.com/t/gui-for-bee-swarm-inspired-game/4995241",
-      "published": "2026-11-18",
-      "excerpt": "A bee swarm inspired game im working on ui. I went for a darket pallete but im not sure if it matches the games style. any feedback? 3 posts - 3 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/gui-for-bee-swarm-inspired-game/4995241.rss",
-      "id": "11db4b2ccaed7ebc302bbcd6"
     }
   ]
 }
