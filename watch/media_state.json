@@ -1,11 +1,5 @@
 {
   "seen": [
-    "997e23f1b474bb136cf62da5",
-    "7b6e7e5e6a893721d2c94941",
-    "122983e95e7ad82eb2a97109",
-    "d772dbd7958a69f2b09f0aa2",
-    "84e49fa10300389359172665",
-    "20a631e13130a127494203db",
     "9f10b5f89ddb9a121809ab4d",
     "e3a1619da316ef50bd07316c",
     "85754d7743c6beb2d6924bb8",
@@ -3999,9 +3993,38 @@
     "378af07648fe731e2fa9c7a9",
     "d92c087d72f973f1f61a6486",
     "3d38977b59be965304d3f278",
-    "3aafddc150fc048db7f513e6"
+    "3aafddc150fc048db7f513e6",
+    "b456290362eb2693a34012cf",
+    "5aa2ca49c7e23cefa1a78957",
+    "9e585640f2bac777b796be0f",
+    "fac2932e4b24804cf61725cc",
+    "8b1f5f13b31ef15b65f940a8",
+    "f167339e880d13dff9254138"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "The fake gta6 loading scam is back after roblox took it down",
+      "url": "https://devforum.roblox.com/t/the-fake-gta6-loading-scam-is-back-after-roblox-took-it-down/5011848",
+      "published": "2026-12-02",
+      "excerpt": "i genuinely dont understand what roblox moderation is doing anymore. remember that fake gta6 game that got a ton of visits and robux just by showing a fake loading bar and charging people to skip it? and now we got the exact same thing happening again. a fake loading screen, a paid skip button. and ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/the-fake-gta6-loading-scam-is-back-after-roblox-took-it-down/5011848.rss",
+      "id": "fac2932e4b24804cf61725cc"
+    },
+    {
+      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
+      "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
+      "category": "Roblox build / 3D examples",
+      "title": "My Bike Life! (Dream Game) | 24 Hour Stream INCOMING!",
+      "url": "https://www.youtube.com/watch?v=-_74i7eA5Xw",
+      "published": "2026-12-02",
+      "excerpt": "",
+      "creator": "RoBuilder https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ",
+      "id": "f167339e880d13dff9254138"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4030,6 +4053,41 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Creating an unanchored clock operating on in-game TOD",
+      "url": "https://devforum.roblox.com/t/creating-an-unanchored-clock-operating-on-in-game-tod/5011887",
+      "published": "2026-12-02",
+      "excerpt": "Figure 1, hierarchy of the model local clock = script.Parent.Parent local minuteHand = clock.Parts:WaitForChild(\"MinuteHand\") local motors = clock.Motors local TOD = nil local TODSplit = {} local hours = nil local minutes = nil local seconds = nil -- clock:WaitForChild(\"Motors\"):GetChildren() local ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/creating-an-unanchored-clock-operating-on-in-game-tod/5011887.rss",
+      "id": "b456290362eb2693a34012cf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Combat game questions",
+      "url": "https://devforum.roblox.com/t/combat-game-questions/5011856",
+      "published": "2026-12-02",
+      "excerpt": "Okay so I have two questions. First, how do you handle velocities like dashes or slides on non-preforming clients? Do you have some sort of special replication for just predicting velocities, or do you use something like Chronos for full replaced replication? I have tried both and they always turn o",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/combat-game-questions/5011856.rss",
+      "id": "9e585640f2bac777b796be0f"
+    },
+    {
+      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
+      "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
+      "category": "Roblox build / 3D examples",
+      "title": "Playing My Motorcycle Game for 24 HOURS! 🔴",
+      "url": "https://www.youtube.com/watch?v=peg5AS8X45I",
+      "published": "2026-12-02",
+      "excerpt": "",
+      "creator": "RoBuilder https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ",
+      "id": "8b1f5f13b31ef15b65f940a8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "An AnimationTrack paused with AdjustSpeed(0) still costs the Animator 60% of a playing track's frame time",
       "url": "https://devforum.roblox.com/t/an-animationtrack-paused-with-adjustspeed0-still-costs-the-animator-60-of-a-playing-tracks-frame-time/5011760",
       "published": "2026-12-02",
@@ -4042,10 +4100,22 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Quik Motor6D | Easily animate things like aircraft and vehicles etc with ease",
+      "url": "https://devforum.roblox.com/t/quik-motor6d-easily-animate-things-like-aircraft-and-vehicles-etc-with-ease/5011868",
+      "published": "2026-12-02",
+      "excerpt": "This plugin allows for ease for creating Motor 6Ds especially on objects with werid orientations and awkward locations I created this plugin to fix my own problems as im working on a flight simulator and constantly manually calculating motor angles takes hour i can fully animate a aircraft in under ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/quik-motor6d-easily-animate-things-like-aircraft-and-vehicles-etc-with-ease/5011868.rss",
+      "id": "5aa2ca49c7e23cefa1a78957"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "StatModifire - simple stat manager class",
       "url": "https://devforum.roblox.com/t/statmodifire-simple-stat-manager-class/5011835",
       "published": "2026-12-02",
-      "excerpt": "Hi guys! i made a simple stat manager class for my project and i make it open source! Quick Start local ReplicatedStorage = game:GetService(\"ReplicatedStorage\") local StatModifier = require(ReplicatedStorage.Packages.StatModifier) local stats = StatModifier.new({ Attack = { base = 10, min = 0, max =",
+      "excerpt": "Hi guys! I made a simple stat manager class for my project, and I’m making it open source. Quick Start local ReplicatedStorage = game:GetService(\"ReplicatedStorage\") local StatModifier = require(ReplicatedStorage.Packages.StatModifier) local stats = StatModifier.new({ Attack = { base = 10, min = 0, ",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/statmodifire-simple-stat-manager-class/5011835.rss",
       "id": "4e4fd120616475fa0b25f6c0"
@@ -11121,77 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/gui-for-bee-swarm-inspired-game/4995241.rss",
       "id": "11db4b2ccaed7ebc302bbcd6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Trouble with UI Scaling when using UiGridLayout in a BillboardGUI",
-      "url": "https://devforum.roblox.com/t/trouble-with-ui-scaling-when-using-uigridlayout-in-a-billboardgui/4995321",
-      "published": "2026-11-18",
-      "excerpt": "Hello, I’m working on a dialogue system, which creates a textbox for each letter in a text string and uses a UiGridLayout to sort them. I’m trying to make a speech bubble using BillboardGUIs but when I put my custom text into the BillboardGUI it gets really weird and re-sorts itself based on how far",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/trouble-with-ui-scaling-when-using-uigridlayout-in-a-billboardgui/4995321.rss",
-      "id": "0cfbb399e61fc9e74fe097d3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "GUI Exam and Certification-Development",
-      "url": "https://devforum.roblox.com/t/gui-exam-and-certification-development/4995397",
-      "published": "2026-11-18",
-      "excerpt": "Roblox GUI Level Test Roblox GUI Level Test Four levels, from Frames and TextLabels to memory leaks and GUI security. Find out how good your Roblox GUI skills really are. At the end of each test, you will receive a certificate and a score, along with a breakdown of your performance. If you’d like, y",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/gui-exam-and-certification-development/4995397.rss",
-      "id": "073f11e0a8410776656ed726"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Video asset rejected",
-      "url": "https://devforum.roblox.com/t/video-asset-rejected/4994998",
-      "published": "2026-11-18",
-      "excerpt": "The video I uploaded fits all the criteria, and no information about why it was rejected was provided. The video details: Format: *.mp4 Size : 92.3 MB Bitrate: 15 Mbps Duration: 31s Resolution: 1920x1080 Page URL: https://create.roblox.com/dashboard/creations/experiences/10775176123/places/125165640",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/video-asset-rejected/4994998.rss",
-      "id": "042bd15dcffff8552990c11a"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "I Built a Roblox Game With AI (No Coding) – Here’s How - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYR2JqTzBWYUEySVU3aEJKT1hHZW0zUmx0UmM5ZEIzYURwVTFpQUlkZlAtQXh3YmRlQlBUU3VaTXFRUml0M3ptYlFOT2oxWUZvS3NzeUpn?oc=5",
-      "published": "2026-11-17",
-      "excerpt": "I Built a Roblox Game With AI (No Coding) – Here’s How YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "fa9b2fc79478138bae15b222"
-    },
-    {
-      "source": "reddit-robloxstudio",
-      "label": "Reddit r/ROBLOXStudio public RSS",
-      "category": "community",
-      "title": "Tips for new Roblox developer",
-      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1xycuxt/tips_for_new_roblox_developer/",
-      "published": "2026-11-17",
-      "excerpt": "Hello! I’m someone who just got their first ever computer (monitor and screen) and I wanted to get more into coding for Roblox. So far I’ve been Coddy to help learn luau but it feels super slow only being able to do max 6 tutorials in one day. Is there any advice anyone has to learn coding for Roblo",
-      "creator": "/u/Jaxxy1324 https://www.reddit.com/user/Jaxxy1324",
-      "id": "f0be8134311cbb0eee45edc2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Sponsored ads still running, but player count dropped to 0 since yesterday",
-      "url": "https://devforum.roblox.com/t/sponsored-ads-still-running-but-player-count-dropped-to-0-since-yesterday/4994298",
-      "published": "2026-11-17",
-      "excerpt": "Hi everyone, I’m advertising my game Stack Eggs to Hatch! with Sponsored Experience ads. Until yesterday the ads brought a steady flow of players, about 15-20 concurrent players. Since then, the player count has been 0 constantly, even though the campaign is still running. Going from steady players ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/sponsored-ads-still-running-but-player-count-dropped-to-0-since-yesterday/4994298.rss",
-      "id": "e5e880d70a1b4b368c8fac98"
     }
   ]
 }

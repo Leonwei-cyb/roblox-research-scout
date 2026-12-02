@@ -56,8 +56,9 @@ Account provenance: [https://socialblade.com/youtube/channel/UCl-BrQMfynC7mpPDsg
 **Account links** (public profile URLs, not guaranteed feed access):
 - [youtube](https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ) — channel ID in public channel stats; direct posts: YouTube RSS
 
-**Collected media leads:** 0 matched metadata records.
-- None verified in currently collected public feeds.
+**Collected media leads:** 2 matched metadata records.
+- [Playing My Motorcycle Game for 24 HOURS! 🔴](https://www.youtube.com/watch?v=peg5AS8X45I) — verified channel upload · 2026-12-02
+- [My Bike Life! (Dream Game) \| 24 Hour Stream INCOMING!](https://www.youtube.com/watch?v=-_74i7eA5Xw) — verified channel upload · 2026-12-02
 
 ## GnomeCode — Roblox game systems
 
