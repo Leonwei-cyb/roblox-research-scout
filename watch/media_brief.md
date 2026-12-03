@@ -5,68 +5,49 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
+## Roblox Build / 3D Examples
 
-- **[How to Make Roblox Games with Claude AI (Full Tutorial) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iaHE4MVJXZTBoQjN1WnFKQ19FcTFxd0pwNC1zZEs3cXhDZE9Ka1lHdjdmYXJsUWNtQkNEUUdKM1NJMU9fNXFPSlE1M2FhVlVrQ1FRLUxR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-25
-  - Feed excerpt: How to Make Roblox Games with Claude AI (Full Tutorial) YouTube
-- **[FULL AI GUIDE to make a ROBLOX game or ANY GAME (no experience needed) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tZmFyV29LVndDLVBVZ1YwRFVRVzRwZWlDdHkyN0NFX3J1eG00RHJXR09fRlQ4WHR6UGhOTGRfMEt0emZ6WE9vRk1ZVmZGdmZvelF6MDlR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-01
-  - Feed excerpt: FULL AI GUIDE to make a ROBLOX game or ANY GAME (no experience needed) YouTube
+- **[I Made a Game Where You Have to Pop a Million Bubbles.](https://www.youtube.com/watch?v=FO2K173Yu1Q)** · YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade · 2026-12-03
 
 ## Roblox Creator / Steal An Egg
 
-- **[Sorry Ben, it's mine LOL! @ben.steal.an.egg #roblox #stealanegg #robloxgames #steal #egg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE02NzhsSkpYb0dnZ1VVam1iUmExUlBLZmtOWTZUeUJYaHRqZUN3RlNSNnZqYTBJejJaVUJmMXBPUnNUOE1ER3l1WE5rclZzNlR6VHcyM3Z3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-11-06
-  - Feed excerpt: Sorry Ben, it's mine LOL! @ben.steal.an.egg #roblox #stealanegg #robloxgames #steal #egg Instagram
-- **[Only today with Ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE56ZThVOWU1S1NBYTNXS2RHd0JUX25rWV9YUEhTbEstdG5YbU1mczQ1LVNDVGVPRUkwME1HUEI3elBsZnFZT3EtellMZVBMWUJXR0pvYWJR?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-11-30
-  - Feed excerpt: Only today with Ben in Steal an egg #roblox #robloxfyp #stealanegg Instagram
-- **[NEW SPEED 80QA STEAL AN EGG 🤫 #stealanegg #roblox #robloxgaming #robloxtips #robloxreels - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82bnZTRHFBeTd3a0xhT3M3TEZGWWxHREVHQnVzQ3BKWFlWTWdoMUF3cHpkYjMwaWhHTHppcU4zT09WaUk0SWNaWThSVEhfNV9wNXJBQ29n?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-02
-  - Feed excerpt: NEW SPEED 80QA STEAL AN EGG 🤫 #stealanegg #roblox #robloxgaming #robloxtips #robloxreels Instagram
-
-## Ui Showcases
-
-- **[The Forest King (@FKDoodles) - X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2026-11-27
-  - Feed excerpt: The Forest King (@FKDoodles) X
+- **[I Bought Everything in the Turkey Shop #robloxedits - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00WkFKLU8xakxwbmxrVEp3NXNYdVNxNTBaanFvQTB3cUNZLUJYYlJJV0x6bjRJVHp0T1l6d09KLTRuT25TR3Q2QjltakJfWVRLZUZpR0h3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-02
+  - Feed excerpt: I Bought Everything in the Turkey Shop #robloxedits Instagram
 
 ## Roblox Updates
 
-- **[Dynamic Resolution Scaling forces blurry, low-resolution rendering on Graphics Quality Levels 1–9 (and Studio Levels 1–20)](https://devforum.roblox.com/t/dynamic-resolution-scaling-forces-blurry-low-resolution-rendering-on-graphics-quality-levels-1%E2%80%939-and-studio-levels-1%E2%80%9320/5012972)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: Since the November 25th Update, Dynamic Resolution Scaling (DRS) is being forced on across Graphics Quality 1 - 9 in the Player and 1 - 20 In studio Leaving only the Max at Native Resolution Before this Update it Only applied 10 level 1 - 5
-- **[Instance picker causes crash (?)](https://devforum.roblox.com/t/instance-picker-causes-crash/5013028)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: This bug occurs only during playtesting, and only in “Server” tab. As you can see in video, when I hovered on SpawnLocation (Not on Baseplate because its Locked), my client has froze and studio crashed. It happens with any Instance that has
-- **[Players joining then leaving immediately kinda dont know what to change](https://devforum.roblox.com/t/players-joining-then-leaving-immediately-kinda-dont-know-what-to-change/5012863)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: Players keep on joining my game Underwater Tycoon and then immediately leaving. I’ve been trying to change a lot in order to see what the main issue is, but I can’t seem to find it. Since this is my first proper game, I don’t really underst
-- **[Create Expansive, Immersive Worlds: Signed Distance Fields, Virtual Texturing, and Projected Decals](https://devforum.roblox.com/t/create-expansive-immersive-worlds-signed-distance-fields-virtual-texturing-and-projected-decals/5012799)** · Roblox updates category (availability may vary) · 2026-12-02
-  - Feed excerpt: Key Takeaways Signed Distance Fields, Virtual Texturing, and Projected Decals for Terrain are now in Early Access. These updates give you smoother terrain, sharper materials at far distances, and decals that follow terrain curves. Apply to 
-- **[Introducing Plus Days: December 3-7](https://devforum.roblox.com/t/introducing-plus-days-december-3-7/5012637)** · Roblox updates category (availability may vary) · 2026-12-02
-  - Feed excerpt: Key Takeaways Plus Days is launching from December 3 through December 7, 2026. Non-subscribers can opt in to a free version of Roblox Plus to get 10% off eligible purchases and one free private server per game, expanding your potential payi
-- **[Tens of Thousands of New Songs for Your Games](https://devforum.roblox.com/t/tens-of-thousands-of-new-songs-for-your-games/5012645)** · Roblox updates category (availability may vary) · 2026-12-02
-  - Feed excerpt: Key Takeaways Music from Symphonic Distribution and Epidemic Sound is now available in the Creator Store. We’re adding tens of thousands of tracks you can use in your games. Genres include Latin, hip-hop, pop, electronic, and Afrobeats, wit
-- **[\[Studio Beta\] AnimatedImage: Bring Your 2D Animations to Roblox](https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654)** · Roblox updates category (availability may vary) · 2026-12-02
-  - Feed excerpt: Key Takeaways AnimatedImage lets you import sprite animations from Aseprite, GIFs, sprite sheets, and image series and play them on any ImageLabel via AnimationPlayer , so you can bring animated characters, effects, and UI to your 2D and 3D
-- **[\[Studio Beta\] Next Generation Physics Solver: A More Stable Foundation for Physics](https://devforum.roblox.com/t/studio-beta-next-generation-physics-solver-a-more-stable-foundation-for-physics/5012672)** · Roblox updates category (availability may vary) · 2026-12-02
-  - Feed excerpt: Key Takeaways The Next Generation Physics Solver is now in Studio Beta. This new solver is built for improved stability and robustness. Enable it in File > Beta Features > Next Generation Physics Solver , then set Workspace.NextGenerationPh
-- **[Group Profile Tab 404 error](https://devforum.roblox.com/t/group-profile-tab-404-error/5012924)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: As stated, trying to look at a group profile tab leads to a 404 error. I am trying to transfer the ownership of my community. Page URL: https://create.roblox.com/dashboard/group/profile?activeTab=GroupProfileTab 2 posts - 2 participants Rea
-- **[Looking for advice with script activity in my health system framework](https://devforum.roblox.com/t/looking-for-advice-with-script-activity-in-my-health-system-framework/5013041)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: Hi all. Recently, I decided it would be funny to make some silly sandbox game where you make drinks and foods that inflict horrible consequences to your character, who has a somewhat advanced/realistic body system (limb damage, brain stuff,
-- **[Major Exploits allowing malicious users to terminate anyone they desire](https://devforum.roblox.com/t/major-exploits-allowing-malicious-users-to-terminate-anyone-they-desire/5013011)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: Recently, I’ve been made aware of numerous methods users have discovered which allow them to permanently ban anyone they desire on Roblox. In this report, I will cover the major ones I’ve been made aware of. I will provide all the details I
-- **[My experiences received reduced exposure (Universe ID: 10059815923)](https://devforum.roblox.com/t/my-experiences-received-reduced-exposure-universe-id-10059815923/5013042)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: aMy experience has received a reduced exposure flag, and despite multiple attempts to resolve the issue, I have been unable to get it cleared. I have already made several changes to address potential issues, including updating the thumbnail
-- **[Policies for filtering player written code in my sandbox game..?](https://devforum.roblox.com/t/policies-for-filtering-player-written-code-in-my-sandbox-game/5012948)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: I have a plot-based multiplayer sandbox game where players have a wide number of different types of objects they can place to build vehicles and mechanical systems. When it comes to filtering displayable text, that’s all covered. I enforce 
-- **[SO I'm making a backrooms game](https://devforum.roblox.com/t/so-im-making-a-backrooms-game/5012994)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: Or rather, I just started making one. This is my first post so just BEAR WITH ME HERE. So first I want to introduce myself. I am mralpaca8 but people call me mral. I’m kinda inexperienced and making a backrooms game has, as silly as it soun
-- **[Terrain Editor, Ignore Parts NOT Ignoring Parts](https://devforum.roblox.com/t/terrain-editor-ignore-parts-not-ignoring-parts/5012908)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: i turn on ignore parts in terrain editor and even CanQuery in part properties and it doesnt ignore it. 1 post - 1 participant Read full topic
-- **[Verified Badge Visibility Inconsistency Across the Roblox Website](https://devforum.roblox.com/t/verified-badge-visibility-inconsistency-across-the-roblox-website/5012995)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: The verified badge is inconsistently displayed next to my username across different pages on the site. On the avatar editor page, my verified badge is displayed correctly next to my username in both the side bar and the top bar, but in the 
-- **[\[OPEN\] FPS animator needed, expertise in COD MW](https://devforum.roblox.com/t/open-fps-animator-needed-expertise-in-cod-mw/5012831)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: I am looking for an animator to commission for an FPS game. I’m looking for someone who can confidently match and recreate the aggressive and shakey yet fluid animation style as seen in Call of Duty: Modern Warfare (reboot). The following a
+- **[Unable to publish game to PLAYTESTERS while group owner is terminated](https://devforum.roblox.com/t/unable-to-publish-game-to-playtesters-while-group-owner-is-terminated/5014418)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: Recently. our owner @Aeroasteri got falsely terminated. That is a whole separate issue that is currently being resolved, but we are unable to update ANY of our games, even if its to the playtesters. This is the error we get: this is not a p
+- **[Looking for feedback on my code & advice on what to learn next](https://devforum.roblox.com/t/looking-for-feedback-on-my-code-advice-on-what-to-learn-next/5014304)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: Hey everyone, I’ve been learning Luau and Roblox Studio for about 3 months now. I feel like I have a decent grasp of the basics to start making actual games, though I haven’t touched OOP or frameworks yet (planned to get into those later). 
+- **[Selene Alternative](https://devforum.roblox.com/t/selene-alternative/5014227)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: I heard selene isn’t getting any upgrades anymore, eg, export function or export constant just doesn’t exist there. Is there open source and currently updating alternatives inside vs code? 1 post - 1 participant Read full topic
+- **[Avatar preview and profile banner/avatar fail to render on the Roblox website](https://devforum.roblox.com/t/avatar-preview-and-profile-banneravatar-fail-to-render-on-the-roblox-website/5014154)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: Avatar preview and profile picture will not load on the website Expected behavior My avatar will not load on the Roblox website. Steps to see the bug: Go to the Avatar page (roblox.com/my/avatar). The avatar preview on the left just spins f
+- **[Bug Report – Intermittent roblox.com Website Loading Issue](https://devforum.roblox.com/t/bug-report-%E2%80%93-intermittent-robloxcom-website-loading-issue/5014238)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: Hello, I would like to report an intermittent issue when accessing the roblox.com website using Google Chrome on my Samsung Galaxy A33 5G. After logging into my Roblox account, the website sometimes fails to load correctly and gets stuck. T
+- **[Game Pass Transaction Marked as "Refunded" – What Happens to the Robux?](https://devforum.roblox.com/t/game-pass-transaction-marked-as-refunded-%E2%80%93-what-happens-to-the-robux/5014247)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: Hey everyone, I recently had a Game Pass purchase made through my group, WildFire Studio, and noticed that the transaction is now marked as “Refunded” in my transaction history. I contacted Roblox Support to ask what happens to the Robux, b
+- **[It’s been 3 months since my account got locked - no help from support](https://devforum.roblox.com/t/it%E2%80%99s-been-3-months-since-my-account-got-locked-no-help-from-support/5014319)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: It has now been 3 months since I have gotten locked out of @FastMagpie277 . This occurred due to the email I had connected to it, being a school email, being deleted and not longer existing. This has made it impossible for me to get through
+- **[My rebirth runs shrink from 48 minutes to 3, then climb back to 78. Should every run feel about the same length?](https://devforum.roblox.com/t/my-rebirth-runs-shrink-from-48-minutes-to-3-then-climb-back-to-78-should-every-run-feel-about-the-same-length/5013958)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: I’m working on Wall Smashers, a prison-escape punching game: you punch through 100 walls, from the Cell Block to Freedom. Everyone smashes their own walls. Rebirth sends you back to wall 1 and resets coins and gloves. In return you get perm
+- **[Offer Private Servers Right Inside Your Game](https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: Key Takeaways MarketplaceService:PromptVIPServerPurchase() is now available. This lets you prompt players to set up and join a private server without leaving your game. Call it from a LocalScript or Script after turning on private servers i
+- **[Offer Private Servers Right Inside Your Game](https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427)** · Roblox updates category (availability may vary) · 2026-12-03
+  - Feed excerpt: Key Takeaways MarketplaceService:PromptVIPServerPurchase() is now available. This lets you prompt players to set up and join a private server without leaving your game. Call it from a LocalScript or Script after turning on private servers i
+- **[Publish, Listen, Improve: The Feedback Loop Behind Creator Success - Roblox](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGdRWDQtUlZCaEFnS2xVQllOTC1GUUl5TXdKNGlEbUUzcmZtekRRX3JNaUZCSWh2Q3Z3T3N0S3FzY3NucmdxYU0xcTFuQmpyRlJoYzVCUUU0RFM2VWFtRzJCVmREQ1Exdi02LS01bjdDSEFYenF0UVBFVDRiNHdkSXF0bzJHWEhmMjRFcFVFT2Jfb2NqOVc1TkhOM2FpcllWR0wxYUJLeDg?oc=5)** · Google News indexed: Roblox Studio Creator updates MCP new feature when:7d · 2026-12-03
+  - Feed excerpt: Publish, Listen, Improve: The Feedback Loop Behind Creator Success Roblox
+- **[Question about module scripts/oop](https://devforum.roblox.com/t/question-about-module-scriptsoop/5014417)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: I’ve struggled on learning how to properly use object-oriented programming and module scripts for a while and I think I semi-understand it now, but I’m wondering what It would be better to use module scripts for opposed to just using regula
+- **[StreamingMesh Models out of the StreamingMinRadius being rendered in low quality and Atomic characters disappearing](https://devforum.roblox.com/t/streamingmesh-models-out-of-the-streamingminradius-being-rendered-in-low-quality-and-atomic-characters-disappearing/5014173)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: It’s been a frequent issue in Elementalism for some PC players and mostly mobile players where StreamingMesh models easily enter low quality mode despite playing with high graphics, and this has been an annoyance for a good part of the play
+- **[Unable to sell UGC limiteds with Plus Days trial](https://devforum.roblox.com/t/unable-to-sell-ugc-limiteds-with-plus-days-trial/5014313)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: I claimed the plus days trial on my alt and I am unable to put UGC limiteds on sale despite the sell button showing up implying I should be able to do it. If I am supposed to be able to sell UGC limiteds, this should be fixed. If this is in
 
 ## Youtube
 
-- **[put simply, it’s five days with a lot of pluses.](https://www.youtube.com/shorts/PiLEGvqsDUk)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-02
-- **[the news is out. creator showdown is coming to seoul.](https://www.youtube.com/shorts/lYniJr0PEu4)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-03
+- **[plus days are here and the people have spoken. welcome back viridian clockwork shades.](https://www.youtube.com/shorts/N8LrbX69VrE)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-03
 
 ---
 

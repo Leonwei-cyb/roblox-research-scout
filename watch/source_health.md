@@ -12,21 +12,21 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 - roblox-devforum-updates: 12
 - roblox-ui-showcase: 1
 - roblox-wip-2026: 4
-- roblox-news: 0
+- roblox-news: 1
 - roblox-dev-scripts: 0
 - automation: 0
 - x-ui: 2
 - brock-ig-reels: 12
-- brock-tiktok: 3
+- brock-tiktok: 2
 - brock-x: 0
 - roblox-animation-showcases: 0
 - tizzy-roblox-design: 0
-- syphodev-claude: 12
+- syphodev-claude: 8
 - youtube-UCjiPEaapiHbJMoAdi_L8fNA: 12
 - youtube-UCl-BrQMfynC7mpPDsg6MqlQ: 12
 
 ## Failures (not silently skipped)
 
-- reddit-robloxdev: HTTP 404
-- reddit-robloxstudio: HTTP 429
+- reddit-robloxdev: HTTP 429
+- reddit-robloxstudio: HTTP 404
 - youtube-UC1g8RAPLVidtYUzZFFiX2GA: HTTP 404

@@ -3,7 +3,7 @@
 **Current stage: metadata triage only. No video watched, game tested, model inspected, or verified design finding.**
 This is a bounded reading queue, not an instruction to copy assets or automatically edit a Roblox game.
 
-Indexed entries: 595; direct candidates: 545;
+Indexed entries: 595; direct candidates: 541;
 Inspected videos: **0**; verified gameplay findings: **0**.
 
 On hold, NOT current work: Cat Magic. Their older report files are historical only.
@@ -14,7 +14,7 @@ On hold, NOT current work: Cat Magic. Their older report files are historical on
   - devforum · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
 - **P1 · UI and menus:** [\[HIRING\] UI/UX Designer for Football X \|Madden-Inspired Sports UI \|](https://devforum.roblox.com/t/hiring-uiux-designer-for-football-x-madden-inspired-sports-ui/4999594)
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?
-- **P1 · animation and audio:** [\[Full Release\] State Machines and Luau Expressions in Animation Graphs](https://devforum.roblox.com/t/full-release-state-machines-and-luau-expressions-in-animation-graphs/4997058)
+- **P1 · animation and audio:** [\[Studio Beta\] AnimatedImage: Bring Your 2D Animations to Roblox](https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654)
   - devforum · **UNVIEWED_METADATA** · Check: Do dice, resource gains and robber moves give short feedback tied to the real action, with no decorative motion?
 
 ## Research gaps

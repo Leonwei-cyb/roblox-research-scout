@@ -41,7 +41,7 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "e5077d66dd60bf180465cbc46b1f57d75dbbf3f9",
+      "head": "14fd62529dd4ede439a75978804e9f0704465c2a",
       "head_subject": "update Open Source Docs from Roblox internal teams",
       "name": "Roblox/creator-docs",
       "release_tag": "",
@@ -49,8 +49,8 @@
       "url": "https://github.com/Roblox/creator-docs"
     },
     "Roblox/luau": {
-      "head": "508b53f914db16129e0dd479d6b4524dd182d81a",
-      "head_subject": "Fix table constant folding with if local and while local (#3166)",
+      "head": "b12d1dbfb01546ac4fabcd29722a7272fe5496e3",
+      "head_subject": "Improve \"block too big\" errors (#2579)",
       "name": "Roblox/luau",
       "release_tag": "0.748",
       "release_url": "https://github.com/luau-lang/luau/releases/tag/0.748",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "90f2d5e40df33e2280dce0f5324c66e3ca368f9d",
-      "head_subject": "chore: Update mods/",
+      "head": "d0f20d0b76d8bf6deb20e466812da7cc7190ab27",
+      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.335",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "release_tag": "v2.1.336",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "ea9505b1194d72bf4613ba13e822a087d5a524a2",
-      "head_subject": "Security - A proxy or browser added in Settings may not be at a private address, notifications: the private address limit is for every service (#4867, #4866)",
+      "head": "22dfc1aa8f7dc4602aa6bea2f4efc3093e5118d2",
+      "head_subject": "UI - Price history page reworked, search by any part of a UUID with recent searches, and the row buttons back",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.1",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.1",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "bb0a02c2803f90c8cad99d7bf0d03cdbc700ae7c",
-      "head_subject": "app: remove Claude and ChatGPT switches from the macOS menu bar (#20015)",
+      "head": "6d9b5e76be094a2c85afe29a4da29bed4cc2b20b",
+      "head_subject": "int: log thinking on failure (#20133)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.19",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
@@ -300,6 +300,7 @@
     "reacher-z/Awesome-REA",
     "rippelz/rustudio",
     "rodeo-rbx/rodeo",
+    "rodrigo-guerraa/roblox-hub",
     "rust-unofficial/awesome-rust",
     "rustudio-org/rustudio",
     "sajadh76/awesome-AI-tools",

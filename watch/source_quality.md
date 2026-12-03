@@ -4,22 +4,22 @@
 
 | Classification | Entries |
 |---|---:|
-| original video/post URL (unwatched) | 12 |
-| public metadata / page | 536 |
-| indexed redirect (not original) | 52 |
+| original video/post URL (unwatched) | 13 |
+| public metadata / page | 533 |
+| indexed redirect (not original) | 54 |
 | promotional / risky title | 0 |
 | invalid | 0 |
 
 Total sampled entries: **600**.
-Direct-original share: **2.0%** (still unwatched).
-Indexed redirects: **52**. They require primary-source verification.
+Direct-original share: **2.2%** (still unwatched).
+Indexed redirects: **54**. They require primary-source verification.
 
 ## Active configured sources
 
 The store keeps history from feeds that are no longer polled; this section counts only feeds in watch/feeds.json today.
 
-Active-source entries: **600**; direct originals **12**; indexed redirects **52**.
-Active-source direct-original share: **2.0%** (still unwatched).
+Active-source entries: **600**; direct originals **13**; indexed redirects **54**.
+Active-source direct-original share: **2.2%** (still unwatched).
 Entries from paused/unconfigured sources: **0**.
 
 ## Indexed redirects by publisher
@@ -28,11 +28,12 @@ Google News redirect links are not resolved: the current article format needs Go
 
 | Publisher | Redirects |
 |---|---:|
-| www.instagram.com | 19 |
+| www.instagram.com | 20 |
 | www.youtube.com | 13 |
 | www.tiktok.com | 10 |
 | x.com | 5 |
 | shattered.io | 2 |
+| about.roblox.com | 1 |
 | cwibc.co.id | 1 |
 | explainx.ai | 1 |
 | www.neowin.net | 1 |

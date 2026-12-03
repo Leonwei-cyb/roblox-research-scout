@@ -19,22 +19,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4996994:1",
-      "url": "https://devforum.roblox.com/t/open-roblox-uiux-designer-front-page-experience-1b-visits/4996994",
-      "title": "[OPEN] Roblox UI/UX Designer | Front-Page Experience / 1B+ Visits",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "building and purchases",
-        "UI and menus",
-        "tools and performance"
-      ],
-      "score": 10,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4997223:1",
       "url": "https://devforum.roblox.com/t/simulator-ui-generator-design-glossy-simulator-buttons-panels-with-a-live-preview-1-click/4997223",
       "title": "Simulator UI Generator: Design glossy simulator buttons & panels with a Live Preview, 1 Click",
@@ -242,20 +226,6 @@
       "signals": [
         "first-session and mobile",
         "building and purchases"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4997058:1",
-      "url": "https://devforum.roblox.com/t/full-release-state-machines-and-luau-expressions-in-animation-graphs/4997058",
-      "title": "[Full Release] State Machines and Luau Expressions in Animation Graphs",
-      "source": "roblox-devforum-updates",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio",
-        "tools and performance"
       ],
       "score": 8,
       "evidence": "UNVIEWED_METADATA"
@@ -694,6 +664,21 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5014173:1",
+      "url": "https://devforum.roblox.com/t/streamingmesh-models-out-of-the-streamingminradius-being-rendered-in-low-quality-and-atomic-characters-disappearing/5014173",
+      "title": "StreamingMesh Models out of the StreamingMinRadius being rendered in low quality and Atomic characters disappearing",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "world and visual design",
+        "player feedback and marketing"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:8JvpFu8saDw",
       "url": "https://www.youtube.com/shorts/8JvpFu8saDw",
       "title": "we’re building something tall. like, really tall. The Great Build starts 11.25",
@@ -717,20 +702,6 @@
         "tools and performance"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996336:1",
-      "url": "https://devforum.roblox.com/t/paid-expedited-review-for-kids-select-stuck-on-final-review-in-progress-past-48-hours/4996336",
-      "title": "Paid Expedited Review for Kids & Select Stuck on \"Final review in progress\" Past 48 Hours",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "genres and successful loops",
-        "player feedback and marketing"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1340,29 +1311,31 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4996034:1",
-      "url": "https://devforum.roblox.com/t/paid-expedited-review-stuck-for-over-a-month-%E2%80%94-no-response-from-roblox-support/4996034",
-      "title": "Paid Expedited Review Stuck for Over a Month — No Response From Roblox Support",
+      "key": "devforum:5013958:1",
+      "url": "https://devforum.roblox.com/t/my-rebirth-runs-shrink-from-48-minutes-to-3-then-climb-back-to-78-should-every-run-feel-about-the-same-length/5013958",
+      "title": "My rebirth runs shrink from 48 minutes to 3, then climb back to 78. Should every run feel about the same length?",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
+      "published": "2026-12-03",
       "kind": "devforum",
       "signals": [
-        "player feedback and marketing"
+        "economy and income",
+        "genres and successful loops"
       ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4996235:1",
-      "url": "https://devforum.roblox.com/t/pricing-calculator-missing-animation-pack-bundles/4996235",
-      "title": "Pricing Calculator Missing Animation Pack Bundles",
+      "key": "devforum:5014304:1",
+      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-code-advice-on-what-to-learn-next/5014304",
+      "title": "Looking for feedback on my code & advice on what to learn next",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
+      "published": "2026-12-03",
       "kind": "devforum",
       "signals": [
-        "animation and audio"
+        "player feedback and marketing",
+        "tools and performance"
       ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1374,19 +1347,6 @@
       "kind": "devforum",
       "signals": [
         "UI and menus"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996478:1",
-      "url": "https://devforum.roblox.com/t/script-like-a-master-a-beginners-book-on-roblox-scripting-in-luau-paid/4996478",
-      "title": "Script Like a Master: a beginner's book on Roblox scripting in Luau [Paid]",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3027,31 +2987,31 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4995632:1",
-      "url": "https://devforum.roblox.com/t/marketplace-refunds-for-deleted-ugcs-on-global-and-regional-pricing/4995632",
-      "title": "Marketplace Refunds for Deleted UGC's on Global and Regional Pricing",
+      "key": "devforum:5014417:1",
+      "url": "https://devforum.roblox.com/t/question-about-module-scriptsoop/5014417",
+      "title": "Question about module scripts/oop",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
+      "published": "2026-12-03",
       "kind": "devforum",
       "signals": [
-        "building and purchases",
-        "animation and audio"
+        "tools and performance"
       ],
-      "score": 4,
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4996275:1",
-      "url": "https://devforum.roblox.com/t/issues-keeping-assets-loaded-for-extended-periods-of-time/4996275",
-      "title": "Issues keeping assets loaded for extended periods of time",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
+      "key": "devforum:5014427:1",
+      "url": "https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427",
+      "title": "Offer Private Servers Right Inside Your Game",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-03",
       "kind": "devforum",
       "signals": [
-        "animation and audio",
+        "first-session and mobile",
+        "player feedback and marketing",
         "tools and performance"
       ],
-      "score": 4,
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3433,6 +3393,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5014247:1",
+      "url": "https://devforum.roblox.com/t/game-pass-transaction-marked-as-refunded-%E2%80%93-what-happens-to-the-robux/5014247",
+      "title": "Game Pass Transaction Marked as \"Refunded\" – What Happens to the Robux?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:-_74i7eA5Xw",
       "url": "https://www.youtube.com/watch?v=-_74i7eA5Xw",
       "title": "My Bike Life! (Dream Game) | 24 Hour Stream INCOMING!",
@@ -3455,11 +3429,11 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "youtube:FQBOSGXpHcU",
-      "url": "https://www.youtube.com/shorts/FQBOSGXpHcU",
-      "title": "the piggy lore runs deep",
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "published": "2026-11-19",
+      "key": "youtube:FO2K173Yu1Q",
+      "url": "https://www.youtube.com/watch?v=FO2K173Yu1Q",
+      "title": "I Made a Game Where You Have to Pop a Million Bubbles.",
+      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
+      "published": "2026-12-03",
       "kind": "youtube",
       "signals": [],
       "score": 4,
@@ -3471,6 +3445,17 @@
       "title": "dressed for a boss fight",
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "published": "2026-11-28",
+      "kind": "youtube",
+      "signals": [],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "youtube:N8LrbX69VrE",
+      "url": "https://www.youtube.com/shorts/N8LrbX69VrE",
+      "title": "plus days are here and the people have spoken. welcome back viridian clockwork shades.",
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "published": "2026-12-03",
       "kind": "youtube",
       "signals": [],
       "score": 4,
@@ -3543,19 +3528,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4996089:1",
-      "url": "https://devforum.roblox.com/t/samsung-galaxy-s25-ultra-emulation-test-not-showing-appropriate-device-safe-insets-for-overlay-guis/4996089",
-      "title": "Samsung Galaxy S25 Ultra Emulation Test Not Showing Appropriate Device Safe Insets for Overlay GUIs",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4996198:1",
       "url": "https://devforum.roblox.com/t/hyperrealistic-planetary-eclipses-atmospheric-scattering-via-editableimages/4996198",
       "title": "HYPERREALISTIC Planetary eclipses + atmospheric scattering via editableimages",
@@ -3611,19 +3583,6 @@
       "key": "devforum:4996848:1",
       "url": "https://devforum.roblox.com/t/collections-how-to-write-efficient-queries/4996848",
       "title": "Collections: How to Write Efficient Queries",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996907:1",
-      "url": "https://devforum.roblox.com/t/would-uploading-audios-several-times-that-are-automatically-removed-by-robloxs-moderation-system-get-me-banned/4996907",
-      "title": "Would uploading audios several times that are automatically removed by Roblox's moderation system get me banned?",
       "source": "roblox-devforum-latest",
       "published": "2026-11-19",
       "kind": "devforum",
@@ -4752,31 +4711,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4995398:1",
-      "url": "https://devforum.roblox.com/t/wedgepart-inaccurate-navmesh/4995398",
-      "title": "WedgePart inaccurate NavMesh",
+      "key": "devforum:5014227:1",
+      "url": "https://devforum.roblox.com/t/selene-alternative/5014227",
+      "title": "Selene Alternative",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-18",
+      "published": "2026-12-03",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
       "key": "devforum:4996058:1",
       "url": "https://devforum.roblox.com/t/dev-ex-support-help-being-ignored/4996058",
       "title": "Dev-ex support help being ignored",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996133:1",
-      "url": "https://devforum.roblox.com/t/shopify%E2%80%93roblox-commerce-connection-failing-stuck-on-verification-or-%E2%80%9Cunknown-error%E2%80%9D/4996133",
-      "title": "Shopify–Roblox Commerce Connection Failing: Stuck on Verification or “Unknown Error”",
       "source": "roblox-devforum-latest",
       "published": "2026-11-19",
       "kind": "devforum",
@@ -4799,17 +4749,6 @@
       "key": "devforum:4996179:1",
       "url": "https://devforum.roblox.com/t/mass-wave-of-false-moderation-on-images-for-sexual-content-and-nudity/4996179",
       "title": "Mass wave of false moderation on images for Sexual Content and Nudity",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996190:1",
-      "url": "https://devforum.roblox.com/t/tweak-the-color-of-mark-tags/4996190",
-      "title": "Tweak the color of tags",
       "source": "roblox-devforum-latest",
       "published": "2026-11-19",
       "kind": "devforum",
@@ -4854,28 +4793,6 @@
       "key": "devforum:4996878:1",
       "url": "https://devforum.roblox.com/t/why-do-i-still-need-to-pay-to-publish-a-game-if-i-have-roblox-plus/4996878",
       "title": "Why do i still need to pay to publish a game if i have Roblox plus?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996887:1",
-      "url": "https://devforum.roblox.com/t/having-a-group-selected-shows-an-error-on-devex-page-likely-due-to-wallet/4996887",
-      "title": "Having a group selected shows an error on DevEx page (likely due to wallet)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996898:1",
-      "url": "https://devforum.roblox.com/t/devex-cashout-pending-since-a-month-even-after-receiving-my-money/4996898",
-      "title": "DevEx Cashout Pending since a month even after receiving my money",
       "source": "roblox-devforum-latest",
       "published": "2026-11-19",
       "kind": "devforum",
@@ -6831,6 +6748,61 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5014154:1",
+      "url": "https://devforum.roblox.com/t/avatar-preview-and-profile-banneravatar-fail-to-render-on-the-roblox-website/5014154",
+      "title": "Avatar preview and profile banner/avatar fail to render on the Roblox website",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5014238:1",
+      "url": "https://devforum.roblox.com/t/bug-report-%E2%80%93-intermittent-robloxcom-website-loading-issue/5014238",
+      "title": "Bug Report – Intermittent roblox.com Website Loading Issue",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5014313:1",
+      "url": "https://devforum.roblox.com/t/unable-to-sell-ugc-limiteds-with-plus-days-trial/5014313",
+      "title": "Unable to sell UGC limiteds with Plus Days trial",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5014319:1",
+      "url": "https://devforum.roblox.com/t/it%E2%80%99s-been-3-months-since-my-account-got-locked-no-help-from-support/5014319",
+      "title": "It’s been 3 months since my account got locked - no help from support",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5014418:1",
+      "url": "https://devforum.roblox.com/t/unable-to-publish-game-to-playtesters-while-group-owner-is-terminated/5014418",
+      "title": "Unable to publish game to PLAYTESTERS while group owner is terminated",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn?oc=5",
       "title": "YorusDevs - X",
@@ -6882,6 +6854,19 @@
       "published": "2026-11-28",
       "kind": "index-only",
       "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE00WkFKLU8xakxwbmxrVEp3NXNYdVNxNTBaanFvQTB3cUNZLUJYYlJJV0x6bjRJVHp0T1l6d09KLTRuT25TR3Q2QjltakJfWVRLZUZpR0h3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00WkFKLU8xakxwbmxrVEp3NXNYdVNxNTBaanFvQTB3cUNZLUJYYlJJV0x6bjRJVHp0T1l6d09KLTRuT25TR3Q2QjltakJfWVRLZUZpR0h3?oc=5",
+      "title": "I Bought Everything in the Turkey Shop #robloxedits - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-02",
+      "kind": "index-only",
+      "signals": [
+        "UI and menus"
+      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
@@ -7457,6 +7442,19 @@
       "published": "2026-11-27",
       "kind": "index-only",
       "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiqAFBVV95cUxOeGdRWDQtUlZCaEFnS2xVQllOTC1GUUl5TXdKNGlEbUUzcmZtekRRX3JNaUZCSWh2Q3Z3T3N0S3FzY3NucmdxYU0xcTFuQmpyRlJoYzVCUUU0RFM2VWFtRzJCVmREQ1Exdi02LS01bjdDSEFYenF0UVBFVDRiNHdkSXF0bzJHWEhmMjRFcFVFT2Jfb2NqOVc1TkhOM2FpcllWR0wxYUJLeDg",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGdRWDQtUlZCaEFnS2xVQllOTC1GUUl5TXdKNGlEbUUzcmZtekRRX3JNaUZCSWh2Q3Z3T3N0S3FzY3NucmdxYU0xcTFuQmpyRlJoYzVCUUU0RFM2VWFtRzJCVmREQ1Exdi02LS01bjdDSEFYenF0UVBFVDRiNHdkSXF0bzJHWEhmMjRFcFVFT2Jfb2NqOVc1TkhOM2FpcllWR0wxYUJLeDg?oc=5",
+      "title": "Publish, Listen, Improve: The Feedback Loop Behind Creator Success - Roblox",
+      "source": "roblox-news",
+      "published": "2026-12-03",
+      "kind": "index-only",
+      "signals": [
+        "player feedback and marketing"
+      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
