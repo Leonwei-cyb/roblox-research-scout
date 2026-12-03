@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-02T10:05:40Z (local, ok)
+- Last run: 2026-12-03T08:18:22Z (schedule, partial)
 - Repos tracked: 416; adopt 0, needs-test 212, reject 204
 - Actionable backlog: 198
-- Feed health: ok 38
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​bfca2fd, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/e91f67d76079ae53f1348b6c4fef76b2183f1fea)
   - Pin IAPro-Community/Orquestrador-Maestro@​e91f67d, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- Issue updated: obra/superpowers #2763 Cursor Desktop never runs plugin-declared sessionStart hooks — using-superpowers bootstrap never fir
-- New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #12762 Exported session header shows fewer tokens and a lower cost than /session: cache warming, compaction
-- Issue updated: earendil-works/pi #12758 File tools drop the @​ of an existing @​types/ directory, so write puts @​types/env.d.ts in a new types
-- Issue updated: earendil-works/pi #12756 /mcp shows OAuth "Sign in" and /mcp login hints for auth.provider servers such as Radius
-- Issue updated: OpenHands/OpenHands #20224 \[Bug\]: LLM profile form always saves stream: true, ignoring its Stream switch
-- Issue updated: OpenHands/OpenHands #20223 \[Bug\]: Add secret, Add MCP and Add LLM Profile are missing when a conversation is opened by its dash
-- Issue updated: OpenHands/OpenHands #19243 \[Feature\]: Apply OpenHands tool permissions to information returned by allowed tools
-- Issue updated: OpenHands/OpenHands #16601 \[Bug\]: Analytics consent reappears sporadically
-- Issue updated: OpenHands/OpenHands #20201 \[Bug\]: GitHub worker templates are blocked on "Before you start" on a local backend
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- Release: openai/codex rust-v0.172.0 to rust-v0.173.0
-- Issue updated: openai/codex #52965 Windows Computer Use: screenshot capture times out in Notepad and Loxone
-- Issue updated: openai/codex #52319 \[Windows\]\[Computer Use\] @​oai/sky returns accessibility:null for Notepad and Calculator in a local ta
-- Issue updated: openai/codex #64194 Windows Desktop: New GPT Work Conversations Have a Permanently Disabled Send Button
-- Issue updated: openai/codex #60778 iOS Codex shows “No tasks yet” while existing conversations remain accessible through search
-- Issue updated: openai/codex #65210 \[Codex Desktop\] Possible cybersecurity false positive during local development
-- Issue updated: Shubhamsaboo/awesome-llm-apps #1409 Dashboard canvas metric tools publish non-JSON state and accept duplicate identities
-- New candidate: creosB/AI-Side-Panel-Extension (reject)
-- New candidate: Robbings/chatgpt-graph-navigator (reject)
-- New candidate: keyonzeng/prompt\_ark (reject)
-- Issue updated: ollama/ollama #20071 README: Misplaced entries in Community Integrations
-- Issue updated: ollama/ollama #20078 \[Ollama Cloud\] gemma4:31b often reports zero cached tokens after a transient suffix is removed, desp
-- Issue updated: ollama/ollama #20074 Inkling 2 Mini \(GGUF, 'inkling2\_loop' architecture\) loads but returns empty responses
-- Issue updated: ollama/ollama #8607 Add an ability to inject env variables to modelfile system message.
-- Issue updated: ollama/ollama #3369 Pull a model on start or without requiring serve
-- New candidate: e2b-dev/awesome-ai-agents (reject)
-- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
