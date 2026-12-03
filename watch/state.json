@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "99cc2a95f0f3b34dc41fa61bd816c078f5f9335c",
-      "head_subject": "API: stream itemRefs output of stream/items/ids (#9669)",
+      "head": "0f0d4622c64b22150431d0e3cad83bff0491c99a",
+      "head_subject": "Update code for PHPStan 2.3.7 (#9681)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -41,7 +41,7 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "92a113929b5d20df318f059f6b09ba32ee43b756",
+      "head": "e5077d66dd60bf180465cbc46b1f57d75dbbf3f9",
       "head_subject": "update Open Source Docs from Roblox internal teams",
       "name": "Roblox/creator-docs",
       "release_tag": "",
@@ -49,8 +49,8 @@
       "url": "https://github.com/Roblox/creator-docs"
     },
     "Roblox/luau": {
-      "head": "48dedaff5ade47b47443f17075c4d070077687e4",
-      "head_subject": "Narrow select's first argument to number \\| \"#\" (#3081)",
+      "head": "508b53f914db16129e0dd479d6b4524dd182d81a",
+      "head_subject": "Fix table constant folding with if local and while local (#3166)",
       "name": "Roblox/luau",
       "release_tag": "0.748",
       "release_url": "https://github.com/luau-lang/luau/releases/tag/0.748",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "cd0d917542f2e5047352fc0bd7a1a488605d039a",
+      "head": "90f2d5e40df33e2280dce0f5324c66e3ca368f9d",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.334",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "release_tag": "v2.1.335",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "387ebbaf2516df69740c7e3e9eedbca7c62a20bb",
-      "head_subject": "Restock - Price parsing: dotted thousands (\"1.299.000\"), Indian grouping (\"1,29,900\") and dotted currency abbreviations (\"Rs. 1299\") (#4864)",
+      "head": "ea9505b1194d72bf4613ba13e822a087d5a524a2",
+      "head_subject": "Security - A proxy or browser added in Settings may not be at a private address, notifications: the private address limit is for every service (#4867, #4866)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.1",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.1",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "abd187bdc55a9e6ebaf96fa0c6e142efd21a769d",
-      "head_subject": "MLX: version bump (#20088)",
+      "head": "bb0a02c2803f90c8cad99d7bf0d03cdbc700ae7c",
+      "head_subject": "app: remove Claude and ChatGPT switches from the macOS menu bar (#20015)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.19",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",

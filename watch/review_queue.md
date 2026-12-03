@@ -12,7 +12,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 ## UI / menus / effects
 
 - **[Main Menu UI (unfinished)](https://devforum.roblox.com/t/main-menu-ui-unfinished/5009403)** — Public text/page, video not confirmed
-- **[\[Studio Beta\] UI Particles](https://devforum.roblox.com/t/studio-beta-ui-particles/4996850)** — Public text/page, video not confirmed
+- **[\[Studio Beta\] AnimatedImage: Bring Your 2D Animations to Roblox](https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654)** — Public text/page, video not confirmed
 
 ## 3D / models / environments
 

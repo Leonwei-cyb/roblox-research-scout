@@ -4,22 +4,22 @@
 
 | Classification | Entries |
 |---|---:|
-| original video/post URL (unwatched) | 10 |
-| public metadata / page | 540 |
-| indexed redirect (not original) | 50 |
+| original video/post URL (unwatched) | 12 |
+| public metadata / page | 536 |
+| indexed redirect (not original) | 52 |
 | promotional / risky title | 0 |
 | invalid | 0 |
 
 Total sampled entries: **600**.
-Direct-original share: **1.7%** (still unwatched).
-Indexed redirects: **50**. They require primary-source verification.
+Direct-original share: **2.0%** (still unwatched).
+Indexed redirects: **52**. They require primary-source verification.
 
 ## Active configured sources
 
 The store keeps history from feeds that are no longer polled; this section counts only feeds in watch/feeds.json today.
 
-Active-source entries: **600**; direct originals **10**; indexed redirects **50**.
-Active-source direct-original share: **1.7%** (still unwatched).
+Active-source entries: **600**; direct originals **12**; indexed redirects **52**.
+Active-source direct-original share: **2.0%** (still unwatched).
 Entries from paused/unconfigured sources: **0**.
 
 ## Indexed redirects by publisher
@@ -28,10 +28,10 @@ Google News redirect links are not resolved: the current article format needs Go
 
 | Publisher | Redirects |
 |---|---:|
-| www.instagram.com | 18 |
+| www.instagram.com | 19 |
 | www.youtube.com | 13 |
 | www.tiktok.com | 10 |
-| x.com | 4 |
+| x.com | 5 |
 | shattered.io | 2 |
 | cwibc.co.id | 1 |
 | explainx.ai | 1 |
