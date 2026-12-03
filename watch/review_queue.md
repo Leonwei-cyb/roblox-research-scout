@@ -23,4 +23,4 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 ## Claude / automation / testing
 
 - **[(Studio MCP) crashes Studio with STATUS_STACK_OVERFLOW on deeply nested Luau source](https://devforum.roblox.com/t/studio-mcp-crashes-studio-with-statusstackoverflow-on-deeply-nested-luau-source/5010839)** — Public text/page, video not confirmed
-- **[Studio MCP Server Updates: Video Capture, save_place, and submit_feedback](https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177)** — Public text/page, video not confirmed
+- **[Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation](https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640)** — Public text/page, video not confirmed

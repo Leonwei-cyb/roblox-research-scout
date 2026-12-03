@@ -3,14 +3,14 @@
 **Current stage: metadata triage only. No video watched, game tested, model inspected, or verified design finding.**
 This is a bounded reading queue, not an instruction to copy assets or automatically edit a Roblox game.
 
-Indexed entries: 595; direct candidates: 541;
+Indexed entries: 595; direct candidates: 542;
 Inspected videos: **0**; verified gameplay findings: **0**.
 
 On hold, NOT current work: Cat Magic. Their older report files are historical only.
 
 ## Highest-value source checks
 
-- **P0 · first-session and mobile:** [Can't buy 12 month roblox plus on mobile/website](https://devforum.roblox.com/t/cant-buy-12-month-roblox-plus-on-mobilewebsite/4996961)
+- **P0 · first-session and mobile:** [Stopping mobile joystick movement in my UI?](https://devforum.roblox.com/t/stopping-mobile-joystick-movement-in-my-ui/4998717)
   - devforum · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
 - **P1 · UI and menus:** [\[HIRING\] UI/UX Designer for Football X \|Madden-Inspired Sports UI \|](https://devforum.roblox.com/t/hiring-uiux-designer-for-football-x-madden-inspired-sports-ui/4999594)
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?

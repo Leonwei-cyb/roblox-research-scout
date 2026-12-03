@@ -1,12 +1,5 @@
 {
   "seen": [
-    "bb320047065b1cda6eea273f",
-    "38907fb55397a4eec373c55d",
-    "13a13fb355575ebc60e5ab1e",
-    "7e3079f01257be9baa0ff07f",
-    "06d8e42de02c0c23f89855ca",
-    "3a84edabe63caae8d874b1d2",
-    "2a0f8bd010d13a91c9dd1920",
     "5e1a0f21e815fb253ca5e4c5",
     "5fb6561d1e7dfffd0dd917a8",
     "7ec0d7a3faffa8c053d1c098",
@@ -3999,7 +3992,14 @@
     "02b1a97de41ae6ffdaf6bb84",
     "6ce998fb310aed9e36851137",
     "6e5fb94c7d0f3f98e326950a",
-    "1adf1d1bfe5fb1cff4dc96b9"
+    "1adf1d1bfe5fb1cff4dc96b9",
+    "15feb7b2a59609ef4ec6ee1f",
+    "3ec82af26c7ba635ab8a7d35",
+    "6f3a1ee5329d66192409b666",
+    "3e77d59b1af5f6199fd6f847",
+    "fe7c100ccb8680585c80decc",
+    "78710146fd0e4aaea1cab4e8",
+    "d910736f7aa3c6d399cb5c4f"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/dynamic-resolution-scaling-forces-blurry-low-resolution-rendering-on-graphics-quality-levels-1%E2%80%939-and-studio-levels-1%E2%80%9320/5012972.rss",
       "id": "ff028c047d524f10ac32ee0f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "PlayerExitReason is \"CreatorKick\" when suspended for an avatar",
+      "url": "https://devforum.roblox.com/t/playerexitreason-is-creatorkick-when-suspended-for-an-avatar/5014534",
+      "published": "2026-12-03",
+      "excerpt": "When Roblox suspends a user because their avatar breaks the rules, their PlayerExitReason is incorrectly set to CreatorKick (or a new one made specifically for this scenario, since it’s not possible to detect this right now) instead of PlatformKick Expected behavior PlayerExitReason should be Platfo",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/playerexitreason-is-creatorkick-when-suspended-for-an-avatar/5014534.rss",
+      "id": "fe7c100ccb8680585c80decc"
     },
     {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
@@ -4048,6 +4060,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/instance-picker-causes-crash/5013028.rss",
       "id": "de3f74a25f6ab28f75cc177d"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "New ImageCombineType Modes for EditableImage",
+      "url": "https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489",
+      "published": "2026-12-03",
+      "excerpt": "Key Takeaways EditableImage’s drawing API methods now support new blend modes with the addition of seven additional options to Enum.ImageCombineType. You can also pass in an `Enum.ImageAlphaType` option to these methods to choose whether the blend operation applies to the color channels, alpha chann",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489.rss",
+      "id": "d910736f7aa3c6d399cb5c4f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4182,6 +4206,30 @@
       "id": "80919e9a10b89480e61c4859"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Server authority and Responsive Knockbacks/Hit Detection",
+      "url": "https://devforum.roblox.com/t/server-authority-and-responsive-knockbackshit-detection/5014530",
+      "published": "2026-12-03",
+      "excerpt": "Hello, I’ve been experimenting with server authority aiming to reap the benefits of it’s inherent anti cheat, client prediction and responsive player input. However I’m still new to it, and don’t know the best approaches/techniques for certain things, specifically knockbacks, In the images below, I’",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/server-authority-and-responsive-knockbackshit-detection/5014530.rss",
+      "id": "78710146fd0e4aaea1cab4e8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Free collection of sounds & vfx textures",
+      "url": "https://devforum.roblox.com/t/free-collection-of-sounds-vfx-textures/5014584",
+      "published": "2026-12-03",
+      "excerpt": "Hello everyone! I recently built a website where I collect all the SFX and VFX textures I find. You don’t have to download anything or re-upload it to your own account: every sound and texture is handpicked from Roblox’s Creator Store, so you can use the ids straight away. I’ve also added an MCP ser",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/free-collection-of-sounds-vfx-textures/5014584.rss",
+      "id": "6f3a1ee5329d66192409b666"
+    },
+    {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
       "category": "youtube",
@@ -4256,6 +4304,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Unable to purchase Roblox plus",
+      "url": "https://devforum.roblox.com/t/unable-to-purchase-roblox-plus/5014608",
+      "published": "2026-12-03",
+      "excerpt": "So as a developer I need to have Roblox plus, but unfortunately it won’t let me purchase it. I’ve tried on mobile and PC, and either way it won’t work. On mobile: The page just doesn’t open, I click subscribe and click the 5$ a month option and it just closes (not the app, but the purchase menu. On ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unable-to-purchase-roblox-plus/5014608.rss",
+      "id": "3ec82af26c7ba635ab8a7d35"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Luau cannot assign \"game:GetService(\"...\")",
+      "url": "https://devforum.roblox.com/t/luau-cannot-assign-gamegetservice/5014565",
+      "published": "2026-12-03",
+      "excerpt": "I’ve got a problem on Luau scripting. The output says “…: TypeError: Unknown global ‘game’; consider assigning it first.” I cannot run this “ServerScriptStorage” or “Players” on Roblox Luau. 3 posts - 3 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/luau-cannot-assign-gamegetservice/5014565.rss",
+      "id": "3e77d59b1af5f6199fd6f847"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Question about module scripts/oop",
       "url": "https://devforum.roblox.com/t/question-about-module-scriptsoop/5014417",
       "published": "2026-12-03",
@@ -4310,6 +4382,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/unable-to-sell-ugc-limiteds-with-plus-days-trial/5014313.rss",
       "id": "16cb9bc569e80bca3d6216d5"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation",
+      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640",
+      "published": "2026-12-03",
+      "excerpt": "Key Takeaways Your agent can now use more of Open Cloud, including legacy APIs. New scopes show up as soon as they’re released. A new Skill helps your agent find and fix avatar item validation errors. Hi Creators, Today we’re shipping two updates to the Studio MCP Server. Expanding Open Cloud Access",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640.rss",
+      "id": "15feb7b2a59609ef4ec6ee1f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11104,90 +11188,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/potential-vulnerability-regarding-roblox-players-accounts-credentials/4996969.rss",
       "id": "90bbf7a14139b8f9ff893b31"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Can't buy 12 month roblox plus on mobile/website",
-      "url": "https://devforum.roblox.com/t/cant-buy-12-month-roblox-plus-on-mobilewebsite/4996961",
-      "published": "2026-11-19",
-      "excerpt": "I’ve tried to buy Roblox Plus today. Upon selecting the “try it for free” option and selecting the 12-month plan, it just doesn’t click on mobile (only the button with the 1-month option works, the others don’t click), and on the website I can’t select PayPal for any option. I use Firefox on macOS, ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/cant-buy-12-month-roblox-plus-on-mobilewebsite/4996961.rss",
-      "id": "906c1a7c2686cb49d55b769b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "All violative content removed but game is still restricted?",
-      "url": "https://devforum.roblox.com/t/all-violative-content-removed-but-game-is-still-restricted/4996178",
-      "published": "2026-11-19",
-      "excerpt": "I’ve removed all violative content from my game but the game is still restricted in the Russian Federation & Middle East. This is extremely frustrating Expected behavior I expect this bar to be gone and the game to be playable everywhere Page URL: https://create.roblox.com/dashboard/creations/experi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/all-violative-content-removed-but-game-is-still-restricted/4996178.rss",
-      "id": "8e41414778467b9fe48b031a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How Disable Chatting Friends Tab?",
-      "url": "https://devforum.roblox.com/t/how-disable-chatting-friends-tab/4996519",
-      "published": "2026-11-19",
-      "excerpt": "How to Disable Chatting Friends Tab? This Tab Blocking My Game’s Chatting Tab. I disabled ChannelTabsConfiguration and using my own script with automatic changing Chat Channel. but this Friends Tab Blocking my Game’s Chatting System. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-disable-chatting-friends-tab/4996519.rss",
-      "id": "85371e454a87f7c258dcd7ad"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Sharper Web Play Rendering With WebGPU",
-      "url": "https://devforum.roblox.com/t/sharper-web-play-rendering-with-webgpu/4996719",
-      "published": "2026-11-19",
-      "excerpt": "Key Takeaways Web Play now uses WebGPU, which improves many of the rendering issues you reported, including distorted avatars and blurry menu icons. Hi Creators, Thank you to everyone who has been testing their games on the web since we launched the Creator Beta on Oct 29. Many of you reported missi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/sharper-web-play-rendering-with-webgpu/4996719.rss",
-      "id": "792f21b5b90ee51987c30cd3"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Only Today with brockodile in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XTnhkbUZLMjllTTVyQi1kaXhxUkhMZ251cm4wZDJNRF8xczBwQzZFTW94MFVmUUlrYkxhamFkeVZ1T25MYWtrekl1REptc0hJbDBaaFRn?oc=5",
-      "published": "2026-11-19",
-      "excerpt": "Only Today with brockodile in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "7419b2c88e3f2beaacb62361"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "[Studio Beta] UI Particles",
-      "url": "https://devforum.roblox.com/t/studio-beta-ui-particles/4996850",
-      "published": "2026-11-19",
-      "excerpt": "Key Takeaways ParticleEmitter2D is a new UI modifier that lets you emit fully customizable 2D particles from any GuiObject to add sparkle, feedback, and polish to your UI. Enable it via File > Beta Features > UI Particles . Hi Creators! For years, adding particle effects to your UI meant either hack",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-beta-ui-particles/4996850.rss",
-      "id": "6b902d80f7b7bff994ca986a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Collections: How to Write Efficient Queries",
-      "url": "https://devforum.roblox.com/t/collections-how-to-write-efficient-queries/4996848",
-      "published": "2026-11-19",
-      "excerpt": "This guide starts with quick tips for writing efficient queries, then breaks down what each filter costs and why, and ends by revisiting the example queries from Collections: How to group Instances with query patterns through the performance lens. If you haven’t used Collections yet, start there, si",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/collections-how-to-write-efficient-queries/4996848.rss",
-      "id": "5eb0daac73e9fd12c6070847"
     }
   ]
 }

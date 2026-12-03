@@ -83,21 +83,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4996850:1",
-      "url": "https://devforum.roblox.com/t/studio-beta-ui-particles/4996850",
-      "title": "[Studio Beta] UI Particles",
-      "source": "roblox-devforum-updates",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4998709:1",
       "url": "https://devforum.roblox.com/t/acs-workbench-a-plugin-for-setting-up-acs-201-guns-looking-for-feedback/4998709",
       "title": "ACS Workbench: a plugin for setting up ACS 2.0.1 guns (looking for feedback)",
@@ -212,20 +197,6 @@
       "signals": [
         "UI and menus",
         "tools and performance"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996961:1",
-      "url": "https://devforum.roblox.com/t/cant-buy-12-month-roblox-plus-on-mobilewebsite/4996961",
-      "title": "Can't buy 12 month roblox plus on mobile/website",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "building and purchases"
       ],
       "score": 8,
       "evidence": "UNVIEWED_METADATA"
@@ -674,6 +645,21 @@
         "first-session and mobile",
         "world and visual design",
         "player feedback and marketing"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5014608:1",
+      "url": "https://devforum.roblox.com/t/unable-to-purchase-roblox-plus/5014608",
+      "title": "Unable to purchase Roblox plus",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "building and purchases",
+        "UI and menus"
       ],
       "score": 7,
       "evidence": "UNVIEWED_METADATA"
@@ -1328,6 +1314,34 @@
       "key": "devforum:5014304:1",
       "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-code-advice-on-what-to-learn-next/5014304",
       "title": "Looking for feedback on my code & advice on what to learn next",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5014530:1",
+      "url": "https://devforum.roblox.com/t/server-authority-and-responsive-knockbackshit-detection/5014530",
+      "title": "Server authority and Responsive Knockbacks/Hit Detection",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5014565:1",
+      "url": "https://devforum.roblox.com/t/luau-cannot-assign-gamegetservice/5014565",
+      "title": "Luau cannot assign \"game:GetService(\"...\")",
       "source": "roblox-devforum-latest",
       "published": "2026-12-03",
       "kind": "devforum",
@@ -3015,6 +3029,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5014584:1",
+      "url": "https://devforum.roblox.com/t/free-collection-of-sounds-vfx-textures/5014584",
+      "title": "Free collection of sounds & vfx textures",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5014640:1",
+      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640",
+      "title": "Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:4998199:1",
       "url": "https://devforum.roblox.com/t/weekly-recap-november-16%E2%80%9320-2026/4998199",
       "title": "Weekly Recap: November 16–20, 2026",
@@ -3549,45 +3589,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996519:1",
-      "url": "https://devforum.roblox.com/t/how-disable-chatting-friends-tab/4996519",
-      "title": "How Disable Chatting Friends Tab?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996719:1",
-      "url": "https://devforum.roblox.com/t/sharper-web-play-rendering-with-webgpu/4996719",
-      "title": "Sharper Web Play Rendering With WebGPU",
-      "source": "roblox-devforum-updates",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996848:1",
-      "url": "https://devforum.roblox.com/t/collections-how-to-write-efficient-queries/4996848",
-      "title": "Collections: How to Write Efficient Queries",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4727,17 +4728,6 @@
       "key": "devforum:4996058:1",
       "url": "https://devforum.roblox.com/t/dev-ex-support-help-being-ignored/4996058",
       "title": "Dev-ex support help being ignored",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996178:1",
-      "url": "https://devforum.roblox.com/t/all-violative-content-removed-but-game-is-still-restricted/4996178",
-      "title": "All violative content removed but game is still restricted?",
       "source": "roblox-devforum-latest",
       "published": "2026-11-19",
       "kind": "devforum",
@@ -6803,6 +6793,28 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5014489:1",
+      "url": "https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489",
+      "title": "New ImageCombineType Modes for EditableImage",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5014534:1",
+      "url": "https://devforum.roblox.com/t/playerexitreason-is-creatorkick-when-suspended-for-an-avatar/5014534",
+      "title": "PlayerExitReason is \"CreatorKick\" when suspended for an avatar",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-03",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn?oc=5",
       "title": "YorusDevs - X",
@@ -7131,19 +7143,6 @@
       "published": "2026-11-29",
       "kind": "index-only",
       "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9XTnhkbUZLMjllTTVyQi1kaXhxUkhMZ251cm4wZDJNRF8xczBwQzZFTW94MFVmUUlrYkxhamFkeVZ1T25MYWtrekl1REptc0hJbDBaaFRn",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XTnhkbUZLMjllTTVyQi1kaXhxUkhMZ251cm4wZDJNRF8xczBwQzZFTW94MFVmUUlrYkxhamFkeVZ1T25MYWtrekl1REptc0hJbDBaaFRn?oc=5",
-      "title": "Only Today with brockodile in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-11-19",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
