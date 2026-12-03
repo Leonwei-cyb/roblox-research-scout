@@ -1,5 +1,4 @@
 {
-  "deferred_until": "2026-12-03T08:19:22Z",
   "etags": {
     "https://api.github.com/repos/NateBJones-Projects/OB1/git/trees/238df6cefd307745d1fe49d10b96797903bf25ac?recursive=1": {
       "data": {
@@ -216,19 +215,6 @@
       },
       "etag": "\"4e7ffa328b885aa14e7f1780e5d4f6d119bbf0bd31eaacc166a0b20ab4c59b01\""
     },
-    "https://api.github.com/repos/e2b-dev/awesome-ai-agents/git/trees/9596ab1e69fbbb6c95291141c8dab5c181083216?recursive=1": {
-      "data": {
-        "manifests": [],
-        "readme": [
-          "README.md"
-        ],
-        "sources": [],
-        "tests": 0,
-        "tests_sample": [],
-        "truncated": false
-      },
-      "etag": "\"6a3e76892ef4731d888f967edafb354c399887a479abe12e94317d5d50fd5f19\""
-    },
     "https://api.github.com/repos/keyonzeng/prompt_ark/git/trees/8d4c1b36fd11bc0cf653c3b95cbca276c9c95ccb?recursive=1": {
       "data": {
         "manifests": [
@@ -250,7 +236,7 @@
       },
       "etag": "\"518e0f0b7921e1bec497e1303f75d9cd2dd637ffc85477c64ef5af4861edac00\""
     },
-    "https://api.github.com/repos/kyrolabs/awesome-agents/git/trees/331d917f93d2ec1a031c9e6422561e6be3bc4de8?recursive=1": {
+    "https://api.github.com/repos/kyrolabs/awesome-agents/git/trees/187661b5798400f00a825d60a7665b0e93a0f0b9?recursive=1": {
       "data": {
         "manifests": [],
         "readme": [
@@ -261,9 +247,9 @@
         "tests_sample": [],
         "truncated": false
       },
-      "etag": "\"9021774a22b7e4d69cfc584383578ce86aba7bd59fdd00566d3052d01ef45253\""
+      "etag": "\"0cf59034734bed2ae875618c1cb50bb57ac4cac4ec3e1b3e2082382e7f5cbda2\""
     },
-    "https://api.github.com/repos/ollama/ollama/git/trees/abd187bdc55a9e6ebaf96fa0c6e142efd21a769d?recursive=1": {
+    "https://api.github.com/repos/ollama/ollama/git/trees/6d9b5e76be094a2c85afe29a4da29bed4cc2b20b?recursive=1": {
       "data": {
         "manifests": [
           "go.mod"
@@ -274,10 +260,10 @@
         "sources": [
           "integration/max_queue_test.go",
           "middleware/responses_input_content_test.go",
+          "mlxrunner/grounding_dispatch_test.go",
           "openai/responses_input_content_test.go",
           "app/store/database.go",
-          "app/store/database_test.go",
-          "app/tools/browser.go"
+          "app/store/database_test.go"
         ],
         "tests": 22,
         "tests_sample": [
@@ -289,8 +275,21 @@
         ],
         "truncated": false
       },
-      "etag": "\"caae09c4f04d00613c1073cf6f4e3d0fdcadc9f53a5a3f35c3a3fb349b11f55a\""
+      "etag": "\"1235218a0c2eecb626b1480965e4c7c70dd09a0b046f49ee75fa9d5aea77301b\""
+    },
+    "https://api.github.com/repos/taishi-i/awesome-ChatGPT-repositories/git/trees/a798d8656b1efb6eec296d46c6be76816492b5c8?recursive=1": {
+      "data": {
+        "manifests": [],
+        "readme": [
+          "README.md"
+        ],
+        "sources": [],
+        "tests": 0,
+        "tests_sample": [],
+        "truncated": false
+      },
+      "etag": "\"d370e2ea266e87a08678752039861da5a80f8bafc112bfe274725300b2f34cb5\""
     }
   },
-  "last_run": "2026-12-03T08:18:22Z"
+  "last_run": "2026-12-03T21:16:20Z"
 }
