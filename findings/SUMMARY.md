@@ -3,9 +3,9 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-03T21:16:20Z (local, ok)
-- Repos tracked: 409; adopt 0, needs-test 214, reject 195
-- Actionable backlog: 200
+- Last run: 2026-12-04T03:27:43Z (local, ok)
+- Repos tracked: 406; adopt 0, needs-test 216, reject 190
+- Actionable backlog: 202
 - Feed health: ok 38
 - Coverage: polling snapshots every few hours, **not** continuous.
 
@@ -19,8 +19,8 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin 777genius/universal-agent-plugins@​8a4e4b1, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [agent-sh/agentsys](https://github.com/agent-sh/agentsys/tree/ce58913304d88a1d1a0513e1837ae43c33f5f6f5)
   - Pin agent-sh/agentsys@​ce58913, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-- **Wheel** · score 100 · [alamops/agetor](https://github.com/alamops/agetor/tree/5bd0a38126c744be4702114b46ec2caa9c30c8cd)
-  - Pin alamops/agetor@​5bd0a38, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+- **Wheel** · score 100 · [alamops/agetor](https://github.com/alamops/agetor/tree/e359ff066c00cfa092612b89c300eb9d6d098ef8)
+  - Pin alamops/agetor@​e359ff0, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [AmethystLuna/embedded-workbench](https://github.com/AmethystLuna/embedded-workbench/tree/e3798daa8059892e2298a5d1741203afa015698b)
   - Pin AmethystLuna/embedded-workbench@​e3798da, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Work/dashboard** · score 100 · [antropos17/Aegis](https://github.com/antropos17/Aegis/tree/37e6a6a9846aa04e03294bfc94d4e7e3e4cfc062)
@@ -31,42 +31,42 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin awslabs/cli-agent-orchestrator@​26b4ae6, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **hub** · score 100 · [Chrrxs/robloxstudio-mcp](https://github.com/Chrrxs/robloxstudio-mcp/tree/04bbf9d6e7b75e9483165bc1bcbca1129ee262f3)
   - Pin Chrrxs/robloxstudio-mcp@​04bbf9d, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Roblox game QA and evidence capture.
-- **Wheel** · score 100 · [escoffier-labs/brigadestack](https://github.com/escoffier-labs/brigadestack/tree/bfca2fddb6baedb4ef84a3703ac77c2a58e7bd0b)
-  - Pin escoffier-labs/brigadestack@​bfca2fd, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+- **Wheel** · score 100 · [escoffier-labs/brigadestack](https://github.com/escoffier-labs/brigadestack/tree/46d37bbba4b62c2f30ed603c8e2aeb72dcfdf0bd)
+  - Pin escoffier-labs/brigadestack@​46d37bb, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/e91f67d76079ae53f1348b6c4fef76b2183f1fea)
   - Pin IAPro-Community/Orquestrador-Maestro@​e91f67d, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 
 ## Changes this run
 
-- Issue updated: open-mercato/cezar #2620 Turn off notch notifications
-- Issue updated: open-mercato/cezar #1286 Changes tab: reveal a comment from the URL on the diff's ready signal instead of polling
-- Issue updated: open-mercato/cezar #1923 Fix: files the agent links in chat are unreachable when gitignored, and the agent repeats the dead l
-- Issue updated: open-mercato/cezar #690 Implement: acknowledge informational needs-you states on task open
-- Issue updated: open-mercato/cezar #1489 Feat: machine-readable code and data on step-level lifecycle events
 - Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- Issue updated: obra/superpowers #2771 writing-plans: Self-Review never asks the planner to run the check commands the plan names
-- Issue updated: obra/superpowers #2765 Hermes: using-superpowers bootstrap is lost after context compaction \(never re-injected\)
-- Issue updated: obra/superpowers #2342 executing-plans: task-done ledgers the last log line as the test result, so 'node --test' runs recor
-- Issue updated: obra/superpowers #2768 writing-plans: plan header hard-codes "subagent-driven-development \(recommended\)", contradicting the
-- Issue updated: obra/superpowers #2766 Feature: Add Workflow for Manual Version Bumps
 - New candidate: steipete/pi-mono (reject)
-- Release: earendil-works/pi v1.7.0 to v1.8.0
 - Issue updated: earendil-works/pi #12807 Each registerProvider call triggers a full model-runtime refresh
-- Issue updated: earendil-works/pi #12713 Session /mcp changes to an extension-registered server are lost when the extension re-registers it
-- Issue updated: earendil-works/pi #10640 Fullscreen TUI: middle-click is swallowed with no fallback \(composer paste and legacy overlay compon
-- Issue updated: earendil-works/pi #11071 ai: preserve structured provider failure metadata through AssistantMessage
-- Issue updated: earendil-works/pi #10162 Too many input images stop the agent task
-- Issue updated: ComposioHQ/awesome-claude-skills #2533 Skill submission: ai-project-architect \(Development & Code Tools\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2532 Skill submission: PixVibe \(Creative & Media\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2531 Skill submission: data-broker-removal \(Security & Systems\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2530 Add Code Review Lite to Development & Code Tools
-- Issue updated: ComposioHQ/awesome-claude-skills #2529 Skill submission: Aletse \(Development & Code Tools\)
-- Release: OpenHands/OpenHands v1.47.0 to v1.48.0
-- Issue updated: OpenHands/OpenHands #20302 Add AtomCode as a first-class ACP provider
+- Issue updated: OpenHands/OpenHands #20309 Cloud workspace not opening
+- Issue updated: OpenHands/OpenHands #20306 OpenHands Cloud – All LLM Models Returning Invalid or Expired API Key
 - Issue updated: OpenHands/OpenHands #20298 \[Feature\]: Show Runtime options as disabled with tooltip when not available
-- Issue updated: OpenHands/OpenHands #17112 \[Bug\]: Electron windows can navigate off the loopback app \(main window, redirects, nested popups\)
-- Issue updated: OpenHands/OpenHands #17505 Scoped API keys for Agent Server: admin / write / read
-- Issue updated: OpenHands/OpenHands #17090 \[Feature\]: Support resource limits \(CPU/Memory\) for local Docker sandboxes
+- Issue updated: OpenHands/OpenHands #20307 \[Feature\]: Sign in with Groundbox and run the agent server in a Groundbox sandbox \(desktop\)
+- Issue updated: OpenHands/OpenHands #20070 \[Feature\]: Show message timestamps and assistant reply duration in chat
 - New candidate: modelcontextprotocol/servers (reject)
+- New candidate: anthropics/claude-code (reject)
+- Release: openai/codex rust-v0.173.0 to rust-v0.174.0
+- Issue updated: openai/codex #65598 \[ChatGPT Work/macOS\] Existing local chat cannot write to added project folder \(26.1117.41037\)
+- Issue updated: openai/codex #65619 \[Windows\]\[Dots\] ChatGPT desktop app freezes for \~15 seconds when opening Dot notifications
+- Issue updated: openai/codex #44517 \[Windows Desktop\] Stale HTTP\_PROXY/HTTPS\_PROXY in \~/.codex/.env causes infinite Reconnecting loop an
+- Issue updated: openai/codex #24295 Codex desktop sidebar should support Connection → Project → Thread grouping for remote hosts
+- Issue updated: openai/codex #35940 Windows: codex sandbox leaks one logon session per invocation \(lsass grows until reboot\)
+- Issue updated: rojo-rbx/rojo #1377 Rojo crashing randomly
+- New candidate: creosB/AI-Side-Panel-Extension (reject)
+- New candidate: Robbings/chatgpt-graph-navigator (reject)
+- New candidate: keyonzeng/prompt\_ark (reject)
+- Release: ollama/ollama v0.40.19 to v0.40.20
+- Issue updated: ollama/ollama #20153 Runner heap grows without bound under short text-only /api/chat requests \(qwen3.5:2b with mmproj, ma
+- Issue updated: ollama/ollama #16826 first download then clean up old version
+- Issue updated: ollama/ollama #20141 Qwen2.5-Coder 7B warm-up crashes with bundled CUDA 13 but passes with CUDA 12.8 on RTX 3080 Ti Lapto
+- Issue updated: ollama/ollama #20134 Make YaRN optional on qwen3.5 / Download older model revisions
+- Issue updated: ollama/ollama #19976 hf.co/…:Q2\_0 pulls the PQ2\_0.gguf file when both exist \(substring match\)
+- New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
+- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
+- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
+- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).

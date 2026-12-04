@@ -2,9 +2,9 @@
 
 Problem-first GitHub search, one bounded run. Not full GitHub coverage: GitHub search returns at most 15 results per query here, ranked by GitHub's own relevance.
 
-- Run: 2026-12-03T21:14:23Z (local)
+- Run: 2026-12-04T03:26:06Z (local)
 - API calls: 51 total (graphql 7, rest 44)
-- Distinct repos found: 271; inspected: 12
+- Distinct repos found: 273; inspected: 12
 
 ## Rediscovery check (known repos were NOT used as search input)
 
@@ -25,7 +25,7 @@ Problem-first GitHub search, one bounded run. Not full GitHub coverage: GitHub s
 | 7 | [Robbings/chatgpt-graph-navigator](https://github.com/Robbings/chatgpt-graph-navigator/tree/a616cefd3fb6764ad25f0d50417fbebe14156660) @ a616cef | browser-session | reject | 90 | no license: all rights reserved, ideas only, no code reuse. browser extension manifest targets chat sites \(manifest.json\); references chat web apps: chat.openai.com, chatgpt.com; content scripts on chat sites |
 | 8 | [keyonzeng/prompt\_ark](https://github.com/keyonzeng/prompt_ark/tree/8d4c1b36fd11bc0cf653c3b95cbca276c9c95ccb) @ 8d4c1b3 | mixed | reject | 85 | no license: all rights reserved, ideas only, no code reuse. browser extension manifest targets chat sites \(manifest.json\); references chat web apps: chat.openai.com, chatgpt.com, claude.ai, gemini.google.com; content scr |
 | 9 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/b3b6915e897d44f2721144ba325d317938eb8cc0) @ b3b6915 | mixed | needs-test | 85 | drives browser sessions but also calls model APIs; check which path Leon would reuse. browser automation dependency: playwright; authenticated web session wording |
-| 10 | [ollama/ollama](https://github.com/ollama/ollama/tree/6d9b5e76be094a2c85afe29a4da29bed4cc2b20b) @ 6d9b5e7 | unknown | reject | 50 | no evidence of browser-session orchestration in README, manifests or key source. no signals |
+| 10 | [ollama/ollama](https://github.com/ollama/ollama/tree/e0e730131950d51c7a75b4381237212d9d1652e1) @ e0e7301 | unknown | reject | 50 | no evidence of browser-session orchestration in README, manifests or key source. no signals |
 | 11 | [kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agents/tree/187661b5798400f00a825d60a7665b0e93a0f0b9) @ 187661b | unknown | reject | 40 | no license: all rights reserved, ideas only, no code reuse. no signals |
 | 12 | [taishi-i/awesome-ChatGPT-repositories](https://github.com/taishi-i/awesome-ChatGPT-repositories/tree/a798d8656b1efb6eec296d46c6be76816492b5c8) @ a798d86 | api-only | reject | 40 | API-only multi-agent framework, not browser-session orchestration. needs a model API key |
 
