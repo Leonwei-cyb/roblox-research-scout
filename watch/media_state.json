@@ -1,12 +1,5 @@
 {
   "seen": [
-    "e2d0e77165f1a975b708f02f",
-    "3d4ebec52c95d5e9f4bc4eba",
-    "ac8dc1500aaf7460b5c129d4",
-    "036f6368335e7c79b6354df2",
-    "a47dadf82571db2b58434336",
-    "4494193cbb99a7fff9baf06a",
-    "fb89725c713765262eef2fd1",
     "20b47a08c7e472a48d67907a",
     "a92aa47de87d6ba90068bf94",
     "d0e6039d15110d94791c01f5",
@@ -3999,9 +3992,28 @@
     "82c1cf6b7eaba4180c669366",
     "6f7e1453ea17b46ab02c0bdf",
     "9c62631aaa716648f2d694d1",
-    "15bfc3ec7fa4195d3d897cde"
+    "15bfc3ec7fa4195d3d897cde",
+    "16e69fff28c2e1611951c5d3",
+    "d9575db02899e2791ab3de0d",
+    "7c7de78f6697517ecf4afaf2",
+    "4b84554c9ccca11a73de0660",
+    "6b97412c3f60fab676754d6d",
+    "6b5a9a77ea8564d71e07735b",
+    "429bbd7a2e6a8833c728a12a"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Specific Body Parts Not Rendering In Browser Play",
+      "url": "https://devforum.roblox.com/t/specific-body-parts-not-rendering-in-browser-play/5014872",
+      "published": "2026-12-04",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/specific-body-parts-not-rendering-in-browser-play/5014872.rss",
+      "id": "d9575db02899e2791ab3de0d"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4015,6 +4027,42 @@
       "id": "d8dbeef71e039d38b8b907c7"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Unable to log in studio - Authorize access not working",
+      "url": "https://devforum.roblox.com/t/unable-to-log-in-studio-authorize-access-not-working/5014849",
+      "published": "2026-12-04",
+      "excerpt": "one day i just randomly got logged out of my studio, i tried to use authroize access thing but been waiting for a while now and nothing happens. how do i fix this ? My account is not banned.| I tried quick login and nothing works 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unable-to-log-in-studio-authorize-access-not-working/5014849.rss",
+      "id": "7c7de78f6697517ecf4afaf2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Two issues with Upvoting / Downvoting experiences",
+      "url": "https://devforum.roblox.com/t/two-issues-with-upvoting-downvoting-experiences/5014792",
+      "published": "2026-12-04",
+      "excerpt": "Issue 1 Occassionally, when upvoting or downvoting an experience, the “Help the creator improve this experience” feedback popup does not appear. This occurs on the Roblox application. This issue means I must revoke the vote and recast it, however this is made more difficult by Issue 2. Issue 2 When ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/two-issues-with-upvoting-downvoting-experiences/5014792.rss",
+      "id": "6b97412c3f60fab676754d6d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "\"Create ad campaigns for the group\" permission missing from Creator Hub roles",
+      "url": "https://devforum.roblox.com/t/create-ad-campaigns-for-the-group-permission-missing-from-creator-hub-roles/5014813",
+      "published": "2026-12-04",
+      "excerpt": "1. What do you want to achieve? I want to grant a group member permission to access Ads Manager and create ad campaigns for a group-owned experience. 2. What is the issue? When attempting to access Ads Manager for the group, I receive the following error: Permission denied You do not have permission",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/create-ad-campaigns-for-the-group-permission-missing-from-creator-hub-roles/5014813.rss",
+      "id": "4b84554c9ccca11a73de0660"
+    },
+    {
       "source": "roblox-devforum-updates",
       "label": "Roblox updates category (availability may vary)",
       "category": "roblox_updates",
@@ -4025,6 +4073,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767.rss",
       "id": "26733b2ac084423d96c35f81"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Character briefly disappears after PreloadAsync of many meshes",
+      "url": "https://devforum.roblox.com/t/character-briefly-disappears-after-preloadasync-of-many-meshes/5014886",
+      "published": "2026-12-04",
+      "excerpt": "When a part is removed from a player’s character model, the whole character can stop rendering on that player’s screen for 2–6 frames (about 100–300 ms), then reappear it happens after calling ContentProvider:PreloadAsync on a large number of meshes (628 in the repro). With the preload disabled it n",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/character-briefly-disappears-after-preloadasync-of-many-meshes/5014886.rss",
+      "id": "16e69fff28c2e1611951c5d3"
     },
     {
       "source": "roblox-devforum-updates",
@@ -4316,6 +4376,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Assistant Version R is not very competent",
+      "url": "https://devforum.roblox.com/t/assistant-version-r-is-not-very-competent/5014693",
+      "published": "2026-12-03",
+      "excerpt": "The new assistant version I just updated to does not seem to fully understand how Roblox works. The first issue I have is that the agent is a little too dumb. I gave it a script path and asked it to read it to understand how it should implement a feature. But instead, it decides to ask me if my game",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/assistant-version-r-is-not-very-competent/5014693.rss",
+      "id": "6b5a9a77ea8564d71e07735b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Terrain Editor, Ignore Parts NOT Ignoring Parts",
       "url": "https://devforum.roblox.com/t/terrain-editor-ignore-parts-not-ignoring-parts/5012908",
       "published": "2026-12-03",
@@ -4371,6 +4443,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/unable-to-publish-game-to-playtesters-while-group-owner-is-terminated/5014418.rss",
       "id": "429f36124e90055042ea88e9"
+    },
+    {
+      "source": "roblox-news",
+      "label": "Google News indexed: Roblox Studio Creator updates MCP new feature when:7d",
+      "category": "roblox_updates",
+      "title": "Publish, Listen, Improve: The Feedback Loop Behind Creator Success - Roblox",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLW80eWdDZ2EzeXV0UnI0cDA4U1gyUzFKWG9PeEt0WW83SEluZXFkOXE5aUNrOXBzZVBDNjUwYmFjZjFIdHJGcU1Fd3FBWUVHX1BpUmRGX3hrQUFzSEwyVXBVWGphYklSdjZ6SEVRNllma0lXaXFNQjEwdHZnYl9pOXhYNWNGOFFnSmo4S1hKaU9UTHRRWEpOaVNjWXVlNVZWd3FUN3poTkM2VWFoVF94TQ?oc=5",
+      "published": "2026-12-03",
+      "excerpt": "Publish, Listen, Improve: The Feedback Loop Behind Creator Success Roblox",
+      "creator": "",
+      "publisher": "https://about.roblox.com",
+      "id": "429bbd7a2e6a8833c728a12a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11103,90 +11187,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "e9bf305776e6596ec04128cb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Why do i still need to pay to publish a game if i have Roblox plus?",
-      "url": "https://devforum.roblox.com/t/why-do-i-still-need-to-pay-to-publish-a-game-if-i-have-roblox-plus/4996878",
-      "published": "2026-11-19",
-      "excerpt": "Recently, i bought Roblox plus subscription. The free trial ended 2 days ago(i bought the cheapest one, without robux). I just checked publishing requerements tab, but it still shows that i need to pay. (dont mind the game, its just was an example) Do yall know whats the problem? am i need to wait m",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/why-do-i-still-need-to-pay-to-publish-a-game-if-i-have-roblox-plus/4996878.rss",
-      "id": "e7bdcb08a78e6f83327e8490"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Mass wave of false moderation on images for Sexual Content and Nudity",
-      "url": "https://devforum.roblox.com/t/mass-wave-of-false-moderation-on-images-for-sexual-content-and-nudity/4996179",
-      "published": "2026-11-19",
-      "excerpt": "Hi, In the past few days I received from Roblox over 100 emails with moderation report for images tied to UGC items I recently uploaded. These items all fall under the same ugc group: Capywaii - Roblox The items have been moderated (image removed) apparently for sexual content and nudity, or at leas",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/mass-wave-of-false-moderation-on-images-for-sexual-content-and-nudity/4996179.rss",
-      "id": "e5d0ce0eca610d95e3e365b5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Dev-ex support help being ignored",
-      "url": "https://devforum.roblox.com/t/dev-ex-support-help-being-ignored/4996058",
-      "published": "2026-11-19",
-      "excerpt": "I’m a returning dev-ex user, why are my support requests being ignored. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/dev-ex-support-help-being-ignored/4996058.rss",
-      "id": "e3bffeaeb3c320e991c599b2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "DevEx Request Declined Due to Missing Tipalti Registration Email",
-      "url": "https://devforum.roblox.com/t/devex-request-declined-due-to-missing-tipalti-registration-email/4996365",
-      "published": "2026-11-19",
-      "excerpt": "My first DevEx request was recently declined on November 18, 2026, for “Failed to complete Tipalti registration.” However, I’ve been waiting for the Tipalti registration email since November 1, 2026, and have yet to receive anything. As a result, I was unable to complete the registration process. Ha",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/devex-request-declined-due-to-missing-tipalti-registration-email/4996365.rss",
-      "id": "d8e7a38111726e335fc6754d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Ad integration vs a brand experience",
-      "url": "https://devforum.roblox.com/t/ad-integration-vs-a-brand-experience/4996486",
-      "published": "2026-11-19",
-      "excerpt": "Hi there, I have a question. My team was hired by a famous toy brand to create a Roblox experience for them. Do I have to regsiter the experience as “Ad Integration” ( Ad integrations | Documentation - Roblox Creator Hub )? Or it is just a IP experience which mean i don’t need to register ? Please k",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ad-integration-vs-a-brand-experience/4996486.rss",
-      "id": "d80f9ccfd8194108355f19f9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Banned by AI moderation",
-      "url": "https://devforum.roblox.com/t/banned-by-ai-moderation/4996255",
-      "published": "2026-11-19",
-      "excerpt": "1. What do you want to achieve? I want a person at Roblox to review the termination of my account (Hatsuyn) and tell me which content was flagged. If something broke the rules, I will fix it. I’m asking for the account to be restored, or at least for the permanent ban to be converted into a temporar",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/banned-by-ai-moderation/4996255.rss",
-      "id": "d79086c7e8e353a388795dc6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Welcome to Lauderville",
-      "url": "https://devforum.roblox.com/t/welcome-to-lauderville/4997013",
-      "published": "2026-11-19",
-      "excerpt": "Welcome to Lauderville! We’ve been developing an ultra realistic roleplay game called Lauderville , and we’d love to reinvent a new standard for roleplay games on Roblox. Lauderville is a fictional take on Fort Lauderdale, Florida. We’re Tsunami Experiences , and we want to share where it’s at and h",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/welcome-to-lauderville/4997013.rss",
-      "id": "d695465118a80a3469859e8b"
     }
   ]
 }

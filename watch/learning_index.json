@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 595,
+  "unique_posts": 594,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -1350,19 +1350,6 @@
         "player feedback and marketing"
       ],
       "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996486:1",
-      "url": "https://devforum.roblox.com/t/ad-integration-vs-a-brand-experience/4996486",
-      "title": "Ad integration vs a brand experience",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3042,6 +3029,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5014813:1",
+      "url": "https://devforum.roblox.com/t/create-ad-campaigns-for-the-group-permission-missing-from-creator-hub-roles/5014813",
+      "title": "\"Create ad campaigns for the group\" permission missing from Creator Hub roles",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5014849:1",
+      "url": "https://devforum.roblox.com/t/unable-to-log-in-studio-authorize-access-not-working/5014849",
+      "title": "Unable to log in studio - Authorize access not working",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:4998199:1",
       "url": "https://devforum.roblox.com/t/weekly-recap-november-16%E2%80%9320-2026/4998199",
       "title": "Weekly Recap: November 16–20, 2026",
@@ -3434,6 +3447,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5014886:1",
+      "url": "https://devforum.roblox.com/t/character-briefly-disappears-after-preloadasync-of-many-meshes/5014886",
+      "title": "Character briefly disappears after PreloadAsync of many meshes",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "player feedback and marketing"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:-_74i7eA5Xw",
       "url": "https://www.youtube.com/watch?v=-_74i7eA5Xw",
       "title": "My Bike Life! (Dream Game) | 24 Hour Stream INCOMING!",
@@ -3574,19 +3601,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996255:1",
-      "url": "https://devforum.roblox.com/t/banned-by-ai-moderation/4996255",
-      "title": "Banned by AI moderation",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4749,58 +4763,16 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4996058:1",
-      "url": "https://devforum.roblox.com/t/dev-ex-support-help-being-ignored/4996058",
-      "title": "Dev-ex support help being ignored",
+      "key": "devforum:5014792:1",
+      "url": "https://devforum.roblox.com/t/two-issues-with-upvoting-downvoting-experiences/5014792",
+      "title": "Two issues with Upvoting / Downvoting experiences",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
+      "published": "2026-12-04",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996179:1",
-      "url": "https://devforum.roblox.com/t/mass-wave-of-false-moderation-on-images-for-sexual-content-and-nudity/4996179",
-      "title": "Mass wave of false moderation on images for Sexual Content and Nudity",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996365:1",
-      "url": "https://devforum.roblox.com/t/devex-request-declined-due-to-missing-tipalti-registration-email/4996365",
-      "title": "DevEx Request Declined Due to Missing Tipalti Registration Email",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4996878:1",
-      "url": "https://devforum.roblox.com/t/why-do-i-still-need-to-pay-to-publish-a-game-if-i-have-roblox-plus/4996878",
-      "title": "Why do i still need to pay to publish a game if i have Roblox plus?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4997013:1",
-      "url": "https://devforum.roblox.com/t/welcome-to-lauderville/4997013",
-      "title": "Welcome to Lauderville",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-19",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -6817,6 +6789,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5014872:1",
+      "url": "https://devforum.roblox.com/t/specific-body-parts-not-rendering-in-browser-play/5014872",
+      "title": "Specific Body Parts Not Rendering In Browser Play",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn?oc=5",
       "title": "YorusDevs - X",
@@ -7449,6 +7432,19 @@
     {
       "key": "news.google.com/rss/articles/CBMiqAFBVV95cUxOeGdRWDQtUlZCaEFnS2xVQllOTC1GUUl5TXdKNGlEbUUzcmZtekRRX3JNaUZCSWh2Q3Z3T3N0S3FzY3NucmdxYU0xcTFuQmpyRlJoYzVCUUU0RFM2VWFtRzJCVmREQ1Exdi02LS01bjdDSEFYenF0UVBFVDRiNHdkSXF0bzJHWEhmMjRFcFVFT2Jfb2NqOVc1TkhOM2FpcllWR0wxYUJLeDg",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGdRWDQtUlZCaEFnS2xVQllOTC1GUUl5TXdKNGlEbUUzcmZtekRRX3JNaUZCSWh2Q3Z3T3N0S3FzY3NucmdxYU0xcTFuQmpyRlJoYzVCUUU0RFM2VWFtRzJCVmREQ1Exdi02LS01bjdDSEFYenF0UVBFVDRiNHdkSXF0bzJHWEhmMjRFcFVFT2Jfb2NqOVc1TkhOM2FpcllWR0wxYUJLeDg?oc=5",
+      "title": "Publish, Listen, Improve: The Feedback Loop Behind Creator Success - Roblox",
+      "source": "roblox-news",
+      "published": "2026-12-03",
+      "kind": "index-only",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMisAFBVV95cUxNLW80eWdDZ2EzeXV0UnI0cDA4U1gyUzFKWG9PeEt0WW83SEluZXFkOXE5aUNrOXBzZVBDNjUwYmFjZjFIdHJGcU1Fd3FBWUVHX1BpUmRGX3hrQUFzSEwyVXBVWGphYklSdjZ6SEVRNllma0lXaXFNQjEwdHZnYl9pOXhYNWNGOFFnSmo4S1hKaU9UTHRRWEpOaVNjWXVlNVZWd3FUN3poTkM2VWFoVF94TQ",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLW80eWdDZ2EzeXV0UnI0cDA4U1gyUzFKWG9PeEt0WW83SEluZXFkOXE5aUNrOXBzZVBDNjUwYmFjZjFIdHJGcU1Fd3FBWUVHX1BpUmRGX3hrQUFzSEwyVXBVWGphYklSdjZ6SEVRNllma0lXaXFNQjEwdHZnYl9pOXhYNWNGOFFnSmo4S1hKaU9UTHRRWEpOaVNjWXVlNVZWd3FUN3poTkM2VWFoVF94TQ?oc=5",
       "title": "Publish, Listen, Improve: The Feedback Loop Behind Creator Success - Roblox",
       "source": "roblox-news",
       "published": "2026-12-03",
