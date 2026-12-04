@@ -1,7 +1,5 @@
 {
   "seen": [
-    "20b47a08c7e472a48d67907a",
-    "a92aa47de87d6ba90068bf94",
     "d0e6039d15110d94791c01f5",
     "52fecfb20e08e7cba3223e44",
     "d4c9f43b7117a2e8863f0c67",
@@ -3999,9 +3997,23 @@
     "4b84554c9ccca11a73de0660",
     "6b97412c3f60fab676754d6d",
     "6b5a9a77ea8564d71e07735b",
-    "429bbd7a2e6a8833c728a12a"
+    "429bbd7a2e6a8833c728a12a",
+    "947a162eb6f8ec9e9f2f3251",
+    "fd4ccca4210aa538087b4056"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "MemoryStoreService: RequestThrottled: Recent MemoryStores requests hit one or more limits - despite quota not being reached",
+      "url": "https://devforum.roblox.com/t/memorystoreservice-requestthrottled-recent-memorystores-requests-hit-one-or-more-limits-despite-quota-not-being-reached/5014957",
+      "published": "2026-12-04",
+      "excerpt": "Hi, today I started getting error reports with messsage “MemoryStoreService: RequestThrottled: Recent MemoryStores requests hit one or more limits. API: HashMap.Get, Data Structure: SharedCache_v1_prod.” (the data is from 2026-12-03 10:30 AM KST ~ 2026-12-04 10:30 AM KST) However, I looked at the me",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/memorystoreservice-requestthrottled-recent-memorystores-requests-hit-one-or-more-limits-despite-quota-not-being-reached/5014957.rss",
+      "id": "fd4ccca4210aa538087b4056"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4025,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/developer-console-can-display-custom-messages-using-exploits/5014784.rss",
       "id": "d8dbeef71e039d38b8b907c7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Do Roblox Blocks Eventually Expire?",
+      "url": "https://devforum.roblox.com/t/do-roblox-blocks-eventually-expire/5014977",
+      "published": "2026-12-04",
+      "excerpt": "Blocked users can still join the same server as me I’ve been experiencing a recurring issue with Roblox’s blocking system and I’m wondering if anyone else has encountered this. Whenever I block someone, everything seems to work normally at first. For a while, neither of us seems able to join the sam",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/do-roblox-blocks-eventually-expire/5014977.rss",
+      "id": "947a162eb6f8ec9e9f2f3251"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11163,30 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/3d-modeler-portfolio/4996886.rss",
       "id": "ee48f438a1a1ddf4df968b6a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Initializing UI when both server and client need to be ready",
-      "url": "https://devforum.roblox.com/t/initializing-ui-when-both-server-and-client-need-to-be-ready/4996391",
-      "published": "2026-11-19",
-      "excerpt": "I need to send a lot of initial info to the client for it to update it’s UI, but I’m worried that clients listeners won’t be necessarily connected to the remote events I’m using right when they first join, and that these events will be dropped and clients UI won’t be initialized. I can’t just have t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/initializing-ui-when-both-server-and-client-need-to-be-ready/4996391.rss",
-      "id": "ebb2a09ec460d6fc8cf75c76"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Today for our players in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmQU8tTU9Uak1uemtoS0Q3alRnNWZPZENET0JZNGxUY2o3TDdCRUxUeG5nTG1ubXNRYjlYZURKekxmZVkzVFZZTDRwaE9OaG1lQUtJYkRB?oc=5",
-      "published": "2026-11-19",
-      "excerpt": "Today for our players in my game Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "e9bf305776e6596ec04128cb"
     }
   ]
 }

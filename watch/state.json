@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "291c1fc012bc8f9bc4845ce408e401bff8b05dbf",
+      "head": "310ef75bcc816862fb61543c309ac7a5ebdb15eb",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.336",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "38ca4ab92a201e4a8f6f20af9e8078baff184c96",
-      "head_subject": "UI - \"Remove password\" button carries an open padlock",
+      "head": "53db34f6fef655337b289af015d2d6670134264c",
+      "head_subject": "Security - Login flood protection: wait 10 seconds after a few wrong passwords from the same address (#4894)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.1",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.1",
@@ -132,8 +132,8 @@
       "head": "e0e730131950d51c7a75b4381237212d9d1652e1",
       "head_subject": "llama.cpp: version bump b12973 (#20145)",
       "name": "ollama/ollama",
-      "release_tag": "v0.40.19",
-      "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+      "release_tag": "v0.40.20",
+      "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
       "url": "https://github.com/ollama/ollama"
     }
   },

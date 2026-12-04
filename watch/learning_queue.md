@@ -10,8 +10,8 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 526
-- index-only: 54
+- devforum: 527
+- index-only: 53
 - youtube: 14
 
 ## First-Session And Mobile
@@ -60,14 +60,14 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Tools And Performance
 
-- [Initializing UI when both server and client need to be ready](https://devforum.roblox.com/t/initializing-ui-when-both-server-and-client-need-to-be-ready/4996391) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 - [Flux - A reactive UI library for Luau](https://devforum.roblox.com/t/flux-a-reactive-ui-library-for-luau/4998408) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Material3Blox: An easy-to-use, Material 3 Expressive UI Library purely in LUAU](https://devforum.roblox.com/t/material3blox-an-easy-to-use-material-3-expressive-ui-library-purely-in-luau/4998977) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one Flux - A reactive UI library for Luau test with measurable pass/fail.
+3. Explain WHY it matters and propose one Material3Blox: An easy-to-use, Material 3 Expressive UI Library purely in LUAU test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 
