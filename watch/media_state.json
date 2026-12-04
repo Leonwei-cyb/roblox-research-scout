@@ -1,11 +1,5 @@
 {
   "seen": [
-    "3dd7c09c568cc4d540f44a59",
-    "f801c0b09db2503b73787459",
-    "43cd90dfda78ee5d842e23f6",
-    "e1ed350e8ac9e422db3e6cfc",
-    "544a7c9dabe0040dc7235a17",
-    "5202fccd03fa6849eb89c389",
     "0ce620aee24bbfcd98b578c4",
     "75fc8402c19e415fa857e82e",
     "48dda07db224f2b4cd5fbf98",
@@ -3999,7 +3993,13 @@
     "5932151ce6cf6bb0dffd5b2e",
     "19be6104c7bb0c8c7c8acd8c",
     "6041e57baea175afb0305bd1",
-    "9cf431ba2700c6ba854953a1"
+    "9cf431ba2700c6ba854953a1",
+    "03b992e2c03af751283d2372",
+    "6eeebd60c8d7ed5e085a218b",
+    "59548ceaf1220488ee4cd513",
+    "54ff29877751e285d73f795a",
+    "b9ed08861559d1bbea4decc9",
+    "ae276bad65726bce095dae53"
   ],
   "items": [
     {
@@ -4049,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/developer-console-can-display-custom-messages-using-exploits/5014784.rss",
       "id": "d8dbeef71e039d38b8b907c7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Please, god damn, I'm begging ya'll",
+      "url": "https://devforum.roblox.com/t/please-god-damn-im-begging-yall/5015310",
+      "published": "2026-12-04",
+      "excerpt": "Hello, I need the mesh and texture IDs of the ORIGINAL , DYNAMIC roblox woman head. specifically the R6 version. The assets were uploaded by @Klaugrana001 , the Roblox admin behind the old dynamic heads. There’s many versions of the man and woman heads. If you don’t understand which version I’m refe",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/please-god-damn-im-begging-yall/5015310.rss",
+      "id": "b9ed08861559d1bbea4decc9"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4114,6 +4126,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Server authority crashes when playtesting with an utf-8 character in the user session's name",
+      "url": "https://devforum.roblox.com/t/server-authority-crashes-when-playtesting-with-an-utf-8-character-in-the-user-sessions-name/5015369",
+      "published": "2026-12-04",
+      "excerpt": "Roblox Studio closes when play-testing a game with an utf-8 character in the session name (as in the folder name). It looks as if the local server crashes specifically when the client loads. Sometimes, Studio doesn’t crash, but the character doesn’t load. This can be circumvented on Windows with the",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/server-authority-crashes-when-playtesting-with-an-utf-8-character-in-the-user-sessions-name/5015369.rss",
+      "id": "6eeebd60c8d7ed5e085a218b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Two issues with Upvoting / Downvoting experiences",
       "url": "https://devforum.roblox.com/t/two-issues-with-upvoting-downvoting-experiences/5014792",
       "published": "2026-12-04",
@@ -4162,6 +4186,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Galaxy Sandbox game please",
+      "url": "https://devforum.roblox.com/t/galaxy-sandbox-game-please/5015366",
+      "published": "2026-12-04",
+      "excerpt": "Roblox Galaxy Sandbox Sandbox physics game in the solar system. I made this because I liked universe sandbox and I wanted to slander his work @Tavikron 3 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/galaxy-sandbox-game-please/5015366.rss",
+      "id": "59548ceaf1220488ee4cd513"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Multiple Roblox Experiences Incorrectly Showing as \"Currently Not Available\"",
       "url": "https://devforum.roblox.com/t/multiple-roblox-experiences-incorrectly-showing-as-currently-not-available/5015088",
       "published": "2026-12-04",
@@ -4169,6 +4205,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/multiple-roblox-experiences-incorrectly-showing-as-currently-not-available/5015088.rss",
       "id": "5932151ce6cf6bb0dffd5b2e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Memory keeps growing while a looping VideoFrame plays with Video2 enabled, much worse on AMD GPUs",
+      "url": "https://devforum.roblox.com/t/memory-keeps-growing-while-a-looping-videoframe-plays-with-video2-enabled-much-worse-on-amd-gpus/5015355",
+      "published": "2026-12-04",
+      "excerpt": "Players reported that the client memory grows very fast until the game crashes. After testing I think it comes from video playback with the new Video2 backend when it uses hardware decoding. Short version: Two looping 720p VideoFrames are enough to cause it. No game scripts are needed. It only happe",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/memory-keeps-growing-while-a-looping-videoframe-plays-with-video2-enabled-much-worse-on-amd-gpus/5015355.rss",
+      "id": "54ff29877751e285d73f795a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4253,6 +4301,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/stitched-up-alpha-%E2%80%94-looking-for-pc-and-mobile-playtesters/5015061.rss",
       "id": "0e81c5dc34668a6c549e0a31"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to be a famous dev, OFFICIAL GUIDE",
+      "url": "https://devforum.roblox.com/t/how-to-be-a-famous-dev-official-guide/5015385",
+      "published": "2026-12-04",
+      "excerpt": "Hello everyone! Here’s how to be a rich and famous dev Obviously, I’ve destroyed my reputation, yet, if you have the rovalra extension installed, you can see I’m clearly a very powerful person in the roblox community, who despite destroying his own reputation [1] , is still a very very tuff develope",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-be-a-famous-dev-official-guide/5015385.rss",
+      "id": "03b992e2c03af751283d2372"
     },
     {
       "source": "roblox-devforum-latest",
@@ -5386,6 +5446,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roprofile-%E2%80%94-free-all-in-one-roblox-developer-toolkit/5011378.rss",
       "id": "ae8ec03e014d11629948bc04"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "STEAL DIFFERENT EGG FROM NEW BIOME TUNDRA NEW UPDATE STEAL AN EGG #roblox #robloxedit #stealanegg #fyp #viral - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EVWZwZHF6Qm5XX2JXNUxETFlfSjJHTElVM2ZpMEZRWEl4WFRHb3ZlQkZOWUplLWQxV2tBQnBYMXpFa1NwaUF4OFliRThpWmF5YWp0RzZ3?oc=5",
+      "published": "2026-12-01",
+      "excerpt": "STEAL DIFFERENT EGG FROM NEW BIOME TUNDRA NEW UPDATE STEAL AN EGG #roblox #robloxedit #stealanegg #fyp #viral Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "ae276bad65726bce095dae53"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11116,78 +11188,6 @@
       "creator": "",
       "publisher": "https://x.com",
       "id": "668d9805ac209b587d97ac4a"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How to Maintain Your Vibecoded Roblox Game (Part 0) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50ckljVDhRWXJUamVJR25fNEp4SGo5Q2RWR1FFcFBOVjU5YjRILWE1eV9VZmdfTE40c2pnWW9IUGZ2V3BPSV84eEtMUFB1Y2xncmZPNVBB?oc=5",
-      "published": "2026-11-20",
-      "excerpt": "How to Maintain Your Vibecoded Roblox Game (Part 0) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "5cb482150018121258a93dd1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Team Create place stuck on \"Setting up server...\" - connectToTeamCreateSession returns 429",
-      "url": "https://devforum.roblox.com/t/team-create-place-stuck-on-setting-up-server-connecttoteamcreatesession-returns-429/4997196",
-      "published": "2026-11-20",
-      "excerpt": "One specific Team Create place froze on “Setting up server…” every time I tried to open it. It never loaded and the only option was Cancel. Other Team Create places on my account opened normally at the same time, so it was not my connection or my Studio install System information: Windows 11 Pro (bu",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/team-create-place-stuck-on-setting-up-server-connecttoteamcreatesession-returns-429/4997196.rss",
-      "id": "469ba1f9f9c66df31a01eeb7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Maturity questionnaire: \"realistic reactions\" always yields Violence (Repeated/Strong), no path to Moderate for shooters",
-      "url": "https://devforum.roblox.com/t/maturity-questionnaire-realistic-reactions-always-yields-violence-repeatedstrong-no-path-to-moderate-for-shooters/4997460",
-      "published": "2026-11-20",
-      "excerpt": "For a military simulation experience, the Maturity & Compliance Questionnaire always produces Violence (Repeated/Strong) and a Restricted label once “realistic reactions” is selected, regardless of every other answer. Steps: Creator Hub > Creations > select experience > Audience > Maturity & Complia",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/maturity-questionnaire-realistic-reactions-always-yields-violence-repeatedstrong-no-path-to-moderate-for-shooters/4997460.rss",
-      "id": "465e3a2a573b86c086bc3e0b"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Create Avatar Moments to Showcase and Sell Your Items",
-      "url": "https://devforum.roblox.com/t/create-avatar-moments-to-showcase-and-sell-your-items/4997778",
-      "published": "2026-11-20",
-      "excerpt": "Key Takeaways Avatar Moments is rolling out for all eligible users to make and share avatar looks that are shoppable from their profile. We’re also gradually bringing Avatar Moments to the Moments tab, where users can discover and shop featured items. To get started, open Marketplace or the Customiz",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/create-avatar-moments-to-showcase-and-sell-your-items/4997778.rss",
-      "id": "3bbf6a90fef6139b0463fdf5"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Guys today Im here with brockodile in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ueHZ6OHhDMzV6WGZndkRqRGdUNG5Fa19NMmtBZDNnYzY0TjFacTMwV09sNlU4WTdUcWp5cDlMbF93NlhjazQ0OGQ5bGxhWUxqZThYSDJ3?oc=5",
-      "published": "2026-11-20",
-      "excerpt": "Guys today Im here with brockodile in my game Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "318a24e7492ade663da827c4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FOR HIRE] Scripter | 105+ commissions",
-      "url": "https://devforum.roblox.com/t/for-hire-scripter-105-commissions/4997151",
-      "published": "2026-11-20",
-      "excerpt": "About me I’m Haktan (HaqtanEfe). I’ve been scripting on Roblox since 2017 and taking commissions since 2022, 105+ so far. I’m one of 88 RoDevs Advanced Scripters, with a 5.0 rating there. I do gameplay, backend and everything between them: datastores, event systems, multi-server lobbies, client-serv",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/for-hire-scripter-105-commissions/4997151.rss",
-      "id": "313ba5e47ba6b854f05c608c"
     }
   ]
 }
