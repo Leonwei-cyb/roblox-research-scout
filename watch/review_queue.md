@@ -6,13 +6,13 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[Feedback on Rainbow Pet & Dino Tower Obby \[Sky Slides!\] — Bezier 360° Glass Slides, Parachute Hoops & Plaza Redesign](https://devforum.roblox.com/t/feedback-on-rainbow-pet-dino-tower-obby-sky-slides-%E2%80%94-bezier-360%C2%B0-glass-slides-parachute-hoops-plaza-redesign/5011992)** — Public text/page, video not confirmed
+- **[Game Producer - Idle Factory, Sandbox Tycoon](https://devforum.roblox.com/t/game-producer-idle-factory-sandbox-tycoon/5016687)** — Public text/page, video not confirmed
 - **[\[Action Required\] Avatar Joint Upgrade on February 18](https://devforum.roblox.com/t/action-required-avatar-joint-upgrade-on-february-18/5011479)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 
 - **[Main Menu UI (unfinished)](https://devforum.roblox.com/t/main-menu-ui-unfinished/5009403)** — Public text/page, video not confirmed
-- **[\[Studio Beta\] AnimatedImage: Bring Your 2D Animations to Roblox](https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654)** — Public text/page, video not confirmed
+- **[\[Studio Beta\] ParticleEmitter Secondary Detail Texture, Warp, and Alpha Erosion Effects](https://devforum.roblox.com/t/studio-beta-particleemitter-secondary-detail-texture-warp-and-alpha-erosion-effects/5016333)** — Public text/page, video not confirmed
 
 ## 3D / models / environments
 

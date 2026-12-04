@@ -10,9 +10,9 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 531
+- devforum: 530
 - index-only: 50
-- youtube: 13
+- youtube: 14
 
 ## First-Session And Mobile
 
@@ -30,8 +30,8 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Economy And Income
 
+- [Game Producer - Idle Factory, Sandbox Tycoon](https://devforum.roblox.com/t/game-producer-idle-factory-sandbox-tycoon/5016687) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Spinning-top battler: should the first fight come before or after the farming tutorial?](https://devforum.roblox.com/t/spinning-top-battler-should-the-first-fight-come-before-or-after-the-farming-tutorial/5010658) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [Feedbacks for my monster game](https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Ui And Menus
 
@@ -45,8 +45,8 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## World And Visual Design
 
-- [ACS Workbench: a plugin for setting up ACS 2.0.1 guns (looking for feedback)](https://devforum.roblox.com/t/acs-workbench-a-plugin-for-setting-up-acs-201-guns-looking-for-feedback/4998709) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [\[Plugin\] Surface Painter: Paint Parts, Models, and Decals onto Any Surface (Free + Pro)](https://devforum.roblox.com/t/plugin-surface-painter-paint-parts-models-and-decals-onto-any-surface-free-pro/5004893) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Roblox Blender Bridge: send Studio models to Blender and Unity with textures, materials and lights \[Testers wanted\]](https://devforum.roblox.com/t/roblox-blender-bridge-send-studio-models-to-blender-and-unity-with-textures-materials-and-lights-testers-wanted/5006256) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Genres And Successful Loops
 
@@ -61,13 +61,13 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 ## Tools And Performance
 
 - [Flux - A reactive UI library for Luau](https://devforum.roblox.com/t/flux-a-reactive-ui-library-for-luau/4998408) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [Material3Blox: An easy-to-use, Material 3 Expressive UI Library purely in LUAU](https://devforum.roblox.com/t/material3blox-an-easy-to-use-material-3-expressive-ui-library-purely-in-luau/4998977) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [\[Studio Beta\] Sounds Support Acoustic Simulation for More Immersive Audio](https://devforum.roblox.com/t/studio-beta-sounds-support-acoustic-simulation-for-more-immersive-audio/5003368) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one Material3Blox: An easy-to-use, Material 3 Expressive UI Library purely in LUAU test with measurable pass/fail.
+3. Explain WHY it matters and propose one \[Studio Beta\] Sounds Support Acoustic Simulation for More Immersive Audio test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 

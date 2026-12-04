@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "c6032c4691815f674b3dc24818d2e888f9d79170",
-      "head_subject": "Fix some OPML leaks (#9687)",
+      "head": "633f63b97bc879e5ed7d64a4dd7eec97f277f232",
+      "head_subject": "Fix sidebar not closing on mobile in repartition statistics (#9700)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -49,11 +49,11 @@
       "url": "https://github.com/Roblox/creator-docs"
     },
     "Roblox/luau": {
-      "head": "b12d1dbfb01546ac4fabcd29722a7272fe5496e3",
-      "head_subject": "Improve \"block too big\" errors (#2579)",
+      "head": "5d0e79e61d11ac01888802afabf2476d4e18a0f4",
+      "head_subject": "Sync to upstream/release/749 (#3181)",
       "name": "Roblox/luau",
-      "release_tag": "0.748",
-      "release_url": "https://github.com/luau-lang/luau/releases/tag/0.748",
+      "release_tag": "0.749",
+      "release_url": "https://github.com/luau-lang/luau/releases/tag/0.749",
       "url": "https://github.com/Roblox/luau"
     },
     "Roblox/open-game-eval": {
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "310ef75bcc816862fb61543c309ac7a5ebdb15eb",
+      "head": "9daa0338746179e23e82fb698b5a0518809759a7",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.336",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "release_tag": "v2.1.337",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "54b991bc188b2b0813fad88e6885b431618a29c2",
-      "head_subject": "chore(main): release 0.13.0 (#199)",
+      "head": "ab2427dd8b040113f5b943ef6c2341fcc774eb9a",
+      "head_subject": "fix(marketing): bake the star count in at build time (#204)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "e0e730131950d51c7a75b4381237212d9d1652e1",
-      "head_subject": "llama.cpp: version bump b12973 (#20145)",
+      "head": "0171099db251312e8f9c169d8acee51194338439",
+      "head_subject": "inkling2: speed up Inkling 2 Mini on Metal (#20127)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
