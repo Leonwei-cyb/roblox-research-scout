@@ -1,12 +1,5 @@
 {
   "seen": [
-    "5e1a0f21e815fb253ca5e4c5",
-    "5fb6561d1e7dfffd0dd917a8",
-    "7ec0d7a3faffa8c053d1c098",
-    "35687e847fba0e2f0b788b43",
-    "a83653f2704b125f8fb2473f",
-    "36acad09c0f96482e96431f0",
-    "7a2ad780cb8b314df446de80",
     "e2d0e77165f1a975b708f02f",
     "3d4ebec52c95d5e9f4bc4eba",
     "ac8dc1500aaf7460b5c129d4",
@@ -3999,9 +3992,52 @@
     "3e77d59b1af5f6199fd6f847",
     "fe7c100ccb8680585c80decc",
     "78710146fd0e4aaea1cab4e8",
-    "d910736f7aa3c6d399cb5c4f"
+    "d910736f7aa3c6d399cb5c4f",
+    "d8dbeef71e039d38b8b907c7",
+    "26733b2ac084423d96c35f81",
+    "11b44ee44d6ff8c2e555b99f",
+    "82c1cf6b7eaba4180c669366",
+    "6f7e1453ea17b46ab02c0bdf",
+    "9c62631aaa716648f2d694d1",
+    "15bfc3ec7fa4195d3d897cde"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Developer Console Can Display Custom Messages Using Exploits",
+      "url": "https://devforum.roblox.com/t/developer-console-can-display-custom-messages-using-exploits/5014784",
+      "published": "2026-12-04",
+      "excerpt": "I found a severe bug where exploiters can use the Developer Console to display custom messages with no filter through AnimationTrack names allowing them to be visible to all users in-game. This occurs on all platforms and games on Roblox. Here is a screenshot of someone abusing this bug to say some ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/developer-console-can-display-custom-messages-using-exploits/5014784.rss",
+      "id": "d8dbeef71e039d38b8b907c7"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "Open Cloud Auth Now Available on Inventory API",
+      "url": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767",
+      "published": "2026-12-04",
+      "excerpt": "Key Takeaways You can now use Open Cloud API key or OAuth 2.0 authentication to access the Inventory API. Hi Creators, If you’re not using Roblox Inventory API to fetch what assets, game passes, badges or bundles a user owns, you can stop reading now. Starting today, we’re enabling Open Cloud authen",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767.rss",
+      "id": "26733b2ac084423d96c35f81"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "[Studio Beta] Fitting Maps: Keep Your Layered Clothing's Shape on Every Body",
+      "url": "https://devforum.roblox.com/t/studio-beta-fitting-maps-keep-your-layered-clothings-shape-on-every-body/5014752",
+      "published": "2026-12-04",
+      "excerpt": "Key Takeaways Fitting Maps are now in Studio Beta. They let you keep stiff parts of layered clothing, like hat brims and collars, rigid on every avatar body. In Studio, go to **File > Beta Features** and enable Layered Clothing Fitting Maps Hi Creators, Today, we’re launching Fitting Maps as a Studi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-beta-fitting-maps-keep-your-layered-clothings-shape-on-every-body/5014752.rss",
+      "id": "11b44ee44d6ff8c2e555b99f"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4173,6 +4209,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Visual effect feedback",
+      "url": "https://devforum.roblox.com/t/visual-effect-feedback/5014683",
+      "published": "2026-12-03",
+      "excerpt": "External Media The shader-like visual is done with forcefield parts and heavy lighting alteration, our character and any other character’s within the space are replicated on the player’s gui as viewports so that the effect of the lighting does not alter their appearance 1 post - 1 participant Read f",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/visual-effect-feedback/5014683.rss",
+      "id": "9c62631aaa716648f2d694d1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "SO I'm making a backrooms game",
       "url": "https://devforum.roblox.com/t/so-im-making-a-backrooms-game/5012994",
       "published": "2026-12-03",
@@ -4197,6 +4245,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Assistant Version 9062069 R is not very compitent",
+      "url": "https://devforum.roblox.com/t/assistant-version-9062069-r-is-not-very-compitent/5014693",
+      "published": "2026-12-03",
+      "excerpt": "The new assistant version I just updated to does not seem to fully understand how Roblox works. The first issue I have is that the agent is a little too dumb. I gave it a script path and asked it to read it to understand how it should implement a feature. But instead, it decides to ask me if my game",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/assistant-version-9062069-r-is-not-very-compitent/5014693.rss",
+      "id": "82c1cf6b7eaba4180c669366"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Group Profile Tab 404 error",
       "url": "https://devforum.roblox.com/t/group-profile-tab-404-error/5012924",
       "published": "2026-12-03",
@@ -4216,6 +4276,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/server-authority-and-responsive-knockbackshit-detection/5014530.rss",
       "id": "78710146fd0e4aaea1cab4e8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Platinum Domino Crown with: Make the \"Platinum Domino Crown\" a Limited / Tradable Item",
+      "url": "https://devforum.roblox.com/t/platinum-domino-crown-with-make-the-platinum-domino-crown-a-limited-tradable-item/5014690",
+      "published": "2026-12-03",
+      "excerpt": "As a Roblox developer, it is currently too hard to… Acquire or trade the Platinum Domino Crown (Created: Nov 18, 2024), as it is currently marked Off Sale and Tradable: No . Because it is part of the classic Domino Crown series—historically among the most sought-after Limited items on the platform—k",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/platinum-domino-crown-with-make-the-platinum-domino-crown-a-limited-tradable-item/5014690.rss",
+      "id": "6f7e1453ea17b46ab02c0bdf"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4319,7 +4391,7 @@
       "title": "Luau cannot assign \"game:GetService(\"...\")",
       "url": "https://devforum.roblox.com/t/luau-cannot-assign-gamegetservice/5014565",
       "published": "2026-12-03",
-      "excerpt": "I’ve got a problem on Luau scripting. The output says “…: TypeError: Unknown global ‘game’; consider assigning it first.” I cannot run this “ServerScriptStorage” or “Players” on Roblox Luau. 3 posts - 3 participants Read full topic",
+      "excerpt": "I’ve got a problem on Luau scripting. The output says “…: TypeError: Unknown global ‘game’; consider assigning it first.” I cannot run this “ServerScriptStorage” or “Players” on Roblox Luau. 2 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/luau-cannot-assign-gamegetservice/5014565.rss",
       "id": "3e77d59b1af5f6199fd6f847"
@@ -4394,6 +4466,17 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640.rss",
       "id": "15feb7b2a59609ef4ec6ee1f"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "the one and only. @2hollis is coming to fisch this saturday dec 5 https://rblx.co/2hollisfisch",
+      "url": "https://www.youtube.com/shorts/2lh8wZ1s-yY",
+      "published": "2026-12-03",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "15bfc3ec7fa4195d3d897cde"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11104,90 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/welcome-to-lauderville/4997013.rss",
       "id": "d695465118a80a3469859e8b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[OPEN] Looking for sponsors and promotors",
-      "url": "https://devforum.roblox.com/t/open-looking-for-sponsors-and-promotors/4997076",
-      "published": "2026-11-19",
-      "excerpt": "Looking for sponsors and promotors About Us Hi there! We are CrunchyGames , a small upcoming game development team. We’re looking for people who are willing to sponsor development work In this case, I have a catalog (UGC) and I’m currently working on a game called Land Rush. It would be extremely he",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/open-looking-for-sponsors-and-promotors/4997076.rss",
-      "id": "d604e7aee86336a84e928978"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Temporary Bug/Error - 100 HAU COUNTER",
-      "url": "https://devforum.roblox.com/t/temporary-bugerror-100-hau-counter/4996424",
-      "published": "2026-11-19",
-      "excerpt": "Hi, I went into the “MANAGE AUDIENCE” section today and noticed some new changes—for instance, only 100 HAU are now required. However, there’s an issue: I’m supposed to have all the checkmarks, but the “all ages” option hasn’t been enabled for my game. I’m not sure if this is a temporary bug or what",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/temporary-bugerror-100-hau-counter/4996424.rss",
-      "id": "d525ffbddf6fe9bcd18813d8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Audience Reach] Experience stuck at 16+ despite all requirements complete (no review banner)",
-      "url": "https://devforum.roblox.com/t/audience-reach-experience-stuck-at-16-despite-all-requirements-complete-no-review-banner/4996972",
-      "published": "2026-11-19",
-      "excerpt": "I’ve completed all the steps to make my game available for all ages, but it’s still stuck on 16+ The game was recently reinstated after a TextChatService takedown I’ve tried re-doing the questionnaire but it didn’t trigger an update Link: King of Wallhops | Play on Roblox Experience ID: 3719956329 P",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/audience-reach-experience-stuck-at-16-despite-all-requirements-complete-no-review-banner/4996972.rss",
-      "id": "b306965d69df6c73e1d4746f"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Read Your Game's Server Region With New API",
-      "url": "https://devforum.roblox.com/t/read-your-games-server-region-with-new-api/4996710",
-      "published": "2026-11-19",
-      "excerpt": "Key Takeaways game.ServerRegion is now available to identify the data center hosting your live game server. This lets you build accurate telemetry and region-dependent features, and replace IP-geolocation workarounds. Find it as a property in server-side scripts and on the Server Management page in ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/read-your-games-server-region-with-new-api/4996710.rss",
-      "id": "b2d1e2bfb639c1d64f44d59f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox UI Rollout w/ New Loading Screen Issue - Topbar Unavailable, F9 Console Unavailable",
-      "url": "https://devforum.roblox.com/t/roblox-ui-rollout-w-new-loading-screen-issue-topbar-unavailable-f9-console-unavailable/4996251",
-      "published": "2026-11-19",
-      "excerpt": "Describe the issue After getting the new loading screen rollout for game UI, my topbar doesn’t load in, nor does my F9 key for Developer console. Can’t press Escape to activate the CoreGui either. Visual Aids Expected behavior The Topbar UI should exist, along withe Developer Console. 1 post - 1 par",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-ui-rollout-w-new-loading-screen-issue-topbar-unavailable-f9-console-unavailable/4996251.rss",
-      "id": "ab65ba7797be525959d8edaa"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[OPEN] Looking for Furry UGC Creator",
-      "url": "https://devforum.roblox.com/t/open-looking-for-furry-ugc-creator/4996225",
-      "published": "2026-11-19",
-      "excerpt": "About The Job I’m looking for a UGC Creator that can craft custom Furry UGC Head and a Necklace. Sona Art (Reference): Lunaria - Google Drive Payment 8-10k Robux Contact Us You can reach me via Discord @zohbyte Thanks for reading! 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/open-looking-for-furry-ugc-creator/4996225.rss",
-      "id": "9ce846f1ca0190f2605ee0c6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Potential Vulnerability Regarding Roblox players account's credentials",
-      "url": "https://devforum.roblox.com/t/potential-vulnerability-regarding-roblox-players-accounts-credentials/4996969",
-      "published": "2026-11-19",
-      "excerpt": "It’s evident when your account is compromised and the bad actor changes your credentials Roblox Support resets all the information when proven that the victim is reaching out them right? Now it is the other way round, this bad actor has the ability to reset account’s credentials in order to take ove",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/potential-vulnerability-regarding-roblox-players-accounts-credentials/4996969.rss",
-      "id": "90bbf7a14139b8f9ff893b31"
     }
   ]
 }

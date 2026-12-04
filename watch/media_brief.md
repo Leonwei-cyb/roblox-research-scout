@@ -7,24 +7,26 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Free collection of sounds & vfx textures](https://devforum.roblox.com/t/free-collection-of-sounds-vfx-textures/5014584)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: Hello everyone! I recently built a website where I collect all the SFX and VFX textures I find. You don’t have to download anything or re-upload it to your own account: every sound and texture is handpicked from Roblox’s Creator Store, so y
-- **[Luau cannot assign "game:GetService("...")](https://devforum.roblox.com/t/luau-cannot-assign-gamegetservice/5014565)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: I’ve got a problem on Luau scripting. The output says “…: TypeError: Unknown global ‘game’; consider assigning it first.” I cannot run this “ServerScriptStorage” or “Players” on Roblox Luau. 3 posts - 3 participants Read full topic
-- **[Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation](https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: Key Takeaways Your agent can now use more of Open Cloud, including legacy APIs. New scopes show up as soon as they’re released. A new Skill helps your agent find and fix avatar item validation errors. Hi Creators, Today we’re shipping two u
-- **[Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation](https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640)** · Roblox updates category (availability may vary) · 2026-12-03
-  - Feed excerpt: Key Takeaways Your agent can now use more of Open Cloud, including legacy APIs. New scopes show up as soon as they’re released. A new Skill helps your agent find and fix avatar item validation errors. Hi Creators, Today we’re shipping two u
-- **[New ImageCombineType Modes for EditableImage](https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: Key Takeaways EditableImage’s drawing API methods now support new blend modes with the addition of seven additional options to Enum.ImageCombineType. You can also pass in an 'Enum.ImageAlphaType' option to these methods to choose whether th
-- **[New ImageCombineType Modes for EditableImage](https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489)** · Roblox updates category (availability may vary) · 2026-12-03
-  - Feed excerpt: Key Takeaways EditableImage’s drawing API methods now support new blend modes with the addition of seven additional options to Enum.ImageCombineType. You can also pass in an 'Enum.ImageAlphaType' option to these methods to choose whether th
-- **[PlayerExitReason is "CreatorKick" when suspended for an avatar](https://devforum.roblox.com/t/playerexitreason-is-creatorkick-when-suspended-for-an-avatar/5014534)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: When Roblox suspends a user because their avatar breaks the rules, their PlayerExitReason is incorrectly set to CreatorKick (or a new one made specifically for this scenario, since it’s not possible to detect this right now) instead of Plat
-- **[Server authority and Responsive Knockbacks/Hit Detection](https://devforum.roblox.com/t/server-authority-and-responsive-knockbackshit-detection/5014530)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: Hello, I’ve been experimenting with server authority aiming to reap the benefits of it’s inherent anti cheat, client prediction and responsive player input. However I’m still new to it, and don’t know the best approaches/techniques for cert
-- **[Unable to purchase Roblox plus](https://devforum.roblox.com/t/unable-to-purchase-roblox-plus/5014608)** · Roblox Developer Forum latest · 2026-12-03
-  - Feed excerpt: So as a developer I need to have Roblox plus, but unfortunately it won’t let me purchase it. I’ve tried on mobile and PC, and either way it won’t work. On mobile: The page just doesn’t open, I click subscribe and click the 5$ a month option
+- **[Assistant Version 9062069 R is not very compitent](https://devforum.roblox.com/t/assistant-version-9062069-r-is-not-very-compitent/5014693)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: The new assistant version I just updated to does not seem to fully understand how Roblox works. The first issue I have is that the agent is a little too dumb. I gave it a script path and asked it to read it to understand how it should imple
+- **[Platinum Domino Crown with: Make the "Platinum Domino Crown" a Limited / Tradable Item](https://devforum.roblox.com/t/platinum-domino-crown-with-make-the-platinum-domino-crown-a-limited-tradable-item/5014690)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: As a Roblox developer, it is currently too hard to… Acquire or trade the Platinum Domino Crown (Created: Nov 18, 2024), as it is currently marked Off Sale and Tradable: No . Because it is part of the classic Domino Crown series—historically
+- **[Visual effect feedback](https://devforum.roblox.com/t/visual-effect-feedback/5014683)** · Roblox Developer Forum latest · 2026-12-03
+  - Feed excerpt: External Media The shader-like visual is done with forcefield parts and heavy lighting alteration, our character and any other character’s within the space are replicated on the player’s gui as viewports so that the effect of the lighting d
+- **[Developer Console Can Display Custom Messages Using Exploits](https://devforum.roblox.com/t/developer-console-can-display-custom-messages-using-exploits/5014784)** · Roblox Developer Forum latest · 2026-12-04
+  - Feed excerpt: I found a severe bug where exploiters can use the Developer Console to display custom messages with no filter through AnimationTrack names allowing them to be visible to all users in-game. This occurs on all platforms and games on Roblox. H
+- **[Open Cloud Auth Now Available on Inventory API](https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767)** · Roblox Developer Forum latest · 2026-12-04
+  - Feed excerpt: Key Takeaways You can now use Open Cloud API key or OAuth 2.0 authentication to access the Inventory API. Hi Creators, If you’re not using Roblox Inventory API to fetch what assets, game passes, badges or bundles a user owns, you can stop r
+- **[Open Cloud Auth Now Available on Inventory API](https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767)** · Roblox updates category (availability may vary) · 2026-12-04
+  - Feed excerpt: Key Takeaways You can now use Open Cloud API key or OAuth 2.0 authentication to access the Inventory API. Hi Creators, If you’re not using Roblox Inventory API to fetch what assets, game passes, badges or bundles a user owns, you can stop r
+- **[\[Studio Beta\] Fitting Maps: Keep Your Layered Clothing's Shape on Every Body](https://devforum.roblox.com/t/studio-beta-fitting-maps-keep-your-layered-clothings-shape-on-every-body/5014752)** · Roblox Developer Forum latest · 2026-12-04
+  - Feed excerpt: Key Takeaways Fitting Maps are now in Studio Beta. They let you keep stiff parts of layered clothing, like hat brims and collars, rigid on every avatar body. In Studio, go to **File > Beta Features** and enable Layered Clothing Fitting Maps
+- **[\[Studio Beta\] Fitting Maps: Keep Your Layered Clothing's Shape on Every Body](https://devforum.roblox.com/t/studio-beta-fitting-maps-keep-your-layered-clothings-shape-on-every-body/5014752)** · Roblox updates category (availability may vary) · 2026-12-04
+  - Feed excerpt: Key Takeaways Fitting Maps are now in Studio Beta. They let you keep stiff parts of layered clothing, like hat brims and collars, rigid on every avatar body. In Studio, go to **File > Beta Features** and enable Layered Clothing Fitting Maps
+
+## Youtube
+
+- **[the one and only. @2hollis is coming to fisch this saturday dec 5 https://rblx.co/2hollisfisch](https://www.youtube.com/shorts/2lh8wZ1s-yY)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-03
 
 ---
 
