@@ -661,20 +661,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4997370:1",
-      "url": "https://devforum.roblox.com/t/king-of-the-tower-endless-side-view-tower-climber-feedback-wanted/4997370",
-      "title": "King of the Tower - endless side-view tower climber (feedback wanted)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-20",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4998673:1",
       "url": "https://devforum.roblox.com/t/my-crystal-stealing-chase-is-escaped-97-of-the-time-how-hard-should-a-chase-be-for-new-players/4998673",
       "title": "My crystal-stealing chase is escaped 97% of the time. How hard should a chase be for new players?",
@@ -1372,60 +1358,6 @@
       "kind": "devforum",
       "signals": [
         "building and purchases"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4997457:1",
-      "url": "https://devforum.roblox.com/t/best-way-to-structure-a-centralized-item-database-across-multiple-configs/4997457",
-      "title": "Best Way to Structure a Centralized Item Database Across Multiple Configs?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-20",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "animation and audio",
-        "genres and successful loops"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4997464:1",
-      "url": "https://devforum.roblox.com/t/whats-the-best-way-to-learn-vfx-and-improve-your-skills/4997464",
-      "title": "What's the Best Way to Learn VFX and Improve Your Skills?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-20",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4997956:1",
-      "url": "https://devforum.roblox.com/t/studio-flashlight/4997956",
-      "title": "Studio flashlight",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-20",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4998177:1",
-      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177",
-      "title": "Studio MCP Server Updates: Video Capture, save_place, and submit_feedback",
-      "source": "roblox-devforum-updates",
-      "published": "2026-11-20",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3030,6 +2962,32 @@
       "key": "devforum:5015402:1",
       "url": "https://devforum.roblox.com/t/bug-report-unable-to-upload-images-and-videos-on-the-mobile-version-of-roblox-devforum/5015402",
       "title": "Bug Report: Unable to Upload Images and Videos on the Mobile Version of Roblox DevForum",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5015991:1",
+      "url": "https://devforum.roblox.com/t/%E2%80%A2-creator-rewards-audience-expansion-earnings-wiping-to-0-both-recent-and-8-month-old-payouts/5015991",
+      "title": "• Creator Rewards Audience Expansion earnings wiping to 0 (both recent and 8-month-old payouts)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [
+        "economy and income"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5016002:1",
+      "url": "https://devforum.roblox.com/t/texture-with-resamplemodepixelated-distorts-heavily-over-long-distances-on-mobile/5016002",
+      "title": "Texture with ResampleMode.Pixelated distorts heavily over long distances on mobile",
       "source": "roblox-devforum-latest",
       "published": "2026-12-04",
       "kind": "devforum",
@@ -4723,31 +4681,48 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5015797:1",
+      "url": "https://devforum.roblox.com/t/roblox-group-still-locked-after-many-unsuccessful-tickets/5015797",
+      "title": "ROBLOX group still locked after many unsuccessful tickets",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5015900:1",
+      "url": "https://devforum.roblox.com/t/my-game-has-been-stuck-at-16-for-9-days/5015900",
+      "title": "My game Has been stuck at 16+ for 9 days",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5015989:1",
+      "url": "https://devforum.roblox.com/t/macos-local-playtest-client-disconnects-while-joining-one-specific-place-ngtcp2connreadpkt-failed-errinternal/5015989",
+      "title": "[macOS] Local playtest client disconnects while joining one specific place (ngtcp2_conn_read_pkt failed: ERR_INTERNAL)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:4997143:1",
       "url": "https://devforum.roblox.com/t/laza-clothing-designer-open/4997143",
       "title": "Laza | Clothing Designer [OPEN]",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-20",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4997181:1",
-      "url": "https://devforum.roblox.com/t/how-is-this-effect-achieved/4997181",
-      "title": "How is this effect achieved",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-20",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4997510:1",
-      "url": "https://devforum.roblox.com/t/new-avatar-page-doesnt-support-exclusive-the-hollow-theme/4997510",
-      "title": "New Avatar Page doesn't support exclusive The Hollow theme",
       "source": "roblox-devforum-latest",
       "published": "2026-11-20",
       "kind": "devforum",
@@ -6824,6 +6799,39 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5015777:1",
+      "url": "https://devforum.roblox.com/t/gfx-leaning-next-to-a-motorcycle-showcase/5015777",
+      "title": "Gfx Leaning next to a motorcycle (Showcase)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5015906:1",
+      "url": "https://devforum.roblox.com/t/inputaction-vs-userinput-mousedelta/5015906",
+      "title": "InputAction Vs UserInput MouseDelta",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5015918:1",
+      "url": "https://devforum.roblox.com/t/bug-report-%E2%80%93-possible-abuse-of-roblox-user-reporting-and-moderation-system/5015918",
+      "title": "Bug Report – Possible Abuse of Roblox User Reporting and Moderation System",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-04",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn?oc=5",
       "title": "YorusDevs - X",
@@ -6975,19 +6983,6 @@
       "title": "Only today with Ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-11-30",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5ETE1KR3ZpNnVHa3E4SXJUM0ROLTBrTkIxeUd1R1hOMHNWZmVCQWM1UGFjc3lhQldnZWFfNW1EVU5HZWUxVUV2elRtR1BEWUg0UzR1M1BB",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ETE1KR3ZpNnVHa3E4SXJUM0ROLTBrTkIxeUd1R1hOMHNWZmVCQWM1UGFjc3lhQldnZWFfNW1EVU5HZWUxVUV2elRtR1BEWUg0UzR1M1BB?oc=5",
-      "title": "Today with Ben in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-11-20",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"

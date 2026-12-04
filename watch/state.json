@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "3be4b81290bd06c76066116c7325e460ff5724bf",
-      "head_subject": "Keep enclosures when importing articles from JSON (#9686)",
+      "head": "c6032c4691815f674b3dc24818d2e888f9d79170",
+      "head_subject": "Fix some OPML leaks (#9687)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "53db34f6fef655337b289af015d2d6670134264c",
-      "head_subject": "Security - Login flood protection: wait 10 seconds after a few wrong passwords from the same address (#4894)",
+      "head": "e2731ed478b6e051e479ef36d4d4ff232dff0b2d",
+      "head_subject": "Skins - A key this version does not know is ignored, the skin still loads",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.1",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.1",
