@@ -7,10 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Sentinel Studios is looking for Developers and more](https://devforum.roblox.com/t/sentinel-studios-is-looking-for-developers-and-more/5015199)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: Sentinel Studios Is looking for Developers and All other ranks the rank structure looks like this: Sentinel Studios Co. Rank Restructure Board of Directors (BOD) Chairman - Taken Vice - Chairman - Taken Equity Partner Managing Partner Board
-- **[UI is very stretched on VR + many other issues](https://devforum.roblox.com/t/ui-is-very-stretched-on-vr-many-other-issues/5015163)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: I currently have the updated VR CoreGui, and it looks nice but there are quite a few bugs which make it hard to use. Chat being off to the right was a good design change and no longer clutters the main view. However, the Roblox menu being t
+- **[Would Texas Holdem be allowed on this platform?](https://devforum.roblox.com/t/would-texas-holdem-be-allowed-on-this-platform/5015246)** · Roblox Developer Forum latest · 2026-12-04
+  - Feed excerpt: I’m planning an experience where players can sit at tables and play Texas Holdem against other players, with NPC dealers handling the cards. The game would work similarly to traditional Texas Holdem: Players receive two private cards. Five 
 
 ---
 
