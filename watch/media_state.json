@@ -1,7 +1,5 @@
 {
   "seen": [
-    "2d307349dacb921be9368574",
-    "50d8e8a82cd3028cdc6a4175",
     "acaa63e063db652dd76d5168",
     "3dd7c09c568cc4d540f44a59",
     "f801c0b09db2503b73787459",
@@ -3999,7 +3997,9 @@
     "2ac192114e35cf3025ddda24",
     "78fd68ef5172a657a1c94205",
     "f9abfb414c0ce6661ad51718",
-    "5932151ce6cf6bb0dffd5b2e"
+    "5932151ce6cf6bb0dffd5b2e",
+    "19be6104c7bb0c8c7c8acd8c",
+    "6041e57baea175afb0305bd1"
   ],
   "items": [
     {
@@ -4126,10 +4126,22 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "UI is very stretched on VR + many other issues",
+      "url": "https://devforum.roblox.com/t/ui-is-very-stretched-on-vr-many-other-issues/5015163",
+      "published": "2026-12-04",
+      "excerpt": "I currently have the updated VR CoreGui, and it looks nice but there are quite a few bugs which make it hard to use. Chat being off to the right was a good design change and no longer clutters the main view. However, the Roblox menu being to the left feels weird and unexpected , especially when on a",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ui-is-very-stretched-on-vr-many-other-issues/5015163.rss",
+      "id": "6041e57baea175afb0305bd1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "First go on .io",
       "url": "https://devforum.roblox.com/t/first-go-on-io/5015070",
       "published": "2026-12-04",
-      "excerpt": "I am looking for thoughts on build. Feedback would be awesome. If you like .io type games this might be your go to. Need mobile and pc feedback. Looking for any bugs u might find, Anything that needs to go, or might need to be added or touched up. This is my first go. SO be gentle ( Gulp! | Play on ",
+      "excerpt": "Got what i needed… thanks. i told the kiddo. lol 2 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/first-go-on-io/5015070.rss",
       "id": "5e3789025783651376aa2f1b"
@@ -4181,6 +4193,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767.rss",
       "id": "26733b2ac084423d96c35f81"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Sentinel Studios is looking for Developers and more",
+      "url": "https://devforum.roblox.com/t/sentinel-studios-is-looking-for-developers-and-more/5015199",
+      "published": "2026-12-04",
+      "excerpt": "Sentinel Studios Is looking for Developers and All other ranks the rank structure looks like this: Sentinel Studios Co. Rank Restructure Board of Directors (BOD) Chairman - Taken Vice - Chairman - Taken Equity Partner Managing Partner Board of Directors - Open for Board of director roles only. Chief",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/sentinel-studios-is-looking-for-developers-and-more/5015199.rss",
+      "id": "19be6104c7bb0c8c7c8acd8c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11164,30 +11188,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-to-make-a-perfect-garrys-mod-recreation-on-roblox/4997523.rss",
       "id": "1fc38c59a9a088a077abf2dd"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Simulator UI Generator: Design glossy simulator buttons & panels with a Live Preview, 1 Click",
-      "url": "https://devforum.roblox.com/t/simulator-ui-generator-design-glossy-simulator-buttons-panels-with-a-live-preview-1-click/4997223",
-      "published": "2026-11-20",
-      "excerpt": "Hey developers! I made a Studio plugin for the thing every simulator needs, and nobody enjoys building: the bouncy, glossy buttons and pop-up panels . You design them with a live, interactive example , then insert them into your game with one click. Quick Access: [Main Version] (Free Sample Below) W",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/simulator-ui-generator-design-glossy-simulator-buttons-panels-with-a-live-preview-1-click/4997223.rss",
-      "id": "1bba282bd85cee9e8365de20"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Waiting for \"legal agreements\" to be recognized",
-      "url": "https://devforum.roblox.com/t/waiting-for-legal-agreements-to-be-recognized/4997485",
-      "published": "2026-11-20",
-      "excerpt": "i occassionally upload sound effects, such as this . however, despite me meeting every requirement, i cannot upload any audios. it says it’s signed and ready what can i do to speed this up or did i do something wrong 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/waiting-for-legal-agreements-to-be-recognized/4997485.rss",
-      "id": "19ef47ed1bafeea81d1636b9"
     }
   ]
 }

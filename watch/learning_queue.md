@@ -26,7 +26,7 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 ## Building And Purchases
 
 - [\[% / Volunteer\] Looking for Modeler, VFX Artist, Animator, Builder, UI Designer & SFX Artist for a multiverse JoJo stand/spec game](https://devforum.roblox.com/t/volunteer-looking-for-modeler-vfx-artist-animator-builder-ui-designer-sfx-artist-for-a-multiverse-jojo-standspec-game/4997557) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Simulator UI Generator: Design glossy simulator buttons & panels with a Live Preview, 1 Click](https://devforum.roblox.com/t/simulator-ui-generator-design-glossy-simulator-buttons-panels-with-a-live-preview-1-click/4997223) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [\[HIRING\] Builder for Pet Sim-style Map (Spawn + 10 Zones) | 500-750 USD](https://devforum.roblox.com/t/hiring-builder-for-pet-sim-style-map-spawn-10-zones-500-750-usd/5002632) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Economy And Income
 
@@ -40,13 +40,13 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Animation And Audio
 
-- [\[HIRING\] Builder for Pet Sim-style Map (Spawn + 10 Zones) | 500-750 USD](https://devforum.roblox.com/t/hiring-builder-for-pet-sim-style-map-spawn-10-zones-500-750-usd/5002632) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
 - [\[NEW UPDATE\] Mini Dev Plugin V2 - A tiny companion to keep you company while you build](https://devforum.roblox.com/t/new-update-mini-dev-plugin-v2-a-tiny-companion-to-keep-you-company-while-you-build/5005705) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
+- [(FREE) 16 starter asset packs - sculpted pets, RPG bosses, 1K PBR materials, UI icons & props](https://devforum.roblox.com/t/free-16-starter-asset-packs-sculpted-pets-rpg-bosses-1k-pbr-materials-ui-icons-props/5008647) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
 
 ## World And Visual Design
 
 - [ACS Workbench: a plugin for setting up ACS 2.0.1 guns (looking for feedback)](https://devforum.roblox.com/t/acs-workbench-a-plugin-for-setting-up-acs-201-guns-looking-for-feedback/4998709) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
-- [(FREE) 16 starter asset packs - sculpted pets, RPG bosses, 1K PBR materials, UI icons & props](https://devforum.roblox.com/t/free-16-starter-asset-packs-sculpted-pets-rpg-bosses-1k-pbr-materials-ui-icons-props/5008647) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
+- [\[Plugin\] Surface Painter: Paint Parts, Models, and Decals onto Any Surface (Free + Pro)](https://devforum.roblox.com/t/plugin-surface-painter-paint-parts-models-and-decals-onto-any-surface-free-pro/5004893) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
 
 ## Genres And Successful Loops
 
