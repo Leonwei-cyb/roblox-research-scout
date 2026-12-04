@@ -1,7 +1,5 @@
 {
   "seen": [
-    "f1c71e5a26175eb978731b79",
-    "04c30448acd1b6fe32645b5a",
     "a58343ac7364ae71c76a4e0e",
     "28039c66ee12280f38472de4",
     "cb1c50bfc66fdd4bb0cfb585",
@@ -3999,7 +3997,9 @@
     "de0fc23cc34d254c8b49c0a9",
     "ea4a58d6d5a0cd9f2d77b5fd",
     "a60b4bea2c7aaf3a0f43b47a",
-    "75fc8402c19e415fa857e82e"
+    "75fc8402c19e415fa857e82e",
+    "1362561f4e0b2c0f698140d8",
+    "d827c43621bfce48a890d6e2"
   ],
   "items": [
     {
@@ -4085,6 +4085,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/developer-console-can-display-custom-messages-using-exploits/5014784.rss",
       "id": "d8dbeef71e039d38b8b907c7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[OPEN] NeoByte's Building & Modeling Commission",
+      "url": "https://devforum.roblox.com/t/open-neobytes-building-modeling-commission/5015629",
+      "published": "2026-12-04",
+      "excerpt": "About Me Hi there! I’m NeoByte, a Roblox Builder & 3D Modeler with 1+ years of experience on the platform. I make maps entirely from scratch with custom, exclusive assets built for each project, in any style from stud to low poly to stylized and even semi realistic maps. I focus on keeping everythin",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-neobytes-building-modeling-commission/5015629.rss",
+      "id": "d827c43621bfce48a890d6e2"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4361,6 +4373,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/character-briefly-disappears-after-preloadasync-of-many-meshes/5014886.rss",
       "id": "16e69fff28c2e1611951c5d3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Buying 1 month of Roblox Plus with Roblox Credit",
+      "url": "https://devforum.roblox.com/t/buying-1-month-of-roblox-plus-with-roblox-credit/5015676",
+      "published": "2026-12-04",
+      "excerpt": "Currently, it’s not possible to buy 1 month of Roblox Plus with Roblox Credit. For whatever reason, the shortest length you can buy with Roblox Credit is 3 months. This was not the case with Builders Club and Roblox Premium, so I’m not sure why Roblox Plus is being excluded here. If you only want to",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/buying-1-month-of-roblox-plus-with-roblox-credit/5015676.rss",
+      "id": "1362561f4e0b2c0f698140d8"
     },
     {
       "source": "roblox-devforum-updates",
@@ -11164,30 +11188,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/whats-the-best-way-to-learn-vfx-and-improve-your-skills/4997464.rss",
       "id": "bdd20321a05561f37ecd0d4b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "PunchyRoll (CrunchyRoll Fork)",
-      "url": "https://devforum.roblox.com/t/punchyroll-crunchyroll-fork/4997396",
-      "published": "2026-11-20",
-      "excerpt": "PunchyRoll GitHub An animation library for Roblox that plays animations without an Animator . PunchyRoll is a fork of CrunchyRoll by ffrostfall, reworked around named animation events, additional animation features, and an optimized solver. Get it! Releases Wally mintyworks/punchyroll@0.2.0 Features",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/punchyroll-crunchyroll-fork/4997396.rss",
-      "id": "bcbf6aac96b3f2b070f2cb34"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[% / Volunteer] Looking for Modeler, VFX Artist, Animator, Builder, UI Designer & SFX Artist for a multiverse JoJo stand/spec game",
-      "url": "https://devforum.roblox.com/t/volunteer-looking-for-modeler-vfx-artist-animator-builder-ui-designer-sfx-artist-for-a-multiverse-jojo-standspec-game/4997557",
-      "published": "2026-11-20",
-      "excerpt": "Title: [% / Volunteer] Looking for Modeler, VFX Artist, Animator, Builder, UI Designer & SFX Artist for a multiverse JoJo stand/spec game main article: About The Project: This game is meant to be a remaster/iteration of those old A Bizzare Day Modded-like games around 2020 (especially a game called ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/volunteer-looking-for-modeler-vfx-artist-animator-builder-ui-designer-sfx-artist-for-a-multiverse-jojo-standspec-game/4997557.rss",
-      "id": "ab3e724e27287db084e22357"
     }
   ]
 }
