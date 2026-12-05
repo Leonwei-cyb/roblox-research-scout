@@ -5,17 +5,14 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Ui Showcases
-
-- **[The Piggy Rework update is out, which adds tons of new content (and makes the game much easier to play on mobile and console)!! Lots of these changes are in pre](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtd1Q0MHpQZHoxb3A2N0IycWlFaHc3V1pnY1p4ck0tV1BjWjhqVGpWa3hPUHp2T2FNY3FmTzYtNnlYVThjZzE3UmZLNEJpR2lxeHBQQXdCLVRiUkZ3UWJJSzUyN2c2QQ?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2026-11-29
-  - Feed excerpt: The Piggy Rework update is out, which adds tons of new content (and makes the game much easier to play on mobile and console)!! Lots of these changes are in preparation for some future content, too 👀 Huge thanks to @sasrbx_ @awsum_rblx for 
-
 ## Roblox Updates
 
-- **[Blob. Canvas: a UI editor plugin for Roblox Studio (v2.5)](https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553)** · Roblox Developer Forum latest · 2026-12-05
-  - Feed excerpt: Hey, I’m one of the two people behind Blob (I build it with Zac1kio). We used to have a smaller UI importing plugin, and this is the bigger thing we’ve been working on since then: Blob. Canvas . It’s a Roblox Studio plugin for designing and
-- **[Studio object dragging not working](https://devforum.roblox.com/t/studio-object-dragging-not-working/5017551)** · Roblox Developer Forum latest · 2026-12-05
-  - Feed excerpt: Unable to drag objects and models around constantly, im just using studi normally but it just wont move them? It only started within the past month or 2. And then theres the image above in the console I should be able to move things normall
+- **[Automated Moderation Appeals System Auto-Rejects Tickets in Under 1 Minute (False Positive)](https://devforum.roblox.com/t/automated-moderation-appeals-system-auto-rejects-tickets-in-under-1-minute-false-positive/5017715)** · Roblox Developer Forum latest · 2026-12-05
+  - Feed excerpt: (topic deleted by author) 1 post - 1 participant Read full topic
+- **[Come try our Samurai Combat RPG](https://devforum.roblox.com/t/come-try-our-samurai-combat-rpg/5017766)** · Roblox Developer Forum latest · 2026-12-05
+  - Feed excerpt: Hi everyone, We’re working on refining our combat RPG “Samurai Dynasty”, we’ve been developing this game on and off for a while but really want to make improvements now it’s in a playable state Roblox Samurai Dynasty In feudal Japan all you
+- **[Unable to Remediate TextChatService API takedown without edit access](https://devforum.roblox.com/t/unable-to-remediate-textchatservice-api-takedown-without-edit-access/5017767)** · Roblox Developer Forum latest · 2026-12-05
+  - Feed excerpt: Our game Passport Plz was recently moderated for “failing to properly implement Roblox’s TextChatService API.” However, while we have the option to appeal, we do not have any way to remediate the issue, or for that matter know what item in 
 
 ---
 

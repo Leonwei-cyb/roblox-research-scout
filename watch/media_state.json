@@ -1,8 +1,5 @@
 {
   "seen": [
-    "32821ff4aeedcb3de8b41a80",
-    "361427266eb422618eadcc97",
-    "0c6f2e357b3a1425df1b94fd",
     "accbb83f995264141ee73995",
     "e7e7445cd9cad65e27b71ee9",
     "ccee97c3380484c09907c228",
@@ -3999,9 +3996,24 @@
     "54102e32a28c3534632a8572",
     "a9afbc33e95985fc76f00a58",
     "1bd375fa3f87f97c6eb339ab",
-    "5d025c4ba2fc980efe6a0b8d"
+    "5d025c4ba2fc980efe6a0b8d",
+    "cb06ae49dccf870d05de2e2e",
+    "37de32ad499d1788c86d8a09",
+    "171fa023d6c6532587210afc"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Unable to Remediate TextChatService API takedown without edit access",
+      "url": "https://devforum.roblox.com/t/unable-to-remediate-textchatservice-api-takedown-without-edit-access/5017767",
+      "published": "2026-12-05",
+      "excerpt": "Our game Passport Plz was recently moderated for “failing to properly implement Roblox’s TextChatService API.” However, while we have the option to appeal, we do not have any way to remediate the issue, or for that matter know what item in our game violated the policy. Since the takedown, none of th",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unable-to-remediate-textchatservice-api-takedown-without-edit-access/5017767.rss",
+      "id": "cb06ae49dccf870d05de2e2e"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4021,7 +4033,7 @@
       "title": "This project took me around two days to complete",
       "url": "https://devforum.roblox.com/t/this-project-took-me-around-two-days-to-complete/5017506",
       "published": "2026-12-05",
-      "excerpt": "This project took me around two days to complete. I focused on adding plenty of details and improving the graphics. It’s an abandoned spaceship floating in space. I hope you all like it! 3 posts - 3 participants Read full topic",
+      "excerpt": "This project took me around two days to complete. I focused on adding plenty of details and improving the graphics. It’s an abandoned spaceship floating in space. I hope you all like it! 5 posts - 3 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/this-project-took-me-around-two-days-to-complete/5017506.rss",
       "id": "b079f7573151f0976ed632c0"
@@ -4147,6 +4159,18 @@
       "id": "54102e32a28c3534632a8572"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Come try our Samurai Combat RPG",
+      "url": "https://devforum.roblox.com/t/come-try-our-samurai-combat-rpg/5017766",
+      "published": "2026-12-05",
+      "excerpt": "Hi everyone, We’re working on refining our combat RPG “Samurai Dynasty”, we’ve been developing this game on and off for a while but really want to make improvements now it’s in a playable state Roblox Samurai Dynasty In feudal Japan all you need is a sword and the talent to use it. As a samurai figh",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/come-try-our-samurai-combat-rpg/5017766.rss",
+      "id": "37de32ad499d1788c86d8a09"
+    },
+    {
       "source": "x-ui",
       "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
       "category": "UI showcases",
@@ -4193,6 +4217,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/next-best-realistic-tycoon-game/5017266.rss",
       "id": "17c918eb51d1191d8a73bc92"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Automated Moderation Appeals System Auto-Rejects Tickets in Under 1 Minute (False Positive)",
+      "url": "https://devforum.roblox.com/t/automated-moderation-appeals-system-auto-rejects-tickets-in-under-1-minute-false-positive/5017715",
+      "published": "2026-12-05",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/automated-moderation-appeals-system-auto-rejects-tickets-in-under-1-minute-false-positive/5017715.rss",
+      "id": "171fa023d6c6532587210afc"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11151,42 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-would-i-recreate-scp-cbs-blood-loss-effect-as-closely-as-possible/4998670.rss",
       "id": "b255a3caa1bb8603cc31c370"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Luau type checker incorrectly narrows union parameter type across method calls",
-      "url": "https://devforum.roblox.com/t/luau-type-checker-incorrectly-narrows-union-parameter-type-across-method-calls/4999155",
-      "published": "2026-11-21",
-      "excerpt": "The Luau type checker appears to incorrectly narrow a method parameter declared as a union type when the method is called multiple times with different valid subtypes of that union. The issue occurs when using method syntax ( : ) and does not occur when using equivalent function syntax ( . ). Roblox",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/luau-type-checker-incorrectly-narrows-union-parameter-type-across-method-calls/4999155.rss",
-      "id": "ae49aff3b78c0691a87a7eb6"
-    },
-    {
-      "source": "brock-tiktok",
-      "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "I added a Turkey Boss into Steal an Egg 🦃 #Roblox #StealanEgg - TikTok",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92R25teldMV0xvcWdhd2hTTHFxcVFSUFk5YmFhODE2cWtCdGhFRW1DM3ZGMU1xYkNIX05tZFh1Qm1oc0RLak9aS2VYUFY5SDhQbG1sd2ZnTmFPOXkyLXZpMHcxV29VbkMtMWF2Uw?oc=5",
-      "published": "2026-11-21",
-      "excerpt": "I added a Turkey Boss into Steal an Egg 🦃 #Roblox #StealanEgg TikTok",
-      "creator": "",
-      "publisher": "https://www.tiktok.com",
-      "id": "a72403c5f194c3e50e931d03"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Importing textures still not working",
-      "url": "https://devforum.roblox.com/t/importing-textures-still-not-working/4998378",
-      "published": "2026-11-21",
-      "excerpt": "I want to reiterate this issue again, I can’t import texture, any normals, roughness, metallic map don’t get imported, color is fine even though it also throws in that error but it looks fine, when I check my development items it is there but its not really showing to studio, I basically I can’t do ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/importing-textures-still-not-working/4998378.rss",
-      "id": "9d3d6953afca424c8b2b2bec"
     }
   ]
 }
