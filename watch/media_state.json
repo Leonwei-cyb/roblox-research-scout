@@ -1,8 +1,5 @@
 {
   "seen": [
-    "919ec5805cf761860c748b13",
-    "6ff952bc494638ae8403a046",
-    "fb9e504c9667337bc0a39f8a",
     "c31063d6dbd9e1b91630beb4",
     "67151742c628a4f27da50a9a",
     "89a383a280bff3131d275eb3",
@@ -3999,7 +3996,10 @@
     "8fd3b9bd80cec2fb8b5b9572",
     "24254f63f1fac17ebbefb8f7",
     "125e38715ba2ca65a2f31984",
-    "c0e8c65708ac8cb253c381cf"
+    "c0e8c65708ac8cb253c381cf",
+    "7e79b68fb148baaa2ed9273f",
+    "b079f7573151f0976ed632c0",
+    "54102e32a28c3534632a8572"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476.rss",
       "id": "c0e8c65708ac8cb253c381cf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "This project took me around two days to complete",
+      "url": "https://devforum.roblox.com/t/this-project-took-me-around-two-days-to-complete/5017506",
+      "published": "2026-12-05",
+      "excerpt": "This project took me around two days to complete. I focused on adding plenty of details and improving the graphics. It’s an abandoned spaceship floating in space. I hope you all like it! 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/this-project-took-me-around-two-days-to-complete/5017506.rss",
+      "id": "b079f7573151f0976ed632c0"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4066,6 +4078,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Find Assets/Store items I have paid for?",
+      "url": "https://devforum.roblox.com/t/find-assetsstore-items-i-have-paid-for/5017544",
+      "published": "2026-12-05",
+      "excerpt": "I bought some Animal model packs some months ago and now I can’t find the packs I bought? Currently it seems to only way I can find it is to go hunting in my infinitely long list of models I’ve uploaded since buying them? This seems very tedious and I’d be surprised(but not really) if this was the o",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/find-assetsstore-items-i-have-paid-for/5017544.rss",
+      "id": "7e79b68fb148baaa2ed9273f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Large in-world SurfaceGuis drop FPS from ~75 to ~14 when many SpotLights/SurfaceLights are on (GPU-bound, shadows irrelevant)",
       "url": "https://devforum.roblox.com/t/large-in-world-surfaceguis-drop-fps-from-75-to-14-when-many-spotlightssurfacelights-are-on-gpu-bound-shadows-irrelevant/5017300",
       "published": "2026-12-05",
@@ -4097,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/assetservicecreatesurfaceappearanceasync-does-not-work-with-any-non-editableimage-content/5017149.rss",
       "id": "566c7685ede43e1bd23d87b5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "UI Transform instance",
+      "url": "https://devforum.roblox.com/t/ui-transform-instance/5017485",
+      "published": "2026-12-05",
+      "excerpt": "The idea A UI object that changes the shape of its parent based on a few parameters. It would allow shear/skew effects, rotation around a pivot point, and squashing or stretching text and objects with UICorners. I was building a custom text renderer/animator module and realised we have no way to sca",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ui-transform-instance/5017485.rss",
+      "id": "54102e32a28c3534632a8572"
     },
     {
       "source": "x-ui",
@@ -11151,42 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/dynamic-resolution-scaling-is-forced-on-below-graphics-quality-level-6-with-no-option-to-disable-it/4998586.rss",
       "id": "977dc2125660dc96fb257be3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Missing waypoints with PathfindingService",
-      "url": "https://devforum.roblox.com/t/missing-waypoints-with-pathfindingservice/4999017",
-      "published": "2026-11-21",
-      "excerpt": "As you can see, there are waypoints missing in the path. The pink parts represent the waypoints. I then enable “Navigation Mesh” in the Viewport Settings, and you can see the waypoints missing there as well, according to the engine. Recording: 21.11.2026_15.02.39_REC Altering the starting position c",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/missing-waypoints-with-pathfindingservice/4999017.rss",
-      "id": "8ccc5ac8266cb5203cab4d96"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "I Tried Making a Viral Roblox Game With AI in Just 3 Prompts! - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10RFY3bVNIdEhBYmNOamJMZ05hTjlEUWU2SmEtZUVBRm5WVGhVb1VsTWw1ZS1ZVUg3TWhwemt3MFpqSFptUk9tX1E4MEU5ZE16RkxCcnh3?oc=5",
-      "published": "2026-11-21",
-      "excerpt": "I Tried Making a Viral Roblox Game With AI in Just 3 Prompts! YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "89b56087127539b1aa6d77d0"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "The Rojo + Claude Setup Pros Use for Roblox Game Dev - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80QnU3S3d4RWxwekNlb3NlbTN2b0hKNEtGLVp1cVVpYktGODFYYWV1eWhQWVFtVG9Bc3J4a0VQUV9QdFRtNGYzOVY0MzF4V3FwZzd0X1p3?oc=5",
-      "published": "2026-11-21",
-      "excerpt": "The Rojo + Claude Setup Pros Use for Roblox Game Dev YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "85fefd22129a1b54db3fad53"
     }
   ]
 }
