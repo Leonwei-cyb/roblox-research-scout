@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "9daa0338746179e23e82fb698b5a0518809759a7",
+      "head": "389a15de8a5fb5b2ad4fbe6ec4f365e36839535f",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.337",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "ab2427dd8b040113f5b943ef6c2341fcc774eb9a",
-      "head_subject": "fix(marketing): bake the star count in at build time (#204)",
+      "head": "03db0dc0648463d9c167a60697709e2cc53a1d5e",
+      "head_subject": "feat(web): an app shell with self-renewing sessions (#201)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "0171099db251312e8f9c169d8acee51194338439",
-      "head_subject": "inkling2: speed up Inkling 2 Mini on Metal (#20127)",
+      "head": "5823000cfc7ce4f4d30b291503eeedd0441a9510",
+      "head_subject": "llm: give EmbeddingGemma 2 images the reference 280-token budget (#20157)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
@@ -257,6 +257,7 @@
     "hope1026/weppy-roblox-mcp",
     "huginn/huginn",
     "huytran1120/vie-agentic-skills",
+    "ivar-anon/roblox-dev",
     "iwankh/Roblox-Utility-Vault",
     "jafshare/GithubTrending",
     "jammyfu/reverse-engineering-atlas",

@@ -1,17 +1,5 @@
 {
   "seen": [
-    "2735b4bc9ea3596f80f07fdb",
-    "128a07b859ba75f14afdf175",
-    "3b2c856afc58f4b06648cf6a",
-    "a3951f01fef62d5b5652d1fc",
-    "c99504770b84226693cde5fa",
-    "352389a00512a99a8ac73143",
-    "f033f9cfc8dfdddb7edba779",
-    "b53896461125eb4d3b8b4e07",
-    "3adc67d89fa5b95035fdbc6c",
-    "f9f90557687ab5760b029ca9",
-    "6a3f21da406f6e7ff5854f2f",
-    "52f1744a57dbb6ff05576738",
     "9ebc9f19665bf6740365148a",
     "71595b205afc7a33993ccdcf",
     "bfc582fb9af107f63a0a6aec",
@@ -3999,9 +3987,69 @@
     "1f2f39f51856ca3af633dcf8",
     "0799f2d4aef9ca94ff60dd5f",
     "7b4195dab23c1edaff3e3cf8",
-    "7007e80bb03b07b7355a2680"
+    "7007e80bb03b07b7355a2680",
+    "566c7685ede43e1bd23d87b5",
+    "ac10667275f3bcfc9270b6cf",
+    "0caef915f25bc90bdb640a90",
+    "5b44ef07df9e30863166e311",
+    "2469b4ad112395f564ed7bc1",
+    "8db998956c883b2e1acff20e",
+    "c1feb9e9d50a0b58295a3c17",
+    "62c6ef0aee0e5f66c0d5dc06",
+    "98cfac5ea4c7851382aaf81f",
+    "a04eff0b05311a9a840bd1f8",
+    "2fe22444b53ea057aac63f75",
+    "d9b8e918b6a7fae84bf138e6"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Creating a 1-to-1 recreation of the team create ball",
+      "url": "https://devforum.roblox.com/t/creating-a-1-to-1-recreation-of-the-team-create-ball/5016985",
+      "published": "2026-12-05",
+      "excerpt": "I have been extremely curious on how I could achieve a 1-to-1 recreation of the character you see when someone is on team create with you. Currently, all the re-creations ive found dont have a similar look and I haven’t really found any instances i could use (such as SphereHandleAdornmant or handles",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/creating-a-1-to-1-recreation-of-the-team-create-ball/5016985.rss",
+      "id": "ac10667275f3bcfc9270b6cf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[PLEASE READ THIS!] Roblox Has Left Me Sick, Broke and Ignored | 5 Threads, 300+ Likes, ZERO Staff Replies",
+      "url": "https://devforum.roblox.com/t/please-read-this-roblox-has-left-me-sick-broke-and-ignored-5-threads-300-likes-zero-staff-replies/5016910",
+      "published": "2026-12-05",
+      "excerpt": "What do you want to achieve? I want Roblox to finish the age rating review on our two games, Character Talk Simulator (Universe 9482469690) and AI Characters: Futurism (Universe 9897459557), and give them whatever rating the rules require. If something is still wrong, I want someone to tell us exact",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/please-read-this-roblox-has-left-me-sick-broke-and-ignored-5-threads-300-likes-zero-staff-replies/5016910.rss",
+      "id": "5b44ef07df9e30863166e311"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "AssetService:CreateSurfaceAppearanceAsync does not work with any non-EditableImage content",
+      "url": "https://devforum.roblox.com/t/assetservicecreatesurfaceappearanceasync-does-not-work-with-any-non-editableimage-content/5017149",
+      "published": "2026-12-05",
+      "excerpt": "The issue is as explained in the title. This code snippet, which is also the repro: local METALNESS_ASSET_ID = \"rbxassetid://658743164\" local surfaceAppearance = game.AssetService:CreateSurfaceAppearanceAsync({ MetalnessMap = Content.fromUri(METALNESS_ASSET_ID) }) is used in the documentation for th",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/assetservicecreatesurfaceappearanceasync-does-not-work-with-any-non-editableimage-content/5017149.rss",
+      "id": "566c7685ede43e1bd23d87b5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Terrain holes show up in random places",
+      "url": "https://devforum.roblox.com/t/terrain-holes-show-up-in-random-places/5016978",
+      "published": "2026-12-05",
+      "excerpt": "terrain has random holes that show up in places time to time 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/terrain-holes-show-up-in-random-places/5016978.rss",
+      "id": "0caef915f25bc90bdb640a90"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4159,6 +4207,18 @@
       "id": "c2a5d673da57840dbddb5fa9"
     },
     {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "Weekly Recap: November 30 - December 4, 2026",
+      "url": "https://devforum.roblox.com/t/weekly-recap-november-30-december-4-2026/5016804",
+      "published": "2026-12-04",
+      "excerpt": "Key Takeaways This week, Web Play Public Beta began rolling out globally, while new Studio betas for Fitting Maps, AnimatedImage, the Next Generation Physics Solver, and particle effects expanded creator testing. Terrain Early Access added Signed Distance Fields, Virtual Texturing, and Projected Dec",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/weekly-recap-november-30-december-4-2026/5016804.rss",
+      "id": "c1feb9e9d50a0b58295a3c17"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4207,6 +4267,18 @@
       "id": "a8adfffff4ee2eb51367b4a9"
     },
     {
+      "source": "brock-tiktok",
+      "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "I'm adding Bunkers into Steal an Egg #Roblox #StealanEgg - TikTok",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OTllwWlBqanBBbGNUdDA2TGJRbjBQODVYblpfdVNxd3czZnpfWWMybUdWcEdxT1FTS1ZzNFF2TlZmR0hQeVFZaklDS1EyVndETHVad0lCeDkyVzJTU1pKbi1tYk9ydmh6Sk1hag?oc=5",
+      "published": "2026-12-04",
+      "excerpt": "I'm adding Bunkers into Steal an Egg #Roblox #StealanEgg TikTok",
+      "creator": "",
+      "publisher": "https://www.tiktok.com",
+      "id": "a04eff0b05311a9a840bd1f8"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4217,6 +4289,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/would-texas-holdem-be-allowed-on-this-platform/5015246.rss",
       "id": "9cf431ba2700c6ba854953a1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "All my experiences do not show up in the experiences tab",
+      "url": "https://devforum.roblox.com/t/all-my-experiences-do-not-show-up-in-the-experiences-tab/5016784",
+      "published": "2026-12-04",
+      "excerpt": "As the title says, they do not show up. Specs: RTX 5060 TI 16GB 32GB DDR4 AMD Ryzen 9 5900XT Windows 11 In my Inventory there is 7 pages of experiences that i want to archive. 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/all-my-experiences-do-not-show-up-in-the-experiences-tab/5016784.rss",
+      "id": "98cfac5ea4c7851382aaf81f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4241,6 +4325,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-group-still-locked-after-many-unsuccessful-tickets/5015797.rss",
       "id": "934c378482ee86eb5e60df45"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Simultaneous character movement and camera rotation input can trigger camera zoom on mobile",
+      "url": "https://devforum.roblox.com/t/simultaneous-character-movement-and-camera-rotation-input-can-trigger-camera-zoom-on-mobile/5016805",
+      "published": "2026-12-04",
+      "excerpt": "On mobile I noticed while playtesting my game my camera would randomly zoom out of first person. At first I thought it was a bug with my game, but it actually seems to be an issue with Roblox’s mobile input: when quickly initiating a movement of the character to the right and a rotation of the camer",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/simultaneous-character-movement-and-camera-rotation-input-can-trigger-camera-zoom-on-mobile/5016805.rss",
+      "id": "8db998956c883b2e1acff20e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4348,6 +4444,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/the-group-project-cannot-be-accessed-error-code-500-occurred/5015139.rss",
       "id": "64636679ac1a95489f8c7dfe"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "I made a Christmas farming game where an bear steals your growing gifts (feedback welcome)",
+      "url": "https://devforum.roblox.com/t/i-made-a-christmas-farming-game-where-an-bear-steals-your-growing-gifts-feedback-welcome/5016792",
+      "published": "2026-12-04",
+      "excerpt": "Hello everyone I’ve just released my first Roblox game, Gift Garden: Winter Wake-Up I would love to hear your thoughts on it What is the game about It’s a winter-themed farming game that supports up to 4 players each player has their own farm with 10 plots but instead of crops, you grow gifts! They ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/i-made-a-christmas-farming-game-where-an-bear-steals-your-growing-gifts-feedback-welcome/5016792.rss",
+      "id": "62c6ef0aee0e5f66c0d5dc06"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4512,10 +4620,22 @@
       "title": "Open Cloud Auth Now Available on Inventory API",
       "url": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767",
       "published": "2026-12-04",
-      "excerpt": "Key Takeaways You can now use Open Cloud API key or OAuth 2.0 authentication to access the Inventory API. Hi Creators, If you’re not using Roblox Inventory API to fetch what assets, game passes, badges or bundles a user owns, you can stop reading now. Starting today, we’re enabling Open Cloud authen",
+      "excerpt": "Key Takeaways You can now use Open Cloud API key authentication to access the Inventory API. Hi Creators, If you’re not using Roblox Inventory API to fetch what assets, game passes, badges or bundles a user owns, you can stop reading now. Starting today, we’re enabling Open Cloud authentication on t",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767.rss",
       "id": "26733b2ac084423d96c35f81"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Creator Store Payout Delay & Tipalti Account Connection Issue",
+      "url": "https://devforum.roblox.com/t/creator-store-payout-delay-tipalti-account-connection-issue/5016850",
+      "published": "2026-12-04",
+      "excerpt": "Hello, I’m experiencing two payment-related issues in the Creator Dashboard. 1. Creator Store Payouts I’ve been an approved Creator Store seller since October 23, 2026. Some of my sales from October are already more than 30 days old, but my earnings remain in Pending Revenue, my Available Balance is",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/creator-store-payout-delay-tipalti-account-connection-issue/5016850.rss",
+      "id": "2469b4ad112395f564ed7bc1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4572,7 +4692,7 @@
       "title": "Unable to configure AnimatedImage asset type",
       "url": "https://devforum.roblox.com/t/unable-to-configure-animatedimage-asset-type/5016731",
       "published": "2026-12-04",
-      "excerpt": "I am unable to configure the AnimatedImage asset type Asset ID: 80295033245777 Visual Aids: Page URL: https://create.roblox.com/dashboard/creations/store/80295033245777/configure 2 posts - 2 participants Read full topic",
+      "excerpt": "I am unable to configure the AnimatedImage asset type Asset ID: 80295033245777 Visual Aids: Page URL: https://create.roblox.com/dashboard/creations/store/80295033245777/configure 1 post - 1 participant Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/unable-to-configure-animatedimage-asset-type/5016731.rss",
       "id": "16ea540016426131256408d6"
@@ -4680,7 +4800,7 @@
       "title": "Sick \"r3tr0\" elevator (wait no its a moving platform) omg! omg!",
       "url": "https://devforum.roblox.com/t/sick-r3tr0-elevator-wait-no-its-a-moving-platform-omg-omg/5016744",
       "published": "2026-12-04",
-      "excerpt": "don’t I love my yummy Collection from CollectionService (I need to stop using it) 3 posts - 2 participants Read full topic",
+      "excerpt": "don’t I love my yummy Collection from CollectionService (I need to stop using it) 4 posts - 3 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sick-r3tr0-elevator-wait-no-its-a-moving-platform-omg-omg/5016744.rss",
       "id": "025f0a2a2dd6c5cec7fcf21e"
@@ -9342,6 +9462,18 @@
       "id": "3207adb57d789c7c7b27c156"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How I use Claude + Obsidian to make Roblox Games (and Money) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbHZTS3VjcTBUc3pjSmtUbUt2eWpUX3NIbE12czVnN29LbHQzc1VaNENFcENaWkNTNlhTc01RWVg0dXF6THplZ000Y3FlLWxHMGF6aTdn?oc=5",
+      "published": "2026-11-25",
+      "excerpt": "How I use Claude + Obsidian to make Roblox Games (and Money) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "2fe22444b53ea057aac63f75"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -11055,138 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/intentional-glass-shader-highlight-trick-has-seemingly-been-patched/4999406.rss",
       "id": "6898bf58bb02f5e6e9e67a44"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How to Make Viral Roblox Games With AI and Earn Money (No Coding) (ForgeGUI) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LYThoUGNKMmhkNGpWYWlZenQ3N0Rka2dxVlJqb29oVEFBYjBkSVJyNzBZQS1kbnlDSWtYNi15SnRSakRWXzZ0VFpOamJmNUg3U1RiQlln?oc=5",
-      "published": "2026-11-21",
-      "excerpt": "How to Make Viral Roblox Games With AI and Earn Money (No Coding) (ForgeGUI) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "675e168a7fc08341930598d6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "\"Snap to Parts\" flickers adornees for one frame upon Move / Scale",
-      "url": "https://devforum.roblox.com/t/snap-to-parts-flickers-adornees-for-one-frame-upon-move-scale/4999165",
-      "published": "2026-11-21",
-      "excerpt": "On version 0.748.0.7481526 , trying to move or scale something with “Snap to Parts” enabled will flicker each snap point’s adornee for a frame: How to reproduce: (at the end of the video another issue can be seen which is the flickering window in the middle of screen but that’s an unrelated issue) 1",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/snap-to-parts-flickers-adornees-for-one-frame-upon-move-scale/4999165.rss",
-      "id": "5e1186401cd2741663f33493"
-    },
-    {
-      "source": "brock-tiktok",
-      "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Who wants to try my Brockodile Treadmill 🐊 #StealanEgg #Roblox - TikTok",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KdmswQnJEcVE0NVVIWURsOTZjOUN6LVZsZVRWYmNoaXQ3MnpSa1dqSW9SX1pWaU83d2VNcEpSa3hEZXN4bzZJbmlob0JKbjNMZnM4MUtUalA4NGc0Z2EtMngwa2dLSmsxby1KaQ?oc=5",
-      "published": "2026-11-21",
-      "excerpt": "Who wants to try my Brockodile Treadmill 🐊 #StealanEgg #Roblox TikTok",
-      "creator": "",
-      "publisher": "https://www.tiktok.com",
-      "id": "4d80f4ff91306d3b5483cf0e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Weird Terrain Hitbox and LOD bug?",
-      "url": "https://devforum.roblox.com/t/weird-terrain-hitbox-and-lod-bug/4998473",
-      "published": "2026-11-21",
-      "excerpt": "Clip no. 1 (Weird LOD Terrain bug) Clip no. 2 (Innacurate Terrain Hitbox?) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/weird-terrain-hitbox-and-lod-bug/4998473.rss",
-      "id": "48267ada6c4a38b78e08154d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Asset creation failed. Please try again later",
-      "url": "https://devforum.roblox.com/t/asset-creation-failed-please-try-again-later/4999349",
-      "published": "2026-11-21",
-      "excerpt": "I’m trying to upload a .gif for a game event, i’ve tried multiple versions of gifs to narrow down why it keeps saying it failed despite the formats clearly saying .gif is allowed. not a single thing is working **THE GIF I’M TRYING TO UPLOAD ^ Does roblox just not allow .gifs to be uploaded? Is the l",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/asset-creation-failed-please-try-again-later/4999349.rss",
-      "id": "465b50cf65406ff44104ed33"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "TTP Weather Systems on New Builder Font family is available!",
-      "url": "https://devforum.roblox.com/t/ttp-weather-systems-on-new-builder-font-family-is-available/4999419",
-      "published": "2026-11-21",
-      "excerpt": "On this TTP Weather Systems, it works on Builder Font Family on all games and do not use Source Sans pro font because it’s too old to use this font. 3 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ttp-weather-systems-on-new-builder-font-family-is-available/4999419.rss",
-      "id": "3db19f2cf36ca14482ab98e7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Client Captures - Zero duration videos error and can't be deleted through the menu, without multi-select?",
-      "url": "https://devforum.roblox.com/t/roblox-client-captures-zero-duration-videos-error-and-cant-be-deleted-through-the-menu-without-multi-select/4998341",
-      "published": "2026-11-21",
-      "excerpt": "Description When this issue happened The Block - Invalid value for enum VideoCaptureStartedResult It created a video with 0:00 duration. Maybe it was actually also just 0. Re-production Steps Join The Block Increase your Graphic Settings to the maximum (that helped me re-produce the issue faster) Pr",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-client-captures-zero-duration-videos-error-and-cant-be-deleted-through-the-menu-without-multi-select/4998341.rss",
-      "id": "3d91573dbe4118ed9522382c"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "The Secret Admin in my game Steal an egg is Now happening 🔥 #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZSk01Tk1Qc2VreUR3UVFMeG5qQkllbDItNUtXbzA5SGF3Nk50c0VQc3BDSXVhd2FZckh4emItTURMaVlacURwNHlMM1FMTS03c3RTeVFR?oc=5",
-      "published": "2026-11-21",
-      "excerpt": "The Secret Admin in my game Steal an egg is Now happening 🔥 #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "3d82ac7f030b8e864e0e4e33"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Account recovery: support AI loops users back to a reset page that cannot resolve their case, with no route to human support",
-      "url": "https://devforum.roblox.com/t/account-recovery-support-ai-loops-users-back-to-a-reset-page-that-cannot-resolve-their-case-with-no-route-to-human-support/4998338",
-      "published": "2026-11-21",
-      "excerpt": "I lost access to an account that belongs to my business. The account has 2-Step Verification through an Authenticator app. I no longer have access to that authenticator and I no longer have my backup codes. I still have full access to the verified email address on the account. Account details are de",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/account-recovery-support-ai-loops-users-back-to-a-reset-page-that-cannot-resolve-their-case-with-no-route-to-human-support/4998338.rss",
-      "id": "3c3302074c9ffc3f70e3278f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Account Reinstated, but Seven Group Ownership Permissions Were Never Restored",
-      "url": "https://devforum.roblox.com/t/account-reinstated-but-seven-group-ownership-permissions-were-never-restored/4998347",
-      "published": "2026-11-21",
-      "excerpt": "Hello Roblox developers and community, I am looking for guidance regarding an unresolved issue with my Roblox account, acaba1806. My account was previously terminated, but Roblox subsequently reversed the termination and reinstated it. However, seven groups that I previously owned remain inaccessibl",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/account-reinstated-but-seven-group-ownership-permissions-were-never-restored/4998347.rss",
-      "id": "3ac013c1a1d34ae5a1b5da9d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Terrain Updates Request: Wind, interaction and fade for scatters and meshes",
-      "url": "https://devforum.roblox.com/t/terrain-updates-request-wind-interaction-and-fade-for-scatters-and-meshes/4999056",
-      "published": "2026-11-21",
-      "excerpt": "Terrain Updates Request: Wind, interaction and fade for scatters and meshes Hello there, The new terrain is a big update I’ve been patiently waiting for, but from what’s been shown so far the scattered grass, flowers and trees look completely static and pop in at a fixed distance, it would be unfort",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/terrain-updates-request-wind-interaction-and-fade-for-scatters-and-meshes/4999056.rss",
-      "id": "38ef2121abea2fb0aa75ad9e"
     }
   ]
 }

@@ -5,43 +5,42 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Ui Showcases
+## Roblox Build / 3D Examples
 
-- **[Show off your UI designs](https://devforum.roblox.com/t/show-off-your-ui-designs/4923682/1)** · Roblox DevForum UI showcase thread · 2026-10-09
-  - Feed excerpt: It’s been so long since the last “Show off your UI designs” have been posted and I think its good to bring it back! I would love it if you follow this format Open this for an example (click for more details) Roblox Username: yourusername St
+- **[My Roblox Game SUCKED... So I Fixed EVERYTHING!](https://www.youtube.com/watch?v=Flb3G3BbOfY)** · YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade · 2026-10-22
+
+## Roblox Creator / Ai Development
+
+- **[How I use Claude + Obsidian to make Roblox Games (and Money) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbHZTS3VjcTBUc3pjSmtUbUt2eWpUX3NIbE12czVnN29LbHQzc1VaNENFcENaWkNTNlhTc01RWVg0dXF6THplZ000Y3FlLWxHMGF6aTdn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-25
+  - Feed excerpt: How I use Claude + Obsidian to make Roblox Games (and Money) YouTube
+
+## Roblox Creator / Steal An Egg
+
+- **[I'm adding Bunkers into Steal an Egg #Roblox #StealanEgg - TikTok](https://news.google.com/rss/articles/CBMibEFVX3lxTE5OTllwWlBqanBBbGNUdDA2TGJRbjBQODVYblpfdVNxd3czZnpfWWMybUdWcEdxT1FTS1ZzNFF2TlZmR0hQeVFZaklDS1EyVndETHVad0lCeDkyVzJTU1pKbi1tYk9ydmh6Sk1hag?oc=5)** · Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d · 2026-12-04
+  - Feed excerpt: I'm adding Bunkers into Steal an Egg #Roblox #StealanEgg TikTok
 
 ## Roblox Updates
 
-- **[Every update to my Creator Store plugin gets moderated and taken off sale until I appeal](https://devforum.roblox.com/t/every-update-to-my-creator-store-plugin-gets-moderated-and-taken-off-sale-until-i-appeal/5016746)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: My plugin, Code, is a script editor for Studio, published on the Creator Store. Since late November, every time I publish an update, automatic moderation removes the plugin and takes it off sale. The only way to get it back is to send an ap
-- **[Feedback on "The Mystery of Duvall Drive"](https://devforum.roblox.com/t/feedback-on-the-mystery-of-duvall-drive/5016601)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: Using this as a blueprint for my projects! This has been so helpful thank you. Affected URL: The Mystery of Duvall Drive \| Documentation - Roblox Creator Hub 1 post - 1 participant Read full topic
-- **[Game Producer - Idle Factory, Sandbox Tycoon](https://devforum.roblox.com/t/game-producer-idle-factory-sandbox-tycoon/5016687)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: Game Producer @ Cubit Entertainment Cubit Entertainment is looking for a Game Producer to join our development team and take ownership of day-to-day production of Idle Factory. You will be responsible for coordinating development, managing 
-- **[Inconsolata Font behavior got randomly swapped](https://devforum.roblox.com/t/inconsolata-font-behavior-got-randomly-swapped/5016547)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: (sorry for the messy backgrounds, i only had these images for before & after comparison) Before : Bold texts are taller After : Regular texts are taller the Inconsolata font just got changed (since yesterday or today), makes less sense now 
-- **[12/4 - Extreme delay in reporting](https://devforum.roblox.com/t/124-extreme-delay-in-reporting/5016578)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: Reporting is delayed on everything and it’s actually frying my liveops/thumbnail/iteration strategies for all my games. I have 3 games on up&coming at 30k ccu and I cannot make informed decisions from my data This is a major issue and direc
-- **[Add a way to selectively disable gravity on parts](https://devforum.roblox.com/t/add-a-way-to-selectively-disable-gravity-on-parts/5016726)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: As a Roblox developer, it is currently too hard to make specific parts float while the rest fall as expected. Now you might say, just apply a VectorForce that counteracts it, I would do this except for the fact that due to rounding errors, 
-- **[Allow Experience Owners in Chat Restricted Regions to View Read Only Chat in Their Own Games](https://devforum.roblox.com/t/allow-experience-owners-in-chat-restricted-regions-to-view-read-only-chat-in-their-own-games/5016625)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: Currently, if an experience owner lives in a region where Roblox chat is disabled, they cannot view in game chat even inside their own published experiences. As a solo developer, this creates a major safety and moderation problem. Players f
-- **[Nicknames reset and are not being saved](https://devforum.roblox.com/t/nicknames-reset-and-are-not-being-saved/5016621)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: All the nicknames I had for my friends have been reset; I try to change them, but the changes aren’t saved. Browser: Brave Extensions: none 3 posts - 2 participants Read full topic
-- **[Open place in new window from start screen](https://devforum.roblox.com/t/open-place-in-new-window-from-start-screen/5016609)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: As a Roblox developer, sometimes I want to have two games open at the same time. Currently the best way to do this from the studio app itself is to: Open studio. Click on the first game. Once the first game loads, go to file and click ‘Open
-- **[Sick "r3tr0" elevator (wait no its a moving platform) omg! omg!](https://devforum.roblox.com/t/sick-r3tr0-elevator-wait-no-its-a-moving-platform-omg-omg/5016744)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: don’t I love my yummy Collection from CollectionService (I need to stop using it) 3 posts - 2 participants Read full topic
-- **[Unable to configure AnimatedImage asset type](https://devforum.roblox.com/t/unable-to-configure-animatedimage-asset-type/5016731)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: I am unable to configure the AnimatedImage asset type Asset ID: 80295033245777 Visual Aids: Page URL: https://create.roblox.com/dashboard/creations/store/80295033245777/configure 2 posts - 2 participants Read full topic
-- **[\[CLOSED\] Sezei \| Scripter/UI Designer](https://devforum.roblox.com/t/closed-sezei-scripterui-designer/5016596)** · Roblox Developer Forum latest · 2026-12-04
-  - Feed excerpt: This is a direct rewrite of the Talent Hub profiles I had set up for both my main account ( @Sezei ) as well as the alternative account I used in the past for separating my development work ( @BunNamedKat )! Bio Hi! I’m Sezei, I’m 24 and I 
-- **[\[Studio Beta\] ParticleEmitter Secondary Detail Texture, Warp, and Alpha Erosion Effects](https://devforum.roblox.com/t/studio-beta-particleemitter-secondary-detail-texture-warp-and-alpha-erosion-effects/5016333)** · Roblox updates category (availability may vary) · 2026-12-04
-  - Feed excerpt: Key Takeaways ParticleEmitter and ParticleEmitter2D now support Detail and Warp textures along with Alpha Erosion , letting you create rich, organic, animated VFX (like stylized fire, billowing smoke, magic dissolves, and energy trails) dir
-
-## Youtube
-
-- **[by popular demand, cyan shaggy is back. you have 24 hours to get it.](https://www.youtube.com/shorts/eDDu9IPI56g)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-04
+- **[Simultaneous character movement and camera rotation input can trigger camera zoom on mobile](https://devforum.roblox.com/t/simultaneous-character-movement-and-camera-rotation-input-can-trigger-camera-zoom-on-mobile/5016805)** · Roblox Developer Forum latest · 2026-12-04
+  - Feed excerpt: On mobile I noticed while playtesting my game my camera would randomly zoom out of first person. At first I thought it was a bug with my game, but it actually seems to be an issue with Roblox’s mobile input: when quickly initiating a moveme
+- **[All my experiences do not show up in the experiences tab](https://devforum.roblox.com/t/all-my-experiences-do-not-show-up-in-the-experiences-tab/5016784)** · Roblox Developer Forum latest · 2026-12-04
+  - Feed excerpt: As the title says, they do not show up. Specs: RTX 5060 TI 16GB 32GB DDR4 AMD Ryzen 9 5900XT Windows 11 In my Inventory there is 7 pages of experiences that i want to archive. 1 post - 1 participant Read full topic
+- **[Creator Store Payout Delay & Tipalti Account Connection Issue](https://devforum.roblox.com/t/creator-store-payout-delay-tipalti-account-connection-issue/5016850)** · Roblox Developer Forum latest · 2026-12-04
+  - Feed excerpt: Hello, I’m experiencing two payment-related issues in the Creator Dashboard. 1. Creator Store Payouts I’ve been an approved Creator Store seller since October 23, 2026. Some of my sales from October are already more than 30 days old, but my
+- **[I made a Christmas farming game where an bear steals your growing gifts (feedback welcome)](https://devforum.roblox.com/t/i-made-a-christmas-farming-game-where-an-bear-steals-your-growing-gifts-feedback-welcome/5016792)** · Roblox Developer Forum latest · 2026-12-04
+  - Feed excerpt: Hello everyone I’ve just released my first Roblox game, Gift Garden: Winter Wake-Up I would love to hear your thoughts on it What is the game about It’s a winter-themed farming game that supports up to 4 players each player has their own fa
+- **[Weekly Recap: November 30 - December 4, 2026](https://devforum.roblox.com/t/weekly-recap-november-30-december-4-2026/5016804)** · Roblox Developer Forum latest · 2026-12-04
+  - Feed excerpt: Key Takeaways This week, Web Play Public Beta began rolling out globally, while new Studio betas for Fitting Maps, AnimatedImage, the Next Generation Physics Solver, and particle effects expanded creator testing. Terrain Early Access added 
+- **[Weekly Recap: November 30 - December 4, 2026](https://devforum.roblox.com/t/weekly-recap-november-30-december-4-2026/5016804)** · Roblox updates category (availability may vary) · 2026-12-04
+  - Feed excerpt: Key Takeaways This week, Web Play Public Beta began rolling out globally, while new Studio betas for Fitting Maps, AnimatedImage, the Next Generation Physics Solver, and particle effects expanded creator testing. Terrain Early Access added 
+- **[AssetService:CreateSurfaceAppearanceAsync does not work with any non-EditableImage content](https://devforum.roblox.com/t/assetservicecreatesurfaceappearanceasync-does-not-work-with-any-non-editableimage-content/5017149)** · Roblox Developer Forum latest · 2026-12-05
+  - Feed excerpt: The issue is as explained in the title. This code snippet, which is also the repro: local METALNESS_ASSET_ID = "rbxassetid://658743164" local surfaceAppearance = game.AssetService:CreateSurfaceAppearanceAsync({ MetalnessMap = Content.fromUr
+- **[Creating a 1-to-1 recreation of the team create ball](https://devforum.roblox.com/t/creating-a-1-to-1-recreation-of-the-team-create-ball/5016985)** · Roblox Developer Forum latest · 2026-12-05
+  - Feed excerpt: I have been extremely curious on how I could achieve a 1-to-1 recreation of the character you see when someone is on team create with you. Currently, all the re-creations ive found dont have a similar look and I haven’t really found any ins
+- **[Terrain holes show up in random places](https://devforum.roblox.com/t/terrain-holes-show-up-in-random-places/5016978)** · Roblox Developer Forum latest · 2026-12-05
+  - Feed excerpt: terrain has random holes that show up in places time to time 2 posts - 2 participants Read full topic
+- **[\[PLEASE READ THIS!\] Roblox Has Left Me Sick, Broke and Ignored \| 5 Threads, 300+ Likes, ZERO Staff Replies](https://devforum.roblox.com/t/please-read-this-roblox-has-left-me-sick-broke-and-ignored-5-threads-300-likes-zero-staff-replies/5016910)** · Roblox Developer Forum latest · 2026-12-05
+  - Feed excerpt: What do you want to achieve? I want Roblox to finish the age rating review on our two games, Character Talk Simulator (Universe 9482469690) and AI Characters: Futurism (Universe 9897459557), and give them whatever rating the rules require. 
 
 ---
 
