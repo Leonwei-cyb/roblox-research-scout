@@ -1,8 +1,5 @@
 {
   "seen": [
-    "c31063d6dbd9e1b91630beb4",
-    "67151742c628a4f27da50a9a",
-    "89a383a280bff3131d275eb3",
     "32821ff4aeedcb3de8b41a80",
     "361427266eb422618eadcc97",
     "0c6f2e357b3a1425df1b94fd",
@@ -3999,7 +3996,10 @@
     "c0e8c65708ac8cb253c381cf",
     "7e79b68fb148baaa2ed9273f",
     "b079f7573151f0976ed632c0",
-    "54102e32a28c3534632a8572"
+    "54102e32a28c3534632a8572",
+    "a9afbc33e95985fc76f00a58",
+    "1bd375fa3f87f97c6eb339ab",
+    "5d025c4ba2fc980efe6a0b8d"
   ],
   "items": [
     {
@@ -4049,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/creating-a-1-to-1-recreation-of-the-team-create-ball/5016985.rss",
       "id": "ac10667275f3bcfc9270b6cf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Blob. Canvas: a UI editor plugin for Roblox Studio (v2.5)",
+      "url": "https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553",
+      "published": "2026-12-05",
+      "excerpt": "Hey, I’m one of the two people behind Blob (I build it with Zac1kio). We used to have a smaller UI importing plugin, and this is the bigger thing we’ve been working on since then: Blob. Canvas . It’s a Roblox Studio plugin for designing and cleaning up UI actually inside Studio. You can buy it, try ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553.rss",
+      "id": "a9afbc33e95985fc76f00a58"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4157,6 +4169,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/dialogueinteraction-text-question/5017413.rss",
       "id": "1c26b82529befc88ca019677"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio object dragging not working",
+      "url": "https://devforum.roblox.com/t/studio-object-dragging-not-working/5017551",
+      "published": "2026-12-05",
+      "excerpt": "Unable to drag objects and models around constantly, im just using studi normally but it just wont move them? It only started within the past month or 2. And then theres the image above in the console I should be able to move things normally without any trouble? Could you guys please fix this asap a",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-object-dragging-not-working/5017551.rss",
+      "id": "1bd375fa3f87f97c6eb339ab"
     },
     {
       "source": "roblox-devforum-latest",
@@ -7555,6 +7579,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/improved-group-payout-and-transaction-management-for-roblox-developers/5008674.rss",
       "id": "65e2799e439b238a7c763e81"
+    },
+    {
+      "source": "x-ui",
+      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
+      "category": "UI showcases",
+      "title": "The Piggy Rework update is out, which adds tons of new content (and makes the game much easier to play on mobile and console)!! Lots of these changes are in preparation for some future content, too 👀 ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtd1Q0MHpQZHoxb3A2N0IycWlFaHc3V1pnY1p4ck0tV1BjWjhqVGpWa3hPUHp2T2FNY3FmTzYtNnlYVThjZzE3UmZLNEJpR2lxeHBQQXdCLVRiUkZ3UWJJSzUyN2c2QQ?oc=5",
+      "published": "2026-11-29",
+      "excerpt": "The Piggy Rework update is out, which adds tons of new content (and makes the game much easier to play on mobile and console)!! Lots of these changes are in preparation for some future content, too 👀 Huge thanks to @sasrbx_ @awsum_rblx for making thi X",
+      "creator": "",
+      "publisher": "https://x.com",
+      "id": "5d025c4ba2fc980efe6a0b8d"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11151,42 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/importing-textures-still-not-working/4998378.rss",
       "id": "9d3d6953afca424c8b2b2bec"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Uneven Outfit Visibility in Marketplace Recommendations",
-      "url": "https://devforum.roblox.com/t/uneven-outfit-visibility-in-marketplace-recommendations/4999413",
-      "published": "2026-11-21",
-      "excerpt": "I’ve published more than 10,000 outfits on the Marketplace, and so far I haven’t made a profit from this work. I spend many hours designing hair and accessories, putting items together, and creating complete looks. Meanwhile, I’ve seen creators with far fewer published outfits appear frequently in r",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/uneven-outfit-visibility-in-marketplace-recommendations/4999413.rss",
-      "id": "99f658b5e5cdecdcf466139b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "\"Group\" action doesn't respect default instance settings",
-      "url": "https://devforum.roblox.com/t/group-action-doesnt-respect-default-instance-settings/4999149",
-      "published": "2026-11-21",
-      "excerpt": "Upon using CTRL + G (group as Model) or CTRL + ALT + G (group as Folder), the created parents do not respect the default properties set to those specific instances. Folders and Models will be their default self instead of what I set them to. This is mostly annoying with the folder instance: 1 post -",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/group-action-doesnt-respect-default-instance-settings/4999149.rss",
-      "id": "992a4fbe8d9f77ddead6a1b2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Dynamic Resolution Scaling is forced on below graphics quality level 6 with no option to disable it",
-      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-is-forced-on-below-graphics-quality-level-6-with-no-option-to-disable-it/4998586",
-      "published": "2026-11-21",
-      "excerpt": "I noticed a few days ago, on the 17th of November, that Dynamic Resolution Scaling (DRS) seems to have made its way back into the Roblox client, and unfortunately, it’s causing another issue. This time, DRS appears to be tied directly to the graphics quality setting. Whenever graphics quality is set",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/dynamic-resolution-scaling-is-forced-on-below-graphics-quality-level-6-with-no-option-to-disable-it/4998586.rss",
-      "id": "977dc2125660dc96fb257be3"
     }
   ]
 }

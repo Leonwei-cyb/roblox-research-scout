@@ -157,6 +157,21 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5017553:1",
+      "url": "https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553",
+      "title": "Blob. Canvas: a UI editor plugin for Roblox Studio (v2.5)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-05",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "UI and menus",
+        "tools and performance"
+      ],
+      "score": 9,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:4998408:1",
       "url": "https://devforum.roblox.com/t/flux-a-reactive-ui-library-for-luau/4998408",
       "title": "Flux - A reactive UI library for Luau",
@@ -1375,6 +1390,20 @@
       "signals": [
         "building and purchases",
         "UI and menus"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5017551:1",
+      "url": "https://devforum.roblox.com/t/studio-object-dragging-not-working/5017551",
+      "title": "Studio object dragging not working",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-05",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "tools and performance"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -3593,19 +3622,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4999149:1",
-      "url": "https://devforum.roblox.com/t/group-action-doesnt-respect-default-instance-settings/4999149",
-      "title": "\"Group\" action doesn't respect default instance settings",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-21",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4999765:1",
       "url": "https://devforum.roblox.com/t/attackers-able-to-archive-assets-on-groups-with-no-chance-of-recovering-them/4999765",
       "title": "Attackers able to archive assets on groups with no chance of recovering them",
@@ -4865,17 +4881,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4998586:1",
-      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-is-forced-on-below-graphics-quality-level-6-with-no-option-to-disable-it/4998586",
-      "title": "Dynamic Resolution Scaling is forced on below graphics quality level 6 with no option to disable it",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-21",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4998670:1",
       "url": "https://devforum.roblox.com/t/how-would-i-recreate-scp-cbs-blood-loss-effect-as-closely-as-possible/4998670",
       "title": "How would I recreate SCP : CB's blood loss effect as closely as possible?",
@@ -4923,17 +4928,6 @@
       "key": "devforum:4999287:1",
       "url": "https://devforum.roblox.com/t/pc-freezing-up-when-opening-a-roblox-games-page/4999287",
       "title": "PC Freezing up when opening a Roblox Games Page",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-21",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4999413:1",
-      "url": "https://devforum.roblox.com/t/uneven-outfit-visibility-in-marketplace-recommendations/4999413",
-      "title": "Uneven Outfit Visibility in Marketplace Recommendations",
       "source": "roblox-devforum-latest",
       "published": "2026-11-21",
       "kind": "devforum",
@@ -7243,6 +7237,19 @@
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiZkFVX3lxTFBtd1Q0MHpQZHoxb3A2N0IycWlFaHc3V1pnY1p4ck0tV1BjWjhqVGpWa3hPUHp2T2FNY3FmTzYtNnlYVThjZzE3UmZLNEJpR2lxeHBQQXdCLVRiUkZ3UWJJSzUyN2c2QQ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtd1Q0MHpQZHoxb3A2N0IycWlFaHc3V1pnY1p4ck0tV1BjWjhqVGpWa3hPUHp2T2FNY3FmTzYtNnlYVThjZzE3UmZLNEJpR2lxeHBQQXdCLVRiUkZ3UWJJSzUyN2c2QQ?oc=5",
+      "title": "The Piggy Rework update is out, which adds tons of new content (and makes the game much easier to play on mobile and console)!! Lots of these changes are in preparation for some future content, too 👀",
+      "source": "x-ui",
+      "published": "2026-11-29",
+      "kind": "index-only",
+      "signals": [
+        "first-session and mobile"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"

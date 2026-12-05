@@ -10,8 +10,8 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 532
-- index-only: 48
+- devforum: 531
+- index-only: 49
 - youtube: 14
 
 ## First-Session And Mobile
@@ -60,14 +60,14 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Tools And Performance
 
+- [Blob. Canvas: a UI editor plugin for Roblox Studio (v2.5)](https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 - [Flux - A reactive UI library for Luau](https://devforum.roblox.com/t/flux-a-reactive-ui-library-for-luau/4998408) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [\[Studio Beta\] Sounds Support Acoustic Simulation for More Immersive Audio](https://devforum.roblox.com/t/studio-beta-sounds-support-acoustic-simulation-for-more-immersive-audio/5003368) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one \[Studio Beta\] Sounds Support Acoustic Simulation for More Immersive Audio test with measurable pass/fail.
+3. Explain WHY it matters and propose one Flux - A reactive UI library for Luau test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 
