@@ -1350,19 +1350,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4998391:1",
-      "url": "https://devforum.roblox.com/t/codev-free-luau-challenges-where-your-code-actually-runs-against-hidden-tests/4998391",
-      "title": "CoDev: free Luau challenges where your code actually runs against hidden tests",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-21",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4999155:1",
       "url": "https://devforum.roblox.com/t/luau-type-checker-incorrectly-narrows-union-parameter-type-across-method-calls/4999155",
       "title": "Luau type checker incorrectly narrows union parameter type across method calls",
@@ -3008,6 +2995,19 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5017346:1",
+      "url": "https://devforum.roblox.com/t/looking-for-feedback-for-my-new-t-hunt-tactical-fps/5017346",
+      "title": "Looking for Feedback for my new T-Hunt / Tactical FPS!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-05",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -4785,20 +4785,35 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4998331:1",
-      "url": "https://devforum.roblox.com/t/glass-material-reflections-no-longer-working/4998331",
-      "title": "Glass Material Reflections no longer working",
+      "key": "devforum:5017353:1",
+      "url": "https://devforum.roblox.com/t/humanoidmovedirection-not-updating/5017353",
+      "title": "Humanoid.MoveDirection not updating",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-21",
+      "published": "2026-12-05",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4998370:1",
-      "url": "https://devforum.roblox.com/t/laststand-%E2%80%93-looking-for-developers-to-test-my-roblox-fps/4998370",
-      "title": "LASTSTAND – Looking for Developers to Test My Roblox FPS",
+      "key": "devforum:5017413:1",
+      "url": "https://devforum.roblox.com/t/dialogueinteraction-text-question/5017413",
+      "title": "Dialogue/Interaction Text Question",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-05",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:4998331:1",
+      "url": "https://devforum.roblox.com/t/glass-material-reflections-no-longer-working/4998331",
+      "title": "Glass Material Reflections no longer working",
       "source": "roblox-devforum-latest",
       "published": "2026-11-21",
       "kind": "devforum",
@@ -4821,17 +4836,6 @@
       "key": "devforum:4998670:1",
       "url": "https://devforum.roblox.com/t/how-would-i-recreate-scp-cbs-blood-loss-effect-as-closely-as-possible/4998670",
       "title": "How would I recreate SCP : CB's blood loss effect as closely as possible?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-21",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4998761:1",
-      "url": "https://devforum.roblox.com/t/uigradients-interpolation-is-bugged/4998761",
-      "title": "UIgradients' interpolation is bugged",
       "source": "roblox-devforum-latest",
       "published": "2026-11-21",
       "kind": "devforum",
@@ -4884,31 +4888,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4999267:1",
-      "url": "https://devforum.roblox.com/t/evidence-for-group-mr-labs-17-day-zero-sales-gap-search-visibility-sponsored-items-and-publishing-costs-without-regional-pricing/4999267",
-      "title": "Evidence for group MR LABS: 17-day zero-sales gap, search visibility, Sponsored Items, and publishing costs without regional pricing",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-21",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:4999287:1",
       "url": "https://devforum.roblox.com/t/pc-freezing-up-when-opening-a-roblox-games-page/4999287",
       "title": "PC Freezing up when opening a Roblox Games Page",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-21",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4999355:1",
-      "url": "https://devforum.roblox.com/t/edges-of-transparent-texture-have-black-smudges-on-edge-that-only-appear-in-surfaceappearance-objects/4999355",
-      "title": "Edges of transparent texture have black smudges on edge that only appear in SurfaceAppearance objects",
       "source": "roblox-devforum-latest",
       "published": "2026-11-21",
       "kind": "devforum",
@@ -6853,6 +6835,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5017336:1",
+      "url": "https://devforum.roblox.com/t/custom-namesaliases-disappeared-roblox-vers-27491425/5017336",
+      "title": "Custom names/aliases disappeared Roblox vers. 2.749.1425",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-05",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb2xTWFNxV3NoQ2phSDN1bzJzY2UyQlF1NWNQdzczakk5RUs2S2JZdmNvMW1XX3k3TENn?oc=5",
       "title": "YorusDevs - X",
@@ -6869,6 +6862,17 @@
       "title": "The Forest King (@FKDoodles) - X",
       "source": "x-ui",
       "published": "2026-11-27",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiQ0FVX3lxTE9kQmhyc19admVkYmJrbHVNZ09mNlo4S2hMcEZLc3NUeUZFaDh0Ylo4OTIwc1hlNGJscGR1aU9CdTN0SDg",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9kQmhyc19admVkYmJrbHVNZ09mNlo4S2hMcEZLc3NUeUZFaDh0Ylo4OTIwc1hlNGJscGR1aU9CdTN0SDg?oc=5",
+      "title": "Acetul (@_acetul) - X",
+      "source": "x-ui",
+      "published": "2026-12-05",
       "kind": "index-only",
       "signals": [],
       "score": 0,
