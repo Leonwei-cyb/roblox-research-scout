@@ -1,7 +1,5 @@
 {
   "seen": [
-    "9ebc9f19665bf6740365148a",
-    "71595b205afc7a33993ccdcf",
     "bfc582fb9af107f63a0a6aec",
     "dbffad80ede5c078529d70b0",
     "343833f42a102e09dd2b3c61",
@@ -3999,7 +3997,9 @@
     "98cfac5ea4c7851382aaf81f",
     "a04eff0b05311a9a840bd1f8",
     "2fe22444b53ea057aac63f75",
-    "d9b8e918b6a7fae84bf138e6"
+    "d9b8e918b6a7fae84bf138e6",
+    "86b17a4ca9011fcaebd52ed9",
+    "17c918eb51d1191d8a73bc92"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/creating-a-1-to-1-recreation-of-the-team-create-ball/5016985.rss",
       "id": "ac10667275f3bcfc9270b6cf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Are .Pressed and .Released events still innacurate with server authority?",
+      "url": "https://devforum.roblox.com/t/are-pressed-and-released-events-still-innacurate-with-server-authority/5017277",
+      "published": "2026-12-05",
+      "excerpt": "I remember last year first trying server authority and reading that .pressed events could be innacurate during rollback which required tracking input states in bindtosimulation since that would be rolled back properly and making an input polling system with it has this issue been addressed? is it vi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/are-pressed-and-released-events-still-innacurate-with-server-authority/5017277.rss",
+      "id": "86b17a4ca9011fcaebd52ed9"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4037,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/assetservicecreatesurfaceappearanceasync-does-not-work-with-any-non-editableimage-content/5017149.rss",
       "id": "566c7685ede43e1bd23d87b5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Next best realistic tycoon game?",
+      "url": "https://devforum.roblox.com/t/next-best-realistic-tycoon-game/5017266",
+      "published": "2026-12-05",
+      "excerpt": "Ski Resort Tycoon - The next best tycoon game. Welcome to Ski Resort Tycoon’s first devlog! Over the next 3 weeks Im hoping to turn this game into one of the highest quality tycoon games on Roblox. Development So Far Currently the devs and I are working on building the UI aspects for the main gamepl",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/next-best-realistic-tycoon-game/5017266.rss",
+      "id": "17c918eb51d1191d8a73bc92"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11163,30 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-website-occasionally-freezes-my-entire-computer-when-loading-a-new-page/4998402.rss",
       "id": "744430d4f86b2a3e7e650f07"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Shadows appear and disappear based on viewing angle",
-      "url": "https://devforum.roblox.com/t/shadows-appear-and-disappear-based-on-viewing-angle/4998477",
-      "published": "2026-11-21",
-      "excerpt": "Currently in studio a rigged mesh will have its shadows disappear when being viewed from certain angles: this (how it should look) to this There was a previous issue that was closed that seems to be reporting this exact same behavior here specifically this reply as well that still has a valid video ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/shadows-appear-and-disappear-based-on-viewing-angle/4998477.rss",
-      "id": "7009cc01816f524e04316578"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "(Intentional?) Glass shader highlight trick has seemingly been patched",
-      "url": "https://devforum.roblox.com/t/intentional-glass-shader-highlight-trick-has-seemingly-been-patched/4999406",
-      "published": "2026-11-21",
-      "excerpt": "As a VFX artist, me and many others have long relied on a trick that was discovered with Roblox’s glass shader: Parenting an invisible highlight to a glass part with transparency > 1, causes the glass shader to behave in a way that allows for effects such as makeshift reflection, faux heat distortio",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/intentional-glass-shader-highlight-trick-has-seemingly-been-patched/4999406.rss",
-      "id": "6898bf58bb02f5e6e9e67a44"
     }
   ]
 }
