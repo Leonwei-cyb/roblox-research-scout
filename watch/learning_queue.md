@@ -55,8 +55,8 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Player Feedback And Marketing
 
+- [\[FEEDBACK\] The players are leaving the game way too early](https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 - [Many new players leave my storm chasing game before the first storm ends. Looking for playtesters and honest feedback](https://devforum.roblox.com/t/many-new-players-leave-my-storm-chasing-game-before-the-first-storm-ends-looking-for-playtesters-and-honest-feedback/5000460) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Feedback on my Nacht der Untoten build](https://devforum.roblox.com/t/feedback-on-my-nacht-der-untoten-build/5000761) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Tools And Performance
 
