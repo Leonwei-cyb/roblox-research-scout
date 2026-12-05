@@ -2,7 +2,8 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [Roblox/creator-docs](https://github.com/Roblox/creator-docs) — update Open Source Docs from Roblox internal teams.
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 (#9703).
+- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat(web): Feeds screens, a cleaner app look, and time-ordered feed lists (#206).
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — docs: credit Antoine Gaubil (#9710).
+- **Unreviewed lead:** [BoyinGlasses/Agents-Game-Studio](https://github.com/BoyinGlasses/Agents-Game-Studio) (10 stars). Codex Game Studio: AI game development workflows, 49 specialist roles, and starter templates for Godot, Unity, and Unreal.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
