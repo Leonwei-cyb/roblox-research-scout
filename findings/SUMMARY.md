@@ -3,7 +3,7 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-05T08:28:22Z (schedule, partial)
+- Last run: 2026-12-05T20:55:29Z (schedule, partial)
 - Repos tracked: 404; adopt 0, needs-test 217, reject 187
 - Actionable backlog: 203
 - Feed health: deferred 6, ok 30
