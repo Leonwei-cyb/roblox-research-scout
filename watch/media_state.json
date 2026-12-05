@@ -1,12 +1,5 @@
 {
   "seen": [
-    "24dfab11ebeeb07f17d05fa5",
-    "f786e57b8a12ed92b5a729f5",
-    "eee8cea8a6097daff0f5dff4",
-    "0e43f52477a777e77a73eb50",
-    "ef367b19ab840c85b5c723e3",
-    "726d5086caa3374b3d170e2a",
-    "b913160f700bc4929107fb67",
     "2a771d1d97ccc2e04c843eb6",
     "aebb7f2f9ab84424d02b778e",
     "753e7bea2ce3f28c53ad325f",
@@ -3999,7 +3992,14 @@
     "07292b67dd43bdbf39547d25",
     "a571378fd1b94dd38b7b8482",
     "49575e46fd55885343c0bea5",
-    "ef24a9149b62e5d5c2a20180"
+    "ef24a9149b62e5d5c2a20180",
+    "987e25ac1a8131584f1a38cc",
+    "729fc0ed186bf79df36e5413",
+    "ac5c60a9b966592b4e9d839b",
+    "c7f2f4db48c1fc6a2d03269b",
+    "9e51fdc8eddb0af99b810f74",
+    "a544d2f314c08291550df353",
+    "4555d691ae1663330707ecff"
   ],
   "items": [
     {
@@ -4065,6 +4065,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Verified badge inconsistency on website",
+      "url": "https://devforum.roblox.com/t/verified-badge-inconsistency-on-website/5018966",
+      "published": "2026-12-05",
+      "excerpt": "Normally, the verified badge isn’t shown on the profile card, as shown here: Unless you go to the messages page, inwhich case it is: I don’t have any webpage modification extensions active, I do have the ‘classic’ roblox browser theme enabled, but I tested with it off, and it still has the same issu",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/verified-badge-inconsistency-on-website/5018966.rss",
+      "id": "c7f2f4db48c1fc6a2d03269b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[FEEDBACK] The players are leaving the game way too early",
       "url": "https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476",
       "published": "2026-12-05",
@@ -4113,6 +4125,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Oakland Psychiatric Facility (2,000 CCU) taken down for TextChatService with no detail on what caused it; looking for advice & support",
+      "url": "https://devforum.roblox.com/t/oakland-psychiatric-facility-2000-ccu-taken-down-for-textchatservice-with-no-detail-on-what-caused-it-looking-for-advice-support/5018974",
+      "published": "2026-12-05",
+      "excerpt": "Our game, Oakland Psychiatric Facility (universe 10774115938, https://www.roblox.com/games/116290597432314/Oakland-Psychiatric-Facility ; 2,000+ CCU), was taken down on Dec 5, 2026 at 22:09 UTC, for: “Your experience has failed to properly implement Roblox’s TextChatService API.” No information was ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/oakland-psychiatric-facility-2000-ccu-taken-down-for-textchatservice-with-no-detail-on-what-caused-it-looking-for-advice-support/5018974.rss",
+      "id": "ac5c60a9b966592b4e9d839b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Creating a 1-to-1 recreation of the team create ball",
       "url": "https://devforum.roblox.com/t/creating-a-1-to-1-recreation-of-the-team-create-ball/5016985",
       "published": "2026-12-05",
@@ -4149,6 +4173,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Account compromised and terminated, then Appeals gave two conflicting decisions (itsknxll)",
+      "url": "https://devforum.roblox.com/t/account-compromised-and-terminated-then-appeals-gave-two-conflicting-decisions-itsknxll/5018949",
+      "published": "2026-12-05",
+      "excerpt": "I’m posting this as the Lead Developer of the studio on behalf of Knoll (itsknxll), with his knowledge and permission. I wanted to add my perspective and explain how this situation has affected our studio and development work. As the Lead Developer of the studio alongside Knoll, I also want to speak",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/account-compromised-and-terminated-then-appeals-gave-two-conflicting-decisions-itsknxll/5018949.rss",
+      "id": "a544d2f314c08291550df353"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Looking for Feedback on Warlords 1918 — A Geopolitical Strategy Game",
+      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-warlords-1918-%E2%80%94-a-geopolitical-strategy-game/5018961",
+      "published": "2026-12-05",
+      "excerpt": "Hello everyone! Warlords 1918 is a recently released geopolitical strategy game, best described as Diplomacy meets Chess on a massive territorial board , rather than HOI4 or a conventional RTS. Troops operate automatically, while players focus on strategy and diplomacy. My advertising campaign initi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-warlords-1918-%E2%80%94-a-geopolitical-strategy-game/5018961.rss",
+      "id": "9e51fdc8eddb0af99b810f74"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Home recommendations stopped at 19:00 UTC on Dec 1, minutes after an update; no reduced exposure banner (Universe ID: 10773990628)",
       "url": "https://devforum.roblox.com/t/home-recommendations-stopped-at-1900-utc-on-dec-1-minutes-after-an-update-no-reduced-exposure-banner-universe-id-10773990628/5018779",
       "published": "2026-12-05",
@@ -4156,6 +4204,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/home-recommendations-stopped-at-1900-utc-on-dec-1-minutes-after-an-update-no-reduced-exposure-banner-universe-id-10773990628/5018779.rss",
       "id": "9da726b316bc1d374f01effb"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Parrying Morphing: would it increase the skill ceiling or encourage turtling?",
+      "url": "https://devforum.roblox.com/t/parrying-morphing-would-it-increase-the-skill-ceiling-or-encourage-turtling/5019057",
+      "published": "2026-12-05",
+      "excerpt": "I’ve recently added attack morphing to a directional combat system for a new project but I’ve had criticisms that parrying should have the same option i.e. if an attacker is swinging from the left but in windup they switched to the right but you’ve already committed to parrying on the left then you ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/parrying-morphing-would-it-increase-the-skill-ceiling-or-encourage-turtling/5019057.rss",
+      "id": "987e25ac1a8131584f1a38cc"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4233,6 +4293,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Player appearing at random locations on the server, but normal to clients",
+      "url": "https://devforum.roblox.com/t/player-appearing-at-random-locations-on-the-server-but-normal-to-clients/5019053",
+      "published": "2026-12-05",
+      "excerpt": "You can write your topic however you want, but you need to answer these questions: What do you want to achieve? Keep it simple and clear! I want to fix the bug (see below). I really think it’s a Roblox bug, because it happens on other games I made. What is the issue? Include screenshots / videos if ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/player-appearing-at-random-locations-on-the-server-but-normal-to-clients/5019053.rss",
+      "id": "729fc0ed186bf79df36e5413"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Stuck on Maturity Review for 6 days",
       "url": "https://devforum.roblox.com/t/stuck-on-maturity-review-for-6-days/5018780",
       "published": "2026-12-05",
@@ -4300,6 +4372,18 @@
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "49575e46fd55885343c0bea5"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "Gunner Bounty really gave me the biggest egg size just for it to be pure trash 💀🥚 Biggest W or biggest L in Steal an Egg?! Drop it below 👇 #stealanegg #roblox #robloxreels #stealaneggupdate #robloxmem",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VbWxGeXZ5b010cHJ1UkVOUThhUjVRUjFZeXk4YnRfQ0I4aWgxRmp5VEZqaUNaZE1kQjZ4bGZ3a05LbnU2bEFWcE1JT0ZJOEdVQW9QT3dR?oc=5",
+      "published": "2026-12-05",
+      "excerpt": "Gunner Bounty really gave me the biggest egg size just for it to be pure trash 💀🥚 Biggest W or biggest L in Steal an Egg?! Drop it below 👇 #stealanegg #roblox #robloxreels #stealaneggupdate #robloxmemes robloxgaming gamingreels Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "4555d691ae1663330707ecff"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11102,90 +11186,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/combat-fighting-animation-pack-r6-r15/4999703.rss",
       "id": "6f084fdff836dfbeea68abe5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Revert back the non clamped IOR levels on the glass material",
-      "url": "https://devforum.roblox.com/t/revert-back-the-non-clamped-ior-levels-on-the-glass-material/5000634",
-      "published": "2026-11-22",
-      "excerpt": "Self Explanatory. There was no reason to clamp them. people loved how it looked before now it’s just this. Expected behavior when y’all make changes i expect that y’all think about the people that also want to keep the old stuff instead of imposing things onto your users. 1 post - 1 participant Read",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/revert-back-the-non-clamped-ior-levels-on-the-glass-material/5000634.rss",
-      "id": "65989bdb983403e3df952074"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Network & Device-Aware Anti-Cheat Proposal (Separating Lag from Exploits",
-      "url": "https://devforum.roblox.com/t/network-device-aware-anti-cheat-proposal-separating-lag-from-exploits/5000660",
-      "published": "2026-11-22",
-      "excerpt": "False bans happen when anti-cheat systems treat network lag or low FPS the same way as scripts. To keep games fair without letting exploiters hide behind bad connections, systems should evaluate connection quality, device performance, and server-side evidence together: ​Green Status (Low Ping / Stab",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/network-device-aware-anti-cheat-proposal-separating-lag-from-exploits/5000660.rss",
-      "id": "6405047591fcf54cb88ba55b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Editing script in package with Drafts turned off bugs the script editor",
-      "url": "https://devforum.roblox.com/t/editing-script-in-package-with-drafts-turned-off-bugs-the-script-editor/4999714",
-      "published": "2026-11-22",
-      "excerpt": "When Drafts mode is turned off, using the Studio Script Editor to edit a script that is part of a package and attempting to make any edits after clicking the “This script is part of a package. Click here to modify.” will bug out the script editor, causing erroneous changes to be made as well as the ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/editing-script-in-package-with-drafts-turned-off-bugs-the-script-editor/4999714.rss",
-      "id": "58d58ea436a78683e18a0158"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FOR HIRE] Rorutop | Gameplay & Systems Programmer (Luau / roblox-ts) | Ex-Tech Lead | 5+ Yrs",
-      "url": "https://devforum.roblox.com/t/for-hire-rorutop-gameplay-systems-programmer-luau-roblox-ts-ex-tech-lead-5-yrs/4999842",
-      "published": "2026-11-22",
-      "excerpt": "About Me Hi! I’m Rorutop, a gameplay and systems programmer with 5+ years of experience writing Luau, TypeScript ( roblox-ts ), Haxe, and Lua. I previously served as Technical Lead at PixelMob Studios on Cozy Cuddle (a 4-player co-op horror title) and two 1-week game jam releases. I focus on typed, ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/for-hire-rorutop-gameplay-systems-programmer-luau-roblox-ts-ex-tech-lead-5-yrs/4999842.rss",
-      "id": "586bb4e657bfce0b58361cd1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "My new soccer game just released! I'd like some critique",
-      "url": "https://devforum.roblox.com/t/my-new-soccer-game-just-released-id-like-some-critique/5000607",
-      "published": "2026-11-22",
-      "excerpt": "**Me and my small team of developers have released our first project under our group. It’s called “Flow Soccer” and is a touch soccer inspired game with cool effects, more polished mechanics, progression and customizability, and more! I am looking for feedback on a few parts of the game as this is t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/my-new-soccer-game-just-released-id-like-some-critique/5000607.rss",
-      "id": "55da2f39ae30355b7f7ca49c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Scripter Looking for Opportunities / Commissions",
-      "url": "https://devforum.roblox.com/t/roblox-scripter-looking-for-opportunities-commissions/5000372",
-      "published": "2026-11-22",
-      "excerpt": "About Me Hi there! I’m a Roblox scripter with approximately 2 years of experience, and I’m currently looking for opportunities to work with a development team or contribute to Roblox projects. I’m particularly interested in collaborating with other developers, gaining experience working in a team en",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-scripter-looking-for-opportunities-commissions/5000372.rss",
-      "id": "547a8a2daa5755c10b173ef5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox expedited review taking much longer than 48 HRS",
-      "url": "https://devforum.roblox.com/t/roblox-expedited-review-taking-much-longer-than-48-hrs/4999744",
-      "published": "2026-11-22",
-      "excerpt": "I paid for an expedited review for my roblox game, and it said that it would take at most 48 hours to complete. it has been over 4 DAYS now and im starting to get a little impatient. Other games younger than mine have been approved for all ages and it is crucial for my game to be able to unlock ages",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-expedited-review-taking-much-longer-than-48-hrs/4999744.rss",
-      "id": "4687fc7297592bc59ad05520"
     }
   ]
 }
