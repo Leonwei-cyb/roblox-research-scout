@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-05T03:12:49Z (local, ok)
+- Last run: 2026-12-05T08:28:22Z (schedule, partial)
 - Repos tracked: 404; adopt 0, needs-test 217, reject 187
 - Actionable backlog: 203
-- Feed health: ok 38
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​46d37bb, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/e91f67d76079ae53f1348b6c4fef76b2183f1fea)
   - Pin IAPro-Community/Orquestrador-Maestro@​e91f67d, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: open-mercato/cezar #2660 Per-run 'baseBranch' on 'POST /api/v1/p/:id/runs'
-- Issue updated: open-mercato/cezar #2658 Implement: raise CEZ:ASK option label length limit beyond 60 characters
-- Release: alamops/agetor v1.2.2 to v1.2.4
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #12713 Session /mcp changes to an extension-registered server are lost when the extension re-registers it
-- Issue updated: earendil-works/pi #7547 \[Windows\] \[sink-thread\] How do you use Pi on windows? What issues are you seeing?
-- Issue updated: earendil-works/pi #12807 Each registerProvider call triggers a full model-runtime refresh
-- Issue updated: earendil-works/pi #9129 On Windows, bash timeout kill leaves pipeline processes orphaned
-- Issue updated: earendil-works/pi #10956 cacheWarming "idle" stops silently once an extension handles turn\_end and the context holds a custom
-- Issue updated: ComposioHQ/awesome-claude-skills #2536 Add Desearch for source-backed web research
-- Issue updated: ComposioHQ/awesome-claude-skills #2374 Wiz - 'master' Branch Scan Overview
-- Issue updated: ComposioHQ/awesome-claude-skills #2535 Skill submission: UsedBy for sourced software adoption research
-- Issue updated: ComposioHQ/awesome-claude-skills #2534 Add Kling AI Video Generator skill under Creative & Media \(Official Kling AI OAuth 2.1 MCP & Skills\)
-- Release: OpenHands/OpenHands v1.48.0 to v1.49.0
-- Issue updated: OpenHands/OpenHands #20324 Performance audit: conversation UI freezes, DOM bloat, and interaction lag
-- Issue updated: OpenHands/OpenHands #20340 use the coordinator button foreground token
-- Issue updated: OpenHands/OpenHands #20339 name workspace navigation geometry
-- Issue updated: OpenHands/OpenHands #20338 name custom MCP editor viewport bounds
-- Issue updated: OpenHands/OpenHands #20337 name backend dialog height contracts
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- Issue updated: openai/codex #64186 \[Windows\] Existing Codex chats intermittently stop responding; first relaunch can fail with Connecti
-- Issue updated: openai/codex #65582 Keep getting "Selected model is at capacity. Please try a different model" even though usage is stil
-- Issue updated: openai/codex #50598 ChatGPT Voice Mode \(GPT-Live\) sometimes fails to auto-submit after I stop speaking
-- Issue updated: openai/codex #45914 function\_call\_output for send\_message\_to\_thread is persisted without call\_id, breaking strict Respon
-- Issue updated: openai/codex #58364 \[Feature Request\] First-class Cloud Projects in Codex Desktop \(Cloud/Local choice, named grouping an
-- Issue updated: rojo-rbx/rojo #1376 Is "Rojo Desktop" on the Microsoft Store an official Rojo project?
-- Issue updated: rojo-rbx/rojo #1317 Expose RunContext in the sourcemap
-- Issue updated: Shubhamsaboo/awesome-llm-apps #1440 \[MCP Agent Proposal\] Official Kling AI \(Global\) Storyboard & Video Production MCP Agent \('mcp\_ai\_age
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
