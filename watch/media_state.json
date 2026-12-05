@@ -1,6 +1,5 @@
 {
   "seen": [
-    "bfc582fb9af107f63a0a6aec",
     "dbffad80ede5c078529d70b0",
     "343833f42a102e09dd2b3c61",
     "5a6e3d762a5cd09354af9938",
@@ -3999,7 +3998,8 @@
     "2fe22444b53ea057aac63f75",
     "d9b8e918b6a7fae84bf138e6",
     "86b17a4ca9011fcaebd52ed9",
-    "17c918eb51d1191d8a73bc92"
+    "17c918eb51d1191d8a73bc92",
+    "73b985ab9ae60487bb055fb1"
   ],
   "items": [
     {
@@ -4025,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/are-pressed-and-released-events-still-innacurate-with-server-authority/5017277.rss",
       "id": "86b17a4ca9011fcaebd52ed9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Large in-world SurfaceGuis drop FPS from ~75 to ~14 when many SpotLights/SurfaceLights are on (GPU-bound, shadows irrelevant)",
+      "url": "https://devforum.roblox.com/t/large-in-world-surfaceguis-drop-fps-from-75-to-14-when-many-spotlightssurfacelights-are-on-gpu-bound-shadows-irrelevant/5017300",
+      "published": "2026-12-05",
+      "excerpt": "My concert place has a wall of 51 SurfaceGuis (SizingMode PixelsPerStud at ~85, LightInfluence 0, one shared animated spritesheet canvas). The stage has 250 lights (169 SpotLights, 81 SurfaceLights). Either one alone is fine. With the lights on and the screens enabled together, FPS falls by about 80",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/large-in-world-surfaceguis-drop-fps-from-75-to-14-when-many-spotlightssurfacelights-are-on-gpu-bound-shadows-irrelevant/5017300.rss",
+      "id": "73b985ab9ae60487bb055fb1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11175,18 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/codev-free-luau-challenges-where-your-code-actually-runs-against-hidden-tests/4998391.rss",
       "id": "74f211b7f615ffa5a3f96c19"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox website occasionally freezes my entire computer when loading a new page",
-      "url": "https://devforum.roblox.com/t/roblox-website-occasionally-freezes-my-entire-computer-when-loading-a-new-page/4998402",
-      "published": "2026-11-21",
-      "excerpt": "Occasionally when I load up a new page (no matter by heading to Roblox.com or clicking a redirect link to open a page such as a game page), my entire computer freezes for 5+ seconds as if it is doing some sort of extremely heavy calculations (during which my mouse turns into the “spinning rainbow of",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-website-occasionally-freezes-my-entire-computer-when-loading-a-new-page/4998402.rss",
-      "id": "744430d4f86b2a3e7e650f07"
     }
   ]
 }

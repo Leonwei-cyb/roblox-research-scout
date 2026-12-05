@@ -7,10 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Next best realistic tycoon game?](https://devforum.roblox.com/t/next-best-realistic-tycoon-game/5017266)** · Roblox Developer Forum latest · 2026-12-05
-  - Feed excerpt: Ski Resort Tycoon - The next best tycoon game. Welcome to Ski Resort Tycoon’s first devlog! Over the next 3 weeks Im hoping to turn this game into one of the highest quality tycoon games on Roblox. Development So Far Currently the devs and 
-- **[Are .Pressed and .Released events still innacurate with server authority?](https://devforum.roblox.com/t/are-pressed-and-released-events-still-innacurate-with-server-authority/5017277)** · Roblox Developer Forum latest · 2026-12-05
-  - Feed excerpt: I remember last year first trying server authority and reading that .pressed events could be innacurate during rollback which required tracking input states in bindtosimulation since that would be rolled back properly and making an input po
+- **[Large in-world SurfaceGuis drop FPS from ~75 to ~14 when many SpotLights/SurfaceLights are on (GPU-bound, shadows irrelevant)](https://devforum.roblox.com/t/large-in-world-surfaceguis-drop-fps-from-75-to-14-when-many-spotlightssurfacelights-are-on-gpu-bound-shadows-irrelevant/5017300)** · Roblox Developer Forum latest · 2026-12-05
+  - Feed excerpt: My concert place has a wall of 51 SurfaceGuis (SizingMode PixelsPerStud at ~85, LightInfluence 0, one shared animated spritesheet canvas). The stage has 250 lights (169 SpotLights, 81 SurfaceLights). Either one alone is fine. With the light
 
 ---
 
