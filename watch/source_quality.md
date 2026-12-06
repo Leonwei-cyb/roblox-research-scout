@@ -4,22 +4,22 @@
 
 | Classification | Entries |
 |---|---:|
-| original video/post URL (unwatched) | 17 |
-| public metadata / page | 533 |
+| original video/post URL (unwatched) | 16 |
+| public metadata / page | 534 |
 | indexed redirect (not original) | 49 |
 | promotional / risky title | 1 |
 | invalid | 0 |
 
 Total sampled entries: **600**.
-Direct-original share: **2.8%** (still unwatched).
+Direct-original share: **2.7%** (still unwatched).
 Indexed redirects: **49**. They require primary-source verification.
 
 ## Active configured sources
 
 The store keeps history from feeds that are no longer polled; this section counts only feeds in watch/feeds.json today.
 
-Active-source entries: **600**; direct originals **17**; indexed redirects **49**.
-Active-source direct-original share: **2.8%** (still unwatched).
+Active-source entries: **600**; direct originals **16**; indexed redirects **49**.
+Active-source direct-original share: **2.7%** (still unwatched).
 Entries from paused/unconfigured sources: **0**.
 
 ## Indexed redirects by publisher

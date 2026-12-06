@@ -1,10 +1,5 @@
 {
   "seen": [
-    "2e65127258f5075a7ea30d0c",
-    "30f431e11a3000c8ae02add2",
-    "98a60c4f37523a5cd3a3f8f4",
-    "ab20aeca722191f1efdaabd1",
-    "afde965e5cbcd7055d3875ae",
     "6504330a2eb81132a888ae1d",
     "3186e00aebdcf51a0187af74",
     "59c686e06c5edb5ee313beb8",
@@ -3999,7 +3994,12 @@
     "859e39305b0bfc483b7c22c5",
     "3ebf4f11ceada0aa9185846b",
     "0a1a3eab78e63d30d47259a1",
-    "638fab08ed169c4a0c3d19d8"
+    "638fab08ed169c4a0c3d19d8",
+    "f7c47c6340462060ae807af6",
+    "15b495eb93c39e917bc463fb",
+    "667998c3fdd814d75bb7c4f4",
+    "a341c549b1f124ea6e682e55",
+    "57da2216f274607539ccc840"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/open-builder-arsten-portfolio/5020393.rss",
       "id": "fc21dc194a0877819e91c4f7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Character is nil",
+      "url": "https://devforum.roblox.com/t/character-is-nil/5020914",
+      "published": "2026-12-06",
+      "excerpt": "Hello, I am currently trying to create a bandage system where you can heal yourself and others. The issue is that for some reason, sometimes my character is nil?? Client script inside of tool: local UserInputService = game:GetService(\"UserInputService\") local Players = game:GetService(\"Players\") loc",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/character-is-nil/5020914.rss",
+      "id": "f7c47c6340462060ae807af6"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4174,6 +4186,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Made a Railroad Crossing Signal - Wanting Feedback",
+      "url": "https://devforum.roblox.com/t/made-a-railroad-crossing-signal-wanting-feedback/5020826",
+      "published": "2026-12-06",
+      "excerpt": "Made this in 20-30 minutes. Bell works on Bell and Flasher Circuit. Uses BEPC Control Box, so using ControlBoxPlus/Pro is good since I recommend using a FlashRate of 0.5 and a RapidFlashRate of 0.4. Models - Creator Store 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/made-a-railroad-crossing-signal-wanting-feedback/5020826.rss",
+      "id": "a341c549b1f124ea6e682e55"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How to work with AnimationConstraints, or revert back to Motor6Ds (AvatarJointUpgrade)",
       "url": "https://devforum.roblox.com/t/how-to-work-with-animationconstraints-or-revert-back-to-motor6ds-avatarjointupgrade/5020380",
       "published": "2026-12-06",
@@ -4306,6 +4330,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "The UGC analysis is currently delayed by 4 days",
+      "url": "https://devforum.roblox.com/t/the-ugc-analysis-is-currently-delayed-by-4-days/5020844",
+      "published": "2026-12-06",
+      "excerpt": "My group’s analytics haven’t been updated in 4 days, so I can’t see how well my group is doing. Expected behavior It should be updated every 24 hours as planned. Page URL: https://create.roblox.com/dashboard/analytics 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/the-ugc-analysis-is-currently-delayed-by-4-days/5020844.rss",
+      "id": "667998c3fdd814d75bb7c4f4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "A way to fill terrain with custom material from script?",
       "url": "https://devforum.roblox.com/t/a-way-to-fill-terrain-with-custom-material-from-script/5020194",
       "published": "2026-12-06",
@@ -4360,6 +4396,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ai-mesh-generations-auto-uploaded-hint-image-gets-moderated-as-a-violation-on-the-creators-account-and-appeals-are-auto-rejected/5020291.rss",
       "id": "5a30fe874c67b54a276d69db"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "— VectorForce and AssemblyLinearVelocity have no effect (character physics still works)",
+      "url": "https://devforum.roblox.com/t/%E2%80%94-vectorforce-and-assemblylinearvelocity-have-no-effect-character-physics-still-works/5020816",
+      "published": "2026-12-06",
+      "excerpt": "Description: While playtesting in Roblox Studio, physics on regular parts is completely frozen, even though the simulation loop is running and character physics still works. This happens across MULTIPLE different places/games, not just one project, which suggests it is an issue with the Studio build",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/%E2%80%94-vectorforce-and-assemblylinearvelocity-have-no-effect-character-physics-still-works/5020816.rss",
+      "id": "57da2216f274607539ccc840"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4420,6 +4468,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/tuffcamerashake-an-advanced-camera-shake-module-from-layered-noise/5020461.rss",
       "id": "1e91189b485d031130140b54"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Free Roblox UI Icon Pack - 100+ Essential Vector Icons (Simulator, Cartoon, Outlined)",
+      "url": "https://devforum.roblox.com/t/free-roblox-ui-icon-pack-100-essential-vector-icons-simulator-cartoon-outlined/5020883",
+      "published": "2026-12-06",
+      "excerpt": "Free Roblox UI Icon Pack - 100+ Essential Vector Icons Hey everyone! I’m releasing a free pack of UI icons that I’ve been developing personally that I think every Roblox game and every Roblox dev would find useful. Feel free to use them for any game regardless of monetization What is uiByte uiByte i",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/free-roblox-ui-icon-pack-100-essential-vector-icons-simulator-cartoon-outlined/5020883.rss",
+      "id": "15b495eb93c39e917bc463fb"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11125,65 +11185,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-freezingcrashing-when-players-leave-or-teleport-plus-10-15s-freezes-during-play/5002695.rss",
       "id": "c35d91caeea41d8357a5b0cc"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Countdown Timer with PS does not appear",
-      "url": "https://devforum.roblox.com/t/countdown-timer-with-ps-does-not-appear/5000850",
-      "published": "2026-11-23",
-      "excerpt": "I’ve got a problem with this pedestrian signal timer. Model name: PS Issue founded: ControllerCrosswalk The countdown timer does not show the light or lamp functions on this script or exhausted timed out. Owned by: TwentyTwoPilots The countdown timer is broken or script timed out. 3 posts - 3 partic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/countdown-timer-with-ps-does-not-appear/5000850.rss",
-      "id": "c02782c23af21f2e2abcca61"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "UGC analytics are currently delayed by 2 days",
-      "url": "https://devforum.roblox.com/t/ugc-analytics-are-currently-delayed-by-2-days/5000830",
-      "published": "2026-11-23",
-      "excerpt": "UGC analytics are failing to update on time it is currently 2 days behind, which this has been a consistent issue that happens every month essentially. Page URL: https://create.roblox.com/dashboard/analytics 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ugc-analytics-are-currently-delayed-by-2-days/5000830.rss",
-      "id": "bbe31bf1fbef05125c60f612"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "we’re building something tall. like, really tall. The Great Build starts 11.25",
-      "url": "https://www.youtube.com/shorts/8JvpFu8saDw",
-      "published": "2026-11-23",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "b26c9d6677a11f614f0ba9d8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Help with improving 16+ CTR, plays, and playtime (all are terrible)",
-      "url": "https://devforum.roblox.com/t/help-with-improving-16-ctr-plays-and-playtime-all-are-terrible/5001080",
-      "published": "2026-11-23",
-      "excerpt": "I’ve just released my game Iridium Mines. It’s a roguelike mining game set in a procedurally generated cave system. Unearth rare ore, bring it back before the elevator leaves, and craft items to help you go deeper! You can play it here: Iridium Mines | Play on Roblox . Happy to test your game in ret",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/help-with-improving-16-ctr-plays-and-playtime-all-are-terrible/5001080.rss",
-      "id": "b13be8565db81cd527eddf10"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How can you make this 3D Textlabel effect?",
-      "url": "https://devforum.roblox.com/t/how-can-you-make-this-3d-textlabel-effect/5002596",
-      "published": "2026-11-23",
-      "excerpt": "I was wondering, how can I achieve this 3D Textlabel effect inside Roblox Studio? 4 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-can-you-make-this-3d-textlabel-effect/5002596.rss",
-      "id": "a77b39bfe739c3fb62fee78a"
     }
   ]
 }

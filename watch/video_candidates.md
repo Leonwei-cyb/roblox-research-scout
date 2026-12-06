@@ -4,7 +4,7 @@
 
 Only direct YouTube videos or original social posts (plus labeled Reddit community posts) qualify. Indexed Google News redirects do **not** qualify as watchable videos.
 
-- **[we’re building something tall. like, really tall. The Great Build starts 11.25](https://www.youtube.com/shorts/8JvpFu8saDw)** — YouTube video · 2026-11-23
+No source-confirmed media links passed the filters.
 
 ## Coverage gap
 

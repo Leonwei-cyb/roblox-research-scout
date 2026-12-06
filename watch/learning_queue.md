@@ -1,6 +1,6 @@
 # Leon media learning queue (Mac research scout)
 
-Active game: **Colonists**.
+Active game: **UNKNOWN**. No game-specific tests are proposed.
 
 **Metadata-only. No videos watched, posts fully read, audio heard or gameplay verified.**
 Every captured public lead was triaged and deduplicated; this is NOT every post
@@ -10,14 +10,14 @@ Records processed: 600; unique posts: 592; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 525
+- devforum: 526
 - index-only: 50
-- youtube: 17
+- youtube: 16
 
 ## First-Session And Mobile
 
-- [\[Server Authority\] Character repeatedly corrected/shoved and phantom jump inputs on mobile, until a camera input is given](https://devforum.roblox.com/t/server-authority-character-repeatedly-correctedshoved-and-phantom-jump-inputs-on-mobile-until-a-camera-input-is-given/5010795) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
-- [Players joining then leaving immediately kinda dont know what to change](https://devforum.roblox.com/t/players-joining-then-leaving-immediately-kinda-dont-know-what-to-change/5012863) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
+- [\[Server Authority\] Character repeatedly corrected/shoved and phantom jump inputs on mobile, until a camera input is given](https://devforum.roblox.com/t/server-authority-character-repeatedly-correctedshoved-and-phantom-jump-inputs-on-mobile-until-a-camera-input-is-given/5010795) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Players joining then leaving immediately kinda dont know what to change](https://devforum.roblox.com/t/players-joining-then-leaving-immediately-kinda-dont-know-what-to-change/5012863) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Board Game And Turn Flow
 
@@ -25,43 +25,43 @@ Records processed: 600; unique posts: 592; fully reviewed: 0.
 
 ## Building And Purchases
 
-- [\[HIRING\] Builder for Pet Sim-style Map (Spawn + 10 Zones) | 500-750 USD](https://devforum.roblox.com/t/hiring-builder-for-pet-sim-style-map-spawn-10-zones-500-750-usd/5002632) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [\[NEW UPDATE\] Mini Dev Plugin V2 - A tiny companion to keep you company while you build](https://devforum.roblox.com/t/new-update-mini-dev-plugin-v2-a-tiny-companion-to-keep-you-company-while-you-build/5005705) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [\[HIRING\] Builder for Pet Sim-style Map (Spawn + 10 Zones) | 500-750 USD](https://devforum.roblox.com/t/hiring-builder-for-pet-sim-style-map-spawn-10-zones-500-750-usd/5002632) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [\[NEW UPDATE\] Mini Dev Plugin V2 - A tiny companion to keep you company while you build](https://devforum.roblox.com/t/new-update-mini-dev-plugin-v2-a-tiny-companion-to-keep-you-company-while-you-build/5005705) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Economy And Income
 
-- [Game Producer - Idle Factory, Sandbox Tycoon](https://devforum.roblox.com/t/game-producer-idle-factory-sandbox-tycoon/5016687) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Spinning-top battler: should the first fight come before or after the farming tutorial?](https://devforum.roblox.com/t/spinning-top-battler-should-the-first-fight-come-before-or-after-the-farming-tutorial/5010658) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Game Producer - Idle Factory, Sandbox Tycoon](https://devforum.roblox.com/t/game-producer-idle-factory-sandbox-tycoon/5016687) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Spinning-top battler: should the first fight come before or after the farming tutorial?](https://devforum.roblox.com/t/spinning-top-battler-should-the-first-fight-come-before-or-after-the-farming-tutorial/5010658) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Ui And Menus
 
-- [\[Studio Beta\] AnimatedImage: Bring Your 2D Animations to Roblox](https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654) — devforum; **unviewed metadata**. Proposed test: Is the hand/build/dice bar readable at full desktop viewport without covering the board?
-- [(FREE) 16 starter asset packs - sculpted pets, RPG bosses, 1K PBR materials, UI icons & props](https://devforum.roblox.com/t/free-16-starter-asset-packs-sculpted-pets-rpg-bosses-1k-pbr-materials-ui-icons-props/5008647) — devforum; **unviewed metadata**. Proposed test: Is the hand/build/dice bar readable at full desktop viewport without covering the board?
+- [\[Studio Beta\] AnimatedImage: Bring Your 2D Animations to Roblox](https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [(FREE) 16 starter asset packs - sculpted pets, RPG bosses, 1K PBR materials, UI icons & props](https://devforum.roblox.com/t/free-16-starter-asset-packs-sculpted-pets-rpg-bosses-1k-pbr-materials-ui-icons-props/5008647) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Animation And Audio
 
-- [Feedback on Rainbow Pet & Dino Tower Obby \[Sky Slides!\] — Bezier 360° Glass Slides, Parachute Hoops & Plaza Redesign](https://devforum.roblox.com/t/feedback-on-rainbow-pet-dino-tower-obby-sky-slides-%E2%80%94-bezier-360%C2%B0-glass-slides-parachute-hoops-plaza-redesign/5011992) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
-- [\[Studio Beta\] Sounds Support Acoustic Simulation for More Immersive Audio](https://devforum.roblox.com/t/studio-beta-sounds-support-acoustic-simulation-for-more-immersive-audio/5003368) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
+- [Feedback on Rainbow Pet & Dino Tower Obby \[Sky Slides!\] — Bezier 360° Glass Slides, Parachute Hoops & Plaza Redesign](https://devforum.roblox.com/t/feedback-on-rainbow-pet-dino-tower-obby-sky-slides-%E2%80%94-bezier-360%C2%B0-glass-slides-parachute-hoops-plaza-redesign/5011992) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [\[Studio Beta\] Sounds Support Acoustic Simulation for More Immersive Audio](https://devforum.roblox.com/t/studio-beta-sounds-support-acoustic-simulation-for-more-immersive-audio/5003368) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## World And Visual Design
 
-- [\[Portfolio\] Architectural Builder & Lighting Designer | Modern Night Showcase](https://devforum.roblox.com/t/portfolio-architectural-builder-lighting-designer-modern-night-showcase/5018799) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
-- [\[Plugin\] Surface Painter: Paint Parts, Models, and Decals onto Any Surface (Free + Pro)](https://devforum.roblox.com/t/plugin-surface-painter-paint-parts-models-and-decals-onto-any-surface-free-pro/5004893) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
+- [\[Portfolio\] Architectural Builder & Lighting Designer | Modern Night Showcase](https://devforum.roblox.com/t/portfolio-architectural-builder-lighting-designer-modern-night-showcase/5018799) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [\[Plugin\] Surface Painter: Paint Parts, Models, and Decals onto Any Surface (Free + Pro)](https://devforum.roblox.com/t/plugin-surface-painter-paint-parts-models-and-decals-onto-any-surface-free-pro/5004893) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Genres And Successful Loops
 
-- [Physics Simulator Review](https://devforum.roblox.com/t/physics-simulator-review/5008833) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [My co-op clicker gets +50% HP every round, but the rewards never grow. Should they scale with the round? Feedback wanted](https://devforum.roblox.com/t/my-co-op-clicker-gets-50-hp-every-round-but-the-rewards-never-grow-should-they-scale-with-the-round-feedback-wanted/5020468) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Physics Simulator Review](https://devforum.roblox.com/t/physics-simulator-review/5008833) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [My co-op clicker gets +50% HP every round, but the rewards never grow. Should they scale with the round? Feedback wanted](https://devforum.roblox.com/t/my-co-op-clicker-gets-50-hp-every-round-but-the-rewards-never-grow-should-they-scale-with-the-round-feedback-wanted/5020468) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Player Feedback And Marketing
 
-- [\[FEEDBACK\] The players are leaving the game way too early](https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Roblox freezing/crashing when players leave or teleport, plus 10-15s freezes during play](https://devforum.roblox.com/t/roblox-freezingcrashing-when-players-leave-or-teleport-plus-10-15s-freezes-during-play/5002695) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [\[FEEDBACK\] The players are leaving the game way too early](https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Roblox freezing/crashing when players leave or teleport, plus 10-15s freezes during play](https://devforum.roblox.com/t/roblox-freezingcrashing-when-players-leave-or-teleport-plus-10-15s-freezes-during-play/5002695) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Tools And Performance
 
-- [Blob. Canvas: a UI editor plugin for Roblox Studio (v2.5)](https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Mobile Studio Status randomly says “Label”](https://devforum.roblox.com/t/mobile-studio-status-randomly-says-%E2%80%9Clabel%E2%80%9D/5005752) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Blob. Canvas: a UI editor plugin for Roblox Studio (v2.5)](https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Mobile Studio Status randomly says “Label”](https://devforum.roblox.com/t/mobile-studio-status-randomly-says-%E2%80%9Clabel%E2%80%9D/5005752) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Evidence required to turn a candidate into learning
 
