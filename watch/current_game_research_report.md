@@ -3,14 +3,14 @@
 **Current stage: metadata triage only. No video watched, game tested, model inspected, or verified design finding.**
 This is a bounded reading queue, not an instruction to copy assets or automatically edit a Roblox game.
 
-Indexed entries: 594; direct candidates: 543;
+Indexed entries: 594; direct candidates: 542;
 Inspected videos: **0**; verified gameplay findings: **0**.
 
 On hold, NOT current work: Cat Magic. Their older report files are historical only.
 
 ## Highest-value source checks
 
-- **P0 · first-session and mobile:** [\[HIRING\] UI/UX Designer for Football X \|Madden-Inspired Sports UI \|](https://devforum.roblox.com/t/hiring-uiux-designer-for-football-x-madden-inspired-sports-ui/4999594)
+- **P0 · first-session and mobile:** [Roblox freezing/crashing when players leave or teleport, plus 10-15s freezes during play](https://devforum.roblox.com/t/roblox-freezingcrashing-when-players-leave-or-teleport-plus-10-15s-freezes-during-play/5002695)
   - devforum · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
 - **P1 · UI and menus:** [Main Menu UI (unfinished)](https://devforum.roblox.com/t/main-menu-ui-unfinished/5009403)
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?

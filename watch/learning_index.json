@@ -172,20 +172,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:4999594:1",
-      "url": "https://devforum.roblox.com/t/hiring-uiux-designer-for-football-x-madden-inspired-sports-ui/4999594",
-      "title": "[HIRING] UI/UX Designer for Football X |Madden-Inspired Sports UI |",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "UI and menus"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5000761:1",
       "url": "https://devforum.roblox.com/t/feedback-on-my-nacht-der-untoten-build/5000761",
       "title": "Feedback on my Nacht der Untoten build",
@@ -1431,19 +1417,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5000021:1",
-      "url": "https://devforum.roblox.com/t/expedited-review-stuck-on-final-review-in-progress-for-4-days-universe-10777389090/5000021",
-      "title": "Expedited review stuck on \"Final review in progress\" for 4+ days (Universe 10777389090)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3055,6 +3028,32 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5019293:1",
+      "url": "https://devforum.roblox.com/t/sword-attack-animation-problem/5019293",
+      "title": "Sword attack animation problem",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5019296:1",
+      "url": "https://devforum.roblox.com/t/roprofile-ui-editor-20-%E2%80%93-free-browser-based-roblox-ui-editor-public-beta/5019296",
+      "title": "RoProfile UI Editor 2.0 – Free Browser-Based Roblox UI Editor [Public Beta]",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -4808,17 +4807,6 @@
       "key": "devforum:5000341:1",
       "url": "https://devforum.roblox.com/t/dynamic-head-problem-base-face-missing-an-eye-when-its-clearly-there-and-detecting-an-expression/5000341",
       "title": "(Dynamic Head Problem) Base Face missing an eye, when its clearly there and detecting an expression",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5000537:1",
-      "url": "https://devforum.roblox.com/t/website-cpu-throttling/5000537",
-      "title": "Website CPU Throttling",
       "source": "roblox-devforum-latest",
       "published": "2026-11-22",
       "kind": "devforum",
@@ -6952,6 +6940,19 @@
       "title": "Leak for upcoming update new Tundra Biome in Steal an Egg - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-11-27",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE1YWGthbW9wZjE4WllyTmxLdWF6TFkxNE5xWmRoTXFmei1IVmpwd2VrSWktaE1CUkl5OUdDQjdQZ2tPWW5zYm8tY2o1bGkzM1VKNU5MeUt3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YWGthbW9wZjE4WllyTmxLdWF6TFkxNE5xWmRoTXFmei1IVmpwd2VrSWktaE1CUkl5OUdDQjdQZ2tPWW5zYm8tY2o1bGkzM1VKNU5MeUt3?oc=5",
+      "title": "I Made 4 Viral Roblox Games in a Row (The Harsh Truth) - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-11-28",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"

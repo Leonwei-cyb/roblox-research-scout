@@ -5,17 +5,17 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Steal An Egg
+## Roblox Creator / Ai Development
 
-- **[The best admins in Roblox of Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpMGQ5TW1NZDU3U0U0UGQzbHV2Yzc4U21oYUw5bi14NGJJR3hBQXJFeThETkRFVS1QS3dHYXpJZjAtTnVBRnpyS3BtYVZCLU5MUDVQSHZB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-04
-  - Feed excerpt: The best admins in Roblox of Steal an egg #roblox #robloxfyp #stealanegg Instagram
+- **[I Made 4 Viral Roblox Games in a Row (The Harsh Truth) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YWGthbW9wZjE4WllyTmxLdWF6TFkxNE5xWmRoTXFmei1IVmpwd2VrSWktaE1CUkl5OUdDQjdQZ2tPWW5zYm8tY2o1bGkzM1VKNU5MeUt3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-28
+  - Feed excerpt: I Made 4 Viral Roblox Games in a Row (The Harsh Truth) YouTube
 
 ## Roblox Updates
 
-- **[Kids & Select final review stuck for 5 months with all requirements met (2 games)](https://devforum.roblox.com/t/kids-select-final-review-stuck-for-5-months-with-all-requirements-met-2-games/5019202)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: Both of our games have been stuck on “Final review in progress. This can take up to 48 hours” on the Manage Audience page. The review has been pending since July. Character Talk Simulator, universe 9482469690 AI Characters: Futurism, univer
-- **[Is full-body layered clothing allowed on the Marketplace?](https://devforum.roblox.com/t/is-full-body-layered-clothing-allowed-on-the-marketplace/5019210)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: Hi everyone, I’ve seen layered clothing items on the Marketplace that cover the entire avatar and make it look like a complete character. I’d like to create an original item in this format and understand what’s allowed before uploading it. 
+- **[RoProfile UI Editor 2.0 – Free Browser-Based Roblox UI Editor \[Public Beta\]](https://devforum.roblox.com/t/roprofile-ui-editor-20-%E2%80%93-free-browser-based-roblox-ui-editor-public-beta/5019296)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: Hey everyone! I’m excited to share RoProfile UI Editor 2.0 , a free, browser-based visual UI editor built for Roblox developers. What started as a small experimental tool has grown into a dedicated editing workspace with its own Explorer, P
+- **[Sword attack animation problem](https://devforum.roblox.com/t/sword-attack-animation-problem/5019293)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: 1- I want my character to be able to play the sword animation and walk at the same time 2- Videos What i want to achieve: What currently happens: What solutions have you tried so far? Both animations have Action priority, and theyre all pre
 
 ---
 
