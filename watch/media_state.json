@@ -1,8 +1,5 @@
 {
   "seen": [
-    "d448e1f499d2d702ff862011",
-    "73409991fff4a8761f376f90",
-    "f171019ec68fb30ec3f59c1c",
     "820c8227385f06468a3061bf",
     "ed8cae26f8660b4c9eb7ac31",
     "e13cf44396f12a31c50b7d1f",
@@ -3999,7 +3996,10 @@
     "116e20e98f8a98026f2f387a",
     "ba6b23f9e7056c9b818c86bb",
     "f730c306e4d94a52c4bd9bdc",
-    "6454138c591391160ee5d843"
+    "6454138c591391160ee5d843",
+    "d1044967622cd1432a0137eb",
+    "5a30fe874c67b54a276d69db",
+    "052d7b7d9362bfe1a00cf12e"
   ],
   "items": [
     {
@@ -4037,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cadence-a-lightweight-music-controller-for-studio/5019561.rss",
       "id": "e94416272c26c6a49efeee3f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "CanUsersDirectChatAsync returns an empty table for players who can chat normally",
+      "url": "https://devforum.roblox.com/t/canusersdirectchatasync-returns-an-empty-table-for-players-who-can-chat-normally/5020314",
+      "published": "2026-12-06",
+      "excerpt": "Hi everyone, In my game I have an ig phone with voice calls and private messages. As required for direct chat, each conversation is a TextChannel with SetDirectChatRequester and before opening it I check: local l_Allowed = TextChatService:CanUsersDirectChatAsync(l_Player.UserId, {l_TargetId}) For ma",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/canusersdirectchatasync-returns-an-empty-table-for-players-who-can-chat-normally/5020314.rss",
+      "id": "d1044967622cd1432a0137eb"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4222,6 +4234,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "AI mesh generation's auto-uploaded hint image gets moderated as a violation on the creator's account, and appeals are auto-rejected",
+      "url": "https://devforum.roblox.com/t/ai-mesh-generations-auto-uploaded-hint-image-gets-moderated-as-a-violation-on-the-creators-account-and-appeals-are-auto-rejected/5020291",
+      "published": "2026-12-06",
+      "excerpt": "TL;DR: Roblox Studio’s AI mesh generator automatically uploads its own “hint image” to the creator’s account. If moderation flags that image, the creator gets the Community Standards violation , and appeals are rejected automatically within about a minute . This just happened to my account. The bug ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ai-mesh-generations-auto-uploaded-hint-image-gets-moderated-as-a-violation-on-the-creators-account-and-appeals-are-auto-rejected/5020291.rss",
+      "id": "5a30fe874c67b54a276d69db"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Is full-body layered clothing allowed on the Marketplace?",
       "url": "https://devforum.roblox.com/t/is-full-body-layered-clothing-allowed-on-the-marketplace/5019210",
       "published": "2026-12-06",
@@ -4277,6 +4301,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sword-attack-animation-problem/5019293.rss",
       "id": "0d1089c00c6ad0a1a46ad910"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Bug] Corrupted %& strings and mixed Chinese/Spanish text in game UI",
+      "url": "https://devforum.roblox.com/t/bug-corrupted-strings-and-mixed-chinesespanish-text-in-game-ui/5020259",
+      "published": "2026-12-06",
+      "excerpt": "This text look weird when you read it Expected behavior All UI text should not display spainish or raw formating symbols 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/bug-corrupted-strings-and-mixed-chinesespanish-text-in-game-ui/5020259.rss",
+      "id": "052d7b7d9362bfe1a00cf12e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11150,42 +11186,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/mathprecise-arbitrary-precision-arithmetic/5000845.rss",
       "id": "2e698b83bc09bb36d2a71a88"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "12k publishing robux cost for emissive dress",
-      "url": "https://devforum.roblox.com/t/12k-publishing-robux-cost-for-emissive-dress/5002685",
-      "published": "2026-11-23",
-      "excerpt": "Hi, I’ve published a few emissive items and at this point I’m sure that this has to be a bug. Whenever I publish an emissive dress it costs 12k robux. I understand it’s categorised as a bodysuit but if it an emissive skirt, top and shoes cost 9k robux why is something that’s technically only a two p",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/12k-publishing-robux-cost-for-emissive-dress/5002685.rss",
-      "id": "27cb0f64f7d18c2699997869"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "{92 SKY} Sky & Lighting Library",
-      "url": "https://devforum.roblox.com/t/92-sky-sky-lighting-library/5001275",
-      "published": "2026-11-23",
-      "excerpt": "Sky & Lighting Library: 92 Skyboxes with Matching Lighting [Thumbnail or banner image here] Hey everyone! I made a plugin that gives you 92 skyboxes, each with its own tuned lighting , applied in a single click. Get the plugin here What it does Click a sky preview and your place gets the full look i",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/92-sky-sky-lighting-library/5001275.rss",
-      "id": "19f530b164ca3a14814448b1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How can i make main menu look better?",
-      "url": "https://devforum.roblox.com/t/how-can-i-make-main-menu-look-better/5001038",
-      "published": "2026-11-23",
-      "excerpt": "Main menu set I changed the lighting Main menu The Ui needs to change though. But anything else you can tell me 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-can-i-make-main-menu-look-better/5001038.rss",
-      "id": "07d6ebc831ef12781ff6ff0a"
     }
   ]
 }

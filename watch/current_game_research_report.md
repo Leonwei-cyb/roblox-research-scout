@@ -1,4 +1,4 @@
-# Active game UNKNOWN research intelligence — evidence-gated
+# Colonists research intelligence — evidence-gated
 
 **Current stage: metadata triage only. No video watched, game tested, model inspected, or verified design finding.**
 This is a bounded reading queue, not an instruction to copy assets or automatically edit a Roblox game.
@@ -6,14 +6,26 @@ This is a bounded reading queue, not an instruction to copy assets or automatica
 Indexed entries: 593; direct candidates: 542;
 Inspected videos: **0**; verified gameplay findings: **0**.
 
+On hold, NOT current work: Cat Magic. Their older report files are historical only.
+
 ## Highest-value source checks
 
-The shared active-game authority was missing or unrecognized, so no game-specific checks are listed.
+- **P0 · first-session and mobile:** [Roblox freezing/crashing when players leave or teleport, plus 10-15s freezes during play](https://devforum.roblox.com/t/roblox-freezingcrashing-when-players-leave-or-teleport-plus-10-15s-freezes-during-play/5002695)
+  - devforum · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
+- **P1 · UI and menus:** [Main Menu UI (unfinished)](https://devforum.roblox.com/t/main-menu-ui-unfinished/5009403)
+  - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?
+- **P1 · animation and audio:** [\[Studio Beta\] AnimatedImage: Bring Your 2D Animations to Roblox](https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654)
+  - devforum · **UNVIEWED_METADATA** · Check: Do dice, resource gains and robber moves give short feedback tied to the real action, with no decorative motion?
+
+## Research gaps
+
+- board game and turn flow: no qualifying original/source-linked candidate
+- world and visual design: no qualifying original/source-linked candidate
 
 ## Required before a verified improvement
 
 1. Inspect the original permitted source and record actual time-coded observations, creator, usage rights and uncertainty.
-2. Compare the observation to an **existing** active-game defect and choose ONE measurable code/scene change.
+2. Compare the observation to an **existing** Colonists defect and choose ONE measurable code/scene change.
 3. Codex works on an isolated branch; test Luau and normal-player Studio input with evidence before merging.
 4. Do not copy proprietary models, import untrusted scripts, or treat a screen capture alone as proof a video was watched.
 5. Peekaboo and full-video analysis remain separate, opt-in Mac verification gates; no Mac screenshots are uploaded here.
