@@ -1407,19 +1407,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5000206:1",
-      "url": "https://devforum.roblox.com/t/extremely-low-plays-amount-despite-really-high-ctr/5000206",
-      "title": "Extremely low plays amount despite really high CTR",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5000266:1",
       "url": "https://devforum.roblox.com/t/need-feedback-for-music/5000266",
       "title": "Need feedback for music",
@@ -3057,6 +3044,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5019783:1",
+      "url": "https://devforum.roblox.com/t/how-do-i-transfer-models-and-developer-items-to-another-group/5019783",
+      "title": "How do I transfer models and developer items to another group?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5019841:1",
+      "url": "https://devforum.roblox.com/t/skyfall-engine-%E2%80%94-a-godot-based-engine-with-luau-and-a-familiar-studio-workflow/5019841",
+      "title": "SkyFall Engine — A Godot-Based Engine with Luau and a Familiar Studio Workflow",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5000255:1",
       "url": "https://devforum.roblox.com/t/calculating-the-camera-position-needed-to-fit-an-arraygroupfolder-of-parts-into-the-viewport/5000255",
       "title": "Calculating the camera position needed to fit an array/group/folder of parts into the viewport",
@@ -3600,19 +3613,6 @@
       "kind": "devforum",
       "signals": [
         "first-session and mobile"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5000613:1",
-      "url": "https://devforum.roblox.com/t/how-should-i-structure-a-scalable-complex-combat-system/5000613",
-      "title": "How should I structure a scalable, complex combat system?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -6825,6 +6825,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5019780:1",
+      "url": "https://devforum.roblox.com/t/drs-easypos-products-have-a-hidden-blacklist-that-breaks-roblox-tos/5019780",
+      "title": "DRS & EasyPOS Products have a hidden blacklist that breaks Roblox TOS",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz?oc=5",
       "title": "The Forest King (@FKDoodles) - X",
@@ -7078,20 +7089,6 @@
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE95WUxRMGx5V1FQVDJ2OTZJckFtNkM4dW1TaGM5aDFwU0pBWGt2OVk1OEtjTU9TSUN5d2RuUG4tRUpKN2tDVk03c3MyN0YwTEM5LURia093",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95WUxRMGx5V1FQVDJ2OTZJckFtNkM4dW1TaGM5aDFwU0pBWGt2OVk1OEtjTU9TSUN5d2RuUG4tRUpKN2tDVk03c3MyN0YwTEM5LURia093?oc=5",
-      "title": "Who wants next to try Brockodile treadmill in steal an egg👀 Private server on Bio🤑🍀 - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-11-22",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops",
-        "tools and performance"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
