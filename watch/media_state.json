@@ -1,7 +1,5 @@
 {
   "seen": [
-    "24d90358377a9c25f96d6971",
-    "e0f91a5e60b12ab3443b7147",
     "5db0b4433ecd43bcfa27a336",
     "194a418c8653ed09fbb84dd7",
     "d4d32bdb70f6213e07495451",
@@ -3999,7 +3997,9 @@
     "e94416272c26c6a49efeee3f",
     "7a133e87b239af2afac4e204",
     "89c0cb22ae70c50c0221c186",
-    "72a5c6309cb22650c1ea5a12"
+    "72a5c6309cb22650c1ea5a12",
+    "bb877ad0cbcde3cafaeb84ef",
+    "951646c740baa367ad0450d7"
   ],
   "items": [
     {
@@ -4025,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roprofile-ui-editor-20-%E2%80%93-free-browser-based-roblox-ui-editor-public-beta/5019296.rss",
       "id": "befdb9c0cda5f0a0c4aba23a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Adjust the right click menu and MORE!",
+      "url": "https://devforum.roblox.com/t/adjust-the-right-click-menu-and-more/5019613",
+      "published": "2026-12-06",
+      "excerpt": "General I know we all hate that Cut is the first selection, prone to double-click misclicks, and that Delete is next to Rename, which often leads to misclicks as well. The thing is, Delete and Cut can be done with hotkeys, so the normal right-click method isn’t even used much; we just backspace or C",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/adjust-the-right-click-menu-and-more/5019613.rss",
+      "id": "bb877ad0cbcde3cafaeb84ef"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4948,6 +4960,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/all-my-experiences-do-not-show-up-in-the-experiences-tab/5016784.rss",
       "id": "98cfac5ea4c7851382aaf81f"
+    },
+    {
+      "source": "x-ui",
+      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
+      "category": "UI showcases",
+      "title": "HenryDillman (@HenryDillman0) - X",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB1WEFQeHdYei12R1RkTG5hRk9nZU0wQm0telBxTnFQUTBrRk92VDg4eWk5YWJLLXpvUURPRkt1RnQ?oc=5",
+      "published": "2026-12-04",
+      "excerpt": "HenryDillman (@HenryDillman0) X",
+      "creator": "",
+      "publisher": "https://x.com",
+      "id": "951646c740baa367ad0450d7"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11162,30 +11186,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-should-i-structure-a-scalable-complex-combat-system/5000613.rss",
       "id": "d09de0465eeadc077719a2c1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How do you all handle Networking in your Roblox games?",
-      "url": "https://devforum.roblox.com/t/how-do-you-all-handle-networking-in-your-roblox-games/4999772",
-      "published": "2026-11-22",
-      "excerpt": "This may sound a little silly but I have what’s sort of anxiety when it comes to using networking in any of my Roblox games.. like trying to use it as little as possible type of bad. Networking is somewhat of a foreign concept to me. While I was learning how to code in my beginner years, most tutori",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-do-you-all-handle-networking-in-your-roblox-games/4999772.rss",
-      "id": "c36f77a2f74645daa8bbdea8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Account Location seems to be improperly applied in some cases",
-      "url": "https://devforum.roblox.com/t/account-location-seems-to-be-improperly-applied-in-some-cases/5000575",
-      "published": "2026-11-22",
-      "excerpt": "I have an alternate account I created ~10 years ago that I hadn’t logged into for around that long, and I log in for the first time in ages and it has a notification every few days from the last 2-3 months saying the account region has been updated, and it thinks the region is in Brazil (I live in t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/account-location-seems-to-be-improperly-applied-in-some-cases/5000575.rss",
-      "id": "c336f7fcb2f6a46d9eecb5af"
     }
   ]
 }

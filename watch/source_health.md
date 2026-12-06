@@ -16,7 +16,7 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 - roblox-dev-scripts: 0
 - automation: 0
 - x-ui: 3
-- brock-ig-reels: 11
+- brock-ig-reels: 12
 - brock-tiktok: 3
 - brock-x: 0
 - roblox-animation-showcases: 0
