@@ -5,18 +5,18 @@ Links and metadata collected; original social videos are NOT automatically playe
 | Observation | Count |
 |---|---:|
 | Saved source entries | 600 |
-| Original media URLs | 15 |
-| Indexed redirects, original unknown | 51 |
+| Original media URLs | 17 |
+| Indexed redirects, original unknown | 50 |
 | Failed feeds | 7 |
 
 ## Failures to resolve
 
+- brock-x: HTTP 429
 - reddit-robloxdev: HTTP 429
+- roblox-animation-showcases: HTTP 429
 - roblox-news: HTTP 429
 - x-ui: HTTP 429
-- brock-x: HTTP 429
 - reddit-robloxstudio: HTTP 404
-- roblox-animation-showcases: HTTP 429
 - youtube-UC1g8RAPLVidtYUzZFFiX2GA: HTTP 404
 
 ## Actions

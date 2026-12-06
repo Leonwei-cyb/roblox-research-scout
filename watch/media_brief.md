@@ -7,20 +7,25 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Build / 3D Examples
 
-- **[Updating My Game Now Its INSANE!](https://www.youtube.com/watch?v=-wqaH11mmpc)** · YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade · 2026-10-13
+- **[I Played Roblox Games Nobody Knows About](https://www.youtube.com/watch?v=VNZjRL-8Nu8)** · YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade · 2026-12-06
+
+## Roblox Creator / Ai Development
+
+- **[How I made all my Roblox sword animations with Opus 5.5 - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pQ2NwSG13RWNmNlY3VlZFQXl3dFpKMGoyVzZ2aV9GS2M4VFd6VWJibVRNREZ3eXBQYjdjY3FGZTdTRVhheDUwSlhCdXlER19kVEl0eHhB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-07
+  - Feed excerpt: How I made all my Roblox sword animations with Opus 5.5 YouTube
 
 ## Roblox Updates
 
-- **[Fallen Mask — 2.5D Multiplayer Arena \| Game Development Portfolio](https://devforum.roblox.com/t/fallen-mask-%E2%80%94-25d-multiplayer-arena-game-development-portfolio/5020541)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: Fallen Mask — 2.5D Competitive Arena \| Full Game Development Portfolio Fallen Mask is a 2.5D competitive arena shooter built in Roblox Studio, combining gunplay, melee combat, destructible environments and a deck-building progression system
-- **[\[OPEN\] Roblox Programmer and Liveops Dev \| 100M + Visits,](https://devforum.roblox.com/t/open-roblox-programmer-and-liveops-dev-100m-visits/5020560)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: About Me Thank you for reading my portfolio I am Spendely, a Luau Programmer who has been programming on and off since 2018, and have several years of experience. I am going to be a college graduate in Computer Science in 2027 and have abou
-- **[Default (60 FPS) on phone is actually 120 FPS](https://devforum.roblox.com/t/default-60-fps-on-phone-is-actually-120-fps/5020491)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: I’ve been doing a lot of performance testing and found that the “Default (60 FPS)” setting went to 120 FPS on my phone. I manually changed it to the 60 FPS setting and then it stayed at 60 FPS the whole time. If the default is incorrect tha
-- **[My co-op clicker gets +50% HP every round, but the rewards never grow. Should they scale with the round? Feedback wanted](https://devforum.roblox.com/t/my-co-op-clicker-gets-50-hp-every-round-but-the-rewards-never-grow-should-they-scale-with-the-round-feedback-wanted/5020468)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: I’m working on Peel the GIANT Veggies, a small indie co-op clicker: everyone on the server peels the same giant vegetable, layer by layer. A Potato, an Onion, a Pumpkin and a Melon (5 to 8 layers each) come in a fixed order, then the loop s
-- **[\[Bug\] Chinese language Corrupted %& strings and mixed Spanish text in game UI](https://devforum.roblox.com/t/bug-chinese-language-corrupted-strings-and-mixed-spanish-text-in-game-ui/5020259)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: This text look weird when you read it Expected behavior All UI text should not display spainish or raw formating symbols 1 post - 1 participant Read full topic
+- **[GUI Scripting Theory](https://devforum.roblox.com/t/gui-scripting-theory/5020757)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: So, I need a method of scaling gui via a script , which uses images. Crop, stretch and the other one do not work. I would like a version of crop that does not edit the image constraints at all, and ill give an example of what Im looking for
+- **[Kids & Select final review stuck for over a week with all requirements met](https://devforum.roblox.com/t/kids-select-final-review-stuck-for-over-a-week-with-all-requirements-met/5020629)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: Hello, My experience has been on “Final review in progress… This can take up to 48 hours” for over a week, and it is still available to 16+ only. Experience: Ragdoll Home Invasion Universe ID: 10776989377 Place ID: 126177529930658 Owner: Gr
+- **[Roblox "Plus Days" Tab Completely Hidden For Main Account (MacOS)](https://devforum.roblox.com/t/roblox-plus-days-tab-completely-hidden-for-main-account-macos/5020722)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: Hello! First time poster here, I am experiencing an issue with Roblox’s desktop app on MacOS, their website, and their mobile app for iPhone! The “Plus Day” tab that is meant to appear next to the “For You” tab is not showing whatsoever, me
+
+## Youtube
+
+- **[tix nostalgia is a powerful thing. tix wings just dropped. 24 hours only. https://rblx.co/tixwings](https://www.youtube.com/shorts/YwcWQMlblRw)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-06
 
 ---
 

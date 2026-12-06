@@ -1,11 +1,5 @@
 {
   "seen": [
-    "e513c1064c0467b97f18f68e",
-    "0ccac9c9b76963ad49722a48",
-    "3613b72b9c908979b5016d67",
-    "6f5af86b620aa9c51fa1ef8c",
-    "dcfead454330431f43f15f20",
-    "7603fb40695c03da8595163a",
     "2e65127258f5075a7ea30d0c",
     "30f431e11a3000c8ae02add2",
     "98a60c4f37523a5cd3a3f8f4",
@@ -3999,7 +3993,13 @@
     "a381d185a093334727a268cb",
     "d37a345f532f6b6a9e388435",
     "04c36c264e5cdad60df289cf",
-    "e13cf44396f12a31c50b7d1f"
+    "e13cf44396f12a31c50b7d1f",
+    "e936f29a164276639cc9a419",
+    "7ac9c60f3dcb9f286c0a3c68",
+    "859e39305b0bfc483b7c22c5",
+    "3ebf4f11ceada0aa9185846b",
+    "0a1a3eab78e63d30d47259a1",
+    "638fab08ed169c4a0c3d19d8"
   ],
   "items": [
     {
@@ -4061,6 +4061,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cadence-a-lightweight-music-controller-for-studio/5019561.rss",
       "id": "e94416272c26c6a49efeee3f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "GUI Scripting Theory",
+      "url": "https://devforum.roblox.com/t/gui-scripting-theory/5020757",
+      "published": "2026-12-06",
+      "excerpt": "So, I need a method of scaling gui via a script , which uses images. Crop, stretch and the other one do not work. I would like a version of crop that does not edit the image constraints at all, and ill give an example of what Im looking for here: (Ignore the red heart its not relevant) Intended afte",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/gui-scripting-theory/5020757.rss",
+      "id": "e936f29a164276639cc9a419"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4210,6 +4222,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Kids & Select final review stuck for over a week with all requirements met",
+      "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-over-a-week-with-all-requirements-met/5020629",
+      "published": "2026-12-06",
+      "excerpt": "Hello, My experience has been on “Final review in progress… This can take up to 48 hours” for over a week, and it is still available to 16+ only. Experience: Ragdoll Home Invasion Universe ID: 10776989377 Place ID: 126177529930658 Owner: Group “Rat idiots” (Group ID 7132691) All requirements on the ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-over-a-week-with-all-requirements-met/5020629.rss",
+      "id": "859e39305b0bfc483b7c22c5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "ToolRuntime: Lifecycle tool manager",
       "url": "https://devforum.roblox.com/t/toolruntime-lifecycle-tool-manager/5019954",
       "published": "2026-12-06",
@@ -4217,6 +4241,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/toolruntime-lifecycle-tool-manager/5019954.rss",
       "id": "7f67b471553e5c5fbb9e1b1d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox \"Plus Days\" Tab Completely Hidden For Main Account (MacOS)",
+      "url": "https://devforum.roblox.com/t/roblox-plus-days-tab-completely-hidden-for-main-account-macos/5020722",
+      "published": "2026-12-06",
+      "excerpt": "Hello! First time poster here, I am experiencing an issue with Roblox’s desktop app on MacOS, their website, and their mobile app for iPhone! The “Plus Day” tab that is meant to appear next to the “For You” tab is not showing whatsoever, meaning I cannot claim any of the items that they are offering",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-plus-days-tab-completely-hidden-for-main-account-macos/5020722.rss",
+      "id": "7ac9c60f3dcb9f286c0a3c68"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4289,6 +4325,17 @@
       "creator": "",
       "publisher": "https://www.youtube.com",
       "id": "6454138c591391160ee5d843"
+    },
+    {
+      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
+      "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
+      "category": "Roblox build / 3D examples",
+      "title": "I Played Roblox Games Nobody Knows About",
+      "url": "https://www.youtube.com/watch?v=VNZjRL-8Nu8",
+      "published": "2026-12-06",
+      "excerpt": "",
+      "creator": "RoBuilder https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ",
+      "id": "638fab08ed169c4a0c3d19d8"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4409,6 +4456,17 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sword-attack-animation-problem/5019293.rss",
       "id": "0d1089c00c6ad0a1a46ad910"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "tix nostalgia is a powerful thing. tix wings just dropped. 24 hours only. https://rblx.co/tixwings",
+      "url": "https://www.youtube.com/shorts/YwcWQMlblRw",
+      "published": "2026-12-06",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "0a1a3eab78e63d30d47259a1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11126,66 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-can-you-make-this-3d-textlabel-effect/5002596.rss",
       "id": "a77b39bfe739c3fb62fee78a"
-    },
-    {
-      "source": "automation",
-      "label": "Google News indexed: Claude Code Roblox automation workflow game agent when:7d",
-      "category": "workflows",
-      "title": "Nadella Says Claude Code Reshaped Software Development - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93MUlEYzh0UXZhRU1NU1UxSmJFaVFVZ3ozckhNZF9IbThfcThma2Uyc1czM1g2RXpzYnV0Y18yY2sta3lEcHJBM2gwLUstUUZGcnJFYkxoaGZyaTBKSkFzUlNnbnZEZUJXQ1ZFclJfeXE?oc=5",
-      "published": "2026-11-23",
-      "excerpt": "Nadella Says Claude Code Reshaped Software Development cwibc.co.id",
-      "creator": "",
-      "publisher": "https://cwibc.co.id",
-      "id": "a676044dc89261e8726266f2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Feedback/testing request] Backrooms: Cleanup Detail",
-      "url": "https://devforum.roblox.com/t/feedbacktesting-request-backrooms-cleanup-detail/5001184",
-      "published": "2026-11-23",
-      "excerpt": "Hello all! I just recently started working on a backrooms cleaning/horror experience and I’m looking for some feedback! The game is still very early in development but I would love to hear some ideas, concerns or just general feedback on the game! The game is inspired by titles such as R.E.P.O, Esca",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedbacktesting-request-backrooms-cleanup-detail/5001184.rss",
-      "id": "9d1d41cf6e5d30daa1438bae"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Harvest Islands: farming sim with giant animals, looking for first-impression feedback",
-      "url": "https://devforum.roblox.com/t/harvest-islands-farming-sim-with-giant-animals-looking-for-first-impression-feedback/5000855",
-      "published": "2026-11-23",
-      "excerpt": "Hi! I’ve been working on Harvest Islands, a farming sim where you grow crops, expand your farm and hatch animals in different sizes. The rarest size is Colossal: 0.1% chance, up to 50 kg, with a rainbow effect. Game link: Harvest Islands | Play on Roblox What’s in it right now: 13 crops that unlock ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/harvest-islands-farming-sim-with-giant-animals-looking-for-first-impression-feedback/5000855.rss",
-      "id": "9610b5c58cc3c8c06375f8f8"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "[Full Release] Search Every Asset Type at Once With Omnisearch in Asset Manager",
-      "url": "https://devforum.roblox.com/t/full-release-search-every-asset-type-at-once-with-omnisearch-in-asset-manager/5001595",
-      "published": "2026-11-23",
-      "excerpt": "Key Takeaways Omnisearch is now available in Asset Manager. It searches across multiple asset types at once and keeps your filters and sidebar in place, so you can find assets without breaking your flow. Open it in Studio from Home > Assets or Window > Asset Manager. Hi Creators, We’re releasing Omn",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/full-release-search-every-asset-type-at-once-with-omnisearch-in-asset-manager/5001595.rss",
-      "id": "8b03fadb01fe2174132947b8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Select Refund Potentially Never Came",
-      "url": "https://devforum.roblox.com/t/roblox-select-refund-potentially-never-came/5000871",
-      "published": "2026-11-23",
-      "excerpt": "I’m confused, I don’t believe my Roblox select refund ever came. The game details show it says it was listed as returned on Aug 22nd, 2026. Although, my ROBLOX SELECT transactions show no such transaction ever coming in on Aug 22nd, though there were multiple instances of ROBLOX screwing around with",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-select-refund-potentially-never-came/5000871.rss",
-      "id": "7c1e36ec5e87784a7b201ca4"
     }
   ]
 }
