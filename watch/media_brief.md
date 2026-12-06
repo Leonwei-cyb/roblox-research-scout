@@ -5,17 +5,10 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[I Made 4 Viral Roblox Games in a Row (The Harsh Truth) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YWGthbW9wZjE4WllyTmxLdWF6TFkxNE5xWmRoTXFmei1IVmpwd2VrSWktaE1CUkl5OUdDQjdQZ2tPWW5zYm8tY2o1bGkzM1VKNU5MeUt3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-28
-  - Feed excerpt: I Made 4 Viral Roblox Games in a Row (The Harsh Truth) YouTube
-
 ## Roblox Updates
 
-- **[RoProfile UI Editor 2.0 – Free Browser-Based Roblox UI Editor \[Public Beta\]](https://devforum.roblox.com/t/roprofile-ui-editor-20-%E2%80%93-free-browser-based-roblox-ui-editor-public-beta/5019296)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: Hey everyone! I’m excited to share RoProfile UI Editor 2.0 , a free, browser-based visual UI editor built for Roblox developers. What started as a small experimental tool has grown into a dedicated editing workspace with its own Explorer, P
-- **[Sword attack animation problem](https://devforum.roblox.com/t/sword-attack-animation-problem/5019293)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: 1- I want my character to be able to play the sword animation and walk at the same time 2- Videos What i want to achieve: What currently happens: What solutions have you tried so far? Both animations have Action priority, and theyre all pre
+- **[How did I got 5 robux?](https://devforum.roblox.com/t/how-did-i-got-5-robux/5019374)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: Few days ago , i go to check my Roblox account after some months offline , and i just see that I have 5 robux , when i check my transactions , i see this : What does “Creator Rewards” mean? And when I check Montetization , i see this : 3 po
 
 ---
 
