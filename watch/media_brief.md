@@ -7,8 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[How did I got 5 robux?](https://devforum.roblox.com/t/how-did-i-got-5-robux/5019374)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: Few days ago , i go to check my Roblox account after some months offline , and i just see that I have 5 robux , when i check my transactions , i see this : What does “Creator Rewards” mean? And when I check Montetization , i see this : 3 po
+- **[Attributes + \| Create, copy, and manage instance attributes with ease](https://devforum.roblox.com/t/attributes-create-copy-and-manage-instance-attributes-with-ease/5019460)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: Attributes + Roblox Creator Store • Follow @ItzMrRatsP on X (Twitter) Create, edit, and manage instance attributes with speed and ease. Overview Attributes + is a lightweight Roblox Studio plugin designed to streamline how you work with ins
 
 ---
 

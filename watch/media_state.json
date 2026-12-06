@@ -1,6 +1,5 @@
 {
   "seen": [
-    "3ceba22c25deab94ed9cb712",
     "9dd46f04ac6ae16f81138482",
     "dea65e3754eb3df988557959",
     "20d2a73043b07f4869b03b3a",
@@ -3999,7 +3998,8 @@
     "befdb9c0cda5f0a0c4aba23a",
     "0d1089c00c6ad0a1a46ad910",
     "17ac9f231033ed3554442391",
-    "926c2fa581f6e23f5501086a"
+    "926c2fa581f6e23f5501086a",
+    "a35cd1e6b87371a566482a08"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roprofile-ui-editor-20-%E2%80%93-free-browser-based-roblox-ui-editor-public-beta/5019296.rss",
       "id": "befdb9c0cda5f0a0c4aba23a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Attributes + | Create, copy, and manage instance attributes with ease",
+      "url": "https://devforum.roblox.com/t/attributes-create-copy-and-manage-instance-attributes-with-ease/5019460",
+      "published": "2026-12-06",
+      "excerpt": "Attributes + Roblox Creator Store • Follow @ItzMrRatsP on X (Twitter) Create, edit, and manage instance attributes with speed and ease. Overview Attributes + is a lightweight Roblox Studio plugin designed to streamline how you work with instance attributes. Instead of scrolling to the bottom of the ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/attributes-create-copy-and-manage-instance-attributes-with-ease/5019460.rss",
+      "id": "a35cd1e6b87371a566482a08"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11174,18 +11186,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/dynamic-head-problem-base-face-missing-an-eye-when-its-clearly-there-and-detecting-an-expression/5000341.rss",
       "id": "a736085d8dd87e93e0295459"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "FireAllClients isn't working",
-      "url": "https://devforum.roblox.com/t/fireallclients-isnt-working/5000697",
-      "published": "2026-11-22",
-      "excerpt": "I’m trying to make a door script, with an attribute being switched on and off via server, and that is supposed to fire a “FireAllClients()” and make the door open from the client but it doesn’t seem to be firing it at all? I have the remote parented to the door model because I’d rather not have 30 u",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/fireallclients-isnt-working/5000697.rss",
-      "id": "a6d2d92e732241b8585c94bf"
     }
   ]
 }

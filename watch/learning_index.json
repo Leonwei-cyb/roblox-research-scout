@@ -3087,20 +3087,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5000697:1",
-      "url": "https://devforum.roblox.com/t/fireallclients-isnt-working/5000697",
-      "title": "FireAllClients isn't working",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design",
-        "tools and performance"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5000850:1",
       "url": "https://devforum.roblox.com/t/countdown-timer-with-ps-does-not-appear/5000850",
       "title": "Countdown Timer with PS does not appear",
@@ -4796,6 +4782,19 @@
       "title": "Account compromised and terminated, then Appeals gave two conflicting decisions (itsknxll)",
       "source": "roblox-devforum-latest",
       "published": "2026-12-05",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5019460:1",
+      "url": "https://devforum.roblox.com/t/attributes-create-copy-and-manage-instance-attributes-with-ease/5019460",
+      "title": "Attributes + | Create, copy, and manage instance attributes with ease",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
       "kind": "devforum",
       "signals": [
         "tools and performance"
