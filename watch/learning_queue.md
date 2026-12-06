@@ -6,12 +6,12 @@ Active game: **Colonists**.
 Every captured public lead was triaged and deduplicated; this is NOT every post
 on X, Instagram, TikTok or the wider internet. Inaccessible sources stay UNKNOWN.
 
-Records processed: 600; unique posts: 593; fully reviewed: 0.
+Records processed: 600; unique posts: 592; fully reviewed: 0.
 
 ## Saved source coverage
 
 - devforum: 526
-- index-only: 52
+- index-only: 51
 - youtube: 15
 
 ## First-Session And Mobile
@@ -51,7 +51,7 @@ Records processed: 600; unique posts: 593; fully reviewed: 0.
 ## Genres And Successful Loops
 
 - [Physics Simulator Review](https://devforum.roblox.com/t/physics-simulator-review/5008833) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Help with improving 16+ CTR, plays, and playtime (all are terrible)](https://devforum.roblox.com/t/help-with-improving-16-ctr-plays-and-playtime-all-are-terrible/5001080) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [My co-op clicker gets +50% HP every round, but the rewards never grow. Should they scale with the round? Feedback wanted](https://devforum.roblox.com/t/my-co-op-clicker-gets-50-hp-every-round-but-the-rewards-never-grow-should-they-scale-with-the-round-feedback-wanted/5020468) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Player Feedback And Marketing
 

@@ -5,23 +5,22 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Steal An Egg
+## Roblox Build / 3D Examples
 
-- **[NEW THUNDRA BIOME EVENT GLITCH! 😱🥚 _ Steal an Egg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4NFBCV1puejFSRkMtMGRaNlM0TlFfUURJZzdJaG8tOEMxRHVDTGdjWEtHRG13YllZNlBzb2hBOHc3Wm9tXzVzSmdMU0RqSEdKLUc4ZWpR?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-04
-  - Feed excerpt: NEW THUNDRA BIOME EVENT GLITCH! 😱🥚 _ Steal an Egg Instagram
+- **[Updating My Game Now Its INSANE!](https://www.youtube.com/watch?v=-wqaH11mmpc)** · YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade · 2026-10-13
 
 ## Roblox Updates
 
-- **[How common is IsContentSharingAllowed == false, and are there workarounds for saving screenshots?](https://devforum.roblox.com/t/how-common-is-iscontentsharingallowed-false-and-are-there-workarounds-for-saving-screenshots/5020410)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: What do you want to achieve? Keep it simple and clear! Players save an in-game screenshot to progress which is saved and loaded when you rejoin the game. I want every player to be able to progress, including ones restricted by IsContentShar
-- **[Decal/Texture projection for lights](https://devforum.roblox.com/t/decaltexture-projection-for-lights/5020439)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: As a Roblox developer, it is currently too hard to fully utilize lighting for our games. Currently, lights are missing a very useful feature, which is texture projection(also known as GOBO lighting). Lights could get new properties(such as:
-- **[How to work with AnimationConstraints, or revert back to Motor6Ds (AvatarJointUpgrade)](https://devforum.roblox.com/t/how-to-work-with-animationconstraints-or-revert-back-to-motor6ds-avatarjointupgrade/5020380)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: As we all know Roblox has been pushing to fully rollout a more “physically stable” joint using AnimationConstraint Read more at \[Action Required\] Avatar Joint Upgrade on February 18 - This change is only for R15 rigs. As of Tue, Dec 1, 2026
-- **[OPEN BUILDER. Arsten Portfolio](https://devforum.roblox.com/t/open-builder-arsten-portfolio/5020393)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: About Me Hello! I’m Arsten, a Roblox Builder. I’ve worked on various small projects in different building styles. If you have a project in mind, feel free to contact me! Work Terms I work with upfront payments only . Currently, I work solo.
-- **[tuff.CameraShake - An advanced camera shake module from layered noise](https://devforum.roblox.com/t/tuffcamerashake-an-advanced-camera-shake-module-from-layered-noise/5020461)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: tuff.CameraShake A Client-side camera shake module from layered noise, with presets and proximity shakes. What does it do? The shakes never drift the camera, meaning players keep walking where they’re facing while the screen shakes. The sha
+- **[Fallen Mask — 2.5D Multiplayer Arena \| Game Development Portfolio](https://devforum.roblox.com/t/fallen-mask-%E2%80%94-25d-multiplayer-arena-game-development-portfolio/5020541)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: Fallen Mask — 2.5D Competitive Arena \| Full Game Development Portfolio Fallen Mask is a 2.5D competitive arena shooter built in Roblox Studio, combining gunplay, melee combat, destructible environments and a deck-building progression system
+- **[\[OPEN\] Roblox Programmer and Liveops Dev \| 100M + Visits,](https://devforum.roblox.com/t/open-roblox-programmer-and-liveops-dev-100m-visits/5020560)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: About Me Thank you for reading my portfolio I am Spendely, a Luau Programmer who has been programming on and off since 2018, and have several years of experience. I am going to be a college graduate in Computer Science in 2027 and have abou
+- **[Default (60 FPS) on phone is actually 120 FPS](https://devforum.roblox.com/t/default-60-fps-on-phone-is-actually-120-fps/5020491)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: I’ve been doing a lot of performance testing and found that the “Default (60 FPS)” setting went to 120 FPS on my phone. I manually changed it to the 60 FPS setting and then it stayed at 60 FPS the whole time. If the default is incorrect tha
+- **[My co-op clicker gets +50% HP every round, but the rewards never grow. Should they scale with the round? Feedback wanted](https://devforum.roblox.com/t/my-co-op-clicker-gets-50-hp-every-round-but-the-rewards-never-grow-should-they-scale-with-the-round-feedback-wanted/5020468)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: I’m working on Peel the GIANT Veggies, a small indie co-op clicker: everyone on the server peels the same giant vegetable, layer by layer. A Potato, an Onion, a Pumpkin and a Melon (5 to 8 layers each) come in a fixed order, then the loop s
+- **[\[Bug\] Chinese language Corrupted %& strings and mixed Spanish text in game UI](https://devforum.roblox.com/t/bug-chinese-language-corrupted-strings-and-mixed-spanish-text-in-game-ui/5020259)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: This text look weird when you read it Expected behavior All UI text should not display spainish or raw formating symbols 1 post - 1 participant Read full topic
 
 ---
 

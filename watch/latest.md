@@ -2,6 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — chore: remove outdated Ruff pre-commit hooks (#4904).
+- **Unreviewed lead:** [jaxxchen003/awesome-codex-skills](https://github.com/jaxxchen003/awesome-codex-skills) (11 stars). 
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
