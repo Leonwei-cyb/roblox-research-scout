@@ -1,11 +1,5 @@
 {
   "seen": [
-    "820c8227385f06468a3061bf",
-    "ed8cae26f8660b4c9eb7ac31",
-    "e13cf44396f12a31c50b7d1f",
-    "30a6e96421de39011548d9dc",
-    "7140a163dcd153fdc1729f44",
-    "556e576b5c7bd5cf69722c6d",
     "e9ee3353923b4c54bfdb495c",
     "f4fb04071fe4a8341dd1e3ff",
     "cdc6dda1fc3f6635c77623f0",
@@ -3999,9 +3993,27 @@
     "6454138c591391160ee5d843",
     "d1044967622cd1432a0137eb",
     "5a30fe874c67b54a276d69db",
-    "052d7b7d9362bfe1a00cf12e"
+    "052d7b7d9362bfe1a00cf12e",
+    "1e91189b485d031130140b54",
+    "3116537b6dd3a096f3f0cb90",
+    "3b98f2d306bc28ca854505cd",
+    "fc21dc194a0877819e91c4f7",
+    "9af5626c709ce42b128c6a79",
+    "fe53f38a94ddd3466416e509"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "OPEN BUILDER. Arsten Portfolio",
+      "url": "https://devforum.roblox.com/t/open-builder-arsten-portfolio/5020393",
+      "published": "2026-12-06",
+      "excerpt": "About Me Hello! I’m Arsten, a Roblox Builder. I’ve worked on various small projects in different building styles. If you have a project in mind, feel free to contact me! Work Terms I work with upfront payments only . Currently, I work solo. I’m open to collaborating on group experiences, but I can a",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-builder-arsten-portfolio/5020393.rss",
+      "id": "fc21dc194a0877819e91c4f7"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4109,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/attributes-create-copy-and-manage-instance-attributes-with-ease/5019460.rss",
       "id": "a35cd1e6b87371a566482a08"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to work with AnimationConstraints, or revert back to Motor6Ds (AvatarJointUpgrade)",
+      "url": "https://devforum.roblox.com/t/how-to-work-with-animationconstraints-or-revert-back-to-motor6ds-avatarjointupgrade/5020380",
+      "published": "2026-12-06",
+      "excerpt": "As we all know Roblox has been pushing to fully rollout a more “physically stable” joint using AnimationConstraint Read more at [Action Required] Avatar Joint Upgrade on February 18 - This change is only for R15 rigs. As of Tue, Dec 1, 2026 12:00 AM UTC we are currently in Phase 2 of migration and P",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-work-with-animationconstraints-or-revert-back-to-motor6ds-avatarjointupgrade/5020380.rss",
+      "id": "9af5626c709ce42b128c6a79"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4258,6 +4282,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "How common is IsContentSharingAllowed == false, and are there workarounds for saving screenshots?",
+      "url": "https://devforum.roblox.com/t/how-common-is-iscontentsharingallowed-false-and-are-there-workarounds-for-saving-screenshots/5020410",
+      "published": "2026-12-06",
+      "excerpt": "What do you want to achieve? Keep it simple and clear! Players save an in-game screenshot to progress which is saved and loaded when you rejoin the game. I want every player to be able to progress, including ones restricted by IsContentSharingAllowed . What is the issue? Include screenshots / videos",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-common-is-iscontentsharingallowed-false-and-are-there-workarounds-for-saving-screenshots/5020410.rss",
+      "id": "3b98f2d306bc28ca854505cd"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "DRS & EasyPOS Products have a hidden blacklist that breaks Roblox TOS",
       "url": "https://devforum.roblox.com/t/drs-easypos-products-have-a-hidden-blacklist-that-breaks-roblox-tos/5019780",
       "published": "2026-12-06",
@@ -4265,6 +4301,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/drs-easypos-products-have-a-hidden-blacklist-that-breaks-roblox-tos/5019780.rss",
       "id": "328856f8f33bceae9931f220"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Decal/Texture projection for lights",
+      "url": "https://devforum.roblox.com/t/decaltexture-projection-for-lights/5020439",
+      "published": "2026-12-06",
+      "excerpt": "As a Roblox developer, it is currently too hard to fully utilize lighting for our games. Currently, lights are missing a very useful feature, which is texture projection(also known as GOBO lighting). Lights could get new properties(such as: TextureID, UVScale, UVOffset) which we could use to customi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/decaltexture-projection-for-lights/5020439.rss",
+      "id": "3116537b6dd3a096f3f0cb90"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "tuff.CameraShake - An advanced camera shake module from layered noise",
+      "url": "https://devforum.roblox.com/t/tuffcamerashake-an-advanced-camera-shake-module-from-layered-noise/5020461",
+      "published": "2026-12-06",
+      "excerpt": "tuff.CameraShake A Client-side camera shake module from layered noise, with presets and proximity shakes. What does it do? The shakes never drift the camera, meaning players keep walking where they’re facing while the screen shakes. The shake is taken back off the camera before anything reads it on ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/tuffcamerashake-an-advanced-camera-shake-module-from-layered-noise/5020461.rss",
+      "id": "1e91189b485d031130140b54"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4900,6 +4960,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/humanoidmovedirection-not-updating/5017353.rss",
       "id": "06886d53773bb43554839f5f"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "NEW THUNDRA BIOME EVENT GLITCH! 😱🥚 _ Steal an Egg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4NFBCV1puejFSRkMtMGRaNlM0TlFfUURJZzdJaG8tOEMxRHVDTGdjWEtHRG13YllZNlBzb2hBOHc3Wm9tXzVzSmdMU0RqSEdKLUc4ZWpR?oc=5",
+      "published": "2026-12-04",
+      "excerpt": "NEW THUNDRA BIOME EVENT GLITCH! 😱🥚 _ Steal an Egg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "fe53f38a94ddd3466416e509"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11114,78 +11186,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/creator-hub-manage-avatar-looks-displays-a-generic-unknown-issue-message-for-moderated-names-and-descriptions/5000999.rss",
       "id": "612167d0e3265298cf624e9e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Best way to handle interior/exterior ambience without giant region parts?",
-      "url": "https://devforum.roblox.com/t/best-way-to-handle-interiorexterior-ambience-without-giant-region-parts/5001241",
-      "published": "2026-11-23",
-      "excerpt": "I’d like to play specific forest SFX on the exterior, and a separate SFX inside structures. From what I’ve gathered is that the right method is to cover these areas in giant invisible parts so when a player enters that specific SFX plays. it doesn’t feel stable for complex builds, and it’s a pain wh",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/best-way-to-handle-interiorexterior-ambience-without-giant-region-parts/5001241.rss",
-      "id": "5d28bab81f2a0477ed58cafd"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Rehearse: end-to-end and multiplayer tests for your game, using Roblox's new testing APIs",
-      "url": "https://devforum.roblox.com/t/rehearse-end-to-end-and-multiplayer-tests-for-your-game-using-robloxs-new-testing-apis/5001342",
-      "published": "2026-11-23",
-      "excerpt": "When StudioTestService and VirtualInput came out ( announcement , VirtualInput and Device Simulator ), a lot of replies asked the same thing: how do I turn this into an actual test suite? Something you can rerun after every change, with more than one player, that clicks the real UI and tells you wha",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/rehearse-end-to-end-and-multiplayer-tests-for-your-game-using-robloxs-new-testing-apis/5001342.rss",
-      "id": "53c2b1b34e80b56ef75a5619"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Update items getting rejected despite being the same",
-      "url": "https://devforum.roblox.com/t/update-items-getting-rejected-despite-being-the-same/5001168",
-      "published": "2026-11-23",
-      "excerpt": "I’m trying to update my partner’s UGC items from a year ago by the accessory overwrite feature. The items I’m trying to update were uploaded scaled down due to the ProportionsNormal AvatarPartScaleType was bugged at that time, not validating the items for a long while before the bug is fixed. Now th",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/update-items-getting-rejected-despite-being-the-same/5001168.rss",
-      "id": "4774ee7105bd3dfc34e2a703"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "RichViewport - Particles in ViewportFrame",
-      "url": "https://devforum.roblox.com/t/richviewport-particles-in-viewportframe/5000986",
-      "published": "2026-11-23",
-      "excerpt": "You might’ve seen a recent tweet of mine that showcased what you’re hearing: particles in viewports! This is a special viewport class wrapper that supports emulated ParticleEmitter instances in 3D space. WARNING THIS DOES NOT WORK IN LIVE GAMES YET! This relies on the ParticleEmitter2D instance in S",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/richviewport-particles-in-viewportframe/5000986.rss",
-      "id": "46238fbb9fa48d3aadddcc67"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Need Help Finding a DevEx oriented page through Dashboard Directory",
-      "url": "https://devforum.roblox.com/t/need-help-finding-a-devex-oriented-page-through-dashboard-directory/5000861",
-      "published": "2026-11-23",
-      "excerpt": "I’m trying to find a page on Roblox’s studio dashboard, it tells the user how much USD their selected game has made in robux translated to DevEx rates in the last 30 days. The page contains a drop-down to view all the data for all experiences the user has development access to. I randomly found it t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/need-help-finding-a-devex-oriented-page-through-dashboard-directory/5000861.rss",
-      "id": "4619531640a98af8bf0278f4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Math.precise(): arbitrary precision arithmetic",
-      "url": "https://devforum.roblox.com/t/mathprecise-arbitrary-precision-arithmetic/5000845",
-      "published": "2026-11-23",
-      "excerpt": "Suggestion is for Luau. math.precise would be apart of the math library that makes any math put into the argument deal with the rules of Arbitrary-precision arithmetic, numbers are calculated only when the math of the passed argument is switched to Arbitrary-precision arithmetic. This works with fun",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/mathprecise-arbitrary-precision-arithmetic/5000845.rss",
-      "id": "2e698b83bc09bb36d2a71a88"
     }
   ]
 }
