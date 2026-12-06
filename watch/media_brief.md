@@ -7,12 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[How do we know we've been accepted into the Rewarded Video HUD beta?](https://devforum.roblox.com/t/how-do-we-know-weve-been-accepted-into-the-rewarded-video-hud-beta/5019967)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: Hi! I filled out the Rewarded Video HUD beta form today, before the Dec 18 deadline. The docs page says joining gets you beta access, a demo place and the HUD template, but it doesn’t say how we find out we’ve been accepted. Will acceptance
-- **[Strange Bathtub War (500 CCU) Game taken down over TSC API](https://devforum.roblox.com/t/strange-bathtub-war-500-ccu-game-taken-down-over-tsc-api/5019943)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: This is a follow up from my previous devforum Roblox support already replied to me with an email saying they granted access for me to edit and fix the main place but im still locked out @developerengagementteamdeveloperengagementteamdevelop
-- **[ToolRuntime: Lifecycle tool manager](https://devforum.roblox.com/t/toolruntime-lifecycle-tool-manager/5019954)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: (after i finished video, i will comeback and add description here) Model: https://create.roblox.com/store/asset/84228457816333/ToolRuntime 1 post - 1 participant Read full topic
+- **[How to Actually Script Games?](https://devforum.roblox.com/t/how-to-actually-script-games/5020095)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: Hi, I have been learning to script on Roblox for a bit now and I have a question about scripting games. How do you actually script games? I dont mean this by how to script, I mean it by how do I decide which type of script to use and where 
 
 ---
 

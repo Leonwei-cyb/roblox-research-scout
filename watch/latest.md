@@ -2,6 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Keep the per-type Accept header beside custom feed headers (#9697).
+- **Unreviewed lead:** [abordage/awesome-mac](https://github.com/abordage/awesome-mac) (48 stars). Curated collection of awesome macOS applications, tools, and resources. Auto-updated and always current with metadata, categorization, and quality filtering.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
