@@ -2,6 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Unreviewed lead:** [bmad-code-org/bmad-module-game-dev-studio](https://github.com/bmad-code-org/bmad-module-game-dev-studio) (290 stars). BMad  Core Game Dev Studio
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Keep the per-type Accept header beside custom feed headers (#9697).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
