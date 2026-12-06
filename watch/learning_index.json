@@ -426,21 +426,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5000007:1",
-      "url": "https://devforum.roblox.com/t/most-new-players-quit-in-the-first-2-minutes-of-my-farming-game-looking-for-playtesters-and-honest-feedback/5000007",
-      "title": "Most new players quit in the first 2 minutes of my farming game. Looking for playtesters and honest feedback",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "UI and menus",
-        "player feedback and marketing"
-      ],
-      "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5001080:1",
       "url": "https://devforum.roblox.com/t/help-with-improving-16-ctr-plays-and-playtime-all-are-terrible/5001080",
       "title": "Help with improving 16+ CTR, plays, and playtime (all are terrible)",
@@ -1438,19 +1423,6 @@
       "key": "devforum:5000266:1",
       "url": "https://devforum.roblox.com/t/need-feedback-for-music/5000266",
       "title": "Need feedback for music",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5000754:1",
-      "url": "https://devforum.roblox.com/t/voice-chat-plays-an-extra-unprocessed-copy-of-a-player-in-a-stuck-location-after-being-inactive-and-muted-for-a-minute/5000754",
-      "title": "Voice chat plays an extra, unprocessed copy of a player in a stuck location after being inactive and muted for a minute",
       "source": "roblox-devforum-latest",
       "published": "2026-11-22",
       "kind": "devforum",
@@ -3054,6 +3026,19 @@
       "kind": "devforum",
       "signals": [
         "UI and menus"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5019561:1",
+      "url": "https://devforum.roblox.com/t/cadence-a-lightweight-music-controller-for-studio/5019561",
+      "title": "Cadence a Lightweight Music Controller for Studio",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -4803,14 +4788,16 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5000341:1",
-      "url": "https://devforum.roblox.com/t/dynamic-head-problem-base-face-missing-an-eye-when-its-clearly-there-and-detecting-an-expression/5000341",
-      "title": "(Dynamic Head Problem) Base Face missing an eye, when its clearly there and detecting an expression",
+      "key": "devforum:5019488:1",
+      "url": "https://devforum.roblox.com/t/rights-manager-falsely-rejects-claims-and-suspends-original-creators-after-third-party-free-re-uploads/5019488",
+      "title": "Rights Manager falsely rejects claims and suspends original creators after third-party free re-uploads",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
+      "published": "2026-12-06",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "world and visual design"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -6838,6 +6825,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5019507:1",
+      "url": "https://devforum.roblox.com/t/camera-behaving-weird-and-snapping-in-different-directions/5019507",
+      "title": "Camera Behaving Weird And Snapping In Different Directions",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz?oc=5",
       "title": "The Forest King (@FKDoodles) - X",
@@ -6887,6 +6885,19 @@
       "title": "I Bought Everything in the Turkey Shop #robloxedits - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-12-02",
+      "kind": "index-only",
+      "signals": [
+        "UI and menus"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE02YlQwUzhFcEp2R0dUb1J4WWl6RzZfWGllZUdyRkdUZHl1YkZYVGJhSHVzQk84VktvYVFBTFZUVnhnWmc5aGlMQWhmRGhKX01MeHNjR01n",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02YlQwUzhFcEp2R0dUb1J4WWl6RzZfWGllZUdyRkdUZHl1YkZYVGJhSHVzQk84VktvYVFBTFZUVnhnWmc5aGlMQWhmRGhKX01MeHNjR01n?oc=5",
+      "title": "How to Make PROFESSIONAL Roblox UI With AI - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-11-28",
       "kind": "index-only",
       "signals": [
         "UI and menus"
@@ -7266,19 +7277,6 @@
       "title": "How to use the Admin Keycard in Steal an Egg #Roblox #StealanEgg - TikTok",
       "source": "brock-tiktok",
       "published": "2026-12-05",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMibEFVX3lxTE1kM1hBdlgxeG5ySFRwY0hFbmZUcXJDT0JLZmoxd1doQzdGR0hZM211T2k1aV82X2NONUJvR2NoMGota0g1cVV5cllKUmM4LUNXZWRVd2RfNWlnQzVzZktycU52VFBiOTdaOWxVNg",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kM1hBdlgxeG5ySFRwY0hFbmZUcXJDT0JLZmoxd1doQzdGR0hZM211T2k1aV82X2NONUJvR2NoMGota0g1cVV5cllKUmM4LUNXZWRVd2RfNWlnQzVzZktycU52VFBiOTdaOWxVNg?oc=5",
-      "title": "How to get the Divine King Gobble in Steal an Egg 🦃 #stealanegg #roblox - TikTok",
-      "source": "brock-tiktok",
-      "published": "2026-11-22",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"

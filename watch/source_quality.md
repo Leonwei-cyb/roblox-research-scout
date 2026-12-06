@@ -29,8 +29,8 @@ Google News redirect links are not resolved: the current article format needs Go
 | Publisher | Redirects |
 |---|---:|
 | www.instagram.com | 19 |
-| www.tiktok.com | 11 |
-| www.youtube.com | 9 |
+| www.tiktok.com | 10 |
+| www.youtube.com | 10 |
 | x.com | 5 |
 | about.roblox.com | 2 |
 | shattered.io | 2 |
