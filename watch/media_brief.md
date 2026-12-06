@@ -7,12 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[SkyFall Engine — A Godot-Based Engine with Luau and a Familiar Studio Workflow](https://devforum.roblox.com/t/skyfall-engine-%E2%80%94-a-godot-based-engine-with-luau-and-a-familiar-studio-workflow/5019841)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: SKYFALL ENGINE Hello everyone, I’m working on SkyFall Engine , an independent game engine built on Godot, with Luau scripting and a workflow inspired by Roblox Studio. The idea is to make standalone game development more approachable for de
-- **[DRS & EasyPOS Products have a hidden blacklist that breaks Roblox TOS](https://devforum.roblox.com/t/drs-easypos-products-have-a-hidden-blacklist-that-breaks-roblox-tos/5019780)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: Hello, I am reporting a serious issue regarding two groups, which being DRS and EasyPOS, regarding their licensing. While I am unaware if DRS features a hidden module that blacklists, EasyPOS was already exposed for such in this post . I go
-- **[How do I transfer models and developer items to another group?](https://devforum.roblox.com/t/how-do-i-transfer-models-and-developer-items-to-another-group/5019783)** · Roblox Developer Forum latest · 2026-12-06
-  - Feed excerpt: I want to create a new group and transfer most of my uploaded models to that group for easier management. 1 post - 1 participant Read full topic
+- **["Loading place" pop-up stuck on screen in a white state](https://devforum.roblox.com/t/loading-place-pop-up-stuck-on-screen-in-a-white-state/5019851)** · Roblox Developer Forum latest · 2026-12-06
+  - Feed excerpt: As shown in the 2 images (which are almost identical but are 2 different occurences!), the previously shown “Loading place” pop-up is now white and stuck on top of the screen. It happens most of the time but not always. You cannot close it 
 
 ---
 

@@ -1,6 +1,5 @@
 {
   "seen": [
-    "d8f8abead9a7b37add86519b",
     "82b2a795129eba9151bbb301",
     "5a1ca75fd6eea2adcb2c5898",
     "eba7477c819d529720ba22f6",
@@ -3999,7 +3998,8 @@
     "951646c740baa367ad0450d7",
     "eb5243030faee07d8f37204b",
     "704a0b5873f1e1554a4d707b",
-    "328856f8f33bceae9931f220"
+    "328856f8f33bceae9931f220",
+    "038a7c77fc5b8da16822f6ef"
   ],
   "items": [
     {
@@ -4157,6 +4157,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sword-attack-animation-problem/5019293.rss",
       "id": "0d1089c00c6ad0a1a46ad910"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "\"Loading place\" pop-up stuck on screen in a white state",
+      "url": "https://devforum.roblox.com/t/loading-place-pop-up-stuck-on-screen-in-a-white-state/5019851",
+      "published": "2026-12-06",
+      "excerpt": "As shown in the 2 images (which are almost identical but are 2 different occurences!), the previously shown “Loading place” pop-up is now white and stuck on top of the screen. It happens most of the time but not always. You cannot close it with Alt+F4, resize it or anything. To remove it, closing a ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/loading-place-pop-up-stuck-on-screen-in-a-white-state/5019851.rss",
+      "id": "038a7c77fc5b8da16822f6ef"
     },
     {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
@@ -11174,18 +11186,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/home-recommendation-doesnt-push-my-thumbnails/5000693.rss",
       "id": "df1a1043e976d41f43f4014e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Web Play's GPU tester does not account for users with graphics acceleration disabled",
-      "url": "https://devforum.roblox.com/t/web-plays-gpu-tester-does-not-account-for-users-with-graphics-acceleration-disabled/5000793",
-      "published": "2026-11-22",
-      "excerpt": "After the Web Play feature was changed to use WebGPU some days ago, it looks like the site has started trying to stress test your hardware to find out if you can viably use Web Play (or so I assume). This completely freezes PCs that have hardware/graphics acceleration disabled (not to mention that t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/web-plays-gpu-tester-does-not-account-for-users-with-graphics-acceleration-disabled/5000793.rss",
-      "id": "d9d1bc07c89f245b37e448a0"
     }
   ]
 }
