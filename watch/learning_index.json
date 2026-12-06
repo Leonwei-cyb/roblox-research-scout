@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 594,
+  "unique_posts": 593,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -412,6 +412,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5020194:1",
+      "url": "https://devforum.roblox.com/t/a-way-to-fill-terrain-with-custom-material-from-script/5020194",
+      "title": "A way to fill terrain with custom material from script?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "tools and performance"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5001080:1",
       "url": "https://devforum.roblox.com/t/help-with-improving-16-ctr-plays-and-playtime-all-are-terrible/5001080",
       "title": "Help with improving 16+ CTR, plays, and playtime (all are terrible)",
@@ -645,20 +659,6 @@
         "tools and performance"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:4999964:1",
-      "url": "https://devforum.roblox.com/t/drivescan-convert-ui-to-code/4999964",
-      "title": "DriveScan | Convert UI to code",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "tools and performance"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1377,19 +1377,6 @@
         "player feedback and marketing"
       ],
       "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5000266:1",
-      "url": "https://devforum.roblox.com/t/need-feedback-for-music/5000266",
-      "title": "Need feedback for music",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3069,31 +3056,29 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5000255:1",
-      "url": "https://devforum.roblox.com/t/calculating-the-camera-position-needed-to-fit-an-arraygroupfolder-of-parts-into-the-viewport/5000255",
-      "title": "Calculating the camera position needed to fit an array/group/folder of parts into the viewport",
+      "key": "devforum:5020158:1",
+      "url": "https://devforum.roblox.com/t/plut-a-tool-that-finds-where-your-roblox-server-trusts-the-client/5020158",
+      "title": "Plut - a tool that finds where your Roblox server trusts the client",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
+      "published": "2026-12-06",
       "kind": "devforum",
       "signals": [
-        "world and visual design",
         "tools and performance"
       ],
-      "score": 4,
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5000342:1",
-      "url": "https://devforum.roblox.com/t/multiplayer-how/5000342",
-      "title": "Multiplayer how?",
+      "key": "devforum:5020179:1",
+      "url": "https://devforum.roblox.com/t/memory-issues-for-windows-users/5020179",
+      "title": "Memory issues for Windows users",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
+      "published": "2026-12-06",
       "kind": "devforum",
       "signals": [
-        "first-session and mobile",
-        "player feedback and marketing"
+        "tools and performance"
       ],
-      "score": 4,
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3456,6 +3441,20 @@
       "signals": [
         "first-session and mobile",
         "player feedback and marketing"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5020151:1",
+      "url": "https://devforum.roblox.com/t/generationservice-generatemodelasync-returns-invisible-meshes-despite-successful-generation/5020151",
+      "title": "GenerationService GenerateModelAsync() returns invisible meshes despite successful generation",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "tools and performance"
       ],
       "score": 4,
       "evidence": "UNVIEWED_METADATA"
@@ -4784,17 +4783,6 @@
         "world and visual design"
       ],
       "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5000673:1",
-      "url": "https://devforum.roblox.com/t/remote-events-using-more-data-than-they-should/5000673",
-      "title": "Remote Events using more data than they should",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-22",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -7029,20 +7017,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5XQ0tjTlhCaXFQdnFvbWxXVFFkSEZoa0V0RGROZ0Zfcm5BYWFURUZ6ZmYtRjhiVjNOMy0xWnVUWXYxaGRfMHNDeXpuT1lFTzJ4Y1FibXpn",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQ0tjTlhCaXFQdnFvbWxXVFFkSEZoa0V0RGROZ0Zfcm5BYWFURUZ6ZmYtRjhiVjNOMy0xWnVUWXYxaGRfMHNDeXpuT1lFTzJ4Y1FibXpn?oc=5",
-      "title": "Make INSANE 3D ROBLOX Assets with Claude! [Blender MCP Tutorial] - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-11-22",
-      "kind": "index-only",
-      "signals": [
-        "first-session and mobile",
-        "world and visual design"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5nbHZTS3VjcTBUc3pjSmtUbUt2eWpUX3NIbE12czVnN29LbHQzc1VaNENFcENaWkNTNlhTc01RWVg0dXF6THplZ000Y3FlLWxHMGF6aTdn",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbHZTS3VjcTBUc3pjSmtUbUt2eWpUX3NIbE12czVnN29LbHQzc1VaNENFcENaWkNTNlhTc01RWVg0dXF6THplZ000Y3FlLWxHMGF6aTdn?oc=5",
       "title": "How I use Claude + Obsidian to make Roblox Games (and Money) - YouTube",
@@ -7235,6 +7209,17 @@
       "signals": [
         "genres and successful loops"
       ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiYEFVX3lxTE5UVDJqZl8zcmNWQ2ttUDhWY19HSFRtaFI4eTRrb2Y4M3hVaG9RRm8ybFVOdV9iVVJIOUQ5Y2Z0ZkFfZUR4V2R2d2N4TVRQc21UdlJfQlVjMFY0YVRrcC05bA",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UVDJqZl8zcmNWQ2ttUDhWY19HSFRtaFI4eTRrb2Y4M3hVaG9RRm8ybFVOdV9iVVJIOUQ5Y2Z0ZkFfZUR4V2R2d2N4TVRQc21UdlJfQlVjMFY0YVRrcC05bA?oc=5",
+      "title": "Roblox Ai Helper Download Advanced Guide - Free Download & Best Helper Tool | Roblox Ai Helper Download - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-12-06",
+      "kind": "index-only",
+      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
