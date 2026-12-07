@@ -1,11 +1,5 @@
 {
   "seen": [
-    "b8263a4eca8e4de7cd6bb4df",
-    "0e08852c769827e06ed87a2b",
-    "1b9c9767c275290c480a57bb",
-    "2d230bffd1e3c78be47058cc",
-    "0060ac45b2b5237e80720881",
-    "b517986cb21da1a8201fee36",
     "b37817fbf56724d9126bccd1",
     "f8baa23266f4da880aa9640f",
     "baf6e13394ca8e6457035c41",
@@ -3999,7 +3993,13 @@
     "3227aa523400aec8e1707e7e",
     "eeb26b3c14f046a8511eeb3f",
     "057470ce6333731623ccdb06",
-    "e87d3cfcd3fd3fd1feb153dd"
+    "e87d3cfcd3fd3fd1feb153dd",
+    "ecd729b70dade5b50561d53e",
+    "6b5e82511da5411489b1f94c",
+    "f894db0a256f7ec6a3d19f66",
+    "3e186817ef1f1e6448eac441",
+    "1be0c59a350397eede3f52a7",
+    "6d31d1f2d2143f35d22f122c"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/id-verification-consistently-fails/5021320.rss",
       "id": "fefa03aef86b51deeb4c0667"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Sunny Farm: a calm farm game where every customer judges your price. Would you try the first 5 minutes?",
+      "url": "https://devforum.roblox.com/t/sunny-farm-a-calm-farm-game-where-every-customer-judges-your-price-would-you-try-the-first-5-minutes/5021924",
+      "published": "2026-12-07",
+      "excerpt": "Play Sunny Farm: Grow & Sell (free; rated 16+ for now, under-16 accounts can ask a parent to unlock it) Hi! Sunny Farm is a small, calm farming game. I’m looking for a few people to play the first 5 to 10 minutes and tell me where it gets confusing or boring. What you do Grow 18 crops, plus 6 rare s",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/sunny-farm-a-calm-farm-game-where-every-customer-judges-your-price-would-you-try-the-first-5-minutes/5021924.rss",
+      "id": "f894db0a256f7ec6a3d19f66"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4037,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/textchatservice-api-takedown/5021861.rss",
       "id": "eeb26b3c14f046a8511eeb3f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[URGENT / NOW] Looking for an Animator for a Fishing Animation (2 Short Loops)",
+      "url": "https://devforum.roblox.com/t/urgent-now-looking-for-an-animator-for-a-fishing-animation-2-short-loops/5021932",
+      "published": "2026-12-07",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/urgent-now-looking-for-an-animator-for-a-fishing-animation-2-short-loops/5021932.rss",
+      "id": "ecd729b70dade5b50561d53e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4281,6 +4305,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roblox game can't get a single homepage impression while others reach thousands",
+      "url": "https://devforum.roblox.com/t/roblox-game-cant-get-a-single-homepage-impression-while-others-reach-thousands/5021907",
+      "published": "2026-12-07",
+      "excerpt": "I’m currently trying to kickstart a new Roblox game i’ve made, but homepage reccomendations haven’t been working. I’ve checked all the neccessary steps to fix; turning on homepage reccomendations, deleting all but one thumbnail, submitting a reduced exposure form, but nothing worked. It should also ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-game-cant-get-a-single-homepage-impression-while-others-reach-thousands/5021907.rss",
+      "id": "6d31d1f2d2143f35d22f122c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Renaming types in the Script Editor",
+      "url": "https://devforum.roblox.com/t/renaming-types-in-the-script-editor/5021926",
+      "published": "2026-12-07",
+      "excerpt": "Right now, you can rename variables and functions using Rename Document Symbol or Cmd+Shift+R in the Script Editor, but you cannot rename types and when renaming a symbol, it will not select instances of that variable in type definitions (with typeof() ). It would be nice to have this feature to imp",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/renaming-types-in-the-script-editor/5021926.rss",
+      "id": "6b5e82511da5411489b1f94c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Asset with missing/duplicate versions",
       "url": "https://devforum.roblox.com/t/asset-with-missingduplicate-versions/5021526",
       "published": "2026-12-07",
@@ -4312,6 +4360,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5021256.rss",
       "id": "40b6936e8c70e1c62b437651"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Is it possible to promote your have over 16+ cap?",
+      "url": "https://devforum.roblox.com/t/is-it-possible-to-promote-your-have-over-16-cap/5021921",
+      "published": "2026-12-07",
+      "excerpt": "Platform is flooded with garbage that is supposed to be isolated inside 16+ trap, yet they manage to bypass it somehow. Who on the forum actually made something that is not AI-made garbage with acidic colored chatGPT icon without spending 50.000R$ on age limit remover? Is 100+ online in 16+ audience",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/is-it-possible-to-promote-your-have-over-16-cap/5021921.rss",
+      "id": "3e186817ef1f1e6448eac441"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4384,6 +4444,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/facialanimationstreaming-freezes-the-client-for-several-seconds-on-every-spawnrespawn-when-a-camera-is-connected/5021210.rss",
       "id": "251e89df105a370ca41d8a72"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[FEEDBACK] Players are leaving the game too early",
+      "url": "https://devforum.roblox.com/t/feedback-players-are-leaving-the-game-too-early/5021916",
+      "published": "2026-12-07",
+      "excerpt": "Hey Fellow Developers, I’ve just pushed a new update to my project, Tower Defense Arena, focused on addressing early player retention, and I’d love to get a fresh pair of eyes on it. Previously, I noticed a heavy drop-off within the first 3 minutes of a player’s session. Since my background is prima",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-players-are-leaving-the-game-too-early/5021916.rss",
+      "id": "1be0c59a350397eede3f52a7"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11112,78 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/a-toggle-for-video-display-in-experience-detail-and-home-page/5004125.rss",
       "id": "609780f7ca1cecc388bcc095"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Replicator Data Ping at 60000ms, small current replication radius",
-      "url": "https://devforum.roblox.com/t/replicator-data-ping-at-60000ms-small-current-replication-radius/5004605",
-      "published": "2026-11-25",
-      "excerpt": "There is an issue for players that their data ping is unexplainably high. At the same time, packet breakdowns and network ping in performance stats are normal. When I checked values against my own nothing stood out, except data ping and strangely streaming current radius. In the clip it’s just above",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/replicator-data-ping-at-60000ms-small-current-replication-radius/5004605.rss",
-      "id": "5bc21c3fa5de374ebc11a2dd"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Looking for feedback on my game",
-      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5004521",
-      "published": "2026-11-25",
-      "excerpt": "Hello, I’m Zavier, the creator of Don’t Wake It. I was wondering If I could get some testers for my horror game. The analytics do not seem to be doing the best. Could I get some advice on what I can do better? Thanks! Roblox 🏚️Don't Wake It.{UPDATE}[HORROR] Don't Wake It 🏚️🤫 — co-op horror moving jo",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5004521.rss",
-      "id": "5a91c49f248b298e379ea6f5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "What do you guys think of this landscaping for this house?",
-      "url": "https://devforum.roblox.com/t/what-do-you-guys-think-of-this-landscaping-for-this-house/5004083",
-      "published": "2026-11-25",
-      "excerpt": "Really not a builder, im a Scripter. What should I add, remove? 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/what-do-you-guys-think-of-this-landscaping-for-this-house/5004083.rss",
-      "id": "52db0626139af97eff4c624e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Audience Reach stuck on \"Final review in progress\" since July 22 with all requirements met",
-      "url": "https://devforum.roblox.com/t/audience-reach-stuck-on-final-review-in-progress-since-july-22-with-all-requirements-met/5004884",
-      "published": "2026-11-25",
-      "excerpt": "My game Paint an Album (Universe ID 7037902226, Place ID 120154566897536) has been in Audience Reach final review since about July 22, 2026. It’s been over four months, and the game is still only available to players 16+. Steps: Go to Creator Hub > Creations > Paint an Album > Manage audience. The b",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/audience-reach-stuck-on-final-review-in-progress-since-july-22-with-all-requirements-met/5004884.rss",
-      "id": "4258af7193349549d590cfe2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "BRo fix this now it's roblox plus not PREMIUM",
-      "url": "https://devforum.roblox.com/t/bro-fix-this-now-its-roblox-plus-not-premium/5004168",
-      "published": "2026-11-25",
-      "excerpt": "It should say plus because premium went downtown byee premium haha 3 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/bro-fix-this-now-its-roblox-plus-not-premium/5004168.rss",
-      "id": "3e456d2aa468680df47db4d4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FOR HIRE] snwmn | Gameplay & Backend Luau Scripter (5+ Years Experience)",
-      "url": "https://devforum.roblox.com/t/for-hire-snwmn-gameplay-backend-luau-scripter-5-years-experience/5004177",
-      "published": "2026-11-25",
-      "excerpt": "About Me Hi there! I’m snwmn , an independent Roblox Luau scripter with over 5 years of experience building reliable gameplay systems, modular architecture, and responsive mechanics. I focus on writing clean, maintainable code using strong client-server architecture. Whether you need a scalable fram",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/for-hire-snwmn-gameplay-backend-luau-scripter-5-years-experience/5004177.rss",
-      "id": "3207adb57d789c7c7b27c156"
     }
   ]
 }
