@@ -7,10 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Bodysuits - structure etc](https://devforum.roblox.com/t/bodysuits-structure-etc/5021745)** · Roblox Developer Forum latest · 2026-12-07
-  - Feed excerpt: So I am looking into bodysuits and trying to reverse engineer a bird suit on the store. I have these errors on it. It seems to work ok in studio but there are cage errors and i wanted to know how these errors appear if it is already on the 
-- **[Modernizing the Shadow Pipeline: Better Large-Scale/Long-Distance Stability and Adaptive Frame-Time Scaling](https://devforum.roblox.com/t/modernizing-the-shadow-pipeline-better-large-scalelong-distance-stability-and-adaptive-frame-time-scaling/5021729)** · Roblox Developer Forum latest · 2026-12-07
-  - Feed excerpt: The Problems I Am Facing 1. Visual breakdown on large builds and at distance (harsh Voxel pop-in & shadow dropouts) When working with large buildings and open-world sightlines, the current Cascaded Shadow Map (CSM) pipeline breaks down visu
+- **[Feature Request: Open Cloud API Key Management on Mobile](https://devforum.roblox.com/t/feature-request-open-cloud-api-key-management-on-mobile/5021796)** · Roblox Developer Forum latest · 2026-12-07
+  - Feed excerpt: Hello Roblox Team, I would like to request full Open Cloud API Key Management functionality on the mobile Creator Dashboard. Please allow mobile users to: - Create and view API keys. - Edit API key permissions and access scopes. - Configure
 
 ---
 
