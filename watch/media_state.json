@@ -1,9 +1,5 @@
 {
   "seen": [
-    "24c7b025643160f8e997699c",
-    "47e948d91a415ab2c13d9dc2",
-    "d97ba932e319831e37c91039",
-    "23d6696075926cf818a5943c",
     "5d432f04ee72f6adc2b80a4e",
     "04ba87f8bda1270b4ca01bdd",
     "377257a67d84ba7a4a2d5401",
@@ -3999,7 +3995,11 @@
     "282cf0fd87a03e1507950cc2",
     "b19feb641fba68af0a4dc997",
     "13f5123f9fb5a2f0f2b84895",
-    "48ac267f6108063c74c6b570"
+    "48ac267f6108063c74c6b570",
+    "6ea5438e7fa4f0fd9c287ae1",
+    "d61e2ac2724d7ac640be8973",
+    "ba47f376bd28a5480d768f0b",
+    "7727049b483ae38cc7e1e67c"
   ],
   "items": [
     {
@@ -4037,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/does-gameloaded-fire-before-or-after-startergui-loads/5021234.rss",
       "id": "da384d7d740a9c08c50f73cb"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Is collecting classic clothing data (IDs, names, creation dates) allowed under the November 2026 Terms of Use?",
+      "url": "https://devforum.roblox.com/t/is-collecting-classic-clothing-data-ids-names-creation-dates-allowed-under-the-november-2026-terms-of-use/5021685",
+      "published": "2026-12-07",
+      "excerpt": "Hi! I make Classic Catalog , a tool that recreates the old (pre-2016) Roblox catalog. Right now it only holds Roblox-created items. 1. What do you want to achieve? I want to add an archive of classic clothing (shirts, pants and T-shirts) to Classic Catalog, as complete as possible, with creation dat",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/is-collecting-classic-clothing-data-ids-names-creation-dates-allowed-under-the-november-2026-terms-of-use/5021685.rss",
+      "id": "d61e2ac2724d7ac640be8973"
     },
     {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
@@ -4084,6 +4096,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-effigy-%E2%80%94-mercenary-rpg-early-access/5021416.rss",
       "id": "c16370586477c23e5a1f44c2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How do I make a settings panel for a plugin? (studio flashlight)",
+      "url": "https://devforum.roblox.com/t/how-do-i-make-a-settings-panel-for-a-plugin-studio-flashlight/5021682",
+      "published": "2026-12-07",
+      "excerpt": "I don’t really wanna make the source code anymore nuclear although the ui looks like this (mid) and the type boxes (explorer tab) I’m not even sure how to make it work 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-do-i-make-a-settings-panel-for-a-plugin-studio-flashlight/5021682.rss",
+      "id": "ba47f376bd28a5480d768f0b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4149,6 +4173,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Experience Taken Down Without Any Moderation Notice or Explanation – Possible Bug",
+      "url": "https://devforum.roblox.com/t/experience-taken-down-without-any-moderation-notice-or-explanation-%E2%80%93-possible-bug/5021679",
+      "published": "2026-12-07",
+      "excerpt": "Our Roblox experience was suddenly taken down without any explanation or moderation notice. Neither the experience owner nor the development team received an email, warning, or notification explaining why the experience was moderated. The experience was simply taken down without any information rega",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-taken-down-without-any-moderation-notice-or-explanation-%E2%80%93-possible-bug/5021679.rss",
+      "id": "7727049b483ae38cc7e1e67c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Tweens aren't working on client script",
       "url": "https://devforum.roblox.com/t/tweens-arent-working-on-client-script/5021153",
       "published": "2026-12-07",
@@ -4168,6 +4204,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ultimate-combat-animation-bundle-%E2%80%93-524-animations/5021214.rss",
       "id": "7120c07c37b037bb67f776d5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Restaurant game classified as Social Hangout?",
+      "url": "https://devforum.roblox.com/t/restaurant-game-classified-as-social-hangout/5021698",
+      "published": "2026-12-07",
+      "excerpt": "Hi! My game Thai BBQ Restaurant lost its maturity rating after review, and I was told to mark it as a Social Hangout. The main gameplay is cooking: grab food at the buffet, grill it at your table and eat it. There are leaderboards and rewards too. Voice chat and emotes are extras, not the focus. Sim",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/restaurant-game-classified-as-social-hangout/5021698.rss",
+      "id": "6ea5438e7fa4f0fd9c287ae1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11136,54 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/plugin-surface-painter-paint-parts-models-and-decals-onto-any-surface-free-pro/5004893.rss",
       "id": "0041b8a6dabd150849dad575"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Script analysis does not update dependent scripts",
-      "url": "https://devforum.roblox.com/t/script-analysis-does-not-update-dependent-scripts/5003206",
-      "published": "2026-11-24",
-      "excerpt": "Background: During script editing script analysis has been updated properly in scope of current file only. In some cases that’s not enough, for example, editing exported types in a module script affects all files that include the module and use changed types. To reproduce: Put these two scripts into",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/script-analysis-does-not-update-dependent-scripts/5003206.rss",
-      "id": "ff6f9a9acd6209cad2c70bbb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Lumi's untitled pvp game",
-      "url": "https://devforum.roblox.com/t/lumis-untitled-pvp-game/5002737",
-      "published": "2026-11-24",
-      "excerpt": "due to loss of motivation i’ve decided to work on a smaller game called Lumi’s Untitled PVP game. I want to get feedback, the game requires 2+ players to start. it is a loadout based pvp game where the goal is to be last person standing in an arena with powerups, random events and WACKY ITEMS! LOGO ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/lumis-untitled-pvp-game/5002737.rss",
-      "id": "f74adb13fbffe6a5ff5ecd02"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[HIRING] Indigo VC — Game Producer — Roblox LiveOps (Remote)",
-      "url": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-game-producer-%E2%80%94-roblox-liveops-remote/5003130",
-      "published": "2026-11-24",
-      "excerpt": "Indigo VC develops and grows live Roblox games. You’ll lead a small cross-functional team and take updates and live events from concept to release. Remote · Full-time What you’ll do Lead developers, artists, QA specialists and game designers through live releases. Review game performance and turn wh",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-game-producer-%E2%80%94-roblox-liveops-remote/5003130.rss",
-      "id": "e6b748de5c9b3c94206bf704"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Experience impressions dropped to 0 instantly across all thumbnails (Nov 21)",
-      "url": "https://devforum.roblox.com/t/experience-impressions-dropped-to-0-instantly-across-all-thumbnails-nov-21/5003623",
-      "published": "2026-11-24",
-      "excerpt": "On November 21, 2026, at approximately 14:00–15:00 UTC, impressions for my experience “Doodle Jailbreak” suddenly dropped to 0 and have stayed at exactly 0 for 3+ days. Details: All 3 thumbnails dropped to 0 at the exact same time. Right before the drop, the experience was at its peak (~23,000 impre",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/experience-impressions-dropped-to-0-instantly-across-all-thumbnails-nov-21/5003623.rss",
-      "id": "e5c06d038d2132d16a04321b"
     }
   ]
 }
