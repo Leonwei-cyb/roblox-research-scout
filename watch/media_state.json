@@ -1,8 +1,5 @@
 {
   "seen": [
-    "bec139ccfbc35f6407eae201",
-    "fa476b04386a31b973555dff",
-    "aa45b4b64804b8f7b85a2999",
     "192b380a2b6ae391149c9a37",
     "9baec534bdc702e1c8d0d7f0",
     "5587c6caafd4b1600cea3105",
@@ -3999,9 +3996,24 @@
     "cd3c6c1edb55fbc72ad744d6",
     "b574af9888279b82bcca1af6",
     "c6526b0d5db9332d7da9a784",
-    "40b6936e8c70e1c62b437651"
+    "40b6936e8c70e1c62b437651",
+    "c41d4fd102c03904e6e6a98e",
+    "fefa03aef86b51deeb4c0667",
+    "dc37c6e6982ae4c2b4f9e2c4"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "ID Verification Consistently Fails",
+      "url": "https://devforum.roblox.com/t/id-verification-consistently-fails/5021320",
+      "published": "2026-12-07",
+      "excerpt": "Expected behavior Well, when I see that I’ve been verified as 21+, I expect that my ID has been verified as that I am indeed 21 or older. A private message is associated with this bug report 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/id-verification-consistently-fails/5021320.rss",
+      "id": "fefa03aef86b51deeb4c0667"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4048,6 +4060,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/headache-%E2%80%94-devlog-1-lily-movement-faces-and-cutscenes/5021265.rss",
       "id": "c6526b0d5db9332d7da9a784"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Uhhh am i doing something right here or am i following what people deem as wrong in an architectural sense",
+      "url": "https://devforum.roblox.com/t/uhhh-am-i-doing-something-right-here-or-am-i-following-what-people-deem-as-wrong-in-an-architectural-sense/5021337",
+      "published": "2026-12-07",
+      "excerpt": "Hiya, its been a bit and I think I’m bad at my whole programming confusion thingy (esp since that one post I made about paradigms) Basically, I have 2 Frameworks (Would call them engines but that’s probably using the term (I think). They follow a kind of thing Source games do where there’s a Base Fr",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/uhhh-am-i-doing-something-right-here-or-am-i-following-what-people-deem-as-wrong-in-an-architectural-sense/5021337.rss",
+      "id": "c41d4fd102c03904e6e6a98e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11160,30 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/this-downhill-cart-racing-game-has-poor-replayability-what-can-be-done/5003726.rss",
       "id": "764f0fd9230913350564d688"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Torso seems to be moving \"Slower\" in game while playing an animation but normal in the animation thing",
-      "url": "https://devforum.roblox.com/t/torso-seems-to-be-moving-slower-in-game-while-playing-an-animation-but-normal-in-the-animation-thing/5003656",
-      "published": "2026-11-24",
-      "excerpt": "(That anim is to test the head thing not moving and stuff) I tried disabling all scripts inside of it and playing the anim alone, it worked but the moment i used ANYTHING to move it like, “Humanoid:Move()” and stuff like that the anim would break again Forgot to mention, in that test anim the head w",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/torso-seems-to-be-moving-slower-in-game-while-playing-an-animation-but-normal-in-the-animation-thing/5003656.rss",
-      "id": "737bde930a1c2fde26ca13cd"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[HIRING] Indigo VC — Roblox Thumbnail Designer (Remote)",
-      "url": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-roblox-thumbnail-designer-remote/5003133",
-      "published": "2026-11-24",
-      "excerpt": "Indigo VC works on Roblox games. You’ll develop concepts and make thumbnails and icons that give players a clear reason to explore a game when browsing Roblox. Remote · Full-time What you’ll do Develop visual concepts for game icons and thumbnails. Turn strong concepts into finished images with clea",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-roblox-thumbnail-designer-remote/5003133.rss",
-      "id": "6af7045ef73107501e62ecc2"
     }
   ]
 }
