@@ -1,7 +1,5 @@
 {
   "seen": [
-    "5d432f04ee72f6adc2b80a4e",
-    "04ba87f8bda1270b4ca01bdd",
     "377257a67d84ba7a4a2d5401",
     "5bc105c93aa5b8796d822700",
     "6bd48b4ff62f55ca9c40c57f",
@@ -3999,7 +3997,9 @@
     "6ea5438e7fa4f0fd9c287ae1",
     "d61e2ac2724d7ac640be8973",
     "ba47f376bd28a5480d768f0b",
-    "7727049b483ae38cc7e1e67c"
+    "7727049b483ae38cc7e1e67c",
+    "d1bed5f02a313f54675eeb56",
+    "b0aa5f83795e429474ee88b5"
   ],
   "items": [
     {
@@ -4049,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/is-collecting-classic-clothing-data-ids-names-creation-dates-allowed-under-the-november-2026-terms-of-use/5021685.rss",
       "id": "d61e2ac2724d7ac640be8973"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Bodysuits - structure etc",
+      "url": "https://devforum.roblox.com/t/bodysuits-structure-etc/5021745",
+      "published": "2026-12-07",
+      "excerpt": "So I am looking into bodysuits and trying to reverse engineer a bird suit on the store. I have these errors on it. It seems to work ok in studio but there are cage errors and i wanted to know how these errors appear if it is already on the store. Thanks. 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/bodysuits-structure-etc/5021745.rss",
+      "id": "d1bed5f02a313f54675eeb56"
     },
     {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
@@ -4104,7 +4116,7 @@
       "title": "How do I make a settings panel for a plugin? (studio flashlight)",
       "url": "https://devforum.roblox.com/t/how-do-i-make-a-settings-panel-for-a-plugin-studio-flashlight/5021682",
       "published": "2026-12-07",
-      "excerpt": "I don’t really wanna make the source code anymore nuclear although the ui looks like this (mid) and the type boxes (explorer tab) I’m not even sure how to make it work 1 post - 1 participant Read full topic",
+      "excerpt": "I don’t really wanna make the source code anymore nuclear although the ui looks like this (mid) and the type boxes (explorer tab) I’m not even sure how to make it work 2 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-do-i-make-a-settings-panel-for-a-plugin-studio-flashlight/5021682.rss",
       "id": "ba47f376bd28a5480d768f0b"
@@ -4132,6 +4144,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/robloxs-games-are-copylocked/5021621.rss",
       "id": "b19feb641fba68af0a4dc997"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Modernizing the Shadow Pipeline: Better Large-Scale/Long-Distance Stability and Adaptive Frame-Time Scaling",
+      "url": "https://devforum.roblox.com/t/modernizing-the-shadow-pipeline-better-large-scalelong-distance-stability-and-adaptive-frame-time-scaling/5021729",
+      "published": "2026-12-07",
+      "excerpt": "The Problems I Am Facing 1. Visual breakdown on large builds and at distance (harsh Voxel pop-in & shadow dropouts) When working with large buildings and open-world sightlines, the current Cascaded Shadow Map (CSM) pipeline breaks down visually in two major ways: Abrupt CSM-to-Voxel transition at sh",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/modernizing-the-shadow-pipeline-better-large-scalelong-distance-stability-and-adaptive-frame-time-scaling/5021729.rss",
+      "id": "b0aa5f83795e429474ee88b5"
     },
     {
       "source": "brock-tiktok",
@@ -11160,30 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/why-dont-ugc-creators-have-a-launcher-in-roblox-events/5004607.rss",
       "id": "0d6b97de72b2dc451d9bcc95"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Is my following incrementer good?",
-      "url": "https://devforum.roblox.com/t/is-my-following-incrementer-good/5004163",
-      "published": "2026-11-25",
-      "excerpt": "Click this you can see many bacon hairs on that page because im automatically following hundreds of accounts, ive always been addicted to following people (27k following) and now with this tool i made, i can follow thousands of people much faster, making my pc run faster because im less likely to ha",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/is-my-following-incrementer-good/5004163.rss",
-      "id": "08a1c541bc9671bea3059a3d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Plugin] Surface Painter: Paint Parts, Models, and Decals onto Any Surface (Free + Pro)",
-      "url": "https://devforum.roblox.com/t/plugin-surface-painter-paint-parts-models-and-decals-onto-any-surface-free-pro/5004893",
-      "published": "2026-11-25",
-      "excerpt": "Surface Painter Surface Painter is a Studio plugin that paints parts, your own models and decals onto any surface. Pick what you want, click and drag. If you’d normally place hundreds of them by hand, you can brush them on instead. It comes in two versions: Free Pro Basic parts (5 shapes, any materi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/plugin-surface-painter-paint-parts-models-and-decals-onto-any-surface-free-pro/5004893.rss",
-      "id": "0041b8a6dabd150849dad575"
     }
   ]
 }

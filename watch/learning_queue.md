@@ -46,7 +46,7 @@ Records processed: 600; unique posts: 592; fully reviewed: 0.
 ## World And Visual Design
 
 - [\[Portfolio\] Architectural Builder & Lighting Designer | Modern Night Showcase](https://devforum.roblox.com/t/portfolio-architectural-builder-lighting-designer-modern-night-showcase/5018799) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
-- [\[Plugin\] Surface Painter: Paint Parts, Models, and Decals onto Any Surface (Free + Pro)](https://devforum.roblox.com/t/plugin-surface-painter-paint-parts-models-and-decals-onto-any-surface-free-pro/5004893) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
+- [Roblox Blender Bridge: send Studio models to Blender and Unity with textures, materials and lights \[Testers wanted\]](https://devforum.roblox.com/t/roblox-blender-bridge-send-studio-models-to-blender-and-unity-with-textures-materials-and-lights-testers-wanted/5006256) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
 
 ## Genres And Successful Loops
 
