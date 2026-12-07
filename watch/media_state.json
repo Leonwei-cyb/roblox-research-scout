@@ -1,6 +1,5 @@
 {
   "seen": [
-    "9765bb91318eacbc0dc75fd7",
     "dca70d5bb7de763796915076",
     "9879cb46d820c5be04e6de67",
     "209748c51fc66dff6229e9f3",
@@ -3999,7 +3998,8 @@
     "091cd1023f0ebdd1995c8070",
     "8f7694e5c81eb45abc977822",
     "345353ed0ce667828daf135f",
-    "16a00c2294bbf973cb2a2164"
+    "16a00c2294bbf973cb2a2164",
+    "4ef133505e55a16893336201"
   ],
   "items": [
     {
@@ -4116,7 +4116,7 @@
       "title": "Would Take-Two DMCA and slice off my head if I made GTA 3 multiplayer on Roblox?",
       "url": "https://devforum.roblox.com/t/would-take-two-dmca-and-slice-off-my-head-if-i-made-gta-3-multiplayer-on-roblox/5021477",
       "published": "2026-12-07",
-      "excerpt": "1 post - 1 participant Read full topic",
+      "excerpt": "3 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/would-take-two-dmca-and-slice-off-my-head-if-i-made-gta-3-multiplayer-on-roblox/5021477.rss",
       "id": "8f7694e5c81eb45abc977822"
@@ -4156,6 +4156,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ultimate-combat-animation-bundle-%E2%80%93-524-animations/5021214.rss",
       "id": "7120c07c37b037bb67f776d5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Asset with missing/duplicate versions",
+      "url": "https://devforum.roblox.com/t/asset-with-missingduplicate-versions/5021526",
+      "published": "2026-12-07",
+      "excerpt": "This asset seems to have duplicate/missing versions: https://create.roblox.com/store/asset/913402848/Mocap-Walk When querying /assets/v1/assets/{assetId}/versions ( curl \"https://apis.roblox.com/assets/v1/assets/913402848/versions?maxPageSize=50\" --header \"x-api-key: $env:ROBLOX_API_KEY\" ), version ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/asset-with-missingduplicate-versions/5021526.rss",
+      "id": "4ef133505e55a16893336201"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11172,18 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/make-marketplaceservicepromptcollectiblespurchase-available-for-developers-to-use/5003728.rss",
       "id": "b6e8feb5b9422e3a6b8ab569"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "The sales by location for ugc isn't properly displaying",
-      "url": "https://devforum.roblox.com/t/the-sales-by-location-for-ugc-isnt-properly-displaying/5002815",
-      "published": "2026-11-24",
-      "excerpt": "When checking specific UGC analytics., viewing the sales by location displays improperly, it cuts off some of the game names and the actual “sales by location” wording as you can see here: also I can see the sales I just left them out for privacy. Page URL: https://create.roblox.com/dashboard/analyt",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/the-sales-by-location-for-ugc-isnt-properly-displaying/5002815.rss",
-      "id": "adddb811eb4cf71f6f09c510"
     }
   ]
 }
