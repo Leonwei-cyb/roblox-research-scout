@@ -10,7 +10,7 @@ On hold, NOT current work: Cat Magic. Their older report files are historical on
 
 ## Highest-value source checks
 
-- **P0 · first-session and mobile:** [Roblox freezing/crashing when players leave or teleport, plus 10-15s freezes during play](https://devforum.roblox.com/t/roblox-freezingcrashing-when-players-leave-or-teleport-plus-10-15s-freezes-during-play/5002695)
+- **P0 · first-session and mobile:** [Mobile Studio Status randomly says “Label”](https://devforum.roblox.com/t/mobile-studio-status-randomly-says-%E2%80%9Clabel%E2%80%9D/5005752)
   - devforum · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
 - **P1 · UI and menus:** [Main Menu UI (unfinished)](https://devforum.roblox.com/t/main-menu-ui-unfinished/5009403)
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?

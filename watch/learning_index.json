@@ -52,21 +52,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5002632:1",
-      "url": "https://devforum.roblox.com/t/hiring-builder-for-pet-sim-style-map-spawn-10-zones-500-750-usd/5002632",
-      "title": "[HIRING] Builder for Pet Sim-style Map (Spawn + 10 Zones) | 500-750 USD",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-23",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "animation and audio",
-        "genres and successful loops"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5005705:1",
       "url": "https://devforum.roblox.com/t/new-update-mini-dev-plugin-v2-a-tiny-companion-to-keep-you-company-while-you-build/5005705",
       "title": "[NEW UPDATE] Mini Dev Plugin V2 - A tiny companion to keep you company while you build",
@@ -184,34 +169,6 @@
         "tools and performance"
       ],
       "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5002695:1",
-      "url": "https://devforum.roblox.com/t/roblox-freezingcrashing-when-players-leave-or-teleport-plus-10-15s-freezes-during-play/5002695",
-      "title": "Roblox freezing/crashing when players leave or teleport, plus 10-15s freezes during play",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-23",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "player feedback and marketing"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5003368:1",
-      "url": "https://devforum.roblox.com/t/studio-beta-sounds-support-acoustic-simulation-for-more-immersive-audio/5003368",
-      "title": "[Studio Beta] Sounds Support Acoustic Simulation for More Immersive Audio",
-      "source": "roblox-devforum-updates",
-      "published": "2026-11-24",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio",
-        "tools and performance"
-      ],
-      "score": 8,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -455,18 +412,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5002678:1",
-      "url": "https://devforum.roblox.com/t/full-release-new-apis-to-get-users%E2%80%99-in-gamein-server-friends-lists/5002678",
-      "title": "[Full Release] New APIs to Get Users’ In-Game/In-Server Friends Lists",
-      "source": "roblox-devforum-updates",
-      "published": "2026-11-23",
+      "key": "devforum:5021153:1",
+      "url": "https://devforum.roblox.com/t/tweens-arent-working-on-client-script/5021153",
+      "title": "Tweens aren't working on client script",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-07",
       "kind": "devforum",
       "signals": [
-        "building and purchases",
-        "player feedback and marketing",
+        "animation and audio",
         "tools and performance"
       ],
-      "score": 7,
+      "score": 8,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -651,20 +607,6 @@
       "key": "devforum:5003129:1",
       "url": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-roblox-luau-developer-remote/5003129",
       "title": "[HIRING] Indigo VC — Roblox Luau Developer (Remote)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-24",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5003134:1",
-      "url": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-account-manager-%E2%80%94-roblox-studio-partnerships-remote/5003134",
-      "title": "[HIRING] Indigo VC — Account Manager — Roblox Studio Partnerships (Remote)",
       "source": "roblox-devforum-latest",
       "published": "2026-11-24",
       "kind": "devforum",
@@ -1380,22 +1322,23 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5002715:1",
-      "url": "https://devforum.roblox.com/t/additional-roblox-performance-notes-and-resources/5002715",
-      "title": "Additional Roblox Performance Notes and Resources",
+      "key": "devforum:5021020:1",
+      "url": "https://devforum.roblox.com/t/would-you-trust-include-to-rewrite-your-luau-in-studio/5021020",
+      "title": "Would you trust #Include to rewrite your Luau in Studio?",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-24",
+      "published": "2026-12-06",
       "kind": "devforum",
       "signals": [
+        "animation and audio",
         "tools and performance"
       ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5002718:1",
-      "url": "https://devforum.roblox.com/t/output-is-always-unusable-cluttered-with-plugin-junk-after-shutdown-deadline-was-exceeded/5002718",
-      "title": "Output is always unusable & cluttered with plugin junk after shutdown deadline was exceeded",
+      "key": "devforum:5002715:1",
+      "url": "https://devforum.roblox.com/t/additional-roblox-performance-notes-and-resources/5002715",
+      "title": "Additional Roblox Performance Notes and Resources",
       "source": "roblox-devforum-latest",
       "published": "2026-11-24",
       "kind": "devforum",
@@ -1479,19 +1422,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5003723:1",
-      "url": "https://devforum.roblox.com/t/closed-crypticsoldat-animator/5003723",
-      "title": "[Closed] Cryptic_Soldat | Animator",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-24",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3078,6 +3008,86 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5021007:1",
+      "url": "https://devforum.roblox.com/t/plugin-save-data-getting-wiped-when-i-launch-roblox-studio-for-the-first-time-my-computer-is-awake/5021007",
+      "title": "Plugin Save Data getting wiped when I launch Roblox Studio for the first time my computer is awake",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5021012:1",
+      "url": "https://devforum.roblox.com/t/compose-luau-macros-diagnostics-and-autocomplete-in-include/5021012",
+      "title": "Compose Luau macros, diagnostics and autocomplete in #Include",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5021015:1",
+      "url": "https://devforum.roblox.com/t/zer0games-seeking-experienced-builder-for-3-small-low-poly-maps/5021015",
+      "title": "Zer0Games Seeking Experienced Builder for 3 Small Low Poly Maps!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5021086:1",
+      "url": "https://devforum.roblox.com/t/crash-when-showing-server-and-client-view-in-vr/5021086",
+      "title": "Crash when showing server and client view in VR",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5021210:1",
+      "url": "https://devforum.roblox.com/t/facialanimationstreaming-freezes-the-client-for-several-seconds-on-every-spawnrespawn-when-a-camera-is-connected/5021210",
+      "title": "FacialAnimationStreaming freezes the client for several seconds on every spawn/respawn when a camera is connected",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-07",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "animation and audio",
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5021214:1",
+      "url": "https://devforum.roblox.com/t/ultimate-combat-animation-bundle-%E2%80%93-524-animations/5021214",
+      "title": "Ultimate Combat Animation Bundle – 524+ Animations!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-07",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5003124:1",
       "url": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-acquisition-executive-%E2%80%94-roblox-games-remote/5003124",
       "title": "[HIRING] Indigo VC — Acquisition Executive — Roblox Games (Remote)",
@@ -3470,6 +3480,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5021077:1",
+      "url": "https://devforum.roblox.com/t/intermittent-39%E2%80%9343-ms-physics-solver-stalls-on-live-servers/5021077",
+      "title": "Intermittent 39–43 ms physics solver stalls on live servers",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-06",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:-_74i7eA5Xw",
       "url": "https://www.youtube.com/watch?v=-_74i7eA5Xw",
       "title": "My Bike Life! (Dream Game) | 24 Hour Stream INCOMING!",
@@ -3486,6 +3510,17 @@
       "title": "the one and only. @2hollis is coming to fisch this saturday dec 5 https://rblx.co/2hollisfisch",
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "published": "2026-12-03",
+      "kind": "youtube",
+      "signals": [],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "youtube:3mETsG3khio",
+      "url": "https://www.youtube.com/shorts/3mETsG3khio",
+      "title": "there’s only one way to the top, and it’s through dueling grounds, illegal soccer, and rivals.",
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "published": "2026-12-07",
       "kind": "youtube",
       "signals": [],
       "score": 4,
@@ -3635,32 +3670,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5000822:1",
-      "url": "https://devforum.roblox.com/t/bugs-specific-to-a-place-potentially-fast-flags-related/5000822",
-      "title": "Bugs specific to a place. Potentially fast flags related",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-23",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5001110:1",
-      "url": "https://devforum.roblox.com/t/i-launched-the-game-but-dont-think-it-was-a-good-idea-anymore/5001110",
-      "title": "I launched the game but don't think it was a good idea anymore",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-23",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5002737:1",
       "url": "https://devforum.roblox.com/t/lumis-untitled-pvp-game/5002737",
       "title": "Lumi's untitled pvp game",
@@ -3669,19 +3678,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5003619:1",
-      "url": "https://devforum.roblox.com/t/import-preview-window-not-showing-any-details/5003619",
-      "title": "Import Preview Window not showing any details",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-24",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4831,25 +4827,16 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5001199:1",
-      "url": "https://devforum.roblox.com/t/how-am-i-supposed-to-update-the-w-8ben-form/5001199",
-      "title": "How am I supposed to update the W-8BEN form?",
+      "key": "devforum:5021045:1",
+      "url": "https://devforum.roblox.com/t/particles-dont-appear-when-using-orthographic-camera/5021045",
+      "title": "Particles dont appear when using Orthographic Camera",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-23",
+      "published": "2026-12-06",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5002676:1",
-      "url": "https://devforum.roblox.com/t/a-nice-vacuum-cleaner-recorded-on-a-potato/5002676",
-      "title": "A nice vacuum cleaner (recorded on a potato)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-23",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4878,17 +4865,6 @@
       "key": "devforum:5003127:1",
       "url": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-acquisition-hunter-%E2%80%94-roblox-game-sourcing-remote/5003127",
       "title": "[HIRING] Indigo VC — Acquisition Hunter — Roblox Game Sourcing (Remote)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-24",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5003149:1",
-      "url": "https://devforum.roblox.com/t/volcano-detection/5003149",
-      "title": "Volcano Detection",
       "source": "roblox-devforum-latest",
       "published": "2026-11-24",
       "kind": "devforum",
@@ -6822,6 +6798,28 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5021167:1",
+      "url": "https://devforum.roblox.com/t/critical-2fa-account-recovery-flaw-allowing-attackers-to-bypass-2fa-via-past-billing-email/5021167",
+      "title": "Critical 2FA account recovery flaw allowing attackers to bypass 2FA via past billing email",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-07",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5021234:1",
+      "url": "https://devforum.roblox.com/t/does-gameloaded-fire-before-or-after-startergui-loads/5021234",
+      "title": "Does game.Loaded fire before or after StarterGui loads?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-07",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz?oc=5",
       "title": "The Forest King (@FKDoodles) - X",
@@ -6871,6 +6869,17 @@
       "title": "Acetul (@_acetul) - X",
       "source": "x-ui",
       "published": "2026-11-28",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiT0FVX3lxTE1vVGMtX3A0QXBqWnU5elpCQkQ2cThhQnlZLXlVMFVxdXg1T0p2YS1IMU9qNmRtQjQzTUJyUWVoTm41cUlzNjlENWZWbzlfS0U",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vVGMtX3A0QXBqWnU5elpCQkQ2cThhQnlZLXlVMFVxdXg1T0p2YS1IMU9qNmRtQjQzTUJyUWVoTm41cUlzNjlENWZWbzlfS0U?oc=5",
+      "title": "Brockodile - TikTok",
+      "source": "brock-tiktok",
+      "published": "2026-12-07",
       "kind": "index-only",
       "signals": [],
       "score": 0,
@@ -7374,17 +7383,6 @@
       "title": "What’s hiding behind the Secret Door ❄️ #Roblox #StealanEgg - TikTok",
       "source": "brock-tiktok",
       "published": "2026-11-27",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMidEFVX3lxTFBFdG42U3hhcWw1ZS1yMG1felZHWDlETjhZMjJsNzl6aU9MWS1ST3E1WXBOOERpSHpUeEljbDRDSzNzbjlUX05tWTJpeFhOdVBJMDVKcDltbHRyb1ItWnp3QkRDN29BUEpqQ3hnS0luWHV6TGZl",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFdG42U3hhcWw1ZS1yMG1felZHWDlETjhZMjJsNzl6aU9MWS1ST3E1WXBOOERpSHpUeEljbDRDSzNzbjlUX05tWTJpeFhOdVBJMDVKcDltbHRyb1ItWnp3QkRDN29BUEpqQ3hnS0luWHV6TGZl?oc=5",
-      "title": "OpenCode vs Claude Code: $10 Go vs $20 Pro [2026] - shattered.io",
-      "source": "automation",
-      "published": "2026-11-23",
       "kind": "index-only",
       "signals": [],
       "score": 0,
