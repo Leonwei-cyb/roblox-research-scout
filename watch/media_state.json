@@ -1,6 +1,5 @@
 {
   "seen": [
-    "7dda97f39e8fb2a6872230c9",
     "24c7b025643160f8e997699c",
     "47e948d91a415ab2c13d9dc2",
     "d97ba932e319831e37c91039",
@@ -3999,7 +3998,8 @@
     "4ef133505e55a16893336201",
     "282cf0fd87a03e1507950cc2",
     "b19feb641fba68af0a4dc997",
-    "13f5123f9fb5a2f0f2b84895"
+    "13f5123f9fb5a2f0f2b84895",
+    "48ac267f6108063c74c6b570"
   ],
   "items": [
     {
@@ -4180,6 +4180,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/asset-with-missingduplicate-versions/5021526.rss",
       "id": "4ef133505e55a16893336201"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Allow for disabling of every owned private server",
+      "url": "https://devforum.roblox.com/t/allow-for-disabling-of-every-owned-private-server/5021633",
+      "published": "2026-12-07",
+      "excerpt": "It is currently super tedious to disable private servers once i have reached my 100 free private server limit, especially with the multiple pages of them, it’d be way easier if i were able to disable every private server with a button instead of flipping through pages of private servers to find acti",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/allow-for-disabling-of-every-owned-private-server/5021633.rss",
+      "id": "48ac267f6108063c74c6b570"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11172,18 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/experience-impressions-dropped-to-0-instantly-across-all-thumbnails-nov-21/5003623.rss",
       "id": "e5c06d038d2132d16a04321b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[HIRING] Indigo VC — Acquisition Executive — Roblox Games (Remote)",
-      "url": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-acquisition-executive-%E2%80%94-roblox-games-remote/5003124",
-      "published": "2026-11-24",
-      "excerpt": "Indigo VC acquires and grows Roblox games. You’ll work with developers and owners to understand how their games perform, identify where they can grow and take acquisition conversations through to closing. Remote · Full-time What you’ll do Review game performance and identify credible opportunities f",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-acquisition-executive-%E2%80%94-roblox-games-remote/5003124.rss",
-      "id": "ca029949b3f3e13f47ffaa4b"
     }
   ]
 }
