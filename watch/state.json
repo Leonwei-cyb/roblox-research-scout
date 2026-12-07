@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "e14c56d73b169d5148264971e5381426496a2cb9",
-      "head_subject": "Document the configuration page and configuration values of extensions (#9717)",
+      "head": "ffc6ace257967472e0dae02f9dc6fcb3f6710014",
+      "head_subject": "API: Do not skip an article when paging past one that left the stream (#9727)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -272,6 +272,7 @@
     "jnv/lists",
     "johe123qwe/github-trending",
     "jqueryscript/awesome-claude-code",
+    "jutsuhq/open-source-higgsfield",
     "jxzzlfh/awesome-stars",
     "jyyang621/DailyArXiv",
     "kaixinbaba/awesome-rea",

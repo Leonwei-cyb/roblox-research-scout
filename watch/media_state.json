@@ -1,6 +1,5 @@
 {
   "seen": [
-    "dca70d5bb7de763796915076",
     "9879cb46d820c5be04e6de67",
     "209748c51fc66dff6229e9f3",
     "7dda97f39e8fb2a6872230c9",
@@ -3999,7 +3998,8 @@
     "8f7694e5c81eb45abc977822",
     "345353ed0ce667828daf135f",
     "16a00c2294bbf973cb2a2164",
-    "4ef133505e55a16893336201"
+    "4ef133505e55a16893336201",
+    "282cf0fd87a03e1507950cc2"
   ],
   "items": [
     {
@@ -4216,6 +4216,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/for-hire-roblox-game-tester-long-term-one-time-playtests/5021471.rss",
       "id": "345353ed0ce667828daf135f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to Playtest a game for users under 16 in Australia",
+      "url": "https://devforum.roblox.com/t/how-to-playtest-a-game-for-users-under-16-in-australia/5021551",
+      "published": "2026-12-07",
+      "excerpt": "Hello, I am Planey and I am onto the testing stage for my roblox game that I want to test with my friends who are all under 16. To allow early playtesters to a roblox game, you would either need to add a trusted friend or similar ages. However, in the image below, I can’t add a user since it says “C",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-playtest-a-game-for-users-under-16-in-australia/5021551.rss",
+      "id": "282cf0fd87a03e1507950cc2"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11172,18 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/my-roblox-studio-camera-is-super-slow/5003110.rss",
       "id": "b841c146347f8ce4748ef65e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Make MarketplaceService:PromptCollectiblesPurchase available for developers to use",
-      "url": "https://devforum.roblox.com/t/make-marketplaceservicepromptcollectiblespurchase-available-for-developers-to-use/5003728",
-      "published": "2026-11-24",
-      "excerpt": "As a Roblox developer, it is currently too difficult to let players purchase a specific resale listing of a Limited or UGC Limited item in a game. I’m making a game which has a feature that lets players filter an item’s resale listings by things such as lowest serial, highest serial and price. While",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/make-marketplaceservicepromptcollectiblespurchase-available-for-developers-to-use/5003728.rss",
-      "id": "b6e8feb5b9422e3a6b8ab569"
     }
   ]
 }

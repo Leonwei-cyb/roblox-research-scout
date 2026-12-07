@@ -7,8 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Asset with missing/duplicate versions](https://devforum.roblox.com/t/asset-with-missingduplicate-versions/5021526)** · Roblox Developer Forum latest · 2026-12-07
-  - Feed excerpt: This asset seems to have duplicate/missing versions: https://create.roblox.com/store/asset/913402848/Mocap-Walk When querying /assets/v1/assets/{assetId}/versions ( curl "https://apis.roblox.com/assets/v1/assets/913402848/versions?maxPageSi
+- **[How to Playtest a game for users under 16 in Australia](https://devforum.roblox.com/t/how-to-playtest-a-game-for-users-under-16-in-australia/5021551)** · Roblox Developer Forum latest · 2026-12-07
+  - Feed excerpt: Hello, I am Planey and I am onto the testing stage for my roblox game that I want to test with my friends who are all under 16. To allow early playtesters to a roblox game, you would either need to add a trusted friend or similar ages. Howe
 
 ---
 
