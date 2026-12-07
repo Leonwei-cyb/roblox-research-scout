@@ -1,9 +1,5 @@
 {
   "seen": [
-    "5bc105c93aa5b8796d822700",
-    "6bd48b4ff62f55ca9c40c57f",
-    "55402689e39194d4a331c8eb",
-    "599483fb404c373e6eafa3ed",
     "b8263a4eca8e4de7cd6bb4df",
     "0e08852c769827e06ed87a2b",
     "1b9c9767c275290c480a57bb",
@@ -3999,7 +3995,11 @@
     "7727049b483ae38cc7e1e67c",
     "d1bed5f02a313f54675eeb56",
     "b0aa5f83795e429474ee88b5",
-    "7d143110293d45b686b98e7a"
+    "7d143110293d45b686b98e7a",
+    "3227aa523400aec8e1707e7e",
+    "eeb26b3c14f046a8511eeb3f",
+    "057470ce6333731623ccdb06",
+    "e87d3cfcd3fd3fd1feb153dd"
   ],
   "items": [
     {
@@ -4025,6 +4025,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/critical-2fa-account-recovery-flaw-allowing-attackers-to-bypass-2fa-via-past-billing-email/5021167.rss",
       "id": "f38bd90f9f69c82f7fa18046"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "TextChatService API Takedown",
+      "url": "https://devforum.roblox.com/t/textchatservice-api-takedown/5021861",
+      "published": "2026-12-07",
+      "excerpt": "This is completely unbelievable. I am not able to fix my game because my game had been taken down due to TextChatService API. I have appealed and I am not able to edit my game at all A violation like this should not immediately lead to a game being taken down. Instead should keep notifying devs to T",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/textchatservice-api-takedown/5021861.rss",
+      "id": "eeb26b3c14f046a8511eeb3f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Open Cloud API Key Management on Mobile",
+      "url": "https://devforum.roblox.com/t/open-cloud-api-key-management-on-mobile/5021796",
+      "published": "2026-12-07",
+      "excerpt": "Hello Roblox Team, I would like to request full Open Cloud API Key Management functionality on the mobile Creator Dashboard. Please allow mobile users to: - Create and view API keys. - Edit API key permissions and access scopes. - Configure expiration dates. - Revoke or delete API keys. Many develop",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-cloud-api-key-management-on-mobile/5021796.rss",
+      "id": "e87d3cfcd3fd3fd1feb153dd"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4057,7 +4081,7 @@
       "title": "Bodysuits - structure etc",
       "url": "https://devforum.roblox.com/t/bodysuits-structure-etc/5021745",
       "published": "2026-12-07",
-      "excerpt": "So I am looking into bodysuits and trying to reverse engineer a bird suit on the store. I have these errors on it. It seems to work ok in studio but there are cage errors and i wanted to know how these errors appear if it is already on the store. Thanks. 5 posts - 2 participants Read full topic",
+      "excerpt": "So I am looking into bodysuits and trying to reverse engineer a bird suit on the store. I have these errors on it. It seems to work ok in studio but there are cage errors and i wanted to know how these errors appear if it is already on the store. Thanks. 6 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/bodysuits-structure-etc/5021745.rss",
       "id": "d1bed5f02a313f54675eeb56"
@@ -4329,6 +4353,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Reduced exposure",
+      "url": "https://devforum.roblox.com/t/reduced-exposure/5021863",
+      "published": "2026-12-07",
+      "excerpt": "I made a Roblox wrapped type of game, I was the first to make it in I think October, and since then other games are copying my style. Roblox recently put this label on my game “Your experience has reduced exposure across Home, Search, and Charts” Is there any staff on this forum who can look at this",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/reduced-exposure/5021863.rss",
+      "id": "3227aa523400aec8e1707e7e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How to Playtest a game for users under 16 in Australia",
       "url": "https://devforum.roblox.com/t/how-to-playtest-a-game-for-users-under-16-in-australia/5021551",
       "published": "2026-12-07",
@@ -4384,6 +4420,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/animatedtext-v3-advanced-text-animation-engine-for-roblox/5021488.rss",
       "id": "091cd1023f0ebdd1995c8070"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Lekt: A... functional(?) system for a 3rd boolean state",
+      "url": "https://devforum.roblox.com/t/lekt-a-functional-system-for-a-3rd-boolean-state/5021847",
+      "published": "2026-12-07",
+      "excerpt": "so after getting inspiration from this wonderful topic: https://devforum.roblox.com/t/3rd-boolean-state/5021558 On another topic luau could use a 3rd bool value alongside true and false, called “lekt” thought it’d be a good idea [1] to setup a 3rd boolean state system but like actually… ignoring the",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/lekt-a-functional-system-for-a-3rd-boolean-state/5021847.rss",
+      "id": "057470ce6333731623ccdb06"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11136,54 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/for-hire-snwmn-gameplay-backend-luau-scripter-5-years-experience/5004177.rss",
       "id": "3207adb57d789c7c7b27c156"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How I use Claude + Obsidian to make Roblox Games (and Money) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbHZTS3VjcTBUc3pjSmtUbUt2eWpUX3NIbE12czVnN29LbHQzc1VaNENFcENaWkNTNlhTc01RWVg0dXF6THplZ000Y3FlLWxHMGF6aTdn?oc=5",
-      "published": "2026-11-25",
-      "excerpt": "How I use Claude + Obsidian to make Roblox Games (and Money) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "2fe22444b53ea057aac63f75"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Payment Account Unable to be Created for Group AD Credit",
-      "url": "https://devforum.roblox.com/t/payment-account-unable-to-be-created-for-group-ad-credit/5004051",
-      "published": "2026-11-25",
-      "excerpt": "I am unable to use robux for group ad credit; for some reason I am unable to hit the button save. How do I fix this?? Expected behavior I should be able to set up a group ad payment account with the save button actually working. Page URL: https://create.roblox.com/advertise/create 1 post - 1 partici",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/payment-account-unable-to-be-created-for-group-ad-credit/5004051.rss",
-      "id": "23bd4a0ae79e29360f18396b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Hiring] Lead Roblox Developer | Lead Your Own Game at Cinnamon",
-      "url": "https://devforum.roblox.com/t/hiring-lead-roblox-developer-lead-your-own-game-at-cinnamon/5004628",
-      "published": "2026-11-25",
-      "excerpt": "About Us Sup. We’re Cinnamon Software, the independent Roblox studio behind LifeTogether (4B+ visits), BlockSpin (1.3B+) and BayView (600M+) . Our latest game, DRIVE: Highway , has already reached 12.3M+ visits since launching over a month ago. We own our games and use their success to fund what we ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/hiring-lead-roblox-developer-lead-your-own-game-at-cinnamon/5004628.rss",
-      "id": "1f8256ee1f62928047833811"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Chat Translation is Translating Random Words",
-      "url": "https://devforum.roblox.com/t/chat-translation-is-translating-random-words/5004046",
-      "published": "2026-11-25",
-      "excerpt": "The automatic chat translation has started translating stuff into random words and sentences that usually have nothing to do with the original message. After testing a bunch of random words, I have a listed the ones that I found that were weirdly translated (you can test these yourself ingame, just ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/chat-translation-is-translating-random-words/5004046.rss",
-      "id": "0f1a9273d8167c747de85cde"
     }
   ]
 }

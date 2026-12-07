@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 592,
+  "unique_posts": 591,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -1291,19 +1291,6 @@
         "tools and performance"
       ],
       "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5004051:1",
-      "url": "https://devforum.roblox.com/t/payment-account-unable-to-be-created-for-group-ad-credit/5004051",
-      "title": "Payment Account Unable to be Created for Group AD Credit",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-25",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3021,8 +3008,8 @@
     },
     {
       "key": "devforum:5021796:1",
-      "url": "https://devforum.roblox.com/t/feature-request-open-cloud-api-key-management-on-mobile/5021796",
-      "title": "Feature Request: Open Cloud API Key Management on Mobile",
+      "url": "https://devforum.roblox.com/t/open-cloud-api-key-management-on-mobile/5021796",
+      "title": "Open Cloud API Key Management on Mobile",
       "source": "roblox-devforum-latest",
       "published": "2026-12-07",
       "kind": "devforum",
@@ -3608,19 +3595,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5004628:1",
-      "url": "https://devforum.roblox.com/t/hiring-lead-roblox-developer-lead-your-own-game-at-cinnamon/5004628",
-      "title": "[Hiring] Lead Roblox Developer | Lead Your Own Game at Cinnamon",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-25",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4783,14 +4757,16 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5004046:1",
-      "url": "https://devforum.roblox.com/t/chat-translation-is-translating-random-words/5004046",
-      "title": "Chat Translation is Translating Random Words",
+      "key": "devforum:5021847:1",
+      "url": "https://devforum.roblox.com/t/lekt-a-functional-system-for-a-3rd-boolean-state/5021847",
+      "title": "Lekt: A... functional(?) system for a 3rd boolean state",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-25",
+      "published": "2026-12-07",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -6763,6 +6739,28 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5021861:1",
+      "url": "https://devforum.roblox.com/t/textchatservice-api-takedown/5021861",
+      "title": "TextChatService API Takedown",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-07",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5021863:1",
+      "url": "https://devforum.roblox.com/t/reduced-exposure/5021863",
+      "title": "Reduced exposure",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-07",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz?oc=5",
       "title": "The Forest King (@FKDoodles) - X",
@@ -6988,17 +6986,6 @@
       "title": "New Tundra Bug Eternal Egg💀#skidgaming #roblox #StealAnEgg - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-11-29",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5nbHZTS3VjcTBUc3pjSmtUbUt2eWpUX3NIbE12czVnN29LbHQzc1VaNENFcENaWkNTNlhTc01RWVg0dXF6THplZ000Y3FlLWxHMGF6aTdn",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbHZTS3VjcTBUc3pjSmtUbUt2eWpUX3NIbE12czVnN29LbHQzc1VaNENFcENaWkNTNlhTc01RWVg0dXF6THplZ000Y3FlLWxHMGF6aTdn?oc=5",
-      "title": "How I use Claude + Obsidian to make Roblox Games (and Money) - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-11-25",
       "kind": "index-only",
       "signals": [],
       "score": 0,
