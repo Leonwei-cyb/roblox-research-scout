@@ -1,8 +1,8 @@
 # Public research feed coverage
 
-Feeds read successfully: 14
+Feeds read successfully: 16
 Feeds unavailable: 2
-Feeds deferred (temporary cooldown): 3
+Feeds deferred (temporary cooldown): 1
 
 Availability is not guaranteed for public Reddit, third-party indexed searches or YouTube feeds.
 
@@ -18,16 +18,16 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 - x-ui: 3
 - brock-ig-reels: 12
 - brock-tiktok: 5
+- brock-x: 0
+- roblox-animation-showcases: 0
 - tizzy-roblox-design: 0
-- syphodev-claude: 11
+- syphodev-claude: 12
 - youtube-UCjiPEaapiHbJMoAdi_L8fNA: 12
 - youtube-UCl-BrQMfynC7mpPDsg6MqlQ: 12
 
 ## Deferred feeds — retry after temporary cooldown
 
-- brock-x: HTTP 429
 - reddit-robloxdev: HTTP 429
-- roblox-animation-showcases: HTTP 429
 
 ## Failures (not silently skipped)
 

@@ -1,7 +1,5 @@
 {
   "seen": [
-    "192b380a2b6ae391149c9a37",
-    "9baec534bdc702e1c8d0d7f0",
     "5587c6caafd4b1600cea3105",
     "1d9d5d30715061dd3f6cd500",
     "25f4cbea56ed9ac7bdee7822",
@@ -3999,7 +3997,9 @@
     "40b6936e8c70e1c62b437651",
     "c41d4fd102c03904e6e6a98e",
     "fefa03aef86b51deeb4c0667",
-    "dc37c6e6982ae4c2b4f9e2c4"
+    "dc37c6e6982ae4c2b4f9e2c4",
+    "811d90337e57bcba342092e5",
+    "aa4988b308fd52a1af99c7cf"
   ],
   "items": [
     {
@@ -4096,6 +4096,18 @@
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "af4d32c5bdf940a041eb633f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Why is my Roblox built-in screen rec , makes the video input to be very smaller on Android",
+      "url": "https://devforum.roblox.com/t/why-is-my-roblox-built-in-screen-rec-makes-the-video-input-to-be-very-smaller-on-android/5021397",
+      "published": "2026-12-07",
+      "excerpt": "I have testing some several games by using the capture button to record some games on my android device, and the video input looks so small with a huge black bar that takes a lot of space. This has never happened to me. This is from the block game mode 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/why-is-my-roblox-built-in-screen-rec-makes-the-video-input-to-be-very-smaller-on-android/5021397.rss",
+      "id": "811d90337e57bcba342092e5"
     },
     {
       "source": "roblox-devforum-latest",
@@ -9771,6 +9783,18 @@
       "id": "af681761f86fd732ca99fa4b"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How To Connect Claude To Roblox Studio Is There An Easier Way - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SMUpIRFd4UVoxMGtPeVhJU0pPT1U2a0dQR0FFLUhTRkZyQzNGZFhQb2RGTWZqenJFZDU1YWhEYTI2WEdIb1BwRnFOVnFJUWppOVRMbGlB?oc=5",
+      "published": "2026-11-27",
+      "excerpt": "How To Connect Claude To Roblox Studio Is There An Easier Way YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "aa4988b308fd52a1af99c7cf"
+    },
+    {
       "source": "brock-ig-reels",
       "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
       "category": "Roblox creator / Steal An Egg",
@@ -11160,30 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/animations-unable-to-reach-keyframes-certain-events-sometimes/5003569.rss",
       "id": "8830bceb74124f58e16aaa04"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[HIRING] Indigo VC — Roblox Luau Developer (Remote)",
-      "url": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-roblox-luau-developer-remote/5003129",
-      "published": "2026-11-24",
-      "excerpt": "Indigo VC works on new and established Roblox games. You’ll write Luau, build gameplay mechanics and ship improvements in live titles. Remote · Full-time What you’ll do Prototype new gameplay ideas in Roblox Studio. Implement game logic and mechanics in Luau. Develop and release updates for live Rob",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-roblox-luau-developer-remote/5003129.rss",
-      "id": "7d135a41bb01e2fa17f38eb1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "This downhill cart racing game has poor replayability, what can be done?",
-      "url": "https://devforum.roblox.com/t/this-downhill-cart-racing-game-has-poor-replayability-what-can-be-done/5003726",
-      "published": "2026-11-24",
-      "excerpt": "Downhill Rush | Play on Roblox Players play a 1st race but then don’t want to play a 2nd one. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/this-downhill-cart-racing-game-has-poor-replayability-what-can-be-done/5003726.rss",
-      "id": "764f0fd9230913350564d688"
     }
   ]
 }

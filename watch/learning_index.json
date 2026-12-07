@@ -604,20 +604,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5003129:1",
-      "url": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-roblox-luau-developer-remote/5003129",
-      "title": "[HIRING] Indigo VC — Roblox Luau Developer (Remote)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-24",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5003569:1",
       "url": "https://devforum.roblox.com/t/animations-unable-to-reach-keyframes-certain-events-sometimes/5003569",
       "title": "Animations unable to reach keyframes & certain events sometimes",
@@ -3673,19 +3659,6 @@
       "key": "devforum:5002737:1",
       "url": "https://devforum.roblox.com/t/lumis-untitled-pvp-game/5002737",
       "title": "Lumi's untitled pvp game",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-24",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5003726:1",
-      "url": "https://devforum.roblox.com/t/this-downhill-cart-racing-game-has-poor-replayability-what-can-be-done/5003726",
-      "title": "This downhill cart racing game has poor replayability, what can be done?",
       "source": "roblox-devforum-latest",
       "published": "2026-11-24",
       "kind": "devforum",
@@ -6820,6 +6793,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5021397:1",
+      "url": "https://devforum.roblox.com/t/why-is-my-roblox-built-in-screen-rec-makes-the-video-input-to-be-very-smaller-on-android/5021397",
+      "title": "Why is my Roblox built-in screen rec , makes the video input to be very smaller on Android",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-07",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz?oc=5",
       "title": "The Forest King (@FKDoodles) - X",
@@ -7083,6 +7067,19 @@
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9SMUpIRFd4UVoxMGtPeVhJU0pPT1U2a0dQR0FFLUhTRkZyQzNGZFhQb2RGTWZqenJFZDU1YWhEYTI2WEdIb1BwRnFOVnFJUWppOVRMbGlB",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SMUpIRFd4UVoxMGtPeVhJU0pPT1U2a0dQR0FFLUhTRkZyQzNGZFhQb2RGTWZqenJFZDU1YWhEYTI2WEdIb1BwRnFOVnFJUWppOVRMbGlB?oc=5",
+      "title": "How To Connect Claude To Roblox Studio Is There An Easier Way - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-11-27",
+      "kind": "index-only",
+      "signals": [
+        "tools and performance"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
