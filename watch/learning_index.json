@@ -1294,19 +1294,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5003110:1",
-      "url": "https://devforum.roblox.com/t/my-roblox-studio-camera-is-super-slow/5003110",
-      "title": "My Roblox Studio camera is super slow",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-24",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5003206:1",
       "url": "https://devforum.roblox.com/t/script-analysis-does-not-update-dependent-scripts/5003206",
       "title": "Script analysis does not update dependent scripts",
@@ -4785,14 +4772,16 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5002736:1",
-      "url": "https://devforum.roblox.com/t/microprofiler-info-explorer-web-tool-to-explore-microprofiler-tags/5002736",
-      "title": "MicroProfiler Info Explorer - Web Tool to explore MicroProfiler Tags",
+      "key": "devforum:5021621:1",
+      "url": "https://devforum.roblox.com/t/robloxs-games-are-copylocked/5021621",
+      "title": "Roblox's games are copylocked",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-24",
+      "published": "2026-12-07",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -6978,6 +6967,19 @@
       "kind": "index-only",
       "signals": [
         "tools and performance"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5XLUpQODRRQmJlZFVYLXpfSzFGUWt1Z2t1QkdDMzNvc1U0RWktRVVyeGlZMG9qb29JX3UtdEM3UlNTZXJMN0o2aENxTkIycHVQODFkR213",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XLUpQODRRQmJlZFVYLXpfSzFGUWt1Z2t1QkdDMzNvc1U0RWktRVVyeGlZMG9qb29JX3UtdEM3UlNTZXJMN0o2aENxTkIycHVQODFkR213?oc=5",
+      "title": "Best secret admin abuse today sunday in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-07",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"

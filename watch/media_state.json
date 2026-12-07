@@ -1,7 +1,5 @@
 {
   "seen": [
-    "9879cb46d820c5be04e6de67",
-    "209748c51fc66dff6229e9f3",
     "7dda97f39e8fb2a6872230c9",
     "24c7b025643160f8e997699c",
     "47e948d91a415ab2c13d9dc2",
@@ -3999,7 +3997,9 @@
     "345353ed0ce667828daf135f",
     "16a00c2294bbf973cb2a2164",
     "4ef133505e55a16893336201",
-    "282cf0fd87a03e1507950cc2"
+    "282cf0fd87a03e1507950cc2",
+    "b19feb641fba68af0a4dc997",
+    "13f5123f9fb5a2f0f2b84895"
   ],
   "items": [
     {
@@ -4096,6 +4096,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ad-campaign-says-inactive-when-the-game-is-public/5021280.rss",
       "id": "b574af9888279b82bcca1af6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox's games are copylocked",
+      "url": "https://devforum.roblox.com/t/robloxs-games-are-copylocked/5021621",
+      "published": "2026-12-07",
+      "excerpt": "Many classic games created by the “Roblox” account have always been open source (uncopylocked), but during “The Hunt: Roblox 20” event, a few classics were made closed source (copylocked), probably so that people couldn’t read scripts related to the secret badge quests while the event was ongoing. T",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/robloxs-games-are-copylocked/5021621.rss",
+      "id": "b19feb641fba68af0a4dc997"
     },
     {
       "source": "brock-tiktok",
@@ -4252,6 +4264,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-open-world-apocalypse-survival-game/5021434.rss",
       "id": "15a0ab11de3a595aa0b4b41b"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "Best secret admin abuse today sunday in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XLUpQODRRQmJlZFVYLXpfSzFGUWt1Z2t1QkdDMzNvc1U0RWktRVVyeGlZMG9qb29JX3UtdEM3UlNTZXJMN0o2aENxTkIycHVQODFkR213?oc=5",
+      "published": "2026-12-07",
+      "excerpt": "Best secret admin abuse today sunday in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "13f5123f9fb5a2f0f2b84895"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11160,30 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/hiring-indigo-vc-%E2%80%94-acquisition-executive-%E2%80%94-roblox-games-remote/5003124.rss",
       "id": "ca029949b3f3e13f47ffaa4b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "MicroProfiler Info Explorer - Web Tool to explore MicroProfiler Tags",
-      "url": "https://devforum.roblox.com/t/microprofiler-info-explorer-web-tool-to-explore-microprofiler-tags/5002736",
-      "published": "2026-11-24",
-      "excerpt": "I hand-crafted this Website Tool here https://rbx-pages.github.io/rbx-microprofiler-info/ . This website let’s you explore, Tokens, Groups and Labels, and you can share links to your friends. There’s nothing really much to explain. The point is that you can explore buttons and find out what the webs",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/microprofiler-info-explorer-web-tool-to-explore-microprofiler-tags/5002736.rss",
-      "id": "bc7caeea7a5a75b902a6742b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "My Roblox Studio camera is super slow",
-      "url": "https://devforum.roblox.com/t/my-roblox-studio-camera-is-super-slow/5003110",
-      "published": "2026-11-24",
-      "excerpt": "My Roblox Studio camera moves super slowly, I tried disabling the new camera movement beta feature but it didn’t fix the issue. I checked if I was pressing shift but I wasn’t, and when I pressed it the camera got even slower. 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/my-roblox-studio-camera-is-super-slow/5003110.rss",
-      "id": "b841c146347f8ce4748ef65e"
     }
   ]
 }
