@@ -2,9 +2,9 @@
 
 Problem-first GitHub search, one bounded run. Not full GitHub coverage: GitHub search returns at most 15 results per query here, ranked by GitHub's own relevance.
 
-- Run: 2026-12-07T02:38:50Z (local)
+- Run: 2026-12-07T08:48:49Z (local)
 - API calls: 51 total (graphql 7, rest 44)
-- Distinct repos found: 274; inspected: 12
+- Distinct repos found: 273; inspected: 12
 
 ## Rediscovery check (known repos were NOT used as search input)
 

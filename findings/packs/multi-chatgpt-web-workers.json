@@ -275,7 +275,7 @@
         "extension host permissions",
         "chrome tabs/scripting API"
       ],
-      "days_since_commit": 27,
+      "days_since_commit": 28,
       "evidence": [
         "https://github.com/TED-H-com/multi-ai-chat/tree/ed7953d0d634caf148376e89a432222f32cc44b7",
         "https://github.com/TED-H-com/multi-ai-chat/blob/ed7953d0d634caf148376e89a432222f32cc44b7/README.md",
@@ -369,7 +369,7 @@
         "chrome tabs/scripting API",
         "drives the chat page DOM"
       ],
-      "days_since_commit": 135,
+      "days_since_commit": 136,
       "evidence": [
         "https://github.com/creosB/AI-Side-Panel-Extension/tree/e3935eb3342523f9a1bf259edda8f80dd8bc5fdd",
         "https://github.com/creosB/AI-Side-Panel-Extension/blob/e3935eb3342523f9a1bf259edda8f80dd8bc5fdd/README.md",
@@ -418,7 +418,7 @@
         "extension host permissions",
         "authenticated web session wording"
       ],
-      "days_since_commit": 43,
+      "days_since_commit": 44,
       "evidence": [
         "https://github.com/SillySerpent/Dichrome/tree/8fac1617d1352f62ecf1e32f3ccc8afe690946b6",
         "https://github.com/SillySerpent/Dichrome/blob/8fac1617d1352f62ecf1e32f3ccc8afe690946b6/README.md",
@@ -515,7 +515,7 @@
         "content scripts on chat sites",
         "extension host permissions"
       ],
-      "days_since_commit": 87,
+      "days_since_commit": 88,
       "evidence": [
         "https://github.com/NateBJones-Projects/OB1/tree/238df6cefd307745d1fe49d10b96797903bf25ac",
         "https://github.com/NateBJones-Projects/OB1/blob/238df6cefd307745d1fe49d10b96797903bf25ac/README.md",
@@ -620,7 +620,7 @@
         "chrome tabs/scripting API",
         "authenticated web session wording"
       ],
-      "days_since_commit": 198,
+      "days_since_commit": 199,
       "evidence": [
         "https://github.com/keyonzeng/prompt_ark/tree/8d4c1b36fd11bc0cf653c3b95cbca276c9c95ccb",
         "https://github.com/keyonzeng/prompt_ark/blob/8d4c1b36fd11bc0cf653c3b95cbca276c9c95ccb/README.md",
@@ -666,7 +666,7 @@
         "browser automation dependency: playwright",
         "authenticated web session wording"
       ],
-      "days_since_commit": 1,
+      "days_since_commit": 2,
       "evidence": [
         "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/6927eee5c8d460b17bf44c05915d15ca9bd94098",
         "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/6927eee5c8d460b17bf44c05915d15ca9bd94098/README.md",
@@ -705,7 +705,7 @@
       "repo_id": 793375104,
       "search_rank": 1,
       "sha": "6927eee5c8d460b17bf44c05915d15ca9bd94098",
-      "stars": 147092,
+      "stars": 147112,
       "suggested_owner": "Wheel",
       "tests_found": 91,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
@@ -748,7 +748,7 @@
       "repo_id": 658928958,
       "search_rank": 0,
       "sha": "5823000cfc7ce4f4d30b291503eeedd0441a9510",
-      "stars": 189399,
+      "stars": 189427,
       "suggested_owner": null,
       "tests_found": 22,
       "url": "https://github.com/ollama/ollama",
@@ -758,7 +758,7 @@
       "api_evidence": [],
       "audited_elsewhere": null,
       "browser_evidence": [],
-      "days_since_commit": 3,
+      "days_since_commit": 4,
       "evidence": [
         "https://github.com/kyrolabs/awesome-agents/tree/187661b5798400f00a825d60a7665b0e93a0f0b9",
         "https://github.com/kyrolabs/awesome-agents/blob/187661b5798400f00a825d60a7665b0e93a0f0b9/README.md"
@@ -824,7 +824,7 @@
     }
   ],
   "coverage_note": "GitHub search relevance, one page per query; not full GitHub coverage.",
-  "distinct_repos_found": 274,
+  "distinct_repos_found": 273,
   "known_relevant": [
     {
       "found_by": [
@@ -921,7 +921,7 @@
       "words": "agent session manager"
     }
   ],
-  "run_at": "2026-12-07T02:38:50Z",
+  "run_at": "2026-12-07T08:48:49Z",
   "schema": 1,
   "searches": [
     {

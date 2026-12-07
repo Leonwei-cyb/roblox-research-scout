@@ -3,9 +3,9 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-07T02:40:37Z (local, ok)
-- Repos tracked: 406; adopt 0, needs-test 222, reject 184
-- Actionable backlog: 207
+- Last run: 2026-12-07T08:50:32Z (local, ok)
+- Repos tracked: 405; adopt 0, needs-test 222, reject 183
+- Actionable backlog: 208
 - Feed health: ok 38
 - Coverage: polling snapshots every few hours, **not** continuous.
 
@@ -13,8 +13,8 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 
 - **Wheel** · score 100 · [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile/tree/e40f12bd97f1ec062f46a052167c4549dc050a22)
   - Pin 1llu50ry/Decompile@​e40f12b, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-- **Wheel** · score 100 · [23blocks-OS/ai-maestro](https://github.com/23blocks-OS/ai-maestro/tree/87f95cf27d181846080e861490b27b1a8f10b494)
-  - Pin 23blocks-OS/ai-maestro@​87f95cf, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+- **Wheel** · score 100 · [23blocks-OS/ai-maestro](https://github.com/23blocks-OS/ai-maestro/tree/d77af98e28c2c7d9a5a985562dfcdecd1ca365f0)
+  - Pin 23blocks-OS/ai-maestro@​d77af98, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [777genius/universal-agent-plugins](https://github.com/777genius/universal-agent-plugins/tree/8aa286fc94e4381bdf79694f4258ca609d84e282)
   - Pin 777genius/universal-agent-plugins@​8aa286f, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [agent-sh/agentsys](https://github.com/agent-sh/agentsys/tree/523854f14149d98245ec4f67f91824a19957c498)
@@ -38,15 +38,15 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 
 ## Changes this run
 
-- Issue updated: open-mercato/cezar #1923 Fix: files the agent links in chat are unreachable when gitignored, and the agent repeats the dead l
-- Issue updated: open-mercato/cezar #893 Pi model picker shows stale hard-coded presets
-- Issue updated: open-mercato/cezar #2694 Fix: update the docs site DOMPurify lock to 3.5.0
-- Issue updated: obra/superpowers #2772 subagent-driven-development: respect the parent model as a hard ceiling when selecting subagents
+- Issue updated: open-mercato/cezar #1988 Automations agent time counts time a run spends parked in 'waiting' as agent execution
+- Issue updated: open-mercato/cezar #1957 Fix: automation agent time includes queue wait and drops retained history
+- Issue updated: open-mercato/cezar #1956 Dashboard rows: label monitoring hand-offs like the sidebar \(follow-up to \#1945\)
+- Issue updated: open-mercato/cezar #1945 Fix: monitoring handoffs appear as unanswered questions in Needs you
+- Issue updated: open-mercato/cezar #1959 Fix: Dashboard exposes raw automation UUIDs while names load or definitions are removed
+- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
 - New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #3200 Support video/audio content in prompt command
-- Issue updated: earendil-works/pi #12292 Let extension pickers opt out of reporting OSC 7501 "blocked"
-- Issue updated: earendil-works/pi #10702 fix\(coding-agent\): llama.cpp provider misses graded reasoning\_effort and drops thinking on unload
-- Issue updated: earendil-works/pi #8810 Extension-registered providers: fresh sessions intermittently ignore defaultProvider/defaultModel an
+- Issue updated: earendil-works/pi #11055 pi-durable: let beforeRequest reject a request
+- Issue updated: ComposioHQ/awesome-claude-skills #2545 Add better-prompt to Development & Code Tools
 - New candidate: OpenHands/OpenHands (reject)
 - New candidate: modelcontextprotocol/servers (reject)
 - New candidate: anthropics/claude-code (reject)
@@ -63,10 +63,10 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 - Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
 - Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
 - Release: midasmatterhorn/artcraft-skills v1.0.6 to v2.1.7
-- Release: oil-oil/oil-ui v0.33.4 to v0.35.0
-- Release: openartifactsai/open-artifacts v0.25.0 to v0.25.1
+- Release: oil-oil/oil-ui v0.33.4 to v0.35.1
+- Issue updated: oil-oil/oil-ui #43 python PySide6 设计界面支持
+- Release: openartifactsai/open-artifacts v0.25.1 to v0.25.2
 - Issue updated: openartifactsai/open-artifacts #133 Orca 插件支持 Remote Orca Server 的工作区（agent 跑在 paired 远程服务器上）
-- Release: phuryn/mini-harness v1.0.5 to v1.4.0
-- Release: po4erk91/thread-keeper v0.30.2 to v0.30.3
+- Release: phuryn/mini-harness v1.0.5 to v1.5.0
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
