@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "b2829af364e8ce32b853c2b67984caa9cfed83a5",
-      "head_subject": "Fix custom DATA_PATH (#9734)",
+      "head": "9db91d943f8e0425a08598dda69271ca2d95861b",
+      "head_subject": "Docker: Remove the unused PHP 8.4 OPcache from the Alpine image (#9738)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "f536f3fbc677a337131b7cb174a858070bf26a96",
+      "head": "ca994f50bd144775a0b8c7d746843336f0503537",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.339",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "713422e17318b56362db2ff28fba29cdcf394ab2",
-      "head_subject": "feat: a watch step's page, with its runs and settings (#213)",
+      "head": "4c3f6da52df5815ced8fa61d82b8efb5a88bdbfb",
+      "head_subject": "feat: outcome tabs on a step's page, and each count links to its tab (#214)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "07bf76bd3dc4d6d28f7bbabeb1aa1391b42f0721",
-      "head_subject": "openai: keep assistant text in responses with tool calls (#20182)",
+      "head": "f613e3a1b1c2d2331de3c916171889c971f86ccb",
+      "head_subject": "MLX, MLX-C: version bump (#20283)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",

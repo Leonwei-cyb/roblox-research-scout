@@ -6,14 +6,12 @@ Links and metadata collected; original social videos are NOT automatically playe
 |---|---:|
 | Saved source entries | 600 |
 | Original media URLs | 24 |
-| Indexed redirects, original unknown | 51 |
-| Failed feeds | 5 |
+| Indexed redirects, original unknown | 50 |
+| Failed feeds | 3 |
 
 ## Failures to resolve
 
-- brock-tiktok: HTTP 429
 - reddit-robloxstudio: HTTP 429
-- roblox-animation-showcases: HTTP 429
 - reddit-robloxdev: HTTP 404
 - youtube-UC1g8RAPLVidtYUzZFFiX2GA: HTTP 404
 

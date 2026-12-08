@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 591,
+  "unique_posts": 590,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -632,34 +632,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5006356:1",
-      "url": "https://devforum.roblox.com/t/im-an-advanced-lua-scripter-lf-worldbuilders-rev-share-project/5006356",
-      "title": "[i'm an advanced lua scripter] lf worldbuilders - rev share project",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5006756:1",
-      "url": "https://devforum.roblox.com/t/3-menus-get-cut-off-when-in-studio-assistant/5006756",
-      "title": "3 Menus Get Cut Off When In Studio Assistant",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5007428:1",
       "url": "https://devforum.roblox.com/t/npc-dialogue-system-memory-leak/5007428",
       "title": "NPC dialogue system memory leak?",
@@ -1266,6 +1238,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5023613:1",
+      "url": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613",
+      "title": "[Early Access Program] Build Motion Controls with the Input Action System",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "building and purchases"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5006091:1",
       "url": "https://devforum.roblox.com/t/burry-flickering-dots-in-studio-viewport-on-macos/5006091",
       "title": "Burry Flickering Dots in Studio Viewport on MacOS",
@@ -1279,19 +1265,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5006146:1",
-      "url": "https://devforum.roblox.com/t/can-roblox-please-review-my-games-moderation-ys-game-removed-for-sexual-content/5006146",
-      "title": "Can Roblox Please Review My Game's Moderation? (YS Game Removed for Sexual Content)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5006193:1",
       "url": "https://devforum.roblox.com/t/identical-summary-strings-for-runserviceheartbeat-and-runservicepostsimulation-cause-misleading-studio-autocomplete-tooltips/5006193",
       "title": "Identical summary strings for RunService.Heartbeat and RunService.PostSimulation cause misleading Studio autocomplete tooltips",
@@ -1300,32 +1273,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5006510:1",
-      "url": "https://devforum.roblox.com/t/roblox-studio-crashes-at-random/5006510",
-      "title": "Roblox Studio crashes at random",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5006533:1",
-      "url": "https://devforum.roblox.com/t/melee-x-first-person-melee-pvp-beta-just-opened-feedback-wanted/5006533",
-      "title": "Melee X: first-person melee PvP, beta just opened, feedback wanted",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3007,6 +2954,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5023675:1",
+      "url": "https://devforum.roblox.com/t/idle-mower-template/5023675",
+      "title": "Idle Mower Template",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [
+        "economy and income"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023701:1",
+      "url": "https://devforum.roblox.com/t/we-need-the-ability-to-draw-interactablescriptable-zones/5023701",
+      "title": "We need the ability to draw Interactable/Scriptable \"Zones\"",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5007754:1",
       "url": "https://devforum.roblox.com/t/last-front-zombie/5007754",
       "title": "Last Front Zombie",
@@ -3385,6 +3358,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5023751:1",
+      "url": "https://devforum.roblox.com/t/something-like-oauth-but-for-games/5023751",
+      "title": "Something like OAuth but for games",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "player feedback and marketing"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:-_74i7eA5Xw",
       "url": "https://www.youtube.com/watch?v=-_74i7eA5Xw",
       "title": "My Bike Life! (Dream Game) | 24 Hour Stream INCOMING!",
@@ -3640,48 +3627,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5006100:1",
-      "url": "https://devforum.roblox.com/t/roblox-records-show-credential-related-activity-without-account-owner-notifications/5006100",
-      "title": "Roblox Records Show Credential-Related Activity Without Account Owner Notifications",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5006990:1",
-      "url": "https://devforum.roblox.com/t/http-requests-thru-httpservice-are-timing-out-on-and-off-seemingly-randomly/5006990",
-      "title": "HTTP requests thru HttpService are timing out on-and-off seemingly randomly",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5007037:1",
       "url": "https://devforum.roblox.com/t/will-i-get-banned-for-using-vpn-in-roblox/5007037",
       "title": "Will i get banned for using VPN in Roblox?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5007110:1",
-      "url": "https://devforum.roblox.com/t/innocent-audio-repeatedly-being-rejected-cannot-appeal/5007110",
-      "title": "Innocent audio repeatedly being rejected; cannot appeal",
       "source": "roblox-devforum-latest",
       "published": "2026-11-27",
       "kind": "devforum",
@@ -4811,13 +4759,26 @@
     },
     {
       "key": "devforum:5023566:1",
-      "url": "https://devforum.roblox.com/t/asset-manager-is-a-buggy-mess/5023566",
-      "title": "Asset Manager is a buggy mess",
+      "url": "https://devforum.roblox.com/t/asset-manager-uploads-not-appearing-general-search-issues/5023566",
+      "title": "Asset Manager uploads not appearing + general search issues",
       "source": "roblox-devforum-latest",
       "published": "2026-12-08",
       "kind": "devforum",
       "signals": [
         "animation and audio"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023716:1",
+      "url": "https://devforum.roblox.com/t/overlap-and-raycast-filters-hold-strong-references-to-objects-and-prevent-gc/5023716",
+      "title": "Overlap and Raycast filters hold strong references to objects and prevent GC",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4859,17 +4820,6 @@
       "key": "devforum:5006453:1",
       "url": "https://devforum.roblox.com/t/make-devforum-moderation-appeals-not-terrible/5006453",
       "title": "Make devforum moderation appeals not terrible",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5006599:1",
-      "url": "https://devforum.roblox.com/t/illusions-scalemanager-your-best-companion-for-better-scaled-text/5006599",
-      "title": "Illusion's ScaleManager, Your best companion for better scaled text!",
       "source": "roblox-devforum-latest",
       "published": "2026-11-27",
       "kind": "devforum",
@@ -6781,6 +6731,50 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5023631:1",
+      "url": "https://devforum.roblox.com/t/hiring-civbox-is-looking-for-an-artist/5023631",
+      "title": "[HIRING] CIVBOX is looking for an artist!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023695:1",
+      "url": "https://devforum.roblox.com/t/question-about-a-newer-updateparticles-microprofiler-tag-taking-up-alot-frametime/5023695",
+      "title": "Question about a newer \"UpdateParticles\" microprofiler tag taking up alot frametime",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023711:1",
+      "url": "https://devforum.roblox.com/t/impossible-to-update-game/5023711",
+      "title": "Impossible to update game",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023722:1",
+      "url": "https://devforum.roblox.com/t/rcc-rendered-my-avatar-with-issue-probably-unloaded-mesh-position-center-foot-and-hand-lower/5023722",
+      "title": "RCC-Rendered My Avatar With Issue Probably UnLoaded Mesh Position (Center Foot And Hand-Lower)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiQ0FVX3lxTE9kQmhyc19admVkYmJrbHVNZ09mNlo4S2hMcEZLc3NUeUZFaDh0Ylo4OTIwc1hlNGJscGR1aU9CdTN0SDg",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9kQmhyc19admVkYmJrbHVNZ09mNlo4S2hMcEZLc3NUeUZFaDh0Ylo4OTIwc1hlNGJscGR1aU9CdTN0SDg?oc=5",
       "title": "Acetul (@_acetul) - X",
@@ -7361,17 +7355,6 @@
       "signals": [
         "genres and successful loops"
       ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMibEFVX3lxTFBuWEhIVTl6bm1BM3lHa1NTMXhBWkxQVnpmY3oyOXFCa05vclFabjRlMEdRYi1zRVpzQTRBT0x0MEluOG9PWkt2UndvbmZ4Vzdnd3BobHhoSmM5aEFXV0FHNWdSalF6OWNkQTBzbQ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuWEhIVTl6bm1BM3lHa1NTMXhBWkxQVnpmY3oyOXFCa05vclFabjRlMEdRYi1zRVpzQTRBT0x0MEluOG9PWkt2UndvbmZ4Vzdnd3BobHhoSmM5aEFXV0FHNWdSalF6OWNkQTBzbQ?oc=5",
-      "title": "What’s hiding behind the Secret Door ❄️ #Roblox #StealanEgg - TikTok",
-      "source": "brock-tiktok",
-      "published": "2026-11-27",
-      "kind": "index-only",
-      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

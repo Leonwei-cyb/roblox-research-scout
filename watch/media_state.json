@@ -1,15 +1,5 @@
 {
   "seen": [
-    "f4513101e342a1d473669307",
-    "9e66bedc5d5608076ebb77bc",
-    "530af2816db8a1d231a53d02",
-    "8cd069dff03333af8cc83b02",
-    "b6a43b5242364151af03f0e4",
-    "70fbe8ac4798b10775799cb7",
-    "89a4d15160aba081a09e4792",
-    "bc87e044b7daedb184bd5630",
-    "11ca4a5229c16c508baaa28b",
-    "d65c54c7f416eb16e3f7114b",
     "cf583a5b9ef341259e30fbf9",
     "c88c8852d605d1e733c4bac5",
     "25bd8b8f257f52b6c5d72d88",
@@ -3999,9 +3989,31 @@
     "67f5de19b33292f971e9410c",
     "af94ec89ff117b6299303922",
     "afbc5da02d66c56a5539c972",
-    "8ca7c868bd88cba04e773832"
+    "8ca7c868bd88cba04e773832",
+    "89a787d3037135cb134fe6cb",
+    "2c26b304cd6f6660710d4c22",
+    "b97cc7a0f63b43e29b74fe45",
+    "fa4dd405beb1cfa155df2323",
+    "12be3a57b0bf22dd76b1359c",
+    "0ae4421b01de723f830479cf",
+    "90f39bd6d08fb8e404dac1f0",
+    "3fa21b7ee38694ce2c11b4c1",
+    "6a86d3e9c44b3f312e774e31",
+    "5614c7783e1fd41f7d2d78c1"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Impossible to update game",
+      "url": "https://devforum.roblox.com/t/impossible-to-update-game/5023711",
+      "published": "2026-12-08",
+      "excerpt": "So it says game was taken down and need to appeal to get the game back for not being updated to comply with text chat service updates. However I cant edit the game to fix the chat system to be able to submit the appeal.. Page URL: https://www.roblox.com/games/126804926308533/Bloxburg-Elementary-Scho",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/impossible-to-update-game/5023711.rss",
+      "id": "fa4dd405beb1cfa155df2323"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4196,6 +4208,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Overlap and Raycast filters hold strong references to objects and prevent GC",
+      "url": "https://devforum.roblox.com/t/overlap-and-raycast-filters-hold-strong-references-to-objects-and-prevent-gc/5023716",
+      "published": "2026-12-08",
+      "excerpt": "Instances added to FilterDescendantsInstances either manually or through :AddToFilter along with the new APIs ( ExcludeInstances and IncludeInstances ) will not be allowed to be cleaned up and will remain in their respective filter list until manually removed by script. A repro (must be run in test ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/overlap-and-raycast-filters-hold-strong-references-to-objects-and-prevent-gc/5023716.rss",
+      "id": "b97cc7a0f63b43e29b74fe45"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Wie kann man auf einer externen website roblox login bauen?",
       "url": "https://devforum.roblox.com/t/wie-kann-man-auf-einer-externen-website-roblox-login-bauen/5023461",
       "published": "2026-12-08",
@@ -4277,6 +4301,18 @@
       "id": "941380c0791935102e30b3e9"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Idle Mower Template",
+      "url": "https://devforum.roblox.com/t/idle-mower-template/5023675",
+      "published": "2026-12-08",
+      "excerpt": "Idle Mower Basic game template for a relaxing idle lawn mower game. You can let the mower mow or drag it around. Just a chill idle game to play while you watch TV, etc. If the game is received well and gets likes, etc., I will add a global leaderboard and Gamepasses, as well as anything else people ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/idle-mower-template/5023675.rss",
+      "id": "90f39bd6d08fb8e404dac1f0"
+    },
+    {
       "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
       "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
       "category": "Roblox build / 3D examples",
@@ -4286,6 +4322,18 @@
       "excerpt": "",
       "creator": "RoBuilder https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ",
       "id": "8ca7c868bd88cba04e773832"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Something like OAuth but for games",
+      "url": "https://devforum.roblox.com/t/something-like-oauth-but-for-games/5023751",
+      "published": "2026-12-08",
+      "excerpt": "As a Roblox developer, it is currently too hard to read a user’s inventory when it is private. The API blocks access to private inventories, which makes it difficult to create features that rely on knowing what items a player owns. I understand why inventory privacy exists, but websites can use OAut",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/something-like-oauth-but-for-games/5023751.rss",
+      "id": "89a787d3037135cb134fe6cb"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4322,6 +4370,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-to-redesign-web-swinging-hero-models-to-make-them-original-and-safe-from-copyright/5023403.rss",
       "id": "719ff7d5f0fd880c02770891"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "[Early Access Program] Build Motion Controls with the Input Action System",
+      "url": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613",
+      "published": "2026-12-08",
+      "excerpt": "Key Takeaways Motion sensor input is now available as an Early Access Program, so you can build tilt-to-steer, gyro aiming, and gesture controls that work across mobile devices and supported gamepads using the Input Action System. Sign up here to try it out. Hi Creators! Motion sensors read how a de",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613.rss",
+      "id": "6a86d3e9c44b3f312e774e31"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4435,6 +4495,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Asset Manager uploads not appearing + general search issues",
+      "url": "https://devforum.roblox.com/t/asset-manager-uploads-not-appearing-general-search-issues/5023566",
+      "published": "2026-12-08",
+      "excerpt": "Here are some examples of the bugs I’ve been facing as of late with the Asset Manager. 1.) Uploading an animation can sometimes take a few minutes or longer to appear. I just uploaded “s39_workout_curls” and “s39_workout_squats” to my group Flashstorm about 30 minutes ago. Searching either name in t",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/asset-manager-uploads-not-appearing-general-search-issues/5023566.rss",
+      "id": "5614c7783e1fd41f7d2d78c1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Massive bot armys hurting visibility for organic grown games",
       "url": "https://devforum.roblox.com/t/massive-bot-armys-hurting-visibility-for-organic-grown-games/5022706",
       "published": "2026-12-08",
@@ -4501,6 +4573,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/qa-testers-wanted-freeroam-fpsmelee-combat-inspired-by-criminality/5022957.rss",
       "id": "40a23289f9c205e999a09104"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[HIRING] CIVBOX is looking for an artist!",
+      "url": "https://devforum.roblox.com/t/hiring-civbox-is-looking-for-an-artist/5023631",
+      "published": "2026-12-08",
+      "excerpt": "Introduction Hello , I’m Imu and I’m the lead developer at civbox. We’re currently looking for talented artists who have the ability to make thumbnails and icons for our game! We’d love to also be able stay in contact with you as well in order to commission more art for future and current projects! ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/hiring-civbox-is-looking-for-an-artist/5023631.rss",
+      "id": "3fa21b7ee38694ce2c11b4c1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4602,6 +4686,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "RCC-Rendered My Avatar With Issue Probably UnLoaded Mesh Position (Center Foot And Hand-Lower)",
+      "url": "https://devforum.roblox.com/t/rcc-rendered-my-avatar-with-issue-probably-unloaded-mesh-position-center-foot-and-hand-lower/5023722",
+      "published": "2026-12-08",
+      "excerpt": "i did redraw my avatar that nothing updated, that means RCC renders avatar without loading Foot & Hand-Lower Mesh Position and unloaded center position center foot & Hand-lower Browser: Firefox, OS: Ubuntu. 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/rcc-rendered-my-avatar-with-issue-probably-unloaded-mesh-position-center-foot-and-hand-lower/5023722.rss",
+      "id": "2c26b304cd6f6660710d4c22"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "AJU removes basic access to developers' custom ragdoll system",
       "url": "https://devforum.roblox.com/t/aju-removes-basic-access-to-developers-custom-ragdoll-system/5022605",
       "published": "2026-12-08",
@@ -4662,6 +4758,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "We need the ability to draw Interactable/Scriptable \"Zones\"",
+      "url": "https://devforum.roblox.com/t/we-need-the-ability-to-draw-interactablescriptable-zones/5023701",
+      "published": "2026-12-08",
+      "excerpt": "Currently, making a “zone” is quite easy and possible, just take a part strecth it how you like add some touched and touchened events and then it’s over but touch events are like it’s name describes, events that were initially made for touch, not for creating zones so it leads us to some inconvenien",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/we-need-the-ability-to-draw-interactablescriptable-zones/5023701.rss",
+      "id": "12be3a57b0bf22dd76b1359c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How do i post my song?",
       "url": "https://devforum.roblox.com/t/how-do-i-post-my-song/5022771",
       "published": "2026-12-08",
@@ -4669,6 +4777,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-do-i-post-my-song/5022771.rss",
       "id": "1017d2f49340f0d506dbc9b9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Question about a newer \"UpdateParticles\" microprofiler tag taking up alot frametime",
+      "url": "https://devforum.roblox.com/t/question-about-a-newer-updateparticles-microprofiler-tag-taking-up-alot-frametime/5023695",
+      "published": "2026-12-08",
+      "excerpt": "For the past few months to a year, ive been experiencing this tag using up so much frametime, i dont think it existed before, so whenever im in a heavy scene in any game, im starting to drop frames due to everything else also being rendered. I didnt post this in bug reports because it might just not",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/question-about-a-newer-updateparticles-microprofiler-tag-taking-up-alot-frametime/5023695.rss",
+      "id": "0ae4421b01de723f830479cf"
     },
     {
       "source": "roblox-devforum-updates",
@@ -11057,126 +11177,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "a08b38be13b269e87237e5a4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Records Show Credential-Related Activity Without Account Owner Notifications",
-      "url": "https://devforum.roblox.com/t/roblox-records-show-credential-related-activity-without-account-owner-notifications/5006100",
-      "published": "2026-11-27",
-      "excerpt": "Hi there I’d like to bring attention to a concerning security incident involving my Roblox account. On August 14, 2026, my account experienced unauthorized changes to its credentials and security settings. However, I never received any corresponding email notifications, despite retaining access to m",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-records-show-credential-related-activity-without-account-owner-notifications/5006100.rss",
-      "id": "92cfc0a4514d3b90951dc53e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Innocent audio repeatedly being rejected; cannot appeal",
-      "url": "https://devforum.roblox.com/t/innocent-audio-repeatedly-being-rejected-cannot-appeal/5007110",
-      "published": "2026-11-27",
-      "excerpt": "The message states that I can request an appeal, yet there is no entry for it on violations & appeals. Here is the audio: it’s just an ambient cave sound. I have no way to appeal it, and i am being given no reason to why it is being rejected in the first place //devforum-uploads.s3.dualstack.us-east",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/innocent-audio-repeatedly-being-rejected-cannot-appeal/5007110.rss",
-      "id": "7d54ca705289943bae056b80"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "3 Menus Get Cut Off When In Studio Assistant",
-      "url": "https://devforum.roblox.com/t/3-menus-get-cut-off-when-in-studio-assistant/5006756",
-      "published": "2026-11-27",
-      "excerpt": "The assistant feels like it was designed by itself which is a bad thing because the studio assistant is very dumb so here are 3 problems i noticed when using the assistant for one time and that was only because my claude pro and my codex ran out 1 - First party tools menu can get cut off on the bott",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/3-menus-get-cut-off-when-in-studio-assistant/5006756.rss",
-      "id": "6d763d6a94f0f4f1f9f08dec"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Can Roblox Please Review My Game's Moderation? (YS Game Removed for Sexual Content)",
-      "url": "https://devforum.roblox.com/t/can-roblox-please-review-my-games-moderation-ys-game-removed-for-sexual-content/5006146",
-      "published": "2026-11-27",
-      "excerpt": "I honestly feel like this moderation decision was unfair, and I would really appreciate some clarification from Roblox. My game, YS , was taken off the platform for supposedly containing sexual content. However, I genuinely do not believe there is anything sexual in my game. I don’t understand what ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/can-roblox-please-review-my-games-moderation-ys-game-removed-for-sexual-content/5006146.rss",
-      "id": "6c4992f29da8256b710c3601"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "HTTP requests thru HttpService are timing out on-and-off seemingly randomly",
-      "url": "https://devforum.roblox.com/t/http-requests-thru-httpservice-are-timing-out-on-and-off-seemingly-randomly/5006990",
-      "published": "2026-11-27",
-      "excerpt": "We are encountering an issue where server-side HTTP requests thru HttpService are timing out on-and-off seemingly randomly. From what I’ve have gathered, this seems to be dependent on what datacenter the RCC instance is running in. Additionally, only this game seems to be affected, since all of our ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/http-requests-thru-httpservice-are-timing-out-on-and-off-seemingly-randomly/5006990.rss",
-      "id": "66a2aea110cac098c7178312"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Illusion's ScaleManager, Your best companion for better scaled text!",
-      "url": "https://devforum.roblox.com/t/illusions-scalemanager-your-best-companion-for-better-scaled-text/5006599",
-      "published": "2026-11-27",
-      "excerpt": "Illusion ScaleManager A simple replacement for TextScaled that uses viewport width to control text size. Overview This module applies a UIScale to a TextLabel and updates it based on the camera’s viewport width. The result is consistent, predictable scaling across different resolutions. Using ISM, T",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/illusions-scalemanager-your-best-companion-for-better-scaled-text/5006599.rss",
-      "id": "668590088781b80d100867f1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Melee X: first-person melee PvP, beta just opened, feedback wanted",
-      "url": "https://devforum.roblox.com/t/melee-x-first-person-melee-pvp-beta-just-opened-feedback-wanted/5006533",
-      "published": "2026-11-27",
-      "excerpt": "Hey everyone, I’ve been rebuilding my old Roblox game Melee from scratch into Melee X : a first-person, melee-only PvP game. No guns, just blades and blunt weapons, blocks, guard breaks and backstabs. The beta opened today. Trailer: https://youtu.be/JnmwAiGl8IA What it is 16 players, up to 4 teams, ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/melee-x-first-person-melee-pvp-beta-just-opened-feedback-wanted/5006533.rss",
-      "id": "65abfffbc454f9328cd4e681"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[i'm an advanced lua scripter] lf worldbuilders - rev share project",
-      "url": "https://devforum.roblox.com/t/im-an-advanced-lua-scripter-lf-worldbuilders-rev-share-project/5006356",
-      "published": "2026-11-27",
-      "excerpt": "I am looking for people with similar interests and skills to mine so that we can work together and develop a game. My main area of expertise is scripting and programming (I have been using Lua for almost 4 years), but ideally I’d also like to bring together people with skills in world building, map ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/im-an-advanced-lua-scripter-lf-worldbuilders-rev-share-project/5006356.rss",
-      "id": "64bb5d6df3588e69bb81cade"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Studio crashes at random",
-      "url": "https://devforum.roblox.com/t/roblox-studio-crashes-at-random/5006510",
-      "published": "2026-11-27",
-      "excerpt": "Ever since I’ve had a Windows 11 laptop I’ve noticed that Studio likes to crash when changing random things (such as properties of an object), or crashing entirely on start up to the point where I have to use task manager to close it. Studio crashing right after changing the BrickColor of a part: My",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-studio-crashes-at-random/5006510.rss",
-      "id": "56f699243e4bae07134c441e"
-    },
-    {
-      "source": "brock-tiktok",
-      "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "What’s hiding behind the Secret Door ❄️ #Roblox #StealanEgg - TikTok",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuWEhIVTl6bm1BM3lHa1NTMXhBWkxQVnpmY3oyOXFCa05vclFabjRlMEdRYi1zRVpzQTRBT0x0MEluOG9PWkt2UndvbmZ4Vzdnd3BobHhoSmM5aEFXV0FHNWdSalF6OWNkQTBzbQ?oc=5",
-      "published": "2026-11-27",
-      "excerpt": "What’s hiding behind the Secret Door ❄️ #Roblox #StealanEgg TikTok",
-      "creator": "",
-      "publisher": "https://www.tiktok.com",
-      "id": "52d21de901260700c723ce4a"
     }
   ]
 }
