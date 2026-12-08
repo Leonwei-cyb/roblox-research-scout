@@ -5,17 +5,14 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[THIS Is Why Claude Makes Your Roblox Game Look Like AI Slop - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YU3pXYjlEMmszeml6OTlTelBCcmxmc2xmN0NWUlkzRzVJU2hGUDhUOWlsUnVfakRPZURBZ0paWS1kWEVNNnREYU8xVXJOR01Wc25ZU01R?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-30
-  - Feed excerpt: THIS Is Why Claude Makes Your Roblox Game Look Like AI Slop YouTube
-
 ## Roblox Updates
 
-- **[Studio FPS Cap Decreases as Panels are Opened](https://devforum.roblox.com/t/studio-fps-cap-decreases-as-panels-are-opened/5022895)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: When I open more docked panels in Roblox Studio, the frame rate drops even though the FPS cap stays at 60 FPS. For example, with 2 panels open, Studio runs at about 48 FPS. After opening Explorer, Properties, Toolbox, and 1 Plugin, it drops
-- **[How Can I Optimize Checking Multiple Tween Completion?](https://devforum.roblox.com/t/how-can-i-optimize-checking-multiple-tween-completion/5022907)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Introduction: Hello all! I am staring at my mildly disgusting code wondering how I can improve it and coming up with basically nothing. I have poked around in the documentation for Tweens, TweenService, etc, and have come up short. I can th
+- **[\[FOR HIRE\] Roblox Game Tester \| Long-Term & One-Time Playtests](https://devforum.roblox.com/t/for-hire-roblox-game-tester-long-term-one-time-playtests/5022915)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: About Me Hey, I’m Angi_Bro! I’ve been playing Roblox since 2017 and have experienced many different games along the way. What to Expect You can expect a high-quality playtest where I actively play your game, try to break things, and identif
+- **[I've been working on this map for 3 days! The idea is to create a PvP fighting map inspired by FiveM maps. Hope you guys like it!](https://devforum.roblox.com/t/ive-been-working-on-this-map-for-3-days-the-idea-is-to-create-a-pvp-fighting-map-inspired-by-fivem-maps-hope-you-guys-like-it/5022949)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: PvP Map 1 post - 1 participant Read full topic
+- **[\[QA TESTERS WANTED\] Freeroam FPS/Melee Combat Inspired by Criminality](https://devforum.roblox.com/t/qa-testers-wanted-freeroam-fpsmelee-combat-inspired-by-criminality/5022957)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Hey everyone, I’m currently working on a freeroam FPS inspired by Criminality and Blackout: Revival , with a focus on gunplay, melee combat, and an open environment. I’m looking for people interested in helping out as QA testers . The role 
 
 ---
 

@@ -11,10 +11,10 @@ Links and metadata collected; original social videos are NOT automatically playe
 
 ## Failures to resolve
 
-- reddit-robloxdev: HTTP 429
-- roblox-dev-scripts: HTTP 429
 - automation: HTTP 429
 - brock-ig-reels: HTTP 429
+- reddit-robloxdev: HTTP 429
+- roblox-dev-scripts: HTTP 429
 - reddit-robloxstudio: HTTP 404
 - youtube-UC1g8RAPLVidtYUzZFFiX2GA: HTTP 404
 
