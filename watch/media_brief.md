@@ -7,12 +7,12 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Why do we have to manually rate-limit text filtering?](https://devforum.roblox.com/t/why-do-we-have-to-manually-rate-limit-text-filtering/5022985)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: I genuinely don’t get this update. I was already using Roblox’s own filtering API for clan names and descriptions, and apparently that’s still not enough. Now I have to manually add a 60-second cooldown to avoid getting moderated. Why isn’t
-- **[Help with data storing](https://devforum.roblox.com/t/help-with-data-storing/5022973)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: How would i go about data storing the favorite decals table? local re = game.ReplicatedStorage:WaitForChild("Select") local bre = game.ReplicatedStorage:WaitForChild("BetweenSelect") local favorites = game.Players.LocalPlayer.PlayerGui:Wait
-- **[Sunbrick Builders: a whole server builds one monument together. Reworked after forum feedback, what still feels off?](https://devforum.roblox.com/t/sunbrick-builders-a-whole-server-builds-one-monument-together-reworked-after-forum-feedback-what-still-feels-off/5022991)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Play Sunbrick Builders (free; rated 16+ for now) Hi! Sunbrick Builders is a small co-op building game. Everyone on a server digs clay by the river, presses it into bricks and carries them up to one shared monument. Every finished layer pays
+- **[Games on Roblox no longer show any recommendations](https://devforum.roblox.com/t/games-on-roblox-no-longer-show-any-recommendations/5023030)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: On every single Roblox game details page that I have been on for the past few days, no game recommendations at the bottom (“People Also Join” section) show up any more. Additionally, the API listed in the Creator Hub Documentation for game 
+- **[How to write scripts correctly?](https://devforum.roblox.com/t/how-to-write-scripts-correctly/5023008)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: I’m trying to learn the best practices for organizing modular scripts to keep code clean, maintainable, and performant. I’d love to hear from more experienced developers: Do you still use the Knit framework, or is it considered outdated now
+- **[Save as Local Plugin always fails with garbled "Failed to save plugin to directory" error](https://devforum.roblox.com/t/save-as-local-plugin-always-fails-with-garbled-failed-to-save-plugin-to-directory-error/5023005)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Right-clicking any instance and choosing Save as Local Plugin always shows the error “Failed to save plugin to directory”, followed by unreadable characters instead of a real error message. No plugin file is created. This also happens when 
 
 ---
 

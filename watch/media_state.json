@@ -1,8 +1,5 @@
 {
   "seen": [
-    "7d90b047761bdbb2201db63b",
-    "602430a9b1c2c51f6b5fcf1d",
-    "b33c568956da4d00144109ac",
     "997bb81200196304481d2471",
     "6789136b8e7114106c48893b",
     "783ab8b1a8986708412828c4",
@@ -3999,7 +3996,10 @@
     "15252d0231d87933747b9440",
     "eaf35931d25b8fbc38106c2f",
     "be374531cf7c38329feb8fac",
-    "f5679f27f333f2822fdcb0fa"
+    "f5679f27f333f2822fdcb0fa",
+    "672bf9e0bae94d13ca546f46",
+    "476c42473bbfae2f4390428f",
+    "58436f1d41011a96e54741af"
   ],
   "items": [
     {
@@ -4150,6 +4150,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Games on Roblox no longer show any recommendations",
+      "url": "https://devforum.roblox.com/t/games-on-roblox-no-longer-show-any-recommendations/5023030",
+      "published": "2026-12-08",
+      "excerpt": "On every single Roblox game details page that I have been on for the past few days, no game recommendations at the bottom (“People Also Join” section) show up any more. Additionally, the API listed in the Creator Hub Documentation for game recommendations always returns an empty array, which doesn’t",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/games-on-roblox-no-longer-show-any-recommendations/5023030.rss",
+      "id": "672bf9e0bae94d13ca546f46"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Does anyone know how Voxel Terrain's Terrain:Autowedge() worked?",
       "url": "https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574",
       "published": "2026-12-08",
@@ -4157,6 +4169,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574.rss",
       "id": "64ae7f924d582f294238c702"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Save as Local Plugin always fails with garbled \"Failed to save plugin to directory\" error",
+      "url": "https://devforum.roblox.com/t/save-as-local-plugin-always-fails-with-garbled-failed-to-save-plugin-to-directory-error/5023005",
+      "published": "2026-12-08",
+      "excerpt": "Right-clicking any instance and choosing Save as Local Plugin always shows the error “Failed to save plugin to directory”, followed by unreadable characters instead of a real error message. No plugin file is created. This also happens when exporting as .rbxm, and it has not worked for me since aroun",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/save-as-local-plugin-always-fails-with-garbled-failed-to-save-plugin-to-directory-error/5023005.rss",
+      "id": "58436f1d41011a96e54741af"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4193,6 +4217,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/left-alt-for-some-reason-unlocks-the-mouse-when-in-first-person/5022678.rss",
       "id": "4e52d915e5ee0e7d0b05af75"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to write scripts correctly?",
+      "url": "https://devforum.roblox.com/t/how-to-write-scripts-correctly/5023008",
+      "published": "2026-12-08",
+      "excerpt": "I’m trying to learn the best practices for organizing modular scripts to keep code clean, maintainable, and performant. I’d love to hear from more experienced developers: Do you still use the Knit framework, or is it considered outdated nowadays? Also, regarding Knit, what’s the recommended way to o",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-write-scripts-correctly/5023008.rss",
+      "id": "476c42473bbfae2f4390428f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11147,42 +11183,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/experience-got-reduced-exposure-with-no-creator-hub-banner-and-no-way-to-see-why/5005741.rss",
       "id": "697e62bb159d57f3cd8fd64e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Paying for Executor Detections",
-      "url": "https://devforum.roblox.com/t/paying-for-executor-detections/5005115",
-      "published": "2026-11-26",
-      "excerpt": "I would need full proof before payment 9 posts - 7 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/paying-for-executor-detections/5005115.rss",
-      "id": "6946e526e08bc22a5a59c9dc"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "RoRaster - The Fastest and Easiest Map/Minimap Pipeline [A RoRender Competitor]",
-      "url": "https://devforum.roblox.com/t/roraster-the-fastest-and-easiest-mapminimap-pipeline-a-rorender-competitor/5005228",
-      "published": "2026-11-26",
-      "excerpt": "RoRaster.com What is RoRaster? RoRaster is a faster and easier way to render and export maps and minimaps for Roblox, capable of rendering at sub-1 stud-per-pixel resolutions. Create high-resolution orthographic and isometric renders at resolutions as fine as 0.125 studs per pixel (8 pixels per stud",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roraster-the-fastest-and-easiest-mapminimap-pipeline-a-rorender-competitor/5005228.rss",
-      "id": "62cd0996761e1f1f39b70d89"
-    },
-    {
-      "source": "automation",
-      "label": "Google News indexed: Claude Code Roblox automation workflow game agent when:7d",
-      "category": "workflows",
-      "title": "Claude Code vs Codex: $8/$40 vs $2/$10 per Million Tokens - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQUFLZF9VVm9ucjJtVXBmaWgydFZHTFUtN3BBSi1ETDFVa0tCdnM4TWpGa3ZKblp5c0ZxT3JiT3FNZjhwZTZEdEpVMEFiX20yRDVQQzAxT1NmUlByNVR1MVphZ1U1cEdVU3lYWUZWWWcwcVBMdTZEaW9QSXBZVzJmSFZ2WnpWZlE?oc=5",
-      "published": "2026-11-26",
-      "excerpt": "Claude Code vs Codex: $8/$40 vs $2/$10 per Million Tokens shattered.io",
-      "creator": "",
-      "publisher": "https://shattered.io",
-      "id": "5f68262d2d75e56ca6f0c517"
     }
   ]
 }
