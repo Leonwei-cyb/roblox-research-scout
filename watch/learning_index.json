@@ -1266,22 +1266,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5023275:1",
-      "url": "https://devforum.roblox.com/t/hiring-playtester-for-upcoming-game-paid/5023275",
-      "title": "[Hiring] Playtester for upcoming game (PAID)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "building and purchases",
-        "UI and menus",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5006091:1",
       "url": "https://devforum.roblox.com/t/burry-flickering-dots-in-studio-viewport-on-macos/5006091",
       "title": "Burry Flickering Dots in Studio Viewport on MacOS",
@@ -3023,20 +3007,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5006530:1",
-      "url": "https://devforum.roblox.com/t/missing-setting-to-revert-to-selectionbox-from-highlight-selectorhover/5006530",
-      "title": "Missing setting to revert to SelectionBox from Highlight selector/hover?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "tools and performance"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5007754:1",
       "url": "https://devforum.roblox.com/t/last-front-zombie/5007754",
       "title": "Last Front Zombie",
@@ -3525,6 +3495,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "youtube:Rz1VufZzKfU",
+      "url": "https://www.youtube.com/watch?v=Rz1VufZzKfU",
+      "title": "You Are Making My Next Roblox Game. Seriously.",
+      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
+      "published": "2026-12-08",
+      "kind": "youtube",
+      "signals": [],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:VNZjRL-8Nu8",
       "url": "https://www.youtube.com/watch?v=VNZjRL-8Nu8",
       "title": "I Played Roblox Games Nobody Knows About",
@@ -3662,19 +3643,6 @@
       "key": "devforum:5006100:1",
       "url": "https://devforum.roblox.com/t/roblox-records-show-credential-related-activity-without-account-owner-notifications/5006100",
       "title": "Roblox Records Show Credential-Related Activity Without Account Owner Notifications",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5006372:1",
-      "url": "https://devforum.roblox.com/t/instanceclone-return-a-map-of-source-to-clone/5006372",
-      "title": "Instance:Clone return a map of source to clone",
       "source": "roblox-devforum-latest",
       "published": "2026-11-27",
       "kind": "devforum",
@@ -4842,6 +4810,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5023566:1",
+      "url": "https://devforum.roblox.com/t/asset-manager-is-a-buggy-mess/5023566",
+      "title": "Asset Manager is a buggy mess",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5006017:1",
       "url": "https://devforum.roblox.com/t/android-a-230%E2%80%93365-ms-frame-about-16-s-after-a-cold-app-start-and-sometimes-a-36-s-freeze-at-about-46-s-in-any-experience-pixel-8-pro/5006017",
       "title": "Android: a 230–365 ms frame about 16 s after a cold app start, and sometimes a 3.6 s freeze at about 46 s, in any experience (Pixel 8 Pro)",
@@ -4875,17 +4856,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5006321:1",
-      "url": "https://devforum.roblox.com/t/roblox-loading-place1-instead-of-designated-place/5006321",
-      "title": "Roblox loading \"Place1\" instead of designated place",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5006453:1",
       "url": "https://devforum.roblox.com/t/make-devforum-moderation-appeals-not-terrible/5006453",
       "title": "Make devforum moderation appeals not terrible",
@@ -4911,17 +4881,6 @@
       "key": "devforum:5006804:1",
       "url": "https://devforum.roblox.com/t/rendering-bug-with-meshes-and-surface-gui/5006804",
       "title": "Rendering bug with meshes and surface gui",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5006883:1",
-      "url": "https://devforum.roblox.com/t/add-an-%E2%80%9Cai-generated-content%E2%80%9D-label-to-roblox-experiences/5006883",
-      "title": "Add an “AI-Generated Content” label to Roblox experiences",
       "source": "roblox-devforum-latest",
       "published": "2026-11-27",
       "kind": "devforum",
@@ -6767,14 +6726,58 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz?oc=5",
-      "title": "The Forest King (@FKDoodles) - X",
-      "source": "x-ui",
-      "published": "2026-11-27",
-      "kind": "index-only",
+      "key": "devforum:5023275:1",
+      "url": "https://devforum.roblox.com/t/hiring-playtester-for-upcoming-game-paid/5023275",
+      "title": "[Hiring] Playtester for upcoming game (PAID)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
       "signals": [],
-      "score": 0,
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023461:1",
+      "url": "https://devforum.roblox.com/t/wie-kann-man-auf-einer-externen-website-roblox-login-bauen/5023461",
+      "title": "Wie kann man auf einer externen website roblox login bauen?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023494:1",
+      "url": "https://devforum.roblox.com/t/experience-stuck-at-16-after-being-brought-back/5023494",
+      "title": "Experience stuck at 16+ after being brought back",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023533:1",
+      "url": "https://devforum.roblox.com/t/roblox-video-stars-french-is-listed-as-an-eligible-language-but-cannot-be-selected-in-the-application-form/5023533",
+      "title": "Roblox Video Stars: French is listed as an eligible language, but cannot be selected in the application form",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023544:1",
+      "url": "https://devforum.roblox.com/t/for-hire-livery-designer-with-4-years-of-experience/5023544",
+      "title": "[FOR HIRE] Livery Designer with 4 Years of Experience",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -6915,6 +6918,19 @@
       "kind": "index-only",
       "signals": [
         "first-session and mobile",
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE56OGxBazB2V3NQaVNJNDZ6ZmJMYkZxbm5NU3pMcjJKQk1fVmhrdVBzaVhDWjJJZmNoWWZMUHozLXFBSVRpQ3RKY2p6ZXVVN1BoV0pEdHZB",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56OGxBazB2V3NQaVNJNDZ6ZmJMYkZxbm5NU3pMcjJKQk1fVmhrdVBzaVhDWjJJZmNoWWZMUHozLXFBSVRpQ3RKY2p6ZXVVN1BoV0pEdHZB?oc=5",
+      "title": "Secret admin tonight with ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-07",
+      "kind": "index-only",
+      "signals": [
         "genres and successful loops"
       ],
       "score": 0,
@@ -7181,17 +7197,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBRV1VPQXFLM2tjdWR3Q1luQ1h3SkFGVVVGdVhNTWhWMlExb0JnaHFfU3Q4M2lQRG9CWEJsMGY3ejVZR2tRaG1HdGxVMTB6ZzBpblgwZGtn",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRV1VPQXFLM2tjdWR3Q1luQ1h3SkFGVVVGdVhNTWhWMlExb0JnaHFfU3Q4M2lQRG9CWEJsMGY3ejVZR2tRaG1HdGxVMTB6ZzBpblgwZGtn?oc=5",
-      "title": "I drew a forbidden egg… and got something INSANE!! - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-11-27",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBpMGQ5TW1NZDU3U0U0UGQzbHV2Yzc4U21oYUw5bi14NGJJR3hBQXJFeThETkRFVS1QS3dHYXpJZjAtTnVBRnpyS3BtYVZCLU5MUDVQSHZB",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpMGQ5TW1NZDU3U0U0UGQzbHV2Yzc4U21oYUw5bi14NGJJR3hBQXJFeThETkRFVS1QS3dHYXpJZjAtTnVBRnpyS3BtYVZCLU5MUDVQSHZB?oc=5",
       "title": "The best admins in Roblox of Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
@@ -7380,17 +7385,6 @@
       "signals": [
         "building and purchases"
       ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMilAFBVV95cUxPV1JudTEwWWJzSXM2LWk1TFliM0J2OFFxLUZEVnY1WnFlQXdwR2RMZHJfa3hoSU5TWnNWUkVBYl9Ea3hvLXpQam8tX0c3MGc5aC1YY2ZDNlhFVHJRcU1TMlRuVVNPZGFUNmMwMlBpV01wdHJRMTE0aXRWYlhCUUYxMERLZFE1OEhuS2JnU25idEdoalRJ",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1JudTEwWWJzSXM2LWk1TFliM0J2OFFxLUZEVnY1WnFlQXdwR2RMZHJfa3hoSU5TWnNWUkVBYl9Ea3hvLXpQam8tX0c3MGc5aC1YY2ZDNlhFVHJRcU1TMlRuVVNPZGFUNmMwMlBpV01wdHJRMTE0aXRWYlhCUUYxMERLZFE1OEhuS2JnU25idEdoalRJ?oc=5",
-      "title": "Inkling 2 Mini in Unsloth: Drive Unreal, Unity and Blender With Local MCP - explainx.ai",
-      "source": "automation",
-      "published": "2026-11-27",
-      "kind": "index-only",
-      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

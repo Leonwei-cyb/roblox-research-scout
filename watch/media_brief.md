@@ -7,30 +7,25 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Build / 3D Examples
 
-- **[I Made 4 Roblox Games in 12 Hours with This AI..](https://www.youtube.com/watch?v=CqURW0YPo4A)** · YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade · 2026-10-18
+- **[You Are Making My Next Roblox Game. Seriously.](https://www.youtube.com/watch?v=Rz1VufZzKfU)** · YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade · 2026-12-08
 
-## Roblox Creator / Ai Development
+## Roblox Creator / Steal An Egg
 
-- **[Real Executor for Roblox: Script Execution on PC \| Real Setup Guide 2026 - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kZWs5eF9IUjkzY0dfa1cyT0N2R0VuSVIwZXhWNVFpZXdGTTlWQ2s5Wlo4cVNoRm9UUmUxMkJlb05yd1J3N3pDMUFSa1hsV2U2dWYzcVV3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-21
-  - Feed excerpt: Real Executor for Roblox: Script Execution on PC \| Real Setup Guide 2026 YouTube
-- **[AI Product Development Course \| Build AI-Powered Websites from Scratch to Deployment - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BVDdCUmIxSlJ4R2JwR05ycUZMRlpBR3hYYmJWZ093YUVjaGZ1ZE9XSFU3d1RDaTZQY0xrRUFnby1nMVI4Skd4Z0NBb1BDZ0dYWmdjTzB3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-06
-  - Feed excerpt: AI Product Development Course \| Build AI-Powered Websites from Scratch to Deployment YouTube
-
-## Ui Showcases
-
-- **[Replies by Peter (@Peteralm_) - X](https://news.google.com/rss/articles/CBMiTEFVX3lxTE85UGVVb01hRG95UzdyLU9Sckxidkl1ZkthdUs3RnpSR2daZWpzUDVfMEdyYUdyYnRGNHJkZzE2WS0xR3ZNcW1QaTd1bEY?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2026-12-03
-  - Feed excerpt: Replies by Peter (@Peteralm_) X
+- **[Secret admin tonight with ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE56OGxBazB2V3NQaVNJNDZ6ZmJMYkZxbm5NU3pMcjJKQk1fVmhrdVBzaVhDWjJJZmNoWWZMUHozLXFBSVRpQ3RKY2p6ZXVVN1BoV0pEdHZB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-07
+  - Feed excerpt: Secret admin tonight with ben in Steal an egg #roblox #robloxfyp #stealanegg Instagram
 
 ## Roblox Updates
 
-- **[First game: Stack the Sleigh — looking for honest feedback (PC and mobile)](https://devforum.roblox.com/t/first-game-stack-the-sleigh-%E2%80%94-looking-for-honest-feedback-pc-and-mobile/5023422)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Hi everyone, I just published my first Roblox game, Stack the Sleigh . Play it here: Stack the Sleigh \| Play on Roblox It’s a short session game in a snowy yard. You pick up presents, pack them into a shared sleigh, and launch the sleigh to
-- **[Irritating bug where undoing does not reinstate changes](https://devforum.roblox.com/t/irritating-bug-where-undoing-does-not-reinstate-changes/5023425)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Hello. Recently, I have been workign on a building project and have come across a VERY Irritating bug. Essentially, Undo sometimes forgets objects. I do not know how to replicate this, however I have a clip of this happening: MedalTVRobloxS
-- **[Possible way to keep textures loaded for extended periods of time](https://devforum.roblox.com/t/possible-way-to-keep-textures-loaded-for-extended-periods-of-time/5023417)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: After recent changes to the engine, we have been struggling to find ways to keep textures loaded to memory constantly, something that is integral for certain use cases such as texture flipbooks for VFX meshes, animated user interfaces etc. 
-- **[Voluntarily Trusted Moderator Program (or something like that)](https://devforum.roblox.com/t/voluntarily-trusted-moderator-program-or-something-like-that/5023440)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: It would be helpful for Not only Us but Roblox themselves to have a team lf trusted roblox players for a voluntary position working as Moderators or having moderstor duties and wprking with roblox to make the platform safer there have been 
+- **[Asset Manager is a buggy mess](https://devforum.roblox.com/t/asset-manager-is-a-buggy-mess/5023566)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Here are some examples of the bugs I’ve been facing as of late with the Asset Manager. 1.) Uploading an animation can sometimes take a few minutes or longer to appear. I just uploaded “s39_workout_curls” and “s39_workout_squats” to my group
+- **[Experience stuck at 16+ after being brought back](https://devforum.roblox.com/t/experience-stuck-at-16-after-being-brought-back/5023494)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Strange Bathtub War (Game ID: 16220287667), an experience with over 100M visits that was rated All Ages for a long time. What happened: The game was taken down for a TextChatService “Misusing Roblox Systems” violation. We fixed the issue: a
+- **[Roblox Video Stars: French is listed as an eligible language, but cannot be selected in the application form](https://devforum.roblox.com/t/roblox-video-stars-french-is-listed-as-an-eligible-language-but-cannot-be-selected-in-the-application-form/5023533)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: The official Roblox Video Stars requirements page states that French is an eligible language for the program. However, French cannot be selected in the application form’s “What Language do you create content in?” dropdown. French-speaking c
+- **[Wie kann man auf einer externen website roblox login bauen?](https://devforum.roblox.com/t/wie-kann-man-auf-einer-externen-website-roblox-login-bauen/5023461)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Wie kann ich als besitzer einer externen website die funktion einbauen das sich nutzer mit ihrem roblox account einloggen, ich meine so wie auf dem bild: 2 posts - 1 participant Read full topic
+- **[\[FOR HIRE\] Livery Designer with 4 Years of Experience](https://devforum.roblox.com/t/for-hire-livery-designer-with-4-years-of-experience/5023544)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: About Me Hi there! I am Ace, or The_AceCrafter. I am a livery designer with over 4 years of experience designing liveries. I have created liveries with both simple and complex designs. I have experience working with various types of templat
 
 ---
 
