@@ -16,9 +16,8 @@ Account provenance: [https://linktr.ee/Brockodile](https://linktr.ee/Brockodile)
 - [youtube](https://www.youtube.com/@brockkodile) — developer Linktree; direct posts: handle verified; UC channel ID not confirmed
 - [roblox](https://www.roblox.com/users/3889785873/profile) — developer Linktree; direct posts: public profile
 
-**Collected media leads:** 2 matched metadata records.
+**Collected media leads:** 1 matched metadata records.
 - [Brockodile - TikTok](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vVGMtX3A0QXBqWnU5elpCQkQ2cThhQnlZLXlVMFVxdXg1T0p2YS1IMU9qNmRtQjQzTUJyUWVoTm41cUlzNjlENWZWbzlfS0U?oc=5) — indexed public mention — authorship NOT verified · 2026-12-07
-- [Owner Brockodile Spawned This For Me in Lucky Server! #stealanegg #roblox #robloxgaming #funny #game - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13LWpjdXI2QkMya1dUOHRsM2RqTzVocDNDMDBHUWRDeTkzWW5jcEU0MEptYmFWQXhBYzlRaGxuTDc4QnVya3FhNGltMElxMnNWbW5kemlR?oc=5) — indexed public mention — authorship NOT verified · 2026-11-25
 
 ## Tizzy RBLX — Roblox game design
 

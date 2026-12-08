@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "c25cc8b576844094caa016ec16386a3dd3180dcb",
-      "head_subject": "Fix garbled full content when a legacy charset is only declared in HTML (#9682)",
+      "head": "517704fa84ed28be6d829a82b6e9fa909649d9af",
+      "head_subject": "Document --allow-robots and --disable-update in CLI README (#9730)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "cf4609ea088d62d0e7c6b8bf1a5123218a8a3c4a",
+      "head": "b4b6968d147621ec414aabd73675d910913dd1ae",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.337",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "release_tag": "v2.1.339",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "9220da1305dd1662c2874557873c31d3648b8e6d",
-      "head_subject": "feat(web): create, edit and delete feeds; add, remove and move sources (#207)",
+      "head": "d6af2653f55a6e3bee9002f6d6d423f17ba7ce67",
+      "head_subject": "feat: each watch step's run counts on the watch page (#212)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "5823000cfc7ce4f4d30b291503eeedd0441a9510",
-      "head_subject": "llm: give EmbeddingGemma 2 images the reference 280-token budget (#20157)",
+      "head": "a88ae0023cebbb47a4675f431498eb53a96c17cf",
+      "head_subject": "openai: close the message item before reasoning in responses streams (#20184)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
