@@ -5,14 +5,17 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Ai Development
+
+- **[How to Make Roblox Animations Using Claude in Blender (Full Workflow) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zRGNUQ1VIdnFtdnU4T1E0RERfSlotZXV2WVgxYlBVUVN1YmgtTTROQTRpZjRzVGlDTmtYOEd0UkNlaFk3cVFPakVEVDU0dzRSd1VlSTdn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-17
+  - Feed excerpt: How to Make Roblox Animations Using Claude in Blender (Full Workflow) YouTube
+
 ## Roblox Updates
 
-- **[Games on Roblox no longer show any recommendations](https://devforum.roblox.com/t/games-on-roblox-no-longer-show-any-recommendations/5023030)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: On every single Roblox game details page that I have been on for the past few days, no game recommendations at the bottom (“People Also Join” section) show up any more. Additionally, the API listed in the Creator Hub Documentation for game 
-- **[How to write scripts correctly?](https://devforum.roblox.com/t/how-to-write-scripts-correctly/5023008)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: I’m trying to learn the best practices for organizing modular scripts to keep code clean, maintainable, and performant. I’d love to hear from more experienced developers: Do you still use the Knit framework, or is it considered outdated now
-- **[Save as Local Plugin always fails with garbled "Failed to save plugin to directory" error](https://devforum.roblox.com/t/save-as-local-plugin-always-fails-with-garbled-failed-to-save-plugin-to-directory-error/5023005)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Right-clicking any instance and choosing Save as Local Plugin always shows the error “Failed to save plugin to directory”, followed by unreadable characters instead of a real error message. No plugin file is created. This also happens when 
+- **[ROBLOX Paris Showcase](https://devforum.roblox.com/t/roblox-paris-showcase/5023061)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: This is a showcase I’ve created entirely in Blender and imported into ROBLOX All of the 3d assets were made by me using real Parisian and Haussmannian architecture as a reference. The screenshots shown here are screenshots from ROBLOX with 
+- **[Texture with Pixelated sampling does not render correctly on IOS device](https://devforum.roblox.com/t/texture-with-pixelated-sampling-does-not-render-correctly-on-ios-device/5023056)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: The new “Pixelated” sampling mode for the Texture instance does not render correctly on my IOS device. The Texture is blurry, incorrectly sized and distorts as the object moves. A private message is associated with this bug report 1 post - 
 
 ---
 

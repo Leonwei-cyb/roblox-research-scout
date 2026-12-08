@@ -3661,32 +3661,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5005741:1",
-      "url": "https://devforum.roblox.com/t/experience-got-reduced-exposure-with-no-creator-hub-banner-and-no-way-to-see-why/5005741",
-      "title": "Experience got reduced exposure with no Creator Hub banner and no way to see why",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-26",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5005836:1",
-      "url": "https://devforum.roblox.com/t/game-ownership-transfer-issue/5005836",
-      "title": "Game Ownership Transfer Issue",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-26",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5006013:1",
       "url": "https://devforum.roblox.com/t/alphamode-transparency-materials-displaying-black-in-experience/5006013",
       "title": "AlphaMode Transparency Materials displaying black in experience",
@@ -4787,6 +4761,19 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023061:1",
+      "url": "https://devforum.roblox.com/t/roblox-paris-showcase/5023061",
+      "title": "ROBLOX Paris Showcase",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -6742,6 +6729,17 @@
       "key": "devforum:5023030:1",
       "url": "https://devforum.roblox.com/t/games-on-roblox-no-longer-show-any-recommendations/5023030",
       "title": "Games on Roblox no longer show any recommendations",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023056:1",
+      "url": "https://devforum.roblox.com/t/texture-with-pixelated-sampling-does-not-render-correctly-on-ios-device/5023056",
+      "title": "Texture with Pixelated sampling does not render correctly on IOS device",
       "source": "roblox-devforum-latest",
       "published": "2026-12-08",
       "kind": "devforum",
