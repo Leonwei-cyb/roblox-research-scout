@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-08T16:03:10Z (local, ok)
+- Last run: 2026-12-08T19:05:49Z (schedule, partial)
 - Repos tracked: 402; adopt 0, needs-test 224, reject 178
 - Actionable backlog: 210
-- Feed health: ok 38
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​46d37bb, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/e91f67d76079ae53f1348b6c4fef76b2183f1fea)
   - Pin IAPro-Community/Orquestrador-Maestro@​e91f67d, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: obra/superpowers #2342 executing-plans: task-done ledgers the last log line as the test result, so 'node --test' runs recor
-- Issue updated: obra/superpowers #2751 Feature request: event-driven waiting + parallel dispatch for independent subagent tasks
-- New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #12208 JSON mode exits successfully even after an agent error
-- Issue updated: ComposioHQ/awesome-claude-skills #2550 Add evidence-first-bounty-skills \(branch ready, PRs limited to collaborators\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2549 Skill submission: launch-video-checklist \(Creative & Media\)
-- New candidate: OpenHands/OpenHands (reject)
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- New candidate: openai/codex (reject)
-- New candidate: creosB/AI-Side-Panel-Extension (reject)
-- New candidate: Robbings/chatgpt-graph-navigator (reject)
-- New candidate: keyonzeng/prompt\_ark (reject)
-- New candidate: ollama/ollama (reject)
-- New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
-- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
-- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
-- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
-- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
-- Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
-- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
-- Release: midasmatterhorn/artcraft-skills v1.0.6 to v2.1.7
-- Release: oil-oil/oil-ui v0.33.4 to v0.35.2
-- Issue updated: oil-oil/oil-ui #43 python PySide6 设计界面支持
-- Issue updated: openartifactsai/open-artifacts #139 \[Feature Request\] Design canvas review markup tools: directional arrows and numbered callout pins
-- Issue updated: openartifactsai/open-artifacts #138 Canvas pinch zoom: Safari whiteboard pinch does nothing, iPad touch pinch doubles in canvas-engine,
-- Issue updated: openartifactsai/open-artifacts #137 Cloudflare host: Access sign-in never completes because fetchJson uses redirect: 'error'
-- Release: phuryn/mini-harness v1.0.5 to v1.7.1
-- Issue updated: phuryn/mini-harness #3 Add OMP to the benchmark
-- Release: CallSymmetryEcho/trace-canvas v0.3.8 to v0.4.0
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
