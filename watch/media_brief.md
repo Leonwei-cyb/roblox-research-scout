@@ -7,19 +7,15 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Creator / Ai Development
 
-- **[Wind Moveset \| Roblox Studio VFX - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmdGlMOElsZnpqSUdRTUNrN2dJbXBQODF1WVo2eEVMNDAzYllNT0szS0ZLcEVDcXRGdkhmVjlDNWxKMi1MQjdZMzFZY0RFRUtqV3FmQ3JB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-17
-  - Feed excerpt: Wind Moveset \| Roblox Studio VFX YouTube
-- **[How To Connect Obsidian To Claude Code & Roblox Studio - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHSU5IVF9RZEdnbGFsNmJ1dndoRW1LWWNEeDQwbkZtWnhIOUdXNXNFQkVEdFhBVXU2eWJtTGFic2g0YzJENERPWklmUEE1SGRmX1BPSXVR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-07
-  - Feed excerpt: How To Connect Obsidian To Claude Code & Roblox Studio YouTube
+- **[THIS Is Why Claude Makes Your Roblox Game Look Like AI Slop - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YU3pXYjlEMmszeml6OTlTelBCcmxmc2xmN0NWUlkzRzVJU2hGUDhUOWlsUnVfakRPZURBZ0paWS1kWEVNNnREYU8xVXJOR01Wc25ZU01R?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-30
+  - Feed excerpt: THIS Is Why Claude Makes Your Roblox Game Look Like AI Slop YouTube
 
 ## Roblox Updates
 
-- **[Cannot Copy & Paste Packages](https://devforum.roblox.com/t/cannot-copy-paste-packages/5022850)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Ever since the latest “Copy/Paste as JSON” update, Packages have not been able to be copied/pasted. Prior to this update, we were able to copy/paste packages. We no longer can do this and it’s becoming a real pain when I have new packages t
-- **[Roblox Screenshot and CaptureService is broken](https://devforum.roblox.com/t/roblox-screenshot-and-captureservice-is-broken/5022828)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Apparently when screenshotting or using Alt+1 (CaptureService) to take a picture on Magic Research Facility , the resolution of the screenshot is broken. 1 post - 1 participant Read full topic
-- **[Server Management Tab Has Vanished](https://devforum.roblox.com/t/server-management-tab-has-vanished/5022823)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: I can’t see the “Server Management” tab in the create hub anymore. This means I can’t restart my servers for updates or check for errors This happens on all browsers and devices for me Is this a bug or am I just missing something Page URL: 
+- **[Studio FPS Cap Decreases as Panels are Opened](https://devforum.roblox.com/t/studio-fps-cap-decreases-as-panels-are-opened/5022895)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: When I open more docked panels in Roblox Studio, the frame rate drops even though the FPS cap stays at 60 FPS. For example, with 2 panels open, Studio runs at about 48 FPS. After opening Explorer, Properties, Toolbox, and 1 Plugin, it drops
+- **[How Can I Optimize Checking Multiple Tween Completion?](https://devforum.roblox.com/t/how-can-i-optimize-checking-multiple-tween-completion/5022907)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Introduction: Hello all! I am staring at my mildly disgusting code wondering how I can improve it and coming up with basically nothing. I have poked around in the documentation for Tweens, TweenService, etc, and have come up short. I can th
 
 ---
 

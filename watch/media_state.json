@@ -1,8 +1,5 @@
 {
   "seen": [
-    "3a535c9dccbdb3eec6a5fabd",
-    "caee485e8b20c9d199bd9bba",
-    "16a572e99da435f80f374659",
     "b1084f6c89b99ad9190a6427",
     "df8a33d7c46a42754417c77d",
     "c5cf16fc356a65596c422004",
@@ -3999,7 +3996,10 @@
     "3f7a461e8cf2864759188953",
     "57a34b404c7b69201272bc85",
     "06b6126e10c832d0cfc15f9e",
-    "e5c6aebdf5dbbb70ad725bd4"
+    "e5c6aebdf5dbbb70ad725bd4",
+    "25173ad683c0ffcc5ac79b0f",
+    "d2a8aeabb3b93a7d4bf1ab67",
+    "bdffd19f94c03b73cdf255df"
   ],
   "items": [
     {
@@ -4037,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-do-i-get-a-corrected-experience-reviewed-when-issues-appeals-shows-no-issues/5022598.rss",
       "id": "dc15cc2964e7d17b428cf45f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio FPS Cap Decreases as Panels are Opened",
+      "url": "https://devforum.roblox.com/t/studio-fps-cap-decreases-as-panels-are-opened/5022895",
+      "published": "2026-12-08",
+      "excerpt": "When I open more docked panels in Roblox Studio, the frame rate drops even though the FPS cap stays at 60 FPS. For example, with 2 panels open, Studio runs at about 48 FPS. After opening Explorer, Properties, Toolbox, and 1 Plugin, it drops to about ~35 FPS. GIF (click for more details) When it star",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-fps-cap-decreases-as-panels-are-opened/5022895.rss",
+      "id": "d2a8aeabb3b93a7d4bf1ab67"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4081,7 +4093,7 @@
       "title": "Ro_Bin - pooling, caching and cleanup for Roblox, with benchmarks",
       "url": "https://devforum.roblox.com/t/robin-pooling-caching-and-cleanup-for-roblox-with-benchmarks/5022630",
       "published": "2026-12-08",
-      "excerpt": "Ro_Bin by saltiissm Get it on GitHub Introduction Ro_Bin is a resource management framework for Roblox. It handles everything your game creates, reuses and throws away: Instances, tables, buffers, computed results, connections and threads. It does three jobs: Pooling: reuse parts, models, rigs and V",
+      "excerpt": "Ro_Bin by saltiissm Find it on GitHub About Ro-Bin is a Resource management framework for Roblox. It manages everything your game creates, recycles, and throws away: instances, tables, buffers, computed results, connections, and threads. Ro-Bin has three jobs: Pooling: Recycle objects instead of con",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/robin-pooling-caching-and-cleanup-for-roblox-with-benchmarks/5022630.rss",
       "id": "941380c0791935102e30b3e9"
@@ -4181,6 +4193,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/aju-removes-basic-access-to-developers-custom-ragdoll-system/5022605.rss",
       "id": "268b8e263666f238abd481e8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How Can I Optimize Checking Multiple Tween Completion?",
+      "url": "https://devforum.roblox.com/t/how-can-i-optimize-checking-multiple-tween-completion/5022907",
+      "published": "2026-12-08",
+      "excerpt": "Introduction: Hello all! I am staring at my mildly disgusting code wondering how I can improve it and coming up with basically nothing. I have poked around in the documentation for Tweens, TweenService, etc, and have come up short. I can think of other ways to do it, but none where it is realistical",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-can-i-optimize-checking-multiple-tween-completion/5022907.rss",
+      "id": "25173ad683c0ffcc5ac79b0f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -8643,6 +8667,18 @@
       "id": "c27d77debb927d7cf0c0765d"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "THIS Is Why Claude Makes Your Roblox Game Look Like AI Slop - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YU3pXYjlEMmszeml6OTlTelBCcmxmc2xmN0NWUlkzRzVJU2hGUDhUOWlsUnVfakRPZURBZ0paWS1kWEVNNnREYU8xVXJOR01Wc25ZU01R?oc=5",
+      "published": "2026-11-30",
+      "excerpt": "THIS Is Why Claude Makes Your Roblox Game Look Like AI Slop YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "bdffd19f94c03b73cdf255df"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -11147,42 +11183,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/need-help-replicating-2019-specular-highlights/5005192.rss",
       "id": "3ae40db5fe45e5338eff5d39"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Issues & Appeals Appeal Glitch",
-      "url": "https://devforum.roblox.com/t/issues-appeals-appeal-glitch/5005308",
-      "published": "2026-11-26",
-      "excerpt": "I am part owner of a group that got locked: roblox.com Drip Embassy - Roblox Roblox is a global platform that brings people together through play. The experience https://www.roblox.com/games/128470062078271/Mesh-Catalog got flagged as “sexual content”: This got the owner permed banned on Nov 8th, 20",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/issues-appeals-appeal-glitch/5005308.rss",
-      "id": "19f45df0e0c022b2f2343244"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Avatar Settings: R6 -> R15 / R15 -> R6 Servers Migration",
-      "url": "https://devforum.roblox.com/t/avatar-settings-r6-r15-r15-r6-servers-migration/5005735",
-      "published": "2026-11-26",
-      "excerpt": "With Roblox recent updates, we have seen so many useful features and a completely new workflow in regards to publishing games and managing them. I am happy so far with what Roblox has achieved - a modern, slick and intuitive interface that allows us to customize our experiences astutely. The issue: ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/avatar-settings-r6-r15-r15-r6-servers-migration/5005735.rss",
-      "id": "117267b9d7f3ca87dc358c03"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Game Trailer Repeatedly Denied Despite Meeting Video Quality Guidelines",
-      "url": "https://devforum.roblox.com/t/game-trailer-repeatedly-denied-despite-meeting-video-quality-guidelines/5005086",
-      "published": "2026-11-26",
-      "excerpt": "I have been dealing with the appeal process for several days now for my game’s trailer, which I believe follows all of Roblox’s Video Quality Guidelines. However, it continues to get denied for quality. I initially appealed through the proper channels and received what appeared to be an automated em",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/game-trailer-repeatedly-denied-despite-meeting-video-quality-guidelines/5005086.rss",
-      "id": "108d26b7ae50c2023f6a13d9"
     }
   ]
 }
