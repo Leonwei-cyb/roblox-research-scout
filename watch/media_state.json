@@ -1,13 +1,5 @@
 {
   "seen": [
-    "1003b008848dd63fc9a8ca16",
-    "fca1dad69f7dbb527f20e3c2",
-    "a0d63ff40266f83b0e96f33f",
-    "4365edb47b112f8b2fb32dfb",
-    "2746ff81fdea959502683f6a",
-    "451dc7b0697a5a3753c79965",
-    "9fbe9c567f759ff3f0dfa2f7",
-    "fa27b6cc3ab4891fc74a4094",
     "7ab2c5eb977a06d428dd5fbc",
     "49671e93b34aee63c9f74d81",
     "30d2aedbdb8ef84e072fdbed",
@@ -3999,7 +3991,15 @@
     "cbfa441f19390a021381f2e3",
     "4984050c4218205562e09a8f",
     "051cb9234ea244878d683295",
-    "e51f70089e2c1dd3bd4d842e"
+    "e51f70089e2c1dd3bd4d842e",
+    "abd7733df2a74e476ac93484",
+    "63ecfbbb2ddf8fb1a01260b8",
+    "31291fcf5fb6d065a23c4190",
+    "61a1d3560298d5d453d97b9e",
+    "dcc4f1e651e9230dd4aac0e3",
+    "b97814a29dff6f61c2e2554a",
+    "36def59b0a55e0e66b363ff4",
+    "50306661a7ac8298f04bad4a"
   ],
   "items": [
     {
@@ -4208,6 +4208,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Voluntarily Trusted Moderator Program (or something like that)",
+      "url": "https://devforum.roblox.com/t/voluntarily-trusted-moderator-program-or-something-like-that/5023440",
+      "published": "2026-12-08",
+      "excerpt": "It would be helpful for Not only Us but Roblox themselves to have a team lf trusted roblox players for a voluntary position working as Moderators or having moderstor duties and wprking with roblox to make the platform safer there have been countless moderation problems mentioned by the community and",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/voluntarily-trusted-moderator-program-or-something-like-that/5023440.rss",
+      "id": "abd7733df2a74e476ac93484"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Projectile Handler Decision Help",
       "url": "https://devforum.roblox.com/t/projectile-handler-decision-help/5023265",
       "published": "2026-12-08",
@@ -4299,6 +4311,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574.rss",
       "id": "64ae7f924d582f294238c702"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Irritating bug where undoing does not reinstate changes",
+      "url": "https://devforum.roblox.com/t/irritating-bug-where-undoing-does-not-reinstate-changes/5023425",
+      "published": "2026-12-08",
+      "excerpt": "Hello. Recently, I have been workign on a building project and have come across a VERY Irritating bug. Essentially, Undo sometimes forgets objects. I do not know how to replicate this, however I have a clip of this happening: MedalTVRobloxStudio20261208161833478 trim 1796746899992 In said clip, I ac",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/irritating-bug-where-undoing-does-not-reinstate-changes/5023425.rss",
+      "id": "63ecfbbb2ddf8fb1a01260b8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Possible way to keep textures loaded for extended periods of time",
+      "url": "https://devforum.roblox.com/t/possible-way-to-keep-textures-loaded-for-extended-periods-of-time/5023417",
+      "published": "2026-12-08",
+      "excerpt": "After recent changes to the engine, we have been struggling to find ways to keep textures loaded to memory constantly, something that is integral for certain use cases such as texture flipbooks for VFX meshes, animated user interfaces etc. Currently when trying to cycle through several textures in o",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/possible-way-to-keep-textures-loaded-for-extended-periods-of-time/5023417.rss",
+      "id": "61a1d3560298d5d453d97b9e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4478,6 +4514,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cannot-copy-paste-packages/5022850.rss",
       "id": "32626d93f14aa702046f1f94"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "First game: Stack the Sleigh — looking for honest feedback (PC and mobile)",
+      "url": "https://devforum.roblox.com/t/first-game-stack-the-sleigh-%E2%80%94-looking-for-honest-feedback-pc-and-mobile/5023422",
+      "published": "2026-12-08",
+      "excerpt": "Hi everyone, I just published my first Roblox game, Stack the Sleigh . Play it here: Stack the Sleigh | Play on Roblox It’s a short session game in a snowy yard. You pick up presents, pack them into a shared sleigh, and launch the sleigh to earn coins (10 per present). You can spend coins in the sho",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/first-game-stack-the-sleigh-%E2%80%94-looking-for-honest-feedback-pc-and-mobile/5023422.rss",
+      "id": "31291fcf5fb6d065a23c4190"
     },
     {
       "source": "roblox-devforum-latest",
@@ -5696,6 +5744,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-common-is-iscontentsharingallowed-false-and-are-there-workarounds-for-saving-screenshots/5020410.rss",
       "id": "3b98f2d306bc28ca854505cd"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "AI Product Development Course | Build AI-Powered Websites from Scratch to Deployment - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BVDdCUmIxSlJ4R2JwR05ycUZMRlpBR3hYYmJWZ093YUVjaGZ1ZE9XSFU3d1RDaTZQY0xrRUFnby1nMVI4Skd4Z0NBb1BDZ0dYWmdjTzB3?oc=5",
+      "published": "2026-12-06",
+      "excerpt": "AI Product Development Course | Build AI-Powered Websites from Scratch to Deployment YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "36def59b0a55e0e66b363ff4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -7336,6 +7396,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/instance-picker-causes-crash/5013028.rss",
       "id": "de3f74a25f6ab28f75cc177d"
+    },
+    {
+      "source": "x-ui",
+      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
+      "category": "UI showcases",
+      "title": "Replies by Peter (@Peteralm_) - X",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85UGVVb01hRG95UzdyLU9Sckxidkl1ZkthdUs3RnpSR2daZWpzUDVfMEdyYUdyYnRGNHJkZzE2WS0xR3ZNcW1QaTd1bEY?oc=5",
+      "published": "2026-12-03",
+      "excerpt": "Replies by Peter (@Peteralm_) X",
+      "creator": "",
+      "publisher": "https://x.com",
+      "id": "dcc4f1e651e9230dd4aac0e3"
     },
     {
       "source": "roblox-devforum-updates",
@@ -11106,78 +11178,6 @@
       "creator": "",
       "publisher": "https://x.com",
       "id": "2d86bbbb4b113e7dadb6bf9d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Hiring] Roblox Thumbnail Marketing Artist | Cinnamon Software",
-      "url": "https://devforum.roblox.com/t/hiring-roblox-thumbnail-marketing-artist-cinnamon-software/5006480",
-      "published": "2026-11-27",
-      "excerpt": "About Us Sup. We’re Cinnamon Software, the independent Roblox studio behind LifeTogether (4B+ visits), BlockSpin (1.3B+) and BayView (600M+) . Our latest game, DRIVE: Highway , has already reached 12.3M+ visits since launching just over a month ago. We own our games and use their success to fund wha",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/hiring-roblox-thumbnail-marketing-artist-cinnamon-software/5006480.rss",
-      "id": "2b541031858d7e84cfff8168"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[HIRING] Exert.GG is looking for Game Scouts!",
-      "url": "https://devforum.roblox.com/t/hiring-exertgg-is-looking-for-game-scouts/5006184",
-      "published": "2026-11-27",
-      "excerpt": "Exert.GG is looking to expand its Roblox game portfolio. We’re seeking individuals who understand the Roblox market and have an eye for games with untapped potential. Your role is to source acquisition opportunities and establish connections with developers who may be open to selling their games. Yo",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/hiring-exertgg-is-looking-for-game-scouts/5006184.rss",
-      "id": "24e325d9fdf0a46a90c71cf0"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "UAE/Middle Eastern Markets still do not have Access to Trusted Friends",
-      "url": "https://devforum.roblox.com/t/uaemiddle-eastern-markets-still-do-not-have-access-to-trusted-friends/5006281",
-      "published": "2026-11-27",
-      "excerpt": "Continuing the discussion from Why is the “Trusted Friends” feature not available in the Middle East? : Currently in December of 2026 and still alot of Middle Eastern Countrys do not have access to Trusted Friends feature, which is making it increasingly diffcuilt to playtest with my family and frie",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/uaemiddle-eastern-markets-still-do-not-have-access-to-trusted-friends/5006281.rss",
-      "id": "24d3aeeed6f4e9ffeaa04509"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Leak for upcoming update new Tundra Biome in Steal an Egg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PZlRtMTQwV1c5RU04TGF4M1E0eDI5ZVdIT25pR0MwOWpVcHZoQjBCRFpWd1NvZkkxX2stempIc25SQUV1b0taVWRSNUZia1V0OWZKLU9n?oc=5",
-      "published": "2026-11-27",
-      "excerpt": "Leak for upcoming update new Tundra Biome in Steal an Egg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "23bd14fa293a70ad202e3454"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feedback Needed",
-      "url": "https://devforum.roblox.com/t/feedback-needed/5007013",
-      "published": "2026-11-27",
-      "excerpt": "Protect Santa: Tower Defense Classic tower defense with a Christmas theme! The game is designed to support different seasons, special events, and non-seasonal themes, but for now, it’s all about Christmas! This is my first time working with sprite sheets in Roblox, and the experience has been amazin",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-needed/5007013.rss",
-      "id": "1cd3fb3a7c27dbf3e755af05"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "What does a builder think of this build? (Not a builder)",
-      "url": "https://devforum.roblox.com/t/what-does-a-builder-think-of-this-build-not-a-builder/5006031",
-      "published": "2026-11-27",
-      "excerpt": "This one is older then the first one(thats why you dont see the wall) Anyway what do you guys think? My first build. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/what-does-a-builder-think-of-this-build-not-a-builder/5006031.rss",
-      "id": "14d667b0370b50780fdab7d5"
     }
   ]
 }

@@ -5,20 +5,20 @@
 | Classification | Entries |
 |---|---:|
 | original video/post URL (unwatched) | 23 |
-| public metadata / page | 525 |
-| indexed redirect (not original) | 51 |
+| public metadata / page | 524 |
+| indexed redirect (not original) | 52 |
 | promotional / risky title | 1 |
 | invalid | 0 |
 
 Total sampled entries: **600**.
 Direct-original share: **3.8%** (still unwatched).
-Indexed redirects: **51**. They require primary-source verification.
+Indexed redirects: **52**. They require primary-source verification.
 
 ## Active configured sources
 
 The store keeps history from feeds that are no longer polled; this section counts only feeds in watch/feeds.json today.
 
-Active-source entries: **600**; direct originals **23**; indexed redirects **51**.
+Active-source entries: **600**; direct originals **23**; indexed redirects **52**.
 Active-source direct-original share: **3.8%** (still unwatched).
 Entries from paused/unconfigured sources: **0**.
 
@@ -28,10 +28,10 @@ Google News redirect links are not resolved: the current article format needs Go
 
 | Publisher | Redirects |
 |---|---:|
-| www.instagram.com | 21 |
+| www.instagram.com | 20 |
 | www.tiktok.com | 11 |
-| www.youtube.com | 9 |
-| x.com | 6 |
+| www.youtube.com | 10 |
+| x.com | 7 |
 | about.roblox.com | 2 |
 | explainx.ai | 1 |
 | theoptimist.news | 1 |
