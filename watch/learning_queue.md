@@ -25,7 +25,7 @@ Records processed: 600; unique posts: 591; fully reviewed: 0.
 
 ## Building And Purchases
 
-- [\[NEW UPDATE\] Mini Dev Plugin V2 - A tiny companion to keep you company while you build](https://devforum.roblox.com/t/new-update-mini-dev-plugin-v2-a-tiny-companion-to-keep-you-company-while-you-build/5005705) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Sunbrick Builders: a whole server builds one monument together. Reworked after forum feedback, what still feels off?](https://devforum.roblox.com/t/sunbrick-builders-a-whole-server-builds-one-monument-together-reworked-after-forum-feedback-what-still-feels-off/5022991) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 - [Physics Simulator Review](https://devforum.roblox.com/t/physics-simulator-review/5008833) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Economy And Income
@@ -61,13 +61,13 @@ Records processed: 600; unique posts: 591; fully reviewed: 0.
 ## Tools And Performance
 
 - [Blob. Canvas: a UI editor plugin for Roblox Studio (v2.5)](https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Mobile Studio Status randomly says “Label”](https://devforum.roblox.com/t/mobile-studio-status-randomly-says-%E2%80%9Clabel%E2%80%9D/5005752) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Roblox Scripter: Bug Fixes, Lag Reduction & Code Review (Small Jobs Welcome)](https://devforum.roblox.com/t/roblox-scripter-bug-fixes-lag-reduction-code-review-small-jobs-welcome/5007285) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one Mobile Studio Status randomly says “Label” test with measurable pass/fail.
+3. Explain WHY it matters and propose one Roblox Scripter: Bug Fixes, Lag Reduction & Code Review (Small Jobs Welcome) test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 

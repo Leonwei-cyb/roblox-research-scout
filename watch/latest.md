@@ -2,7 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Add yuki.k to CREDITS.md (#9731).
-- **Unreviewed lead:** [Adolanium/hermes-tripo](https://github.com/Adolanium/hermes-tripo) (11 stars). Tripo 3D for Hermes Agent: text or photos to 3D models, then rig, animate and convert them, with an approval prompt for every credit spent
+- **Source updated:** [buriedsignals/scoutpost-os](https://github.com/buriedsignals/scoutpost-os) — mirror: sync from upstream (60d95576fbef3fa764e2a9a8039acd2dd2270637).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

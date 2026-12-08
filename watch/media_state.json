@@ -1,8 +1,5 @@
 {
   "seen": [
-    "13b63c9ebcc298bb0f1cf6a0",
-    "a93c0d0655ac5af14252c126",
-    "67a52c85e55ad3ae1089adad",
     "7d90b047761bdbb2201db63b",
     "602430a9b1c2c51f6b5fcf1d",
     "b33c568956da4d00144109ac",
@@ -3999,9 +3996,36 @@
     "bdffd19f94c03b73cdf255df",
     "40a23289f9c205e999a09104",
     "e90d9afee08b8e2b1f6986c4",
-    "15252d0231d87933747b9440"
+    "15252d0231d87933747b9440",
+    "eaf35931d25b8fbc38106c2f",
+    "be374531cf7c38329feb8fac",
+    "f5679f27f333f2822fdcb0fa"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Help with data storing",
+      "url": "https://devforum.roblox.com/t/help-with-data-storing/5022973",
+      "published": "2026-12-08",
+      "excerpt": "How would i go about data storing the favorite decals table? local re = game.ReplicatedStorage:WaitForChild(\"Select\") local bre = game.ReplicatedStorage:WaitForChild(\"BetweenSelect\") local favorites = game.Players.LocalPlayer.PlayerGui:WaitForChild(\"Favorites\") local favs = game.Players.LocalPlayer.",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/help-with-data-storing/5022973.rss",
+      "id": "f5679f27f333f2822fdcb0fa"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Sunbrick Builders: a whole server builds one monument together. Reworked after forum feedback, what still feels off?",
+      "url": "https://devforum.roblox.com/t/sunbrick-builders-a-whole-server-builds-one-monument-together-reworked-after-forum-feedback-what-still-feels-off/5022991",
+      "published": "2026-12-08",
+      "excerpt": "Play Sunbrick Builders (free; rated 16+ for now) Hi! Sunbrick Builders is a small co-op building game. Everyone on a server digs clay by the river, presses it into bricks and carries them up to one shared monument. Every finished layer pays everyone who helped. The monuments get bigger, from a Mud M",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/sunbrick-builders-a-whole-server-builds-one-monument-together-reworked-after-forum-feedback-what-still-feels-off/5022991.rss",
+      "id": "eaf35931d25b8fbc38106c2f"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4073,6 +4097,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/treacherous-tides-open-world-pirate-mmo-looking-for-playtesters-pc-xbox-ps/5022645.rss",
       "id": "d1f1870d923397ef6b399330"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Why do we have to manually rate-limit text filtering?",
+      "url": "https://devforum.roblox.com/t/why-do-we-have-to-manually-rate-limit-text-filtering/5022985",
+      "published": "2026-12-08",
+      "excerpt": "I genuinely don’t get this update. I was already using Roblox’s own filtering API for clan names and descriptions, and apparently that’s still not enough. Now I have to manually add a 60-second cooldown to avoid getting moderated. Why isn’t this an option built into the API itself? I get the safety ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/why-do-we-have-to-manually-rate-limit-text-filtering/5022985.rss",
+      "id": "be374531cf7c38329feb8fac"
     },
     {
       "source": "brock-ig-reels",
@@ -11147,42 +11183,6 @@
       "creator": "",
       "publisher": "https://shattered.io",
       "id": "5f68262d2d75e56ca6f0c517"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[NEW UPDATE] Mini Dev Plugin V2 - A tiny companion to keep you company while you build",
-      "url": "https://devforum.roblox.com/t/new-update-mini-dev-plugin-v2-a-tiny-companion-to-keep-you-company-while-you-build/5005705",
-      "published": "2026-11-26",
-      "excerpt": "**Waddup builders! Big update for Mini Dev , the plugin that puts a small version of your own avatar or a friend’s right at the bottom of your viewport while you work. Why I threw out the marketplace animations The first version just played animations from the marketplace. It worked, but it never fe",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/new-update-mini-dev-plugin-v2-a-tiny-companion-to-keep-you-company-while-you-build/5005705.rss",
-      "id": "5a8bcca95b96202d041c20f3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "GetMarkerReachedSignal not firing unless animation is playing on client",
-      "url": "https://devforum.roblox.com/t/getmarkerreachedsignal-not-firing-unless-animation-is-playing-on-client/5005863",
-      "published": "2026-11-26",
-      "excerpt": "When connecting to GetMarkerReachedSignal I expect it to fire at animation marker before even playing the animation. This works as intended on server, but on client this connection doesn’t fire most of the time unless you apply this fix: local track = animator:LoadAnimation(anim) if FIX then track:G",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/getmarkerreachedsignal-not-firing-unless-animation-is-playing-on-client/5005863.rss",
-      "id": "5610f39d90b39fb80291fcd9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Mobile Studio Status randomly says “Label”",
-      "url": "https://devforum.roblox.com/t/mobile-studio-status-randomly-says-%E2%80%9Clabel%E2%80%9D/5005752",
-      "published": "2026-11-26",
-      "excerpt": "clicky Click to view the poll. Visual Aids: 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/mobile-studio-status-randomly-says-%E2%80%9Clabel%E2%80%9D/5005752.rss",
-      "id": "4aafca922842d79fb3174930"
     }
   ]
 }
