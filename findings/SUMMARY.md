@@ -3,9 +3,9 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-08T09:24:38Z (local, ok)
-- Repos tracked: 403; adopt 0, needs-test 222, reject 181
-- Actionable backlog: 208
+- Last run: 2026-12-08T16:03:10Z (local, ok)
+- Repos tracked: 402; adopt 0, needs-test 224, reject 178
+- Actionable backlog: 210
 - Feed health: ok 38
 - Coverage: polling snapshots every few hours, **not** continuous.
 
@@ -38,18 +38,12 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 
 ## Changes this run
 
-- Issue updated: open-mercato/cezar #2095 Bug: Archiving task with many subagent tasks archives only main task and sprawls many tasks to the t
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
+- Issue updated: obra/superpowers #2342 executing-plans: task-done ledgers the last log line as the test result, so 'node --test' runs recor
+- Issue updated: obra/superpowers #2751 Feature request: event-driven waiting + parallel dispatch for independent subagent tasks
 - New candidate: steipete/pi-mono (reject)
 - Issue updated: earendil-works/pi #12208 JSON mode exits successfully even after an agent error
-- Issue updated: earendil-works/pi #10956 cacheWarming "idle" stops silently once an extension handles turn\_end and the context holds a custom
-- Issue updated: earendil-works/pi #12807 Each registerProvider call triggers a full model-runtime refresh
-- Issue updated: earendil-works/pi #12749 MCP stdio servers are never reaped on Windows when the pi host is force-closed
-- Issue updated: earendil-works/pi #12242 Compaction summary grows on every update \(17k to 164k chars over nine compactions\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2548 Skill submission: Ad Conversion Tracking \(Business & Marketing\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2547 Skill submission: VidNavigator \(Creative & Media\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2546 Add humanize-ai-writing to Communication & Writing
-- Issue updated: ComposioHQ/awesome-claude-skills #2455 Skill submission: Motion Graphics Skills \(Creative & Media\)
+- Issue updated: ComposioHQ/awesome-claude-skills #2550 Add evidence-first-bounty-skills \(branch ready, PRs limited to collaborators\)
+- Issue updated: ComposioHQ/awesome-claude-skills #2549 Skill submission: launch-video-checklist \(Creative & Media\)
 - New candidate: OpenHands/OpenHands (reject)
 - New candidate: modelcontextprotocol/servers (reject)
 - New candidate: anthropics/claude-code (reject)
@@ -68,5 +62,11 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 - Release: midasmatterhorn/artcraft-skills v1.0.6 to v2.1.7
 - Release: oil-oil/oil-ui v0.33.4 to v0.35.2
 - Issue updated: oil-oil/oil-ui #43 python PySide6 设计界面支持
+- Issue updated: openartifactsai/open-artifacts #139 \[Feature Request\] Design canvas review markup tools: directional arrows and numbered callout pins
+- Issue updated: openartifactsai/open-artifacts #138 Canvas pinch zoom: Safari whiteboard pinch does nothing, iPad touch pinch doubles in canvas-engine,
+- Issue updated: openartifactsai/open-artifacts #137 Cloudflare host: Access sign-in never completes because fetchJson uses redirect: 'error'
+- Release: phuryn/mini-harness v1.0.5 to v1.7.1
+- Issue updated: phuryn/mini-harness #3 Add OMP to the benchmark
+- Release: CallSymmetryEcho/trace-canvas v0.3.8 to v0.4.0
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).

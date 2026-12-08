@@ -232,7 +232,7 @@
       },
       {
         "kind": "rest",
-        "outcome": "200",
+        "outcome": "304",
         "what": "GET /repos/ollama/ollama/git/trees/07bf76bd3dc4d6d28f7bbabeb1aa1391b42f0721?recursive=1"
       },
       {
@@ -468,7 +468,7 @@
         "content scripts on chat sites",
         "extension host permissions"
       ],
-      "days_since_commit": 202,
+      "days_since_commit": 203,
       "evidence": [
         "https://github.com/Veverke/bAInder/tree/ed22774951480303c8abfd79a6eb882b793c7411",
         "https://github.com/Veverke/bAInder/blob/ed22774951480303c8abfd79a6eb882b793c7411/README.md",
@@ -553,7 +553,7 @@
       "repo_id": 1179124545,
       "search_rank": 2,
       "sha": "238df6cefd307745d1fe49d10b96797903bf25ac",
-      "stars": 4801,
+      "stars": 4802,
       "suggested_owner": "Wheel",
       "tests_found": 9,
       "url": "https://github.com/NateBJones-Projects/OB1",
@@ -706,7 +706,7 @@
       "repo_id": 793375104,
       "search_rank": 1,
       "sha": "6927eee5c8d460b17bf44c05915d15ca9bd94098",
-      "stars": 147191,
+      "stars": 147225,
       "suggested_owner": "Wheel",
       "tests_found": 91,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
@@ -749,7 +749,7 @@
       "repo_id": 658928958,
       "search_rank": 0,
       "sha": "07bf76bd3dc4d6d28f7bbabeb1aa1391b42f0721",
-      "stars": 189564,
+      "stars": 189599,
       "suggested_owner": null,
       "tests_found": 22,
       "url": "https://github.com/ollama/ollama",
@@ -782,7 +782,7 @@
       "repo_id": 661283123,
       "search_rank": 4,
       "sha": "187661b5798400f00a825d60a7665b0e93a0f0b9",
-      "stars": 3035,
+      "stars": 3036,
       "suggested_owner": null,
       "tests_found": 0,
       "url": "https://github.com/kyrolabs/awesome-agents",
@@ -817,7 +817,7 @@
       "repo_id": 622569125,
       "search_rank": 7,
       "sha": "a798d8656b1efb6eec296d46c6be76816492b5c8",
-      "stars": 3418,
+      "stars": 3419,
       "suggested_owner": null,
       "tests_found": 0,
       "url": "https://github.com/taishi-i/awesome-ChatGPT-repositories",
@@ -922,7 +922,7 @@
       "words": "agent session manager"
     }
   ],
-  "run_at": "2026-12-08T09:22:54Z",
+  "run_at": "2026-12-08T16:00:41Z",
   "schema": 1,
   "searches": [
     {
