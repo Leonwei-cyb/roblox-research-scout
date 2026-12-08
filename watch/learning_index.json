@@ -590,6 +590,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "youtube:q2pdk0UP6MU",
+      "url": "https://www.youtube.com/shorts/q2pdk0UP6MU",
+      "title": "Roblox Build rolling out this week in the US",
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "published": "2026-12-08",
+      "kind": "youtube",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5006142:1",
       "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-7-days-with-all-requirements-met/5006142",
       "title": "Kids & Select final review stuck for 7 days with all requirements met",
@@ -1238,16 +1251,33 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5005096:1",
-      "url": "https://devforum.roblox.com/t/chronocast-why-just-cast-in-3d/5005096",
-      "title": "Chronocast: Why just cast in 3D?",
+      "key": "devforum:5023268:1",
+      "url": "https://devforum.roblox.com/t/kids-select-review-is-delaying/5023268",
+      "title": "Kids & Select Review is delaying",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-26",
+      "published": "2026-12-08",
       "kind": "devforum",
       "signals": [
-        "world and visual design"
+        "building and purchases",
+        "player feedback and marketing"
       ],
-      "score": 5,
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023275:1",
+      "url": "https://devforum.roblox.com/t/hiring-playtester-for-upcoming-game-paid/5023275",
+      "title": "[Hiring] Playtester for upcoming game (PAID)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "building and purchases",
+        "UI and menus",
+        "tools and performance"
+      ],
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1303,19 +1333,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5006315:1",
-      "url": "https://devforum.roblox.com/t/allow-proper-viewport-fullscreen-in-studio/5006315",
-      "title": "Allow proper viewport fullscreen in Studio",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5006510:1",
       "url": "https://devforum.roblox.com/t/roblox-studio-crashes-at-random/5006510",
       "title": "Roblox Studio crashes at random",
@@ -1332,19 +1349,6 @@
       "key": "devforum:5006533:1",
       "url": "https://devforum.roblox.com/t/melee-x-first-person-melee-pvp-beta-just-opened-feedback-wanted/5006533",
       "title": "Melee X: first-person melee PvP, beta just opened, feedback wanted",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5006889:1",
-      "url": "https://devforum.roblox.com/t/desperately-need-feedback-on-my-game/5006889",
-      "title": "Desperately need feedback on my game!",
       "source": "roblox-devforum-latest",
       "published": "2026-11-27",
       "kind": "devforum",
@@ -3018,6 +3022,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5023261:1",
+      "url": "https://devforum.roblox.com/t/add-scripteditorserviceregistercolorchangecallback/5023261",
+      "title": "Add ScriptEditorService:RegisterColorChangeCallback()",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5023403:1",
+      "url": "https://devforum.roblox.com/t/how-to-redesign-web-swinging-hero-models-to-make-them-original-and-safe-from-copyright/5023403",
+      "title": "How to redesign web-swinging hero models to make them original and safe from copyright?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5006530:1",
       "url": "https://devforum.roblox.com/t/missing-setting-to-revert-to-selectionbox-from-highlight-selectorhover/5006530",
       "title": "Missing setting to revert to SelectionBox from Highlight selector/hover?",
@@ -3407,6 +3437,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "youtube:2jgSiLYoYvE",
+      "url": "https://www.youtube.com/watch?v=2jgSiLYoYvE",
+      "title": "Space Shooters Clip 1",
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "published": "2026-12-08",
+      "kind": "youtube",
+      "signals": [],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:2lh8wZ1s-yY",
       "url": "https://www.youtube.com/shorts/2lh8wZ1s-yY",
       "title": "the one and only. @2hollis is coming to fisch this saturday dec 5 https://rblx.co/2hollisfisch",
@@ -3517,11 +3558,44 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "youtube:cqQd0GrITIY",
+      "url": "https://www.youtube.com/watch?v=cqQd0GrITIY",
+      "title": "Kickflip City Clip 2",
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "published": "2026-12-08",
+      "kind": "youtube",
+      "signals": [],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "youtube:e620B4tTvc4",
+      "url": "https://www.youtube.com/watch?v=e620B4tTvc4",
+      "title": "Space Shooters Clip 2",
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "published": "2026-12-08",
+      "kind": "youtube",
+      "signals": [],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:eDDu9IPI56g",
       "url": "https://www.youtube.com/shorts/eDDu9IPI56g",
       "title": "by popular demand, cyan shaggy is back. you have 24 hours to get it.",
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "published": "2026-12-04",
+      "kind": "youtube",
+      "signals": [],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "youtube:h3nHlFNItCI",
+      "url": "https://www.youtube.com/watch?v=h3nHlFNItCI",
+      "title": "Kickflip City Clip 1",
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "published": "2026-12-08",
       "kind": "youtube",
       "signals": [],
       "score": 4,
@@ -3580,32 +3654,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5005045:1",
-      "url": "https://devforum.roblox.com/t/windows-31-in-a-roblox-computer-emulator/5005045",
-      "title": "Windows 3.1 in a roblox computer emulator",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-26",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5005199:1",
-      "url": "https://devforum.roblox.com/t/import-widget-wont-open-again-after-it-is-closed/5005199",
-      "title": "Import widget won't open again after it is closed",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-26",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4766,42 +4814,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5005059:1",
-      "url": "https://devforum.roblox.com/t/shadows-flicker-and-spasm-when-moving/5005059",
-      "title": "Shadows flicker and spasm when moving",
+      "key": "devforum:5023396:1",
+      "url": "https://devforum.roblox.com/t/enforcement-notice-repeatedly-changes-linked-usernamereference-id-all-entries-missing-from-violations-appeals/5023396",
+      "title": "Enforcement notice repeatedly changes linked username/reference ID; all entries missing from Violations & Appeals",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-26",
+      "published": "2026-12-08",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5005277:1",
-      "url": "https://devforum.roblox.com/t/feature-request-official-open-cloud-group-payouts-api/5005277",
-      "title": "[Feature Request] Official Open Cloud Group Payouts API",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-26",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
       "key": "devforum:5006017:1",
       "url": "https://devforum.roblox.com/t/android-a-230%E2%80%93365-ms-frame-about-16-s-after-a-cold-app-start-and-sometimes-a-36-s-freeze-at-about-46-s-in-any-experience-pixel-8-pro/5006017",
       "title": "Android: a 230–365 ms frame about 16 s after a cold app start, and sometimes a 3.6 s freeze at about 46 s, in any experience (Pixel 8 Pro)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5006041:1",
-      "url": "https://devforum.roblox.com/t/community-locked-with-no-violation-or-notice-a-week-after-a-7-day-account-ban/5006041",
-      "title": "Community locked with no violation or notice, a week after a 7-day account ban",
       "source": "roblox-devforum-latest",
       "published": "2026-11-27",
       "kind": "devforum",
@@ -4909,31 +4937,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5006945:1",
-      "url": "https://devforum.roblox.com/t/styling-transitions-applied-to-uishadow-under-a-textbutton-dont-work/5006945",
-      "title": "Styling transitions applied to UIShadow under a TextButton don't work",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5007030:1",
       "url": "https://devforum.roblox.com/t/roblox-support-no-email-being-sent-for-tickets/5007030",
       "title": "Roblox Support No Email Being Sent For Tickets",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-27",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5007040:1",
-      "url": "https://devforum.roblox.com/t/story-game-devlog/5007040",
-      "title": "Story Game Devlog",
       "source": "roblox-devforum-latest",
       "published": "2026-11-27",
       "kind": "devforum",
@@ -6757,6 +6763,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5023265:1",
+      "url": "https://devforum.roblox.com/t/projectile-handler-decision-help/5023265",
+      "title": "Projectile Handler Decision Help",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-08",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VeDZ2MnNZQWx3cU5lYjY1VExvb3hoeEV4OVdIX0U0dEdVRnVFRnNRV0V1dHBEeEJ3R2lz?oc=5",
       "title": "The Forest King (@FKDoodles) - X",
@@ -7318,19 +7335,6 @@
       "title": "How to unlock the Divine Prismatch Behemoth in Steal an Egg #Roblox #StealanEgg - TikTok",
       "source": "brock-tiktok",
       "published": "2026-11-29",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMibEFVX3lxTFBGeFViWi1yQVU1WWRSY1pPb2VnV1oxQkVQMmNrWktfUHN2cEc0d05lUU96U2E0cDlDS2IyX1RzNk5qZXltdUVDTEd5b3U0SWJ3a3BvZ3o5VnN2Qm1IZFh3VGNGcUtxbVhCU3pJXw",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGeFViWi1yQVU1WWRSY1pPb2VnV1oxQkVQMmNrWktfUHN2cEc0d05lUU96U2E0cDlDS2IyX1RzNk5qZXltdUVDTEd5b3U0SWJ3a3BvZ3o5VnN2Qm1IZFh3VGNGcUtxbVhCU3pJXw?oc=5",
-      "title": "A New Tundra Biome is coming to Steal an Egg ❄️ #Roblox #StealanEgg - TikTok",
-      "source": "brock-tiktok",
-      "published": "2026-11-26",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"

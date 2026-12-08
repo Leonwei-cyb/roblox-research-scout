@@ -1,17 +1,5 @@
 {
   "seen": [
-    "65910b70b98537437e4e31b8",
-    "271dae9b92d754bf95fc3757",
-    "d218ee78a83ec5b01bd1cf25",
-    "580f164eb61be6a0dfc69ac6",
-    "e384e0b849339030e0a01956",
-    "50306661a7ac8298f04bad4a",
-    "707bc0783ebc7ec5c54f663c",
-    "f867d060eb8df4e632cd2891",
-    "09568e1239124b131243f1fe",
-    "16e8212da659f7d8f1a87a83",
-    "b4d76fbc7d22836307e83abd",
-    "f92d64ab8021af13e2406e21",
     "1003b008848dd63fc9a8ca16",
     "fca1dad69f7dbb527f20e3c2",
     "a0d63ff40266f83b0e96f33f",
@@ -3999,7 +3987,19 @@
     "4291897dc560090453468968",
     "3899ce324121339fe6d58e6b",
     "d9eaf714684bc6f3698f97bc",
-    "7660d30a960cfc7e8267f3e0"
+    "7660d30a960cfc7e8267f3e0",
+    "719ff7d5f0fd880c02770891",
+    "25d0dff71d1e822bb95c6e19",
+    "ee7f997a5fb4191f5de37eab",
+    "01cdfe9691e9d4c63a6a88c4",
+    "a4c167f091e036e6b55e4a4c",
+    "c34df688baf683870b938407",
+    "072bd98f229678c54d27cc41",
+    "08da286d8e500d84e8354890",
+    "cbfa441f19390a021381f2e3",
+    "4984050c4218205562e09a8f",
+    "051cb9234ea244878d683295",
+    "e51f70089e2c1dd3bd4d842e"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/help-with-data-storing/5022973.rss",
       "id": "f5679f27f333f2822fdcb0fa"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Hiring] Playtester for upcoming game (PAID)",
+      "url": "https://devforum.roblox.com/t/hiring-playtester-for-upcoming-game-paid/5023275",
+      "published": "2026-12-08",
+      "excerpt": "About The Job We are looking for playtesters for every device: mobile (phones/tablets), PC, and console to test our pre-launch build and help us catch bugs, UI scaling issues, control problems, performance drops, and the overall feeling of the game. Playtest Requirements: Minimum Playtime: You must ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/hiring-playtester-for-upcoming-game-paid/5023275.rss",
+      "id": "ee7f997a5fb4191f5de37eab"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4061,6 +4073,17 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ive-been-working-on-this-map-for-3-days-the-idea-is-to-create-a-pvp-fighting-map-inspired-by-fivem-maps-hope-you-guys-like-it/5022949.rss",
       "id": "e90d9afee08b8e2b1f6986c4"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "Kickflip City Clip 1",
+      "url": "https://www.youtube.com/watch?v=h3nHlFNItCI",
+      "published": "2026-12-08",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "e51f70089e2c1dd3bd4d842e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4123,6 +4146,29 @@
       "id": "d1f1870d923397ef6b399330"
     },
     {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "Space Shooters Clip 2",
+      "url": "https://www.youtube.com/watch?v=e620B4tTvc4",
+      "published": "2026-12-08",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "cbfa441f19390a021381f2e3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Add ScriptEditorService:RegisterColorChangeCallback()",
+      "url": "https://devforum.roblox.com/t/add-scripteditorserviceregistercolorchangecallback/5023261",
+      "published": "2026-12-08",
+      "excerpt": "Add ScriptEditorService:RegisterColorChangeCallback() As a Roblox developer, it’s currently too hard to tell at a glance which text in a script is input to an editor tool and which code that tool generated. I’d like Studio plugins to be able to set a custom text color for a range in the Script Edito",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/add-scripteditorserviceregistercolorchangecallback/5023261.rss",
+      "id": "c34df688baf683870b938407"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4162,6 +4208,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Projectile Handler Decision Help",
+      "url": "https://devforum.roblox.com/t/projectile-handler-decision-help/5023265",
+      "published": "2026-12-08",
+      "excerpt": "Hello, Im a solo gamedev thats planning to make an arcane odyssey like game. right now im trying to figure out how im gonna handle projectiles and whats the best and most performant way to do them. i cant seem to decide whats better bc theres alot of ways to handle projectiles. im torn between fastc",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/projectile-handler-decision-help/5023265.rss",
+      "id": "a4c167f091e036e6b55e4a4c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "ROBLOX Paris Showcase",
       "url": "https://devforum.roblox.com/t/roblox-paris-showcase/5023061",
       "published": "2026-12-08",
@@ -4193,6 +4251,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/our-game-reached-the-top-40-on-roblox-and-was-taken-down-how-do-we-get-it-back-up/5023155.rss",
       "id": "7660d30a960cfc7e8267f3e0"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to redesign web-swinging hero models to make them original and safe from copyright?",
+      "url": "https://devforum.roblox.com/t/how-to-redesign-web-swinging-hero-models-to-make-them-original-and-safe-from-copyright/5023403",
+      "published": "2026-12-08",
+      "excerpt": "Hi everyone! I am currently working on a Tower Defense game and want to include a few units inspired by web-swinging / grappling heroes (similar in mechanics to Spider-Man). Since I want my game to be 100% original and fully compliant with Roblox ToS and copyright rules, I need some advice on how to",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-redesign-web-swinging-hero-models-to-make-them-original-and-safe-from-copyright/5023403.rss",
+      "id": "719ff7d5f0fd880c02770891"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4289,6 +4359,17 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/left-alt-for-some-reason-unlocks-the-mouse-when-in-first-person/5022678.rss",
       "id": "4e52d915e5ee0e7d0b05af75"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "Space Shooters Clip 1",
+      "url": "https://www.youtube.com/watch?v=2jgSiLYoYvE",
+      "published": "2026-12-08",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "4984050c4218205562e09a8f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4414,6 +4495,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Enforcement notice repeatedly changes linked username/reference ID; all entries missing from Violations & Appeals",
+      "url": "https://devforum.roblox.com/t/enforcement-notice-repeatedly-changes-linked-usernamereference-id-all-entries-missing-from-violations-appeals/5023396",
+      "published": "2026-12-08",
+      "excerpt": "Since Dec 7, 2026, the enforcement notice on my account, which is terminated again, keeps changing. The masked linked username switches between @vT ***** and @UN *****, with different review dates and reference IDs each time. I’ve seen the notice change at least 5 times so far, and it’s still changi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/enforcement-notice-repeatedly-changes-linked-usernamereference-id-all-entries-missing-from-violations-appeals/5023396.rss",
+      "id": "25d0dff71d1e822bb95c6e19"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How Can I Optimize Checking Multiple Tween Completion?",
       "url": "https://devforum.roblox.com/t/how-can-i-optimize-checking-multiple-tween-completion/5022907",
       "published": "2026-12-08",
@@ -4469,6 +4562,40 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/introducing-spawn-effects/5022561.rss",
       "id": "09feaecade577654dda9e086"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "Roblox Build rolling out this week in the US",
+      "url": "https://www.youtube.com/shorts/q2pdk0UP6MU",
+      "published": "2026-12-08",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "08da286d8e500d84e8354890"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "Kickflip City Clip 2",
+      "url": "https://www.youtube.com/watch?v=cqQd0GrITIY",
+      "published": "2026-12-08",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "051cb9234ea244878d683295"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Kids & Select Review is delaying",
+      "url": "https://devforum.roblox.com/t/kids-select-review-is-delaying/5023268",
+      "published": "2026-12-08",
+      "excerpt": "Seems like the review queue is broken or slowed down somewhere because I’m pretty sure the engaged players threshold is hundreds of people higher than needed and it’s been a while by now. External Image Creator Hub Creator Dashboard Make anything you can imagine. Everything you need to start buildin",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/kids-select-review-is-delaying/5023268.rss",
+      "id": "01cdfe9691e9d4c63a6a88c4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11051,138 +11178,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/what-does-a-builder-think-of-this-build-not-a-builder/5006031.rss",
       "id": "14d667b0370b50780fdab7d5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Allow proper viewport fullscreen in Studio",
-      "url": "https://devforum.roblox.com/t/allow-proper-viewport-fullscreen-in-studio/5006315",
-      "published": "2026-11-27",
-      "excerpt": "As a Roblox developer, it is currently too hard to test your experience in a fullscreen viewport. To do so, you must either playtest your game through the website, or disable many of Studio’s interface one by one through toggles , and even that does not get you too far. If Roblox is able to address ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/allow-proper-viewport-fullscreen-in-studio/5006315.rss",
-      "id": "11e93ac70923813c242f8929"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Styling transitions applied to UIShadow under a TextButton don't work",
-      "url": "https://devforum.roblox.com/t/styling-transitions-applied-to-uishadow-under-a-textbutton-dont-work/5006945",
-      "published": "2026-11-27",
-      "excerpt": "As the title suggests, when attempting to apply a transition to a UIShadow under a TextButton it simply doesn’t work. To demonstrate this issue, I have given both an ImageButton and a TextButton the same properties and transition effect. When hovering over the ImageButton, it transitions nicely but ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/styling-transitions-applied-to-uishadow-under-a-textbutton-dont-work/5006945.rss",
-      "id": "07317f44e198d86539924a42"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Desperately need feedback on my game!",
-      "url": "https://devforum.roblox.com/t/desperately-need-feedback-on-my-game/5006889",
-      "published": "2026-11-27",
-      "excerpt": "I previously put a post out about my “Own A Car Park” game, I was extremely pleased with how it turned out, but it seems my players are split whether the game is good or not. heres the link : Own A Car Park | Play on Roblox The like to dislike ratio SUCKS But the confusing part is that i’ve got 113 ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/desperately-need-feedback-on-my-game/5006889.rss",
-      "id": "06ad497a091a6273ea09d831"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Story Game Devlog",
-      "url": "https://devforum.roblox.com/t/story-game-devlog/5007040",
-      "published": "2026-11-27",
-      "excerpt": "Devlog 1 (click for more details) 6 posts - 4 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/story-game-devlog/5007040.rss",
-      "id": "06182259a6e505b5ae7e0c97"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Community locked with no violation or notice, a week after a 7-day account ban",
-      "url": "https://devforum.roblox.com/t/community-locked-with-no-violation-or-notice-a-week-after-a-7-day-account-ban/5006041",
-      "published": "2026-11-27",
-      "excerpt": "My community [ToW] Traits of War Community ( [ToW] Traits of War Community - Roblox ) got locked today, and I have no idea why. Earlier this month my account got a 7-day ban after one of my experiences was moderated. The community was completely fine the whole time, during the ban and after it. Then",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/community-locked-with-no-violation-or-notice-a-week-after-a-7-day-account-ban/5006041.rss",
-      "id": "0107620de1fe7c2f5e414d6b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Feature Request] Official Open Cloud Group Payouts API",
-      "url": "https://devforum.roblox.com/t/feature-request-official-open-cloud-group-payouts-api/5005277",
-      "published": "2026-11-26",
-      "excerpt": "I am requesting an official Roblox Open Cloud Group Payouts API that allows authorized developers and group owners to manage, execute, and monitor Robux payouts programmatically. Currently, automating group payouts often requires browser authentication cookies such as “.ROBLOSECURITY”, which introdu",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feature-request-official-open-cloud-group-payouts-api/5005277.rss",
-      "id": "d85ac3efe5c04991e1aca743"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Import widget won't open again after it is closed",
-      "url": "https://devforum.roblox.com/t/import-widget-wont-open-again-after-it-is-closed/5005199",
-      "published": "2026-11-26",
-      "excerpt": "Sometimes in Studio, I click the upload button in the asset manager, choose a file, then the import widget will open with the file ready to upload. I upload the file, then I close the import widget using its X button, because I am done with it. Then later in the same session, I want to upload an ass",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/import-widget-wont-open-again-after-it-is-closed/5005199.rss",
-      "id": "d18e826f845359dc3a7ca104"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Windows 3.1 in a roblox computer emulator",
-      "url": "https://devforum.roblox.com/t/windows-31-in-a-roblox-computer-emulator/5005045",
-      "published": "2026-11-26",
-      "excerpt": "I managed to run Windows 3.1 inside an x86 PC emulator written in Luau. It can boot FreeDOS , GRUB, and Linux 2.0 at a decent speed. It can also play videos with audio using Roblox’s AudioStreamWriter which to my knowledge only works in Studio. I also managed to run the original DOOM but it’s very p",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/windows-31-in-a-roblox-computer-emulator/5005045.rss",
-      "id": "b9e26a0f6398d237e5b6636e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Chronocast: Why just cast in 3D?",
-      "url": "https://devforum.roblox.com/t/chronocast-why-just-cast-in-3d/5005096",
-      "published": "2026-11-26",
-      "excerpt": "ChronoCast: Why just cast in 3D? github.com GitHub - cfsmi/Chronocast: Why just raycast in 3D? We cast in 4D now Why just raycast in 3D? We cast in 4D now So! Your game has a big idea, it has some Megumi, and you want to make sure it’s fair for everyone. The one thing you don’t want is this: You see",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/chronocast-why-just-cast-in-3d/5005096.rss",
-      "id": "b067501ece6a1e6fe460011b"
-    },
-    {
-      "source": "brock-tiktok",
-      "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "A New Tundra Biome is coming to Steal an Egg ❄️ #Roblox #StealanEgg - TikTok",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGeFViWi1yQVU1WWRSY1pPb2VnV1oxQkVQMmNrWktfUHN2cEc0d05lUU96U2E0cDlDS2IyX1RzNk5qZXltdUVDTEd5b3U0SWJ3a3BvZ3o5VnN2Qm1IZFh3VGNGcUtxbVhCU3pJXw?oc=5",
-      "published": "2026-11-26",
-      "excerpt": "A New Tundra Biome is coming to Steal an Egg ❄️ #Roblox #StealanEgg TikTok",
-      "creator": "",
-      "publisher": "https://www.tiktok.com",
-      "id": "a63d2dd75136a0361c64f4cb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Shadows flicker and spasm when moving",
-      "url": "https://devforum.roblox.com/t/shadows-flicker-and-spasm-when-moving/5005059",
-      "published": "2026-11-26",
-      "excerpt": "When you have a part that casts a shadow, then you move that part it flickers and moves around randomly as seen in the video above, is there anyway to fix this? 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/shadows-flicker-and-spasm-when-moving/5005059.rss",
-      "id": "a5177beec71890bc737e85b8"
     }
   ]
 }
