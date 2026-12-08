@@ -1,19 +1,5 @@
 {
   "seen": [
-    "cf583a5b9ef341259e30fbf9",
-    "c88c8852d605d1e733c4bac5",
-    "25bd8b8f257f52b6c5d72d88",
-    "0bd24080836210d6a00384ad",
-    "6b2a7edcf78ca16e3474471c",
-    "2fb22e4d11095eb1a45ad8f0",
-    "9bfbe0d0cc52c09550ce5978",
-    "60776724fd4146c54316575b",
-    "7c3e7a407ff45079892001be",
-    "905888f609f784bd9f01e664",
-    "f95a28465e0a9ed7174d4b24",
-    "b7ccdbcf62c2e709012734f6",
-    "983aa0c8f7001a5a6acc20d8",
-    "e046d83af24baee958bb96bc",
     "d9042e994403a793cf92853d",
     "738be6ae4f3adbef45283427",
     "bae8392040a5845fe86939da",
@@ -3999,7 +3985,21 @@
     "90f39bd6d08fb8e404dac1f0",
     "3fa21b7ee38694ce2c11b4c1",
     "6a86d3e9c44b3f312e774e31",
-    "5614c7783e1fd41f7d2d78c1"
+    "5614c7783e1fd41f7d2d78c1",
+    "5a82b0d1d0e43fc30d8bf50c",
+    "dd25155057edc6230023f5f7",
+    "11cde56198e6cdd712341ee2",
+    "96d5ff33c0df98de689e8408",
+    "a27dd01b7549ff53a12d9517",
+    "1f4b21d075bb1567db2ceddb",
+    "8adb5ce123ada6a3255eb142",
+    "8abc40eb0db6a876ff0f4a0e",
+    "9b84cded8091d0af1c721cf6",
+    "74331bb4ac0ce4e332503d8e",
+    "ea6f644982d32a9ec3b2af7b",
+    "b8897e8f7b549a415b5f3af3",
+    "5a0251a557f9697be030b280",
+    "88dd38c4ed0411ee0ee6cc60"
   ],
   "items": [
     {
@@ -4049,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sunbrick-builders-a-whole-server-builds-one-monument-together-reworked-after-forum-feedback-what-still-feels-off/5022991.rss",
       "id": "eaf35931d25b8fbc38106c2f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Schrödinger's footnotes (footnote numbering changes when collapsing dropdowns)",
+      "url": "https://devforum.roblox.com/t/schr%C3%B6dingers-footnotes-footnote-numbering-changes-when-collapsing-dropdowns/5023784",
+      "published": "2026-12-08",
+      "excerpt": "so apparently the numbering of my footnotes is dependent on whether or not they’re being observed. footnotes within collapsed <details> blocks are seemingly excluded from the numbering of subsequent footnotes. reproduction steps (click for more details) this also occurs with themes and theme compone",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/schr%C3%B6dingers-footnotes-footnote-numbering-changes-when-collapsing-dropdowns/5023784.rss",
+      "id": "ea6f644982d32a9ec3b2af7b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4108,6 +4120,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/include-14-from-your-first-header-to-nested-macro-calls/5023240.rss",
       "id": "e48f808ea59f208a39b5d742"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox's enforcement bans and broken moderation system are becoming a serious problem",
+      "url": "https://devforum.roblox.com/t/robloxs-enforcement-bans-and-broken-moderation-system-are-becoming-a-serious-problem/5023922",
+      "published": "2026-12-08",
+      "excerpt": "Roblox’s current moderation system is becoming increasingly concerning, especially when it comes to enforcement bans, commonly referred to as IP bans, and false positives. Today, I uploaded a theater map from Indigo Park that contained several environmental textures. Some of these textures were inco",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/robloxs-enforcement-bans-and-broken-moderation-system-are-becoming-a-serious-problem/5023922.rss",
+      "id": "dd25155057edc6230023f5f7"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4217,6 +4241,18 @@
       "id": "b97cc7a0f63b43e29b74fe45"
     },
     {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "[Studio Beta] Draft Status: Keep Building With Fewer Interruptions",
+      "url": "https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769",
+      "published": "2026-12-08",
+      "excerpt": "Key Takeaways Draft status is now in beta for assets you upload in Studio. You get feedback on every upload, and when our systems detect a potential minor violation, your team will get a warning so you can fix it rather than stopping your work. You control when your assets go live. Turn on asset pri",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769.rss",
+      "id": "b8897e8f7b549a415b5f3af3"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4280,6 +4316,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Feedback on Cyberpunk(ish) City",
+      "url": "https://devforum.roblox.com/t/feedback-on-cyberpunkish-city/5023862",
+      "published": "2026-12-08",
+      "excerpt": "Oh me oh my it has been over a year since I last posted about this as I have been quite busy with college and training for the nyc marathon. However, especially from the last posts, I took A LOT of the advice that I was given and pretty much started from scratch aside from a few buildings that I cou",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-cyberpunkish-city/5023862.rss",
+      "id": "a27dd01b7549ff53a12d9517"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "ROBLOX Paris Showcase",
       "url": "https://devforum.roblox.com/t/roblox-paris-showcase/5023061",
       "published": "2026-12-08",
@@ -4287,6 +4335,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-paris-showcase/5023061.rss",
       "id": "9f65984b1fe3ba3f21cffa42"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Camera Controls acting weird",
+      "url": "https://devforum.roblox.com/t/camera-controls-acting-weird/5023798",
+      "published": "2026-12-08",
+      "excerpt": "With the new camera controls: After updating studio, if I select an object and then press F to ‘zoom to’ my camera becomes insanely slow or insanely fast afterwards. Meaning I need to adjust my camera speed via alt + scroll EVERY TIME I use F to move my camera somewhere which is super frusterating. ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/camera-controls-acting-weird/5023798.rss",
+      "id": "9b84cded8091d0af1c721cf6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experience restricted to 16+ and moderation warning despite TextChatService compliance changes",
+      "url": "https://devforum.roblox.com/t/experience-restricted-to-16-and-moderation-warning-despite-textchatservice-compliance-changes/5023867",
+      "published": "2026-12-08",
+      "excerpt": "What do you want to achieve? We want to ensure that our experience, RCPD:FR , is fully compliant with Roblox’s TextChatService requirements, restore its previous age rating, and prevent further moderation actions against our group holder. What is the issue? Our group holder received an email from Ro",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-restricted-to-16-and-moderation-warning-despite-textchatservice-compliance-changes/5023867.rss",
+      "id": "96d5ff33c0df98de689e8408"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4327,6 +4399,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Need some help with improving Day 1 Retention on obby",
+      "url": "https://devforum.roblox.com/t/need-some-help-with-improving-day-1-retention-on-obby/5023819",
+      "published": "2026-12-08",
+      "excerpt": "Hi all, we’ve released our game on 29th Nov with daily ads, we’ve improved some stats as we gone along but D1 retention seems to be the one we’re struggling with atm We’ve introduced: daily rewards a more engaging start to the game for new players leaderboards with wins and times in the lobby roblox",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/need-some-help-with-improving-day-1-retention-on-obby/5023819.rss",
+      "id": "8adb5ce123ada6a3255eb142"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "[Studio Beta] High-Fidelity Motion: Leveling Up Roblox Character Movement",
+      "url": "https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799",
+      "published": "2026-12-08",
+      "excerpt": "Key Takeaways High-Fidelity Motion is now in Studio Beta. This opt-in system gives characters grounded, natural movement and is built with Motion Matching, Root Motion, and more than 150 new animations. Enable the CCL beta, then go to Avatar Settings > Movement > High-Fidelity. Hello Creators, Today",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799.rss",
+      "id": "8abc40eb0db6a876ff0f4a0e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Something like OAuth but for games",
       "url": "https://devforum.roblox.com/t/something-like-oauth-but-for-games/5023751",
       "published": "2026-12-08",
@@ -4358,6 +4454,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/our-game-reached-the-top-40-on-roblox-and-was-taken-down-how-do-we-get-it-back-up/5023155.rss",
       "id": "7660d30a960cfc7e8267f3e0"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Unable to Verify to deactivate group",
+      "url": "https://devforum.roblox.com/t/unable-to-verify-to-deactivate-group/5023785",
+      "published": "2026-12-08",
+      "excerpt": "External Image Creator Hub Creator Dashboard Make anything you can imagine. Everything you need to start building on Roblox for free; join a global community of Creators and publish instantly to the world. I was given a group out of nowhere a while back, and I’ve been receiving random RTF requests o",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unable-to-verify-to-deactivate-group/5023785.rss",
+      "id": "74331bb4ac0ce4e332503d8e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4466,6 +4574,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cannot-overwrite-animation-new-animation-not-listed-in-overwrite-list/5023202.rss",
       "id": "5b67fcf42f3e0e0e94c8f06b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "R6 Custom Animations Are Not Playing",
+      "url": "https://devforum.roblox.com/t/r6-custom-animations-are-not-playing/5023926",
+      "published": "2026-12-08",
+      "excerpt": "For your insight I have being trying to develop a personal movement system. Before I have decided to switch and play around with CCL ( Character Controller Library ) because I thought it might fit better but exactly during that I have encountered the issue animations. Because of that I’ve decided to",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/r6-custom-animations-are-not-playing/5023926.rss",
+      "id": "5a82b0d1d0e43fc30d8bf50c"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "Yoo guys today with ben and sammy in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85TjRjSmZWdE1QTkliNm1pZzNHVlZYMFl6TVlxQUt2NjMzQ0pRZnl0RTFSNk9lb0RJZURlRmpPZ3BnNS1WMlc2REd0RmRRcndSNjFTUkd3?oc=5",
+      "published": "2026-12-08",
+      "excerpt": "Yoo guys today with ben and sammy in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "5a0251a557f9697be030b280"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4734,6 +4866,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Unnecessary mesh deformation on Blocky 1.0 Rig",
+      "url": "https://devforum.roblox.com/t/unnecessary-mesh-deformation-on-blocky-10-rig/5023846",
+      "published": "2026-12-08",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unnecessary-mesh-deformation-on-blocky-10-rig/5023846.rss",
+      "id": "1f4b21d075bb1567db2ceddb"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[FOR HIRE] Roblox Game Tester | Long-Term & One-Time Playtests",
       "url": "https://devforum.roblox.com/t/for-hire-roblox-game-tester-long-term-one-time-playtests/5022915",
       "published": "2026-12-08",
@@ -4765,6 +4909,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/we-need-the-ability-to-draw-interactablescriptable-zones/5023701.rss",
       "id": "12be3a57b0bf22dd76b1359c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback wanted: Lanternbrook Garden, a cozy cottage garden where cats visit by day and moths by night",
+      "url": "https://devforum.roblox.com/t/feedback-wanted-lanternbrook-garden-a-cozy-cottage-garden-where-cats-visit-by-day-and-moths-by-night/5023887",
+      "published": "2026-12-08",
+      "excerpt": "Hi everyone! I’m a solo dev, and this is my first game: Lanternbrook Garden . It’s a cozy collecting game set in a little cottage garden. Cats wander in during the day, and once the sun sets and you light your lanterns, moths drift in toward the glow. It’s been public since Nov 21, and I’d really lo",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-wanted-lanternbrook-garden-a-cozy-cottage-garden-where-cats-visit-by-day-and-moths-by-night/5023887.rss",
+      "id": "11cde56198e6cdd712341ee2"
     },
     {
       "source": "roblox-devforum-latest",
@@ -6389,6 +6545,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/custom-namesaliases-disappeared-roblox-vers-27491425/5017336.rss",
       "id": "8fd3b9bd80cec2fb8b5b9572"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How to Make a Roblox Game with AI (Roblox Studio New Plugin) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kREFseC1jSTVDdFVzdTNGaDdYOXBMbFJVVjdKemhheE1tNmg1OXU2bzJFOVRFUGFEYS02Zm8zbFFVMVNIWTl5Z3J0VzVMeFR5SksybE53?oc=5",
+      "published": "2026-12-05",
+      "excerpt": "How to Make a Roblox Game with AI (Roblox Studio New Plugin) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "88dd38c4ed0411ee0ee6cc60"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11009,174 +11177,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/will-i-get-banned-for-using-vpn-in-roblox/5007037.rss",
       "id": "f432554b698325fb7767cf96"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Kids & Select final review stuck for 7 days with all requirements met",
-      "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-7-days-with-all-requirements-met/5006142",
-      "published": "2026-11-27",
-      "excerpt": "Hello, My experience has been on “Final review in progress… This can take up to 48 hours” since November 20, 2026 (7 days), and it is still available to 16+ only. Experience: Betta Fish Tycoon Universe ID: 10776537936 Place ID: 120777716599138 Owner: Group “I SKY” (Group ID 1039888947) All requireme",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-7-days-with-all-requirements-met/5006142.rss",
-      "id": "f1d46bc4bc37e163756cfdb8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Burry Flickering Dots in Studio Viewport on MacOS",
-      "url": "https://devforum.roblox.com/t/burry-flickering-dots-in-studio-viewport-on-macos/5006091",
-      "published": "2026-11-27",
-      "excerpt": "When testing a place in Roblox Studio I encountered a issue where the right side of the viewport would have these blurry dots that would flicker, usually being the color of whatever would be behind it. As you can see on the right of the viewport in this image, there are these blurry dots that I was ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/burry-flickering-dots-in-studio-viewport-on-macos/5006091.rss",
-      "id": "e95314428eb39dca8053489d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Support No Email Being Sent For Tickets",
-      "url": "https://devforum.roblox.com/t/roblox-support-no-email-being-sent-for-tickets/5007030",
-      "published": "2026-11-27",
-      "excerpt": "The support ticket sends 0 emails to my spam, junk, or anything. I need to get this code from ROBLOX to finish submitting my ticket and I get 0 emails about a code. Expected behavior I need to get my code sent to the email in the post so I can get a video asset appealed. 3 posts - 3 participants Rea",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-support-no-email-being-sent-for-tickets/5007030.rss",
-      "id": "decd2ce57cf6e2d0f943aa34"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Blender Bridge: send Studio models to Blender and Unity with textures, materials and lights [Testers wanted]",
-      "url": "https://devforum.roblox.com/t/roblox-blender-bridge-send-studio-models-to-blender-and-unity-with-textures-materials-and-lights-testers-wanted/5006256",
-      "published": "2026-11-27",
-      "excerpt": "What is it? Roblox Blender Bridge takes the model you select in Studio and rebuilds it in Blender, then in Unity, with its real geometry, textures, materials and lights. No manual OBJ exports, and no re-texturing everything by hand. How it works It comes in two parts. Install only the first if you j",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-blender-bridge-send-studio-models-to-blender-and-unity-with-textures-materials-and-lights-testers-wanted/5006256.rss",
-      "id": "d80fbf8b57cab475abe31e2e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "AlphaMode Transparency Materials displaying black in experience",
-      "url": "https://devforum.roblox.com/t/alphamode-transparency-materials-displaying-black-in-experience/5006013",
-      "published": "2026-11-27",
-      "excerpt": "I have a custom MaterialVariant that has Transparency set as its AlphaMode. It looks correct in Studio, however in the Experience itself the material appears black. 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/alphamode-transparency-materials-displaying-black-in-experience/5006013.rss",
-      "id": "cf3e4508d1d6ac2aade45617"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Rendering bug with meshes and surface gui",
-      "url": "https://devforum.roblox.com/t/rendering-bug-with-meshes-and-surface-gui/5006804",
-      "published": "2026-11-27",
-      "excerpt": "my friend has been having an issue with meshes and surface gui where black dots appear on them. this is client sided but i dont know how to fix it. 9 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/rendering-bug-with-meshes-and-surface-gui/5006804.rss",
-      "id": "cf161d62283855ccf2ecf0d9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Why you need to join an Allow Feature Requests group to post",
-      "url": "https://devforum.roblox.com/t/why-you-need-to-join-an-allow-feature-requests-group-to-post/5006065",
-      "published": "2026-11-27",
-      "excerpt": "Developer Forum members need to join an Allow Feature Requests group and accepted to post like Xbox Features or other features category in Allow Feature Requests category. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/why-you-need-to-join-an-allow-feature-requests-group-to-post/5006065.rss",
-      "id": "ce9fad844280f2ab80bb9767"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "English/Português [No-AI] Back-Up Commissioned Stylized 3D Animal Modelers, Riggers, Designers, Animators",
-      "url": "https://devforum.roblox.com/t/englishportugu%C3%AAs-no-ai-back-up-commissioned-stylized-3d-animal-modelers-riggers-designers-animators/5007011",
-      "published": "2026-11-27",
-      "excerpt": "Role a página para baixo para ver uma tradução em português. Hi, I’m Soulsplosion, and I made Prehistoria , a small but successful animal survival game that’s been around for a few years. We’re looking to expand our network of stylized 3D modelers, riggers, animators, and possibly designers. We work",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/englishportugu%C3%AAs-no-ai-back-up-commissioned-stylized-3d-animal-modelers-riggers-designers-animators/5007011.rss",
-      "id": "c63ea653d22dcd9c9ebeb565"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Identical summary strings for RunService.Heartbeat and RunService.PostSimulation cause misleading Studio autocomplete tooltips",
-      "url": "https://devforum.roblox.com/t/identical-summary-strings-for-runserviceheartbeat-and-runservicepostsimulation-cause-misleading-studio-autocomplete-tooltips/5006193",
-      "published": "2026-11-27",
-      "excerpt": "In the RunService API Reference, both RunService.Heartbeat and RunService.PostSimulation share the same summary string: Fires every frame, after the physics simulation has completed. While an earlier documentation update expanded the description paragraphs, Roblox Studio’s Script Editor autocomplete",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/identical-summary-strings-for-runserviceheartbeat-and-runservicepostsimulation-cause-misleading-studio-autocomplete-tooltips/5006193.rss",
-      "id": "bf1ce889b3f84ccf1f95eb90"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Make devforum moderation appeals not terrible",
-      "url": "https://devforum.roblox.com/t/make-devforum-moderation-appeals-not-terrible/5006453",
-      "published": "2026-11-27",
-      "excerpt": "I posted a feature request that was difficult for children to understand so they flagged it. This is despite the post being for professional engineers, not for children. Now it’s hidden. I got a DM about this. The appeal process should be: Respond to the DM The process is: Go to roblox Log in MFA au",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/make-devforum-moderation-appeals-not-terrible/5006453.rss",
-      "id": "bbc2c336aaf99c23ea9de872"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Bullets aren't aligning with weapon when shooting and walking at the same time?",
-      "url": "https://devforum.roblox.com/t/bullets-arent-aligning-with-weapon-when-shooting-and-walking-at-the-same-time/5006063",
-      "published": "2026-11-27",
-      "excerpt": "Hello! I’m currently working on making a gun for my game and when you shoot the gun bullets shoot out of it. The problem is, if you shoot and walk at the same time, instead of the bullets starting at where the gun handle is, it gets delayed and is starting more behind the gun handle. Here’s a video ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/bullets-arent-aligning-with-weapon-when-shooting-and-walking-at-the-same-time/5006063.rss",
-      "id": "b5a1bffa07c4ffdce8cc5cda"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Android: a 230–365 ms frame about 16 s after a cold app start, and sometimes a 3.6 s freeze at about 46 s, in any experience (Pixel 8 Pro)",
-      "url": "https://devforum.roblox.com/t/android-a-230%E2%80%93365-ms-frame-about-16-s-after-a-cold-app-start-and-sometimes-a-36-s-freeze-at-about-46-s-in-any-experience-pixel-8-pro/5006017",
-      "published": "2026-11-27",
-      "excerpt": "What happens When the Roblox app is cold-started straight into an experience on a Pixel 8 Pro, two stalls land at fixed times after the app process starts. They do not depend on the experience: we measured them in Crossroads , in Natural Disaster Survival and in our own. About 16 s after the app sta",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/android-a-230%E2%80%93365-ms-frame-about-16-s-after-a-cold-app-start-and-sometimes-a-36-s-freeze-at-about-46-s-in-any-experience-pixel-8-pro/5006017.rss",
-      "id": "af681761f86fd732ca99fa4b"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How To Connect Claude To Roblox Studio Is There An Easier Way - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SMUpIRFd4UVoxMGtPeVhJU0pPT1U2a0dQR0FFLUhTRkZyQzNGZFhQb2RGTWZqenJFZDU1YWhEYTI2WEdIb1BwRnFOVnFJUWppOVRMbGlB?oc=5",
-      "published": "2026-11-27",
-      "excerpt": "How To Connect Claude To Roblox Studio Is There An Easier Way YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "aa4988b308fd52a1af99c7cf"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "NEW MUTATIONS IN STEAL AN EGG.... #STEALANEGG #UPDATE #NEWDIVINE - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxLW9aWWdmTE44Z3JXLXE1OWY1UnltM2F3QWhuNjBrX2trS1BtOGZVUjhHaDhubW9zNk1JaHRzb094cnUtSXplQVdkcFdGYnoxSVBlbDBR?oc=5",
-      "published": "2026-11-27",
-      "excerpt": "NEW MUTATIONS IN STEAL AN EGG.... #STEALANEGG #UPDATE #NEWDIVINE Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "a08b38be13b269e87237e5a4"
     }
   ]
 }

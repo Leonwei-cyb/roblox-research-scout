@@ -17,11 +17,11 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 - automation: 1
 - x-ui: 3
 - brock-ig-reels: 12
-- brock-tiktok: 6
+- brock-tiktok: 5
 - brock-x: 0
 - roblox-animation-showcases: 0
 - tizzy-roblox-design: 0
-- syphodev-claude: 9
+- syphodev-claude: 12
 - youtube-UCjiPEaapiHbJMoAdi_L8fNA: 12
 - youtube-UCl-BrQMfynC7mpPDsg6MqlQ: 12
 

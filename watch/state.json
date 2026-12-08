@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "9db91d943f8e0425a08598dda69271ca2d95861b",
-      "head_subject": "Docker: Remove the unused PHP 8.4 OPcache from the Alpine image (#9738)",
+      "head": "79a4e9b01618afd0c33141ddf9c652dcfe0f7f3b",
+      "head_subject": "Dev Container bump Alpine 3.25 (#9739)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -41,7 +41,7 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "016eec04c745ed0d2542ea4aa55e32df0e139262",
+      "head": "a98a0b134b52249fe64ec156ec6fe849253f5fc7",
       "head_subject": "update Open Source Docs from Roblox internal teams",
       "name": "Roblox/creator-docs",
       "release_tag": "",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "ca994f50bd144775a0b8c7d746843336f0503537",
-      "head_subject": "chore: Update mods/",
+      "head": "336c0d37e88fcd77e846340cb8bd67ab2c50405f",
+      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.339",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "release_tag": "v2.1.340",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "4c3f6da52df5815ced8fa61d82b8efb5a88bdbfb",
-      "head_subject": "feat: outcome tabs on a step's page, and each count links to its tab (#214)",
+      "head": "519525db6324d0200d67f42d71f0529f8e054af2",
+      "head_subject": "feat: a run's journey through its watch, in the run drawer (#216)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "f613e3a1b1c2d2331de3c916171889c971f86ccb",
-      "head_subject": "MLX, MLX-C: version bump (#20283)",
+      "head": "3c4ad494acaf91630c300d3c749f8fd26b8e3338",
+      "head_subject": "server: recover panics in pull and push handler goroutines (#20285)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",

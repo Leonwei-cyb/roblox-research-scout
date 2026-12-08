@@ -41,12 +41,12 @@ Records processed: 600; unique posts: 590; fully reviewed: 0.
 ## Animation And Audio
 
 - [Feedback on Rainbow Pet & Dino Tower Obby \[Sky Slides!\] — Bezier 360° Glass Slides, Parachute Hoops & Plaza Redesign](https://devforum.roblox.com/t/feedback-on-rainbow-pet-dino-tower-obby-sky-slides-%E2%80%94-bezier-360%C2%B0-glass-slides-parachute-hoops-plaza-redesign/5011992) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
-- [English/Português \[No-AI\] Back-Up Commissioned Stylized 3D Animal Modelers, Riggers, Designers, Animators](https://devforum.roblox.com/t/englishportugu%C3%AAs-no-ai-back-up-commissioned-stylized-3d-animal-modelers-riggers-designers-animators/5007011) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
+- [Uploading Animation Pack Error](https://devforum.roblox.com/t/uploading-animation-pack-error/5007197) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
 
 ## World And Visual Design
 
 - [\[Portfolio\] Architectural Builder & Lighting Designer | Modern Night Showcase](https://devforum.roblox.com/t/portfolio-architectural-builder-lighting-designer-modern-night-showcase/5018799) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
-- [Roblox Blender Bridge: send Studio models to Blender and Unity with textures, materials and lights \[Testers wanted\]](https://devforum.roblox.com/t/roblox-blender-bridge-send-studio-models-to-blender-and-unity-with-textures-materials-and-lights-testers-wanted/5006256) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
+- [A way to fill terrain with custom material from script?](https://devforum.roblox.com/t/a-way-to-fill-terrain-with-custom-material-from-script/5020194) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
 
 ## Genres And Successful Loops
 
@@ -56,7 +56,7 @@ Records processed: 600; unique posts: 590; fully reviewed: 0.
 ## Player Feedback And Marketing
 
 - [\[FEEDBACK\] The players are leaving the game way too early](https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Uploading Animation Pack Error](https://devforum.roblox.com/t/uploading-animation-pack-error/5007197) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [\[Studio Beta\] Draft Status: Keep Building With Fewer Interruptions](https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Tools And Performance
 

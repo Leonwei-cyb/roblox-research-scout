@@ -16,8 +16,8 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## 3D / models / environments
 
-- **[Roblox Blender Bridge: send Studio models to Blender and Unity with textures, materials and lights \[Testers wanted\]](https://devforum.roblox.com/t/roblox-blender-bridge-send-studio-models-to-blender-and-unity-with-textures-materials-and-lights-testers-wanted/5006256)** — Public text/page, video not confirmed
-- **[\[Studio Beta\] Fitting Maps: Keep Your Layered Clothing's Shape on Every Body](https://devforum.roblox.com/t/studio-beta-fitting-maps-keep-your-layered-clothings-shape-on-every-body/5014752)** — Public text/page, video not confirmed
+- **[\[OPEN\] NeoByte's Building & Modeling Commission](https://devforum.roblox.com/t/open-neobytes-building-modeling-commission/5015629)** — Public text/page, video not confirmed
+- **[\[Studio Beta\] Draft Status: Keep Building With Fewer Interruptions](https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769)** — Public text/page, video not confirmed
 
 ## Claude / automation / testing
 

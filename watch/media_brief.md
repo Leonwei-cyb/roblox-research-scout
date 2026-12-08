@@ -5,30 +5,46 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Ai Development
+
+- **[How to Make a Roblox Game with AI (Roblox Studio New Plugin) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kREFseC1jSTVDdFVzdTNGaDdYOXBMbFJVVjdKemhheE1tNmg1OXU2bzJFOVRFUGFEYS02Zm8zbFFVMVNIWTl5Z3J0VzVMeFR5SksybE53?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-05
+  - Feed excerpt: How to Make a Roblox Game with AI (Roblox Studio New Plugin) YouTube
+
+## Roblox Creator / Steal An Egg
+
+- **[Yoo guys today with ben and sammy in Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85TjRjSmZWdE1QTkliNm1pZzNHVlZYMFl6TVlxQUt2NjMzQ0pRZnl0RTFSNk9lb0RJZURlRmpPZ3BnNS1WMlc2REd0RmRRcndSNjFTUkd3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-08
+  - Feed excerpt: Yoo guys today with ben and sammy in Steal an egg #roblox #robloxfyp #stealanegg Instagram
+
 ## Roblox Updates
 
-- **[Impossible to update game](https://devforum.roblox.com/t/impossible-to-update-game/5023711)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: So it says game was taken down and need to appeal to get the game back for not being updated to comply with text chat service updates. However I cant edit the game to fix the chat system to be able to submit the appeal.. Page URL: https://w
-- **[Asset Manager uploads not appearing + general search issues](https://devforum.roblox.com/t/asset-manager-uploads-not-appearing-general-search-issues/5023566)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Here are some examples of the bugs I’ve been facing as of late with the Asset Manager. 1.) Uploading an animation can sometimes take a few minutes or longer to appear. I just uploaded “s39_workout_curls” and “s39_workout_squats” to my group
-- **[Idle Mower Template](https://devforum.roblox.com/t/idle-mower-template/5023675)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Idle Mower Basic game template for a relaxing idle lawn mower game. You can let the mower mow or drag it around. Just a chill idle game to play while you watch TV, etc. If the game is received well and gets likes, etc., I will add a global 
-- **[Overlap and Raycast filters hold strong references to objects and prevent GC](https://devforum.roblox.com/t/overlap-and-raycast-filters-hold-strong-references-to-objects-and-prevent-gc/5023716)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Instances added to FilterDescendantsInstances either manually or through :AddToFilter along with the new APIs ( ExcludeInstances and IncludeInstances ) will not be allowed to be cleaned up and will remain in their respective filter list unt
-- **[Question about a newer "UpdateParticles" microprofiler tag taking up alot frametime](https://devforum.roblox.com/t/question-about-a-newer-updateparticles-microprofiler-tag-taking-up-alot-frametime/5023695)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: For the past few months to a year, ive been experiencing this tag using up so much frametime, i dont think it existed before, so whenever im in a heavy scene in any game, im starting to drop frames due to everything else also being rendered
-- **[RCC-Rendered My Avatar With Issue Probably UnLoaded Mesh Position (Center Foot And Hand-Lower)](https://devforum.roblox.com/t/rcc-rendered-my-avatar-with-issue-probably-unloaded-mesh-position-center-foot-and-hand-lower/5023722)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: i did redraw my avatar that nothing updated, that means RCC renders avatar without loading Foot & Hand-Lower Mesh Position and unloaded center position center foot & Hand-lower Browser: Firefox, OS: Ubuntu. 1 post - 1 participant Read full 
-- **[Something like OAuth but for games](https://devforum.roblox.com/t/something-like-oauth-but-for-games/5023751)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: As a Roblox developer, it is currently too hard to read a user’s inventory when it is private. The API blocks access to private inventories, which makes it difficult to create features that rely on knowing what items a player owns. I unders
-- **[We need the ability to draw Interactable/Scriptable "Zones"](https://devforum.roblox.com/t/we-need-the-ability-to-draw-interactablescriptable-zones/5023701)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Currently, making a “zone” is quite easy and possible, just take a part strecth it how you like add some touched and touchened events and then it’s over but touch events are like it’s name describes, events that were initially made for touc
-- **[\[Early Access Program\] Build Motion Controls with the Input Action System](https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Key Takeaways Motion sensor input is now available as an Early Access Program, so you can build tilt-to-steer, gyro aiming, and gesture controls that work across mobile devices and supported gamepads using the Input Action System. Sign up h
-- **[\[Early Access Program\] Build Motion Controls with the Input Action System](https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613)** · Roblox updates category (availability may vary) · 2026-12-08
-  - Feed excerpt: Key Takeaways Motion sensor input is now available as an Early Access Program, so you can build tilt-to-steer, gyro aiming, and gesture controls that work across mobile devices and supported gamepads using the Input Action System. Sign up h
-- **[\[HIRING\] CIVBOX is looking for an artist!](https://devforum.roblox.com/t/hiring-civbox-is-looking-for-an-artist/5023631)** · Roblox Developer Forum latest · 2026-12-08
-  - Feed excerpt: Introduction Hello , I’m Imu and I’m the lead developer at civbox. We’re currently looking for talented artists who have the ability to make thumbnails and icons for our game! We’d love to also be able stay in contact with you as well in or
+- **[Need some help with improving Day 1 Retention on obby](https://devforum.roblox.com/t/need-some-help-with-improving-day-1-retention-on-obby/5023819)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Hi all, we’ve released our game on 29th Nov with daily ads, we’ve improved some stats as we gone along but D1 retention seems to be the one we’re struggling with atm We’ve introduced: daily rewards a more engaging start to the game for new 
+- **[Unable to Verify to deactivate group](https://devforum.roblox.com/t/unable-to-verify-to-deactivate-group/5023785)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: External Image Creator Hub Creator Dashboard Make anything you can imagine. Everything you need to start building on Roblox for free; join a global community of Creators and publish instantly to the world. I was given a group out of nowhere
+- **[Camera Controls acting weird](https://devforum.roblox.com/t/camera-controls-acting-weird/5023798)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: With the new camera controls: After updating studio, if I select an object and then press F to ‘zoom to’ my camera becomes insanely slow or insanely fast afterwards. Meaning I need to adjust my camera speed via alt + scroll EVERY TIME I use
+- **[Experience restricted to 16+ and moderation warning despite TextChatService compliance changes](https://devforum.roblox.com/t/experience-restricted-to-16-and-moderation-warning-despite-textchatservice-compliance-changes/5023867)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: What do you want to achieve? We want to ensure that our experience, RCPD:FR , is fully compliant with Roblox’s TextChatService requirements, restore its previous age rating, and prevent further moderation actions against our group holder. W
+- **[Feedback on Cyberpunk(ish) City](https://devforum.roblox.com/t/feedback-on-cyberpunkish-city/5023862)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Oh me oh my it has been over a year since I last posted about this as I have been quite busy with college and training for the nyc marathon. However, especially from the last posts, I took A LOT of the advice that I was given and pretty muc
+- **[Feedback wanted: Lanternbrook Garden, a cozy cottage garden where cats visit by day and moths by night](https://devforum.roblox.com/t/feedback-wanted-lanternbrook-garden-a-cozy-cottage-garden-where-cats-visit-by-day-and-moths-by-night/5023887)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Hi everyone! I’m a solo dev, and this is my first game: Lanternbrook Garden . It’s a cozy collecting game set in a little cottage garden. Cats wander in during the day, and once the sun sets and you light your lanterns, moths drift in towar
+- **[R6 Custom Animations Are Not Playing](https://devforum.roblox.com/t/r6-custom-animations-are-not-playing/5023926)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: For your insight I have being trying to develop a personal movement system. Before I have decided to switch and play around with CCL ( Character Controller Library ) because I thought it might fit better but exactly during that I have encou
+- **[Roblox's enforcement bans and broken moderation system are becoming a serious problem](https://devforum.roblox.com/t/robloxs-enforcement-bans-and-broken-moderation-system-are-becoming-a-serious-problem/5023922)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Roblox’s current moderation system is becoming increasingly concerning, especially when it comes to enforcement bans, commonly referred to as IP bans, and false positives. Today, I uploaded a theater map from Indigo Park that contained seve
+- **[Schrödinger's footnotes (footnote numbering changes when collapsing dropdowns)](https://devforum.roblox.com/t/schr%C3%B6dingers-footnotes-footnote-numbering-changes-when-collapsing-dropdowns/5023784)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: so apparently the numbering of my footnotes is dependent on whether or not they’re being observed. footnotes within collapsed blocks are seemingly excluded from the numbering of subsequent footnotes. reproduction steps (click for more detai
+- **[Unnecessary mesh deformation on Blocky 1.0 Rig](https://devforum.roblox.com/t/unnecessary-mesh-deformation-on-blocky-10-rig/5023846)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: (topic deleted by author) 1 post - 1 participant Read full topic
+- **[\[Studio Beta\] Draft Status: Keep Building With Fewer Interruptions](https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Key Takeaways Draft status is now in beta for assets you upload in Studio. You get feedback on every upload, and when our systems detect a potential minor violation, your team will get a warning so you can fix it rather than stopping your w
+- **[\[Studio Beta\] Draft Status: Keep Building With Fewer Interruptions](https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769)** · Roblox updates category (availability may vary) · 2026-12-08
+  - Feed excerpt: Key Takeaways Draft status is now in beta for assets you upload in Studio. You get feedback on every upload, and when our systems detect a potential minor violation, your team will get a warning so you can fix it rather than stopping your w
+- **[\[Studio Beta\] High-Fidelity Motion: Leveling Up Roblox Character Movement](https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799)** · Roblox Developer Forum latest · 2026-12-08
+  - Feed excerpt: Key Takeaways High-Fidelity Motion is now in Studio Beta. This opt-in system gives characters grounded, natural movement and is built with Motion Matching, Root Motion, and more than 150 new animations. Enable the CCL beta, then go to Avata
+- **[\[Studio Beta\] High-Fidelity Motion: Leveling Up Roblox Character Movement](https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799)** · Roblox updates category (availability may vary) · 2026-12-08
+  - Feed excerpt: Key Takeaways High-Fidelity Motion is now in Studio Beta. This opt-in system gives characters grounded, natural movement and is built with Motion Matching, Root Motion, and more than 150 new animations. Enable the CCL beta, then go to Avata
 
 ---
 
