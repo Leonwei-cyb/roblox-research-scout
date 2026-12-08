@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "a88ae0023cebbb47a4675f431498eb53a96c17cf",
-      "head_subject": "openai: close the message item before reasoning in responses streams (#20184)",
+      "head": "07bf76bd3dc4d6d28f7bbabeb1aa1391b42f0721",
+      "head_subject": "openai: keep assistant text in responses with tool calls (#20182)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",

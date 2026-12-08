@@ -1,10 +1,5 @@
 {
   "seen": [
-    "8c43f8888e1c9763b7b241f1",
-    "5e472b8aa25c2b55e4b996b0",
-    "81ba65c37f0224ef14d43752",
-    "2d1b3a880a3a05496bd0087f",
-    "e8ed7d4434ae53938b155e19",
     "3a535c9dccbdb3eec6a5fabd",
     "caee485e8b20c9d199bd9bba",
     "16a572e99da435f80f374659",
@@ -3999,7 +3994,12 @@
     "93985bdabbd94accd319f77d",
     "80bafcf078c883723bf19a6b",
     "4c393ca8fb452ce061bd6342",
-    "df68e99260b4220cbe203391"
+    "df68e99260b4220cbe203391",
+    "32626d93f14aa702046f1f94",
+    "3f7a461e8cf2864759188953",
+    "57a34b404c7b69201272bc85",
+    "06b6126e10c832d0cfc15f9e",
+    "e5c6aebdf5dbbb70ad725bd4"
   ],
   "items": [
     {
@@ -4102,6 +4102,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Server Management Tab Has Vanished",
+      "url": "https://devforum.roblox.com/t/server-management-tab-has-vanished/5022823",
+      "published": "2026-12-08",
+      "excerpt": "I can’t see the “Server Management” tab in the create hub anymore. This means I can’t restart my servers for updates or check for errors This happens on all browsers and devices for me Is this a bug or am I just missing something Page URL: < create.roblox.com > 3 posts - 2 participants Read full top",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/server-management-tab-has-vanished/5022823.rss",
+      "id": "57a34b404c7b69201272bc85"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Massive bot armys hurting visibility for organic grown games",
       "url": "https://devforum.roblox.com/t/massive-bot-armys-hurting-visibility-for-organic-grown-games/5022706",
       "published": "2026-12-08",
@@ -4126,6 +4138,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roblox Screenshot and CaptureService is broken",
+      "url": "https://devforum.roblox.com/t/roblox-screenshot-and-captureservice-is-broken/5022828",
+      "published": "2026-12-08",
+      "excerpt": "Apparently when screenshotting or using Alt+1 (CaptureService) to take a picture on Magic Research Facility , the resolution of the screenshot is broken. 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-screenshot-and-captureservice-is-broken/5022828.rss",
+      "id": "3f7a461e8cf2864759188953"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Roblox Limiteds aren't showing up in inventory",
       "url": "https://devforum.roblox.com/t/roblox-limiteds-arent-showing-up-in-inventory/5022729",
       "published": "2026-12-08",
@@ -4133,6 +4157,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-limiteds-arent-showing-up-in-inventory/5022729.rss",
       "id": "3ecfbca49aa536c0b1b83209"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Cannot Copy & Paste Packages",
+      "url": "https://devforum.roblox.com/t/cannot-copy-paste-packages/5022850",
+      "published": "2026-12-08",
+      "excerpt": "Ever since the latest “Copy/Paste as JSON” update, Packages have not been able to be copied/pasted. Prior to this update, we were able to copy/paste packages. We no longer can do this and it’s becoming a real pain when I have new packages that I need to copy and paste into another place. Expected be",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/cannot-copy-paste-packages/5022850.rss",
+      "id": "32626d93f14aa702046f1f94"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4766,6 +4802,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/animatedtext-v3-advanced-text-animation-engine-for-roblox/5021488.rss",
       "id": "091cd1023f0ebdd1995c8070"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How To Connect Obsidian To Claude Code & Roblox Studio - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHSU5IVF9RZEdnbGFsNmJ1dndoRW1LWWNEeDQwbkZtWnhIOUdXNXNFQkVEdFhBVXU2eWJtTGFic2g0YzJENERPWklmUEE1SGRmX1BPSXVR?oc=5",
+      "published": "2026-12-07",
+      "excerpt": "How To Connect Obsidian To Claude Code & Roblox Studio YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "06b6126e10c832d0cfc15f9e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11135,54 +11183,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/game-trailer-repeatedly-denied-despite-meeting-video-quality-guidelines/5005086.rss",
       "id": "108d26b7ae50c2023f6a13d9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Wedge parts improperly collide with other parts",
-      "url": "https://devforum.roblox.com/t/wedge-parts-improperly-collide-with-other-parts/5004956",
-      "published": "2026-11-26",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/wedge-parts-improperly-collide-with-other-parts/5004956.rss",
-      "id": "05beef5d73bf56e8558595ed"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "\"Manage Audience\" button opens the settings for the wrong experience when overwriting another place while publishing",
-      "url": "https://devforum.roblox.com/t/manage-audience-button-opens-the-settings-for-the-wrong-experience-when-overwriting-another-place-while-publishing/5004949",
-      "published": "2026-11-26",
-      "excerpt": "Whenever publishing a experience over an existing one, clicking the “Manage Audience” button will show you the creator hub page for the experience currently open in studio, rather then where you just published to. Roblox Studio 2026 11 25 18 13 07 02 I can see if this isn’t strictly a bug, but the U",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/manage-audience-button-opens-the-settings-for-the-wrong-experience-when-overwriting-another-place-while-publishing/5004949.rss",
-      "id": "042e1bf86b7f32a13f9f0487"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Increase the Maximum Number of Communities Users Can Join",
-      "url": "https://devforum.roblox.com/t/increase-the-maximum-number-of-communities-users-can-join/5005861",
-      "published": "2026-11-26",
-      "excerpt": "As a Roblox user and developer, it is currently too restrictive to be limited to joining only 100 communities. Many Roblox experiences encourage players to join their associated communities in exchange for in-game rewards, perks, or other benefits. For users who regularly explore new experiences and",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/increase-the-maximum-number-of-communities-users-can-join/5005861.rss",
-      "id": "01203d79127e72b5db96d65c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Calculating continous held jump force for achieving max jump height in semi-implicit euler physics?",
-      "url": "https://devforum.roblox.com/t/calculating-continous-held-jump-force-for-achieving-max-jump-height-in-semi-implicit-euler-physics/5004850",
-      "published": "2026-11-25",
-      "excerpt": "I’m not good at math, would anyone be able to provide any help for this? 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/calculating-continous-held-jump-force-for-achieving-max-jump-height-in-semi-implicit-euler-physics/5004850.rss",
-      "id": "fea12a7fe6a37f0dd8dde088"
     }
   ]
 }
