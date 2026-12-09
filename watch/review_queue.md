@@ -16,7 +16,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## 3D / models / environments
 
-- **[\[OPEN\] NeoByte's Building & Modeling Commission](https://devforum.roblox.com/t/open-neobytes-building-modeling-commission/5015629)** — Public text/page, video not confirmed
+- **[\[FOR HIRE\] WOAOW \| Roblox 3D Artist for Characters, Maps, Props, UGC & Animation](https://devforum.roblox.com/t/for-hire-woaow-roblox-3d-artist-for-characters-maps-props-ugc-animation/5024445)** — Public text/page, video not confirmed
 - **[\[Studio Beta\] Draft Status: Keep Building With Fewer Interruptions](https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769)** — Public text/page, video not confirmed
 
 ## Claude / automation / testing

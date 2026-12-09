@@ -5,14 +5,15 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Steal An Egg
+
+- **[The best owners in Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTNUJPeHkxS19nTGdDeHFMLVFlcFhIM0ttaHhlSGV5WUlXZXV0bktPS2FiUHRvMnNJT1dhbWxZWkRfcl82X3ZvcGVYRnJfSllEQUZkTVh3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-09
+  - Feed excerpt: The best owners in Steal an egg #roblox #robloxfyp #stealanegg Instagram
+
 ## Roblox Updates
 
-- **[Donation Terminal (Zair Tool) \[FREE\]](https://devforum.roblox.com/t/donation-terminal-zair-tool-free/5024377)** · Roblox Developer Forum latest · 2026-12-09
-  - Feed excerpt: A fully customizable donation system with Roblox Plus transfers, catalog purchases, donation statistics and celebration effects. SETUP Plug & play. Drag Donation Terminal into StarterPack . Enable Allow Third Party Sales for catalog purchas
-- **[The maximum graphics vfx at lowest graphic setting issue is back again](https://devforum.roblox.com/t/the-maximum-graphics-vfx-at-lowest-graphic-setting-issue-is-back-again/5024382)** · Roblox Developer Forum latest · 2026-12-09
-  - Feed excerpt: Well, It’s back. Roblox, if you want to fry my trash GPU just say so. My system spec: I5 4570 8GB DDR3 RAM GT 730 Reproduction: Join any game and that VFX like sols rng or ANY. Then lower the graphic setting to lowest and see the results. P
-- **[Verification Group Bug](https://devforum.roblox.com/t/verification-group-bug/5024400)** · Roblox Developer Forum latest · 2026-12-09
-  - Feed excerpt: I am the owner of this group here named “AZTRX” Heres the link to my group: AZTRX - Roblox The issue: When the verification wave happend i was verified but not my group, i am pretty sure the group holder + the entire group needs to be verif
+- **[\[FOR HIRE\] WOAOW \| Roblox 3D Artist for Characters, Maps, Props, UGC & Animation](https://devforum.roblox.com/t/for-hire-woaow-roblox-3d-artist-for-characters-maps-props-ugc-animation/5024445)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: Hi, I’m WOAOW, a freelance 3D artist making game-ready assets for Roblox. I can work from a rough sketch, a reference sheet, or the art style you already have in your game. Full portfolio · woaow.studio What I can make Characters & creature
 
 ---
 

@@ -10,8 +10,8 @@ Records processed: 600; unique posts: 591; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 516
-- index-only: 50
+- devforum: 515
+- index-only: 51
 - youtube: 25
 
 ## First-Session And Mobile
@@ -46,7 +46,7 @@ Records processed: 600; unique posts: 591; fully reviewed: 0.
 ## World And Visual Design
 
 - [\[Portfolio\] Architectural Builder & Lighting Designer | Modern Night Showcase](https://devforum.roblox.com/t/portfolio-architectural-builder-lighting-designer-modern-night-showcase/5018799) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
-- [A way to fill terrain with custom material from script?](https://devforum.roblox.com/t/a-way-to-fill-terrain-with-custom-material-from-script/5020194) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
+- [\[FOR HIRE\] WOAOW | Roblox 3D Artist for Characters, Maps, Props, UGC & Animation](https://devforum.roblox.com/t/for-hire-woaow-roblox-3d-artist-for-characters-maps-props-ugc-animation/5024445) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
 
 ## Genres And Successful Loops
 
