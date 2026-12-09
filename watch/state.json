@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "72f95d427cd64a04c77af2901a5ebc2329829c29",
+      "head": "664ec216622319a56608898207b7e778390cef76",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.340",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "c1c091a7784c441213351dad5a4f15ef061bd92d",
-      "head_subject": "inkling2: two-stage head for up to 32 rows, early submission for up to 4 requests (#20294)",
+      "head": "6d4c6ada1504f6489e465c5159541621d04f8d9f",
+      "head_subject": "ci: add automated code review using Ollama cloud models (#20326)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
