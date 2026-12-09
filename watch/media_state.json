@@ -1,6 +1,5 @@
 {
   "seen": [
-    "eefc6bfe11be38f2e9ae423c",
     "e601eb82cdd807907fd816bd",
     "5e0416554bb6d3a3bd3859df",
     "964ef259006dd77ec6ccb3fa",
@@ -3999,9 +3998,22 @@
     "05c59a16d58fd1241cd2667a",
     "ab1ebe42668fbb5fc8950dc5",
     "87c09e8f7caaa94722187dd9",
-    "36e0468ef01addcb17fcf08c"
+    "36e0468ef01addcb17fcf08c",
+    "f35d3d766a8e491172975eb4"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Looking for feedback on my game",
+      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5024291",
+      "published": "2026-12-09",
+      "excerpt": "Hi all, I’m a solo dev working on Blast Arena . It’s a unique take on arena shooters where you don’t actually deal damage. Instead, the entire game revolves around knockback physics where the main goal is to blast other players off the map or into targets. You have access to a variety of guns and ch",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5024291.rss",
+      "id": "f35d3d766a8e491172975eb4"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -11164,18 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/server-authority-rotated-parts-are-slightly-different-on-the-client-causing-constant-rollbacks/5007756.rss",
       "id": "2a2625c598aa11d9525850f8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Cannot copy UGC thumbnail configuration",
-      "url": "https://devforum.roblox.com/t/cannot-copy-ugc-thumbnail-configuration/5007771",
-      "published": "2026-11-28",
-      "excerpt": "So about 3 weeks ago me and my friend worked on this UGC collection and it had a lot of recolors and I used a plugin “Thumbmaker” to make a thumbnail for the first item and then I copypasted the thumbnail configurations to the rest of the recolors (they’re the exact same item with different texture)",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/cannot-copy-ugc-thumbnail-configuration/5007771.rss",
-      "id": "28cccde590b846da89fc8009"
     }
   ]
 }

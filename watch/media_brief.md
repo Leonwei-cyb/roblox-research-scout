@@ -5,10 +5,10 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
+## Roblox Updates
 
-- **[How To Connect Claude Code To Roblox Studio (New) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sUHUxalF5WW1zUTVJQWp0clVBcGF0Z0hha0pvNzRrMzBsai1JV0dRckVwdkk0b1JCRFB5MDNLU2htVEhRTmZERkRQZGFqRzhBWmhMZVVR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-23
-  - Feed excerpt: How To Connect Claude Code To Roblox Studio (New) YouTube
+- **[Looking for feedback on my game](https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5024291)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: Hi all, I’m a solo dev working on Blast Arena . It’s a unique take on arena shooters where you don’t actually deal damage. Instead, the entire game revolves around knockback physics where the main goal is to blast other players off the map 
 
 ---
 
