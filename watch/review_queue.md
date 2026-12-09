@@ -12,7 +12,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 ## UI / menus / effects
 
 - **[Main Menu UI (unfinished)](https://devforum.roblox.com/t/main-menu-ui-unfinished/5009403)** — Public text/page, video not confirmed
-- **[Introducing Spawn Effects](https://devforum.roblox.com/t/introducing-spawn-effects/5022561)** — Public text/page, video not confirmed
+- **[\[Studio Beta\] UIBlur](https://devforum.roblox.com/t/studio-beta-uiblur/5025072)** — Public text/page, video not confirmed
 
 ## 3D / models / environments
 
