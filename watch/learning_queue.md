@@ -6,11 +6,11 @@ Active game: **Colonists**.
 Every captured public lead was triaged and deduplicated; this is NOT every post
 on X, Instagram, TikTok or the wider internet. Inaccessible sources stay UNKNOWN.
 
-Records processed: 600; unique posts: 590; fully reviewed: 0.
+Records processed: 600; unique posts: 591; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 515
+- devforum: 516
 - index-only: 50
 - youtube: 25
 
@@ -41,7 +41,7 @@ Records processed: 600; unique posts: 590; fully reviewed: 0.
 ## Animation And Audio
 
 - [Feedback on Rainbow Pet & Dino Tower Obby \[Sky Slides!\] — Bezier 360° Glass Slides, Parachute Hoops & Plaza Redesign](https://devforum.roblox.com/t/feedback-on-rainbow-pet-dino-tower-obby-sky-slides-%E2%80%94-bezier-360%C2%B0-glass-slides-parachute-hoops-plaza-redesign/5011992) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
-- [Uploading Animation Pack Error](https://devforum.roblox.com/t/uploading-animation-pack-error/5007197) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
+- [New Animations not saving to my inventory](https://devforum.roblox.com/t/new-animations-not-saving-to-my-inventory/5024204) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
 
 ## World And Visual Design
 
