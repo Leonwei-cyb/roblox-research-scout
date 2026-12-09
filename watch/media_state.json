@@ -1,8 +1,5 @@
 {
   "seen": [
-    "13a3dd063ddf8b41b2215ce4",
-    "33d503f6867206ae8ffcd964",
-    "71914fdfc930ade9f3b04180",
     "2fbf7fbb11a20b377fbd19cd",
     "8471e585b9db3e0f9c5577a1",
     "5c023de07a3603bc073a64c0",
@@ -3999,7 +3996,10 @@
     "f9704b4bbc0dabebda3a5d2a",
     "31bb6504156edd30ebc55e0d",
     "5c25ed287ef0a7149f840eb9",
-    "a146fce69957f94f76cf4152"
+    "a146fce69957f94f76cf4152",
+    "487771bb5ab409f6fa13bc43",
+    "1eb86af1e54b5adea8fe05a8",
+    "715305d927d44ac129697579"
   ],
   "items": [
     {
@@ -4174,6 +4174,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Lute Proxy | Programmable Luau API Proxy",
+      "url": "https://devforum.roblox.com/t/lute-proxy-programmable-luau-api-proxy/5024592",
+      "published": "2026-12-09",
+      "excerpt": "Lute Proxy Single-binary API proxy powered by Lute for secret injection, host whitelisting, and Luau middleware. GitHub | Documentation Beta: This project is currently in beta. Features, configuration, and behavior may change before v1.0.0 . Features Luau Middleware: Write custom caching, rate limit",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/lute-proxy-programmable-luau-api-proxy/5024592.rss",
+      "id": "715305d927d44ac129697579"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[Volunteer] Testers Wanted for Build a Scoop Shop!",
       "url": "https://devforum.roblox.com/t/volunteer-testers-wanted-for-build-a-scoop-shop/5024097",
       "published": "2026-12-09",
@@ -4233,6 +4245,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Group payouts are currently restricted",
+      "url": "https://devforum.roblox.com/t/group-payouts-are-currently-restricted/5024603",
+      "published": "2026-12-09",
+      "excerpt": "Hello everyone, I’m having an issue with my Roblox group Switch-Games - Roblox I’m trying to distribute Robux from my group funds but I’m unable to do so. Whenever I try I get the following error message: I’ve tried again but the issue is still happening. I would like to know why my group has this r",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/group-payouts-are-currently-restricted/5024603.rss",
+      "id": "487771bb5ab409f6fa13bc43"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Add Genre & Tag Filtering for Audio in the Toolbox",
       "url": "https://devforum.roblox.com/t/add-genre-tag-filtering-for-audio-in-the-toolbox/5024002",
       "published": "2026-12-09",
@@ -4264,6 +4288,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/motorbike-leaning-alignorientation-query/5024054.rss",
       "id": "1ff587874a51661fc3c15705"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to export blender models to roblox studio with colours",
+      "url": "https://devforum.roblox.com/t/how-to-export-blender-models-to-roblox-studio-with-colours/5024595",
+      "published": "2026-12-09",
+      "excerpt": "im working on a few models for my game and i genuninely cannot import it with color, ibe tried everything. all the youtube videos sucks and dont help. i dont see any other games having this issue plis help 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-export-blender-models-to-roblox-studio-with-colours/5024595.rss",
+      "id": "1eb86af1e54b5adea8fe05a8"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11140,42 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/enaltcast-super-fast-casting-library-for-all-your-projectile-needs/5007798.rss",
       "id": "5d39177fa5806d321b333195"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feedback on Dodgeball game poor peformance",
-      "url": "https://devforum.roblox.com/t/feedback-on-dodgeball-game-poor-peformance/5008018",
-      "published": "2026-11-28",
-      "excerpt": "Have made a lot of updates to my Dodgeball Game, it would help a lot if any of you can take the time to go play a round or 2 and identify where the game becomes boring and why people dont play long, thanks. Roblox Dodgeball Strikers Dodge, dash, and style on everyone in a fast-paced arena built arou",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-on-dodgeball-game-poor-peformance/5008018.rss",
-      "id": "5c31f3ec186b1b0517d7d650"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Studio Linux Support",
-      "url": "https://devforum.roblox.com/t/studio-linux-support/5007933",
-      "published": "2026-11-28",
-      "excerpt": "There seems to me, that with both the recent advances in engineering efficiency, and increases in the market share of Linux, that there is no serious reason to omit the studio client releasing Linux binaries, in at least some form. Unlike the game client, there should be no concerns of exploiting/ c",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-linux-support/5007933.rss",
-      "id": "58e22953d7e61aef100cd1df"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Uploading Animation Pack Error",
-      "url": "https://devforum.roblox.com/t/uploading-animation-pack-error/5007197",
-      "published": "2026-11-28",
-      "excerpt": "Hello, My animation bundle has the content moderated icon in my inventory on the website, as well as mobile. Below I have attached both images showing it: But on the creator dashboard it is shown as “in review” So which is it, because I’ve been waiting for hours. This is the link to it: testing Usua",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/uploading-animation-pack-error/5007197.rss",
-      "id": "555dce6d03064d0c313a6153"
     }
   ]
 }

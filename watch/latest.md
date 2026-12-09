@@ -2,6 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — New ENV THIRDPARTY_EXTENSIONS_PATH (#9741).
+- **Unreviewed lead:** [giacomo-folli/awesome-ai-craft](https://github.com/giacomo-folli/awesome-ai-craft) (11 stars). A curated list of awesome software products created through AI-driven reverse engineering and clean-room reimplementation
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
