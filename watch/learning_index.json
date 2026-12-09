@@ -1443,19 +1443,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5008198:1",
-      "url": "https://devforum.roblox.com/t/unable-to-enable-rewarded-video-ads/5008198",
-      "title": "Unable to Enable Rewarded VIdeo Ads",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-28",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5008249:1",
       "url": "https://devforum.roblox.com/t/feedback-on-developer-awards/5008249",
       "title": "Feedback on \"Developer Awards\"",
@@ -3073,6 +3060,19 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5024382:1",
+      "url": "https://devforum.roblox.com/t/the-maximum-graphics-vfx-at-lowest-graphic-setting-issue-is-back-again/5024382",
+      "title": "The maximum graphics vfx at lowest graphic setting issue is back again",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-09",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -4869,6 +4869,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5024377:1",
+      "url": "https://devforum.roblox.com/t/donation-terminal-zair-tool-free/5024377",
+      "title": "Donation Terminal (Zair Tool) [FREE]",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-09",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5007472:1",
       "url": "https://devforum.roblox.com/t/2fa-malfunctioned-on-roblox-support/5007472",
       "title": "2FA malfunctioned on roblox support",
@@ -4938,28 +4951,6 @@
       "key": "devforum:5008229:1",
       "url": "https://devforum.roblox.com/t/let-creators-apply-the-unrecovered-balance-of-an-items-publishing-advance-to-a-new-item-more-items-more-sales-more-marketplace-revenue/5008229",
       "title": "Let creators apply the unrecovered balance of an item's publishing advance to a new item: more items, more sales, more Marketplace revenue",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-28",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5008264:1",
-      "url": "https://devforum.roblox.com/t/what-happened-to-meshid-and-textureid/5008264",
-      "title": "What happened to MeshId and TextureID?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-28",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5008271:1",
-      "url": "https://devforum.roblox.com/t/0-eligible-robux-pending/5008271",
-      "title": "0 eligible robux pending",
       "source": "roblox-devforum-latest",
       "published": "2026-11-28",
       "kind": "devforum",
@@ -6797,6 +6788,17 @@
       "key": "devforum:5024063:1",
       "url": "https://devforum.roblox.com/t/cant-see-friends-list-or-bio/5024063",
       "title": "Can't see friends list or bio",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-09",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5024400:1",
+      "url": "https://devforum.roblox.com/t/verification-group-bug/5024400",
+      "title": "Verification Group Bug",
       "source": "roblox-devforum-latest",
       "published": "2026-12-09",
       "kind": "devforum",

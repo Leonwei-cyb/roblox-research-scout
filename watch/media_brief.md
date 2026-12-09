@@ -7,10 +7,12 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[\[FREE Plugin\] Winter Snow & Holiday Lighting Studio — 1-Click Winter Presets & Snow Canopy](https://devforum.roblox.com/t/free-plugin-winter-snow-holiday-lighting-studio-%E2%80%94-1-click-winter-presets-snow-canopy/5024354)** · Roblox Developer Forum latest · 2026-12-09
-  - Feed excerpt: Hey everyone! Since a lot of teams are pushing Christmas & Winter updates over the next two weeks, I released a 100% FREE, pure editor-only Studio plugin to set up winter atmosphere, snowfall canopies, and holiday lighting in a couple of cl
-- **[Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?](https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351)** · Roblox Developer Forum latest · 2026-12-09
-  - Feed excerpt: Play Wall Smashers (free; rated 16+ for now) Hi! Wall Smashers is a small punching game with a prison-escape theme. You punch through 100 walls, from the Cell Block through the Yard and the Outer Wall to the road to Freedom. Every wall pays
+- **[Donation Terminal (Zair Tool) \[FREE\]](https://devforum.roblox.com/t/donation-terminal-zair-tool-free/5024377)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: A fully customizable donation system with Roblox Plus transfers, catalog purchases, donation statistics and celebration effects. SETUP Plug & play. Drag Donation Terminal into StarterPack . Enable Allow Third Party Sales for catalog purchas
+- **[The maximum graphics vfx at lowest graphic setting issue is back again](https://devforum.roblox.com/t/the-maximum-graphics-vfx-at-lowest-graphic-setting-issue-is-back-again/5024382)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: Well, It’s back. Roblox, if you want to fry my trash GPU just say so. My system spec: I5 4570 8GB DDR3 RAM GT 730 Reproduction: Join any game and that VFX like sols rng or ANY. Then lower the graphic setting to lowest and see the results. P
+- **[Verification Group Bug](https://devforum.roblox.com/t/verification-group-bug/5024400)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: I am the owner of this group here named “AZTRX” Heres the link to my group: AZTRX - Roblox The issue: When the verification wave happend i was verified but not my group, i am pretty sure the group holder + the entire group needs to be verif
 
 ---
 

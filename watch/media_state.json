@@ -1,8 +1,5 @@
 {
   "seen": [
-    "964ef259006dd77ec6ccb3fa",
-    "0bfcefb11931e40ce6eaa97d",
-    "682cfa06c3c33221c3d79233",
     "392cc61fc8a1ac116e2f0994",
     "7b98d8e48bcec33cea76ec5f",
     "90a6a3c628cd468a4838e6c1",
@@ -3999,7 +3996,10 @@
     "36e0468ef01addcb17fcf08c",
     "f35d3d766a8e491172975eb4",
     "cd22bf18fdb6c9e65e3ab1f1",
-    "5775d9a105d0edb63eda2010"
+    "5775d9a105d0edb63eda2010",
+    "97791e05fca004ac0b5f6f55",
+    "743218cc4c743c969746298e",
+    "a1ba7f6c959d547434170a3d"
   ],
   "items": [
     {
@@ -4054,6 +4054,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Donation Terminal (Zair Tool) [FREE]",
+      "url": "https://devforum.roblox.com/t/donation-terminal-zair-tool-free/5024377",
+      "published": "2026-12-09",
+      "excerpt": "A fully customizable donation system with Roblox Plus transfers, catalog purchases, donation statistics and celebration effects. SETUP Plug & play. Drag Donation Terminal into StarterPack . Enable Allow Third Party Sales for catalog purchases. Customize your donation terminal through Config . A READ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/donation-terminal-zair-tool-free/5024377.rss",
+      "id": "a1ba7f6c959d547434170a3d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Verification Group Bug",
+      "url": "https://devforum.roblox.com/t/verification-group-bug/5024400",
+      "published": "2026-12-09",
+      "excerpt": "I am the owner of this group here named “AZTRX” Heres the link to my group: AZTRX - Roblox The issue: When the verification wave happend i was verified but not my group, i am pretty sure the group holder + the entire group needs to be verified when meeting the UGC requirments of 2M Revenue and 200k+",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/verification-group-bug/5024400.rss",
+      "id": "97791e05fca004ac0b5f6f55"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[Discord Bot, Roblox Programmer Service] (NOT LONG TERM HIRE)",
       "url": "https://devforum.roblox.com/t/discord-bot-roblox-programmer-service-not-long-term-hire/5024218",
       "published": "2026-12-09",
@@ -4097,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/humanoidrootpartcantouch-is-set-to-false/5024013.rss",
       "id": "76c7485ae8edcdb31b35f557"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "The maximum graphics vfx at lowest graphic setting issue is back again",
+      "url": "https://devforum.roblox.com/t/the-maximum-graphics-vfx-at-lowest-graphic-setting-issue-is-back-again/5024382",
+      "published": "2026-12-09",
+      "excerpt": "Well, It’s back. Roblox, if you want to fry my trash GPU just say so. My system spec: I5 4570 8GB DDR3 RAM GT 730 Reproduction: Join any game and that VFX like sols rng or ANY. Then lower the graphic setting to lowest and see the results. Proof: https://files.catbox.moe/mxvjsd.mp4 Expected behavior ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/the-maximum-graphics-vfx-at-lowest-graphic-setting-issue-is-back-again/5024382.rss",
+      "id": "743218cc4c743c969746298e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11140,42 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/add-optional-memos-to-roblox-group-payouts/5007859.rss",
       "id": "3944eae6ede783bb654e2e76"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "What happened to MeshId and TextureID?",
-      "url": "https://devforum.roblox.com/t/what-happened-to-meshid-and-textureid/5008264",
-      "published": "2026-11-28",
-      "excerpt": "I’ve been using a website to render out icons from my meshes, for my gamepasses. I come back to the game after a 2 week break and the website does not take my mesh. I realise that MeshId and TextureID have been gone and replaced by MeshContent and TextureContent? I’ve been seeing them 2 for a long t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/what-happened-to-meshid-and-textureid/5008264.rss",
-      "id": "36d0603456c4e8f45774fd64"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "0 eligible robux pending",
-      "url": "https://devforum.roblox.com/t/0-eligible-robux-pending/5008271",
-      "published": "2026-11-28",
-      "excerpt": "Anyone else having this right now? I have a large amount of robux that I’m absolutely going to need to withdraw next month. I know this page can have visual errors and show zero but it’s concerning to see it nonetheless and I just want to verify that it is indeed just a visual bug again and that I a",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/0-eligible-robux-pending/5008271.rss",
-      "id": "35c24768458422b6afa81dda"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Unable to Enable Rewarded VIdeo Ads",
-      "url": "https://devforum.roblox.com/t/unable-to-enable-rewarded-video-ads/5008198",
-      "published": "2026-11-28",
-      "excerpt": "Hi, I’m trying to enable rewarded video ads for my game but every time I toggle the serve button and press save, I get the error “Something went wrong when trying to save your settings. Please try again later.” This persists throughout every game that is eligible, so it’s not specific to one. To rec",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/unable-to-enable-rewarded-video-ads/5008198.rss",
-      "id": "2ecf1886a5ef1d3320318129"
     }
   ]
 }
