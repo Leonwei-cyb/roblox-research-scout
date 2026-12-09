@@ -1,11 +1,11 @@
 {
   "reddit-robloxdev": {
     "reason": "HTTP 404",
-    "streak": 66
+    "streak": 67
   },
   "reddit-robloxstudio": {
     "reason": "HTTP 429",
-    "streak": 140
+    "streak": 141
   },
   "roblox-animation-showcases": {
     "reason": "HTTP 429",
@@ -20,7 +20,15 @@
     "streak": 1
   },
   "youtube-UC1g8RAPLVidtYUzZFFiX2GA": {
-    "reason": "HTTP 404",
-    "streak": 388
+    "reason": "HTTP 503",
+    "streak": 389
+  },
+  "youtube-UCjiPEaapiHbJMoAdi_L8fNA": {
+    "reason": "HTTP 503",
+    "streak": 1
+  },
+  "youtube-UCl-BrQMfynC7mpPDsg6MqlQ": {
+    "reason": "HTTP 503",
+    "streak": 1
   }
 }
