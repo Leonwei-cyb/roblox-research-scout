@@ -5,15 +5,15 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Steal An Egg
+## Roblox Creator / Ai Development
 
-- **[The best owners in Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTNUJPeHkxS19nTGdDeHFMLVFlcFhIM0ttaHhlSGV5WUlXZXV0bktPS2FiUHRvMnNJT1dhbWxZWkRfcl82X3ZvcGVYRnJfSllEQUZkTVh3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-09
-  - Feed excerpt: The best owners in Steal an egg #roblox #robloxfyp #stealanegg Instagram
+- **[Claude Fable 5.2 Can Now Make Viral 3D Roblox Animations (Full Tutorial) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0X3hFWmVNR0NhRTZhMUs4Z2o2YWJYRjJfY1hqMkd1X0QwM001Y3RuT1o1NHRsQjdRb2NRRXE0Q1pBcWd3RmxtYXA0Q045YXZoWU1Qd1Z3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-14
+  - Feed excerpt: Claude Fable 5.2 Can Now Make Viral 3D Roblox Animations (Full Tutorial) YouTube
 
 ## Roblox Updates
 
-- **[\[FOR HIRE\] WOAOW \| Roblox 3D Artist for Characters, Maps, Props, UGC & Animation](https://devforum.roblox.com/t/for-hire-woaow-roblox-3d-artist-for-characters-maps-props-ugc-animation/5024445)** · Roblox Developer Forum latest · 2026-12-09
-  - Feed excerpt: Hi, I’m WOAOW, a freelance 3D artist making game-ready assets for Roblox. I can work from a rough sketch, a reference sheet, or the art style you already have in your game. Full portfolio · woaow.studio What I can make Characters & creature
+- **[Why does my game's map and GUI look much brighter in Roblox Studio than in Roblox? I want the actual game to be just as bright as Studio](https://devforum.roblox.com/t/why-does-my-games-map-and-gui-look-much-brighter-in-roblox-studio-than-in-roblox-i-want-the-actual-game-to-be-just-as-bright-as-studio/5024456)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: Why does my game look much brighter in Roblox Studio—both the GUI and the map itself—but in the actual Roblox client it looks dark? I don’t like this, and I want it to look just as bright in Roblox as it does in Studio. 1 post - 1 participa
 
 ---
 
