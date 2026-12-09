@@ -7,8 +7,10 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Looking for feedback on my game](https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5024291)** · Roblox Developer Forum latest · 2026-12-09
-  - Feed excerpt: Hi all, I’m a solo dev working on Blast Arena . It’s a unique take on arena shooters where you don’t actually deal damage. Instead, the entire game revolves around knockback physics where the main goal is to blast other players off the map 
+- **[\[FREE Plugin\] Winter Snow & Holiday Lighting Studio — 1-Click Winter Presets & Snow Canopy](https://devforum.roblox.com/t/free-plugin-winter-snow-holiday-lighting-studio-%E2%80%94-1-click-winter-presets-snow-canopy/5024354)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: Hey everyone! Since a lot of teams are pushing Christmas & Winter updates over the next two weeks, I released a 100% FREE, pure editor-only Studio plugin to set up winter atmosphere, snowfall canopies, and holiday lighting in a couple of cl
+- **[Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?](https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: Play Wall Smashers (free; rated 16+ for now) Hi! Wall Smashers is a small punching game with a prison-escape theme. You punch through 100 walls, from the Cell Block through the Yard and the Outer Wall to the road to Freedom. Every wall pays
 
 ---
 

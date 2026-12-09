@@ -1,7 +1,5 @@
 {
   "seen": [
-    "e601eb82cdd807907fd816bd",
-    "5e0416554bb6d3a3bd3859df",
     "964ef259006dd77ec6ccb3fa",
     "0bfcefb11931e40ce6eaa97d",
     "682cfa06c3c33221c3d79233",
@@ -3999,7 +3997,9 @@
     "ab1ebe42668fbb5fc8950dc5",
     "87c09e8f7caaa94722187dd9",
     "36e0468ef01addcb17fcf08c",
-    "f35d3d766a8e491172975eb4"
+    "f35d3d766a8e491172975eb4",
+    "cd22bf18fdb6c9e65e3ab1f1",
+    "5775d9a105d0edb63eda2010"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5024291.rss",
       "id": "f35d3d766a8e491172975eb4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[FREE Plugin] Winter Snow & Holiday Lighting Studio — 1-Click Winter Presets & Snow Canopy",
+      "url": "https://devforum.roblox.com/t/free-plugin-winter-snow-holiday-lighting-studio-%E2%80%94-1-click-winter-presets-snow-canopy/5024354",
+      "published": "2026-12-09",
+      "excerpt": "Hey everyone! Since a lot of teams are pushing Christmas & Winter updates over the next two weeks, I released a 100% FREE, pure editor-only Studio plugin to set up winter atmosphere, snowfall canopies, and holiday lighting in a couple of clicks: FREE Winter Snow & Holiday Lighting Studio Plugin (Cre",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/free-plugin-winter-snow-holiday-lighting-studio-%E2%80%94-1-click-winter-presets-snow-canopy/5024354.rss",
+      "id": "cd22bf18fdb6c9e65e3ab1f1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4108,6 +4120,18 @@
       "excerpt": "",
       "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
       "id": "67a31ae1d32d158140275efa"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?",
+      "url": "https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351",
+      "published": "2026-12-09",
+      "excerpt": "Play Wall Smashers (free; rated 16+ for now) Hi! Wall Smashers is a small punching game with a prison-escape theme. You punch through 100 walls, from the Cell Block through the Yard and the Outer Wall to the road to Freedom. Every wall pays coins, and you spend them on 7 gloves, from Hand Wraps to C",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351.rss",
+      "id": "5775d9a105d0edb63eda2010"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11152,30 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/unable-to-enable-rewarded-video-ads/5008198.rss",
       "id": "2ecf1886a5ef1d3320318129"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Camera Jumping during LockCenter mode while Right Clicking",
-      "url": "https://devforum.roblox.com/t/camera-jumping-during-lockcenter-mode-while-right-clicking/5008049",
-      "published": "2026-11-28",
-      "excerpt": "The title explains the most, and the video of course. If you are wondering what i am doing in the video, i am simply right clicking repeatedly. I specifically made this place to isolate the bug and it seemes like it persists. CODE: game.UserInputService.MouseBehavior = Enum.MouseBehavior.LockCenter ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/camera-jumping-during-lockcenter-mode-while-right-clicking/5008049.rss",
-      "id": "2b94a1c49e4fed764b3550e1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "(Server authority) Rotated parts are slightly different on the client, causing constant rollbacks",
-      "url": "https://devforum.roblox.com/t/server-authority-rotated-parts-are-slightly-different-on-the-client-causing-constant-rollbacks/5007756",
-      "published": "2026-11-28",
-      "excerpt": "With server authority enabled, rotated parts end up with a slightly different rotation on the client than on the server (around 0.00007). Positions are identical and parts without rotation are fine. Because of this, raycasts against these parts hit slightly different spots on the client/server. Anyt",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/server-authority-rotated-parts-are-slightly-different-on-the-client-causing-constant-rollbacks/5007756.rss",
-      "id": "2a2625c598aa11d9525850f8"
     }
   ]
 }
