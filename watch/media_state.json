@@ -1,8 +1,5 @@
 {
   "seen": [
-    "2fbf7fbb11a20b377fbd19cd",
-    "8471e585b9db3e0f9c5577a1",
-    "5c023de07a3603bc073a64c0",
     "a581aad0f01b945dbc5b196d",
     "3e06b92fa9b97570b860309b",
     "3894cb365fd7b491e041e189",
@@ -3999,7 +3996,10 @@
     "a146fce69957f94f76cf4152",
     "487771bb5ab409f6fa13bc43",
     "1eb86af1e54b5adea8fe05a8",
-    "715305d927d44ac129697579"
+    "715305d927d44ac129697579",
+    "63cdaf87126388dbc1de549c",
+    "7af27b2a3ef3f746395b1d46",
+    "dd898c7dacbe041737ab5ac3"
   ],
   "items": [
     {
@@ -4037,6 +4037,18 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "f07784a12f5d49e93f6c1bc1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Game suspension due to \"TextChatService\"",
+      "url": "https://devforum.roblox.com/t/game-suspension-due-to-textchatservice/5024674",
+      "published": "2026-12-09",
+      "excerpt": "My game was banned for “misusing Roblox systems” in relation to issues with TextChatService integration. The claim is that my game included a chat or user-generated content (UGC) text interface that failed to comply with Roblox’s guidelines. The funny thing is, my game doesn’t use any text features ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/game-suspension-due-to-textchatservice/5024674.rss",
+      "id": "dd898c7dacbe041737ab5ac3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4138,6 +4150,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roblox does not update my age despite successful verification",
+      "url": "https://devforum.roblox.com/t/roblox-does-not-update-my-age-despite-successful-verification/5024680",
+      "published": "2026-12-09",
+      "excerpt": "So, ever since the start of last year, I’ve been struggling to verify my account with my ID ever since I accidentally removed it via the “reset age verification” button or whatever it’s called. I can’t verify ANY account with my ID. Here are the stuff I’ve tried: Contacting support Using brand new d",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-does-not-update-my-age-despite-successful-verification/5024680.rss",
+      "id": "7af27b2a3ef3f746395b1d46"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "TIMESLAIN — a mystery where the night rewinds every time the Killer strikes (feedback wanted)",
       "url": "https://devforum.roblox.com/t/timeslain-%E2%80%94-a-mystery-where-the-night-rewinds-every-time-the-killer-strikes-feedback-wanted/5024114",
       "published": "2026-12-09",
@@ -4204,6 +4228,18 @@
       "excerpt": "",
       "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
       "id": "67a31ae1d32d158140275efa"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Percentiles bars on game's overview not being accurate",
+      "url": "https://devforum.roblox.com/t/percentiles-bars-on-games-overview-not-being-accurate/5024741",
+      "published": "2026-12-09",
+      "excerpt": "On my Roblox game’s overview, on the area where it shows “Benchmarks based on xxxx genre” some of the percentile bars stay at the 1st or 0th percentile while the actual number above it shows something above average, see image attached Page URL: https://create.roblox.com/dashboard/creations/experienc",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/percentiles-bars-on-games-overview-not-being-accurate/5024741.rss",
+      "id": "63cdaf87126388dbc1de549c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4296,7 +4332,7 @@
       "title": "How to export blender models to roblox studio with colours",
       "url": "https://devforum.roblox.com/t/how-to-export-blender-models-to-roblox-studio-with-colours/5024595",
       "published": "2026-12-09",
-      "excerpt": "im working on a few models for my game and i genuninely cannot import it with color, ibe tried everything. all the youtube videos sucks and dont help. i dont see any other games having this issue plis help 2 posts - 2 participants Read full topic",
+      "excerpt": "im working on a few models for my game and i genuninely cannot import it with color, ibe tried everything. all the youtube videos sucks and dont help. i dont see any other games having this issue plis help 3 posts - 3 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-to-export-blender-models-to-roblox-studio-with-colours/5024595.rss",
       "id": "1eb86af1e54b5adea8fe05a8"
@@ -11140,42 +11176,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "6a1dc00590f9eec1bd117c84"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "New Secret Admin with Ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xSTVoV1BmSFpVVjhKZURBV3ZNdFdUTXB1a2c3NXYzd3N3TFh6T216OXVDekNEV3E3TmxEaTRGTmFhMGxBMG1iOTUzTnlabURjQko0d01R?oc=5",
-      "published": "2026-11-28",
-      "excerpt": "New Secret Admin with Ben in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "689de554dedf36dc848f1716"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Existing Accounts with Disposable Emails / Legacy Domains Not Receiving Codes",
-      "url": "https://devforum.roblox.com/t/existing-accounts-with-disposable-emails-legacy-domains-not-receiving-codes/5008186",
-      "published": "2026-11-28",
-      "excerpt": "Recently tried logging into a few of my old accounts, Not too long ago and these issues have still not been resolved. Old Emails connected to your old account are unable to recieve a password reset code, I have no idea why but it appears Roblox Blocks certain domains. This is an issue for a few of m",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/existing-accounts-with-disposable-emails-legacy-domains-not-receiving-codes/5008186.rss",
-      "id": "64330625ccf9c09cb9a20f3b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "EnaltCast - Super Fast casting library for all your projectile needs!",
-      "url": "https://devforum.roblox.com/t/enaltcast-super-fast-casting-library-for-all-your-projectile-needs/5007798",
-      "published": "2026-11-28",
-      "excerpt": "EnaltCast EnaltCast is a projectile module made for all kinds of purposes. It’s the most performant library out there greatly beating FastCast. With also many useful functions and capabilities packed within. Github Features Insanely fast : up to ~2× SwiftCast’s FPS at 16,000 bullets alive at once (s",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/enaltcast-super-fast-casting-library-for-all-your-projectile-needs/5007798.rss",
-      "id": "5d39177fa5806d321b333195"
     }
   ]
 }

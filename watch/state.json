@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "3d48bc76f45ac138d27c70ba188be02319c22c91",
-      "head_subject": "New ENV THIRDPARTY_EXTENSIONS_PATH (#9741)",
+      "head": "08a9ceaf0dc03df50fbbdd0ce94abce254181699",
+      "head_subject": "Halt further regex searching after a limit is hit once (#8922)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "9e8930e722c3388d197f11016153eb404158ad40",
+      "head": "72f95d427cd64a04c77af2901a5ebc2329829c29",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.340",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "71716689cea7a39ea61fd0a27d4bb056c65ad001",
-      "head_subject": "mlxrunner: honor stop sequences (#20051)",
+      "head": "c1c091a7784c441213351dad5a4f15ef061bd92d",
+      "head_subject": "inkling2: two-stage head for up to 32 rows, early submission for up to 4 requests (#20294)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",

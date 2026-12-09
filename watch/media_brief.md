@@ -7,12 +7,12 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Lute Proxy \| Programmable Luau API Proxy](https://devforum.roblox.com/t/lute-proxy-programmable-luau-api-proxy/5024592)** · Roblox Developer Forum latest · 2026-12-09
-  - Feed excerpt: Lute Proxy Single-binary API proxy powered by Lute for secret injection, host whitelisting, and Luau middleware. GitHub \| Documentation Beta: This project is currently in beta. Features, configuration, and behavior may change before v1.0.0 
-- **[How to export blender models to roblox studio with colours](https://devforum.roblox.com/t/how-to-export-blender-models-to-roblox-studio-with-colours/5024595)** · Roblox Developer Forum latest · 2026-12-09
-  - Feed excerpt: im working on a few models for my game and i genuninely cannot import it with color, ibe tried everything. all the youtube videos sucks and dont help. i dont see any other games having this issue plis help 1 post - 1 participant Read full t
-- **[Group payouts are currently restricted](https://devforum.roblox.com/t/group-payouts-are-currently-restricted/5024603)** · Roblox Developer Forum latest · 2026-12-09
-  - Feed excerpt: Hello everyone, I’m having an issue with my Roblox group Switch-Games - Roblox I’m trying to distribute Robux from my group funds but I’m unable to do so. Whenever I try I get the following error message: I’ve tried again but the issue is s
+- **[Roblox does not update my age despite successful verification](https://devforum.roblox.com/t/roblox-does-not-update-my-age-despite-successful-verification/5024680)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: So, ever since the start of last year, I’ve been struggling to verify my account with my ID ever since I accidentally removed it via the “reset age verification” button or whatever it’s called. I can’t verify ANY account with my ID. Here ar
+- **[Game suspension due to "TextChatService"](https://devforum.roblox.com/t/game-suspension-due-to-textchatservice/5024674)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: My game was banned for “misusing Roblox systems” in relation to issues with TextChatService integration. The claim is that my game included a chat or user-generated content (UGC) text interface that failed to comply with Roblox’s guidelines
+- **[Percentiles bars on game's overview not being accurate](https://devforum.roblox.com/t/percentiles-bars-on-games-overview-not-being-accurate/5024741)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: On my Roblox game’s overview, on the area where it shows “Benchmarks based on xxxx genre” some of the percentile bars stay at the 1st or 0th percentile while the actual number above it shows something above average, see image attached Page 
 
 ---
 
