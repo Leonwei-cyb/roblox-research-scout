@@ -2,6 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
+- **Unreviewed lead:** [ohzw/roblox-dev-skills](https://github.com/ohzw/roblox-dev-skills) (34 stars). A collection of AI agent skills for building 3D objects and maps in Roblox Studio via MCP.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

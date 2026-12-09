@@ -5,10 +5,10 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Updates
+## Roblox Creator / Ai Development
 
-- **[\[Discord Bot, Roblox Programmer Service\] (NOT LONG TERM HIRE)](https://devforum.roblox.com/t/discord-bot-roblox-programmer-service-not-long-term-hire/5024218)** · Roblox Developer Forum latest · 2026-12-09
-  - Feed excerpt: About Me Hey! I am offering my service as a Programmer! I have programmed in luau for 3 years and i know a lot of the useful techniques that you might need! I also program Discord bots for 5 years! I could help you with understanding how to
+- **[How To Connect Claude Code To Roblox Studio (New) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sUHUxalF5WW1zUTVJQWp0clVBcGF0Z0hha0pvNzRrMzBsai1JV0dRckVwdkk0b1JCRFB5MDNLU2htVEhRTmZERkRQZGFqRzhBWmhMZVVR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-23
+  - Feed excerpt: How To Connect Claude Code To Roblox Studio (New) YouTube
 
 ---
 
