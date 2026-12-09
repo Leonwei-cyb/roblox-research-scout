@@ -1,12 +1,5 @@
 {
   "seen": [
-    "d9042e994403a793cf92853d",
-    "738be6ae4f3adbef45283427",
-    "bae8392040a5845fe86939da",
-    "3fdc7a33822efa7b5f7352ca",
-    "02e5bfd86f9885de1b01b96f",
-    "bddd612c87f2f6955055446f",
-    "0040ef682bcaaa736606f68d",
     "2a2d5f7d8603a18a405ee005",
     "84b3a168d141dea6ee721791",
     "6dc71e810d8ef49b9ce647b7",
@@ -3999,9 +3992,63 @@
     "ea6f644982d32a9ec3b2af7b",
     "b8897e8f7b549a415b5f3af3",
     "5a0251a557f9697be030b280",
-    "88dd38c4ed0411ee0ee6cc60"
+    "88dd38c4ed0411ee0ee6cc60",
+    "76c7485ae8edcdb31b35f557",
+    "459a3813b8a8492d9bbfea6e",
+    "50fb5b061c61f06c8bc8b8db",
+    "33a05190478e10762b7d3a0b",
+    "8bfe2c9c69f52da9afd5e578",
+    "1b34eec39004cd7bec43490e",
+    "67a31ae1d32d158140275efa"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "HumanoidRootPart.CanTouch is set to False",
+      "url": "https://devforum.roblox.com/t/humanoidrootpartcantouch-is-set-to-false/5024013",
+      "published": "2026-12-09",
+      "excerpt": "HumanoidRootPart.CanTouch became false by default and my game has been unplayable for the last 2-3 days. I was not made aware of this change anywhere ahead of time and this caused my game session time to drop dramatically as well as having a huge CCU Decline. Would it be possible for analytics durin",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/humanoidrootpartcantouch-is-set-to-false/5024013.rss",
+      "id": "76c7485ae8edcdb31b35f557"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "the teams have arrived. only one will leave with the crown.",
+      "url": "https://www.youtube.com/shorts/kET3z-P3aQE",
+      "published": "2026-12-09",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "67a31ae1d32d158140275efa"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Final review in progress for several days instead of the 48 hours stated — Game is forced to be restricted to 16+",
+      "url": "https://devforum.roblox.com/t/final-review-in-progress-for-several-days-instead-of-the-48-hours-stated-%E2%80%94-game-is-forced-to-be-restricted-to-16/5023992",
+      "published": "2026-12-09",
+      "excerpt": "Hello, It has come to my attention that after waiting several days, the experience Ragdoll an Avatar has not been unlocked for players under 16. Before this, the game went through many rejections because of the maturity label but now that it’s been properly assigned, it’s been stuck on age 16+ playe",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/final-review-in-progress-for-several-days-instead-of-the-48-hours-stated-%E2%80%94-game-is-forced-to-be-restricted-to-16/5023992.rss",
+      "id": "50fb5b061c61f06c8bc8b8db"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Add Genre & Tag Filtering for Audio in the Toolbox",
+      "url": "https://devforum.roblox.com/t/add-genre-tag-filtering-for-audio-in-the-toolbox/5024002",
+      "published": "2026-12-09",
+      "excerpt": "As a Roblox developer, it is currently difficult to find specific audio assets within the toolbox due to the lack of genre and tag based filtering. Currently, developers are primarily reliant on search queries to discover audio, which can often return irrelevant results and make finding suitable mus",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/add-genre-tag-filtering-for-audio-in-the-toolbox/5024002.rss",
+      "id": "459a3813b8a8492d9bbfea6e"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4399,6 +4446,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Saving to Roblox hangs and disconnects Team Create after committing a script",
+      "url": "https://devforum.roblox.com/t/saving-to-roblox-hangs-and-disconnects-team-create-after-committing-a-script/5023938",
+      "published": "2026-12-08",
+      "excerpt": "Since around 03:15 UTC on December 8, 2026, saving to Roblox hangs after committing any script with Drafts enabled. About 60 seconds later, Studio loses its connection to the Team Create server. This happens in every place with drafts enabled we tried, for every collaborator on our team. Steps to re",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/saving-to-roblox-hangs-and-disconnects-team-create-after-committing-a-script/5023938.rss",
+      "id": "8bfe2c9c69f52da9afd5e578"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Need some help with improving Day 1 Retention on obby",
       "url": "https://devforum.roblox.com/t/need-some-help-with-improving-day-1-retention-on-obby/5023819",
       "published": "2026-12-08",
@@ -4789,6 +4848,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/asset-manager-is-a-buggy-mess/5023566.rss",
       "id": "351bfda9d4ff670c4263efad"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Hit Confirmation Help",
+      "url": "https://devforum.roblox.com/t/hit-confirmation-help/5023939",
+      "published": "2026-12-08",
+      "excerpt": "Hello!, im starting a arcane odyssey fangame project and im trying to figure out what i should do for the hit detection. currently i am deciding on using spherecasts for projectiles, studpersecond * delta on lastpos and newpos. ive been playing roblox for a while so games usually have hitbox latency",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/hit-confirmation-help/5023939.rss",
+      "id": "33a05190478e10762b7d3a0b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11035,6 +11106,18 @@
       "id": "1d4c79b92b0d7ebf9d6cd535"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "🔥 Create a FREE Law Firm Website & Make It Live — Step by Step (2026) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NZWluS3NZU2JzTFJvSVNrZzF1UmF5RVNVODhCbldsRzdIWVo1dUEtbEtaSm9ySWNzVTdqWWVxT19rWTVzM2wyQ1dfcVdjWGkyclFlczJB?oc=5",
+      "published": "2026-11-28",
+      "excerpt": "🔥 Create a FREE Law Firm Website & Make It Live — Step by Step (2026) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "1b34eec39004cd7bec43490e"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -11093,90 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/distribution-section-not-showing-up/5008001.rss",
       "id": "12eb670a580cdc57a108d296"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "My DevEx account showed a balance of 13k a few hours ago, but now it’s 0. Is this happening to anyone else?",
-      "url": "https://devforum.roblox.com/t/my-devex-account-showed-a-balance-of-13k-a-few-hours-ago-but-now-it%E2%80%99s-0-is-this-happening-to-anyone-else/5008069",
-      "published": "2026-11-28",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/my-devex-account-showed-a-balance-of-13k-a-few-hours-ago-but-now-it%E2%80%99s-0-is-this-happening-to-anyone-else/5008069.rss",
-      "id": "11476f7b2d7e987f4e139415"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Transfer Oauth 2.0 to my roblox group",
-      "url": "https://devforum.roblox.com/t/transfer-oauth-20-to-my-roblox-group/5007777",
-      "published": "2026-11-28",
-      "excerpt": "Hello! I have an OAuth 2.0 application registered under my personal Roblox account, and I would like to transfer its ownership and management to my Roblox group. Is there any way to do this while preserving the existing Client ID, Client Secret, redirect URIs and scopes? Roblox Support was unable to",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/transfer-oauth-20-to-my-roblox-group/5007777.rss",
-      "id": "108b343469155eeafd750ec0"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Volumetric audio for AudioEmitter",
-      "url": "https://devforum.roblox.com/t/volumetric-audio-for-audioemitter/5007277",
-      "published": "2026-11-28",
-      "excerpt": "As a Roblox developer, I’d like to use a part’s shape as the source of an AudioEmitter . Right now an AudioEmitter emits from a point. That works for a speaker or footsteps, but there’s no way to make one emitter fill a room or follow a surface. The problem Say I have a factory that opens into a loa",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/volumetric-audio-for-audioemitter/5007277.rss",
-      "id": "0f1b8ba27382c45adf5e5f1b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feature Proposal: AI-Powered Full System Builder (Build First, Pay to Unlock with Robux)٦",
-      "url": "https://devforum.roblox.com/t/feature-proposal-ai-powered-full-system-builder-build-first-pay-to-unlock-with-robux%D9%A6/5007654",
-      "published": "2026-11-28",
-      "excerpt": "Summary: I propose an advanced, integrated AI System Builder inside Roblox Studio designed for large-scale game mechanics. While the current Roblox Assistant excels at everyday coding tasks, this tool acts as an on-demand system architect—generating complete, multi-part systems (Luau scripts, UI, an",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feature-proposal-ai-powered-full-system-builder-build-first-pay-to-unlock-with-robux%D9%A6/5007654.rss",
-      "id": "07967048ed5c2f0a254ecd4c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Animation Graph doesn't properly fade differing joints",
-      "url": "https://devforum.roblox.com/t/animation-graph-doesnt-properly-fade-differing-joints/5007378",
-      "published": "2026-11-28",
-      "excerpt": "When using multiple Clips in an Animation Graph which have differing affected joints, they will instantly snap instead of smoothly fading, regardless of transition options. Create two animation tracks, with one targeting joints which the other does not Use both of the prior animations in an Animatio",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/animation-graph-doesnt-properly-fade-differing-joints/5007378.rss",
-      "id": "06c55fa33aea446e15c5d8cf"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Rank 1 \"Winter Customer\" role is not displayed or assignable in Community Members management",
-      "url": "https://devforum.roblox.com/t/rank-1-winter-customer-role-is-not-displayed-or-assignable-in-community-members-management/5007573",
-      "published": "2026-11-28",
-      "excerpt": "Describe the issue I am experiencing an inconsistency with the role management system in my Roblox Community, Winter Holdings. Under Configure Community → Roles , the role named Winter Customer is displayed as the first role, with Rank 1. However, when navigating to Configure Community → Members , t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/rank-1-winter-customer-role-is-not-displayed-or-assignable-in-community-members-management/5007573.rss",
-      "id": "0376bd477d8763f32ee150e1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Will i get banned for using VPN in Roblox?",
-      "url": "https://devforum.roblox.com/t/will-i-get-banned-for-using-vpn-in-roblox/5007037",
-      "published": "2026-11-27",
-      "excerpt": "I know it sounds stupid but i wanted to ask if using VPN in roblox is permitted, for context, there is a game in roblox called “Tower Battles” it’s code is very bad-made, the game is old and it has the same system of codes as the day it were released (the game went throught alot of major updates and",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/will-i-get-banned-for-using-vpn-in-roblox/5007037.rss",
-      "id": "f432554b698325fb7767cf96"
     }
   ]
 }

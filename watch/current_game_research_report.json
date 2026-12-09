@@ -6,7 +6,7 @@
     "Cat Magic"
   ],
   "input_unique_posts": 590,
-  "original_source_candidates": 540,
+  "original_source_candidates": 539,
   "inspected_videos": 0,
   "observed_gameplay_findings": 0,
   "new_code_changes_authorized": false,
@@ -14,11 +14,11 @@
     {
       "priority": "P0",
       "topic": "first-session and mobile",
-      "key": "devforum:5007666:1",
-      "title": "Display Like and Dislike Counts on the Roblox Mobile App",
-      "url": "https://devforum.roblox.com/t/display-like-and-dislike-counts-on-the-roblox-mobile-app/5007666",
-      "kind": "devforum",
-      "published": "2026-11-28",
+      "key": "youtube:kET3z-P3aQE",
+      "title": "the teams have arrived. only one will leave with the crown.",
+      "url": "https://www.youtube.com/shorts/kET3z-P3aQE",
+      "kind": "youtube",
+      "published": "2026-12-09",
       "stage": "UNVIEWED_METADATA",
       "observation_verified": false,
       "question_for_reviewer": "Can a first-time desktop player place both opening settlements and roads without help text?"
@@ -37,6 +37,18 @@
     },
     {
       "priority": "P1",
+      "topic": "world and visual design",
+      "key": "devforum:5022574:1",
+      "title": "Does anyone know how Voxel Terrain's Terrain:Autowedge() worked?",
+      "url": "https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574",
+      "kind": "devforum",
+      "published": "2026-12-08",
+      "stage": "UNVIEWED_METADATA",
+      "observation_verified": false,
+      "question_for_reviewer": "Does the board read as one restrained 2D Colonist-style board (tiles, numbers, ports, pieces), not an asset collage?"
+    },
+    {
+      "priority": "P1",
       "topic": "animation and audio",
       "key": "devforum:5012654:1",
       "title": "[Studio Beta] AnimatedImage: Bring Your 2D Animations to Roblox",
@@ -49,8 +61,7 @@
     }
   ],
   "unfilled_topics": [
-    "board game and turn flow",
-    "world and visual design"
+    "board game and turn flow"
   ],
   "authority": "LEON_ACTIVE_GAME"
 }

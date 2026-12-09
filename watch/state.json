@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "79a4e9b01618afd0c33141ddf9c652dcfe0f7f3b",
-      "head_subject": "Dev Container bump Alpine 3.25 (#9739)",
+      "head": "11d859530501dc8bfb6171dfb7629ec89b24bc76",
+      "head_subject": "Lychee CI: check links to files of edge in the checkout (#9744)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "3c4ad494acaf91630c300d3c749f8fd26b8e3338",
-      "head_subject": "server: recover panics in pull and push handler goroutines (#20285)",
+      "head": "71716689cea7a39ea61fd0a27d4bb056c65ad001",
+      "head_subject": "mlxrunner: honor stop sequences (#20051)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
@@ -206,6 +206,7 @@
     "ThatGuySam/doesitarm",
     "UnderleveledBuilder/awesome-seo-geo-skills",
     "VibeClip/awesome-fable-5-2-videos",
+    "VynoxGames/claude-roblox-blender-skill-uiverse",
     "Xuchen-Li/cv-arxiv-daily",
     "YamilAyma/enlaces-para-desarrolladores",
     "Yuan-ManX/ai-game-devtools",
