@@ -5,10 +5,10 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Steal An Egg
+## Roblox Updates
 
-- **[How to Draw Brockodile from steal an egg ✍🏻 #roblox #minecraft #verity #drawing #turtorial - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrZ25UUzNTcWZ2bkt5NE1BMDRia1Z2WkpuUTBfRk9KTDc0aHBkWlh3LW05UTgxSkIxazdLeDc2dlI3Tk40Tnk1dGZyWWNIc0gzOWR2X0pR?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-11-16
-  - Feed excerpt: How to Draw Brockodile from steal an egg ✍🏻 #roblox #minecraft #verity #drawing #turtorial Instagram
+- **[\[OPEN\] Pet customization game, looking for programming partner! $25/hr](https://devforum.roblox.com/t/open-pet-customization-game-looking-for-programming-partner-25hr/5024151)** · Roblox Developer Forum latest · 2026-12-09
+  - Feed excerpt: About Us Hello all! Longtime lurker, but first-time poster here on the devforums!! And I’m here with a job listing for anyone who may be interested! I’m independently funding a game called Stitchkins! A pet dress-up game based on old 2000-2
 
 ---
 
