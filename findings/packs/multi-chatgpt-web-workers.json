@@ -197,7 +197,7 @@
       },
       {
         "kind": "rest",
-        "outcome": "200",
+        "outcome": "304",
         "what": "GET /repos/Shubhamsaboo/awesome-llm-apps/git/trees/152095ab55af8fcbba36ca560961aedec744ab54?recursive=1"
       },
       {
@@ -227,7 +227,7 @@
       },
       {
         "kind": "rest",
-        "outcome": "200",
+        "outcome": "304",
         "what": "GET /repos/ollama/ollama/git/trees/71716689cea7a39ea61fd0a27d4bb056c65ad001?recursive=1"
       },
       {
@@ -247,7 +247,7 @@
       },
       {
         "kind": "rest",
-        "outcome": "200",
+        "outcome": "304",
         "what": "GET /repos/totec448-spec/chat-on-steroids/git/trees/7546c4337409f1f174e1ee95056b78eceb87b009?recursive=1"
       },
       {
@@ -278,7 +278,7 @@
         "extension host permissions",
         "authenticated web session wording"
       ],
-      "days_since_commit": 45,
+      "days_since_commit": 46,
       "evidence": [
         "https://github.com/SillySerpent/Dichrome/tree/8fac1617d1352f62ecf1e32f3ccc8afe690946b6",
         "https://github.com/SillySerpent/Dichrome/blob/8fac1617d1352f62ecf1e32f3ccc8afe690946b6/README.md",
@@ -328,7 +328,7 @@
         "extension host permissions",
         "chrome tabs/scripting API"
       ],
-      "days_since_commit": 29,
+      "days_since_commit": 30,
       "evidence": [
         "https://github.com/TED-H-com/multi-ai-chat/tree/ed7953d0d634caf148376e89a432222f32cc44b7",
         "https://github.com/TED-H-com/multi-ai-chat/blob/ed7953d0d634caf148376e89a432222f32cc44b7/README.md",
@@ -422,7 +422,7 @@
         "chrome tabs/scripting API",
         "drives the chat page DOM"
       ],
-      "days_since_commit": 137,
+      "days_since_commit": 138,
       "evidence": [
         "https://github.com/creosB/AI-Side-Panel-Extension/tree/e3935eb3342523f9a1bf259edda8f80dd8bc5fdd",
         "https://github.com/creosB/AI-Side-Panel-Extension/blob/e3935eb3342523f9a1bf259edda8f80dd8bc5fdd/README.md",
@@ -467,7 +467,7 @@
         "content scripts on chat sites",
         "extension host permissions"
       ],
-      "days_since_commit": 89,
+      "days_since_commit": 90,
       "evidence": [
         "https://github.com/NateBJones-Projects/OB1/tree/238df6cefd307745d1fe49d10b96797903bf25ac",
         "https://github.com/NateBJones-Projects/OB1/blob/238df6cefd307745d1fe49d10b96797903bf25ac/README.md",
@@ -572,7 +572,7 @@
         "chrome tabs/scripting API",
         "authenticated web session wording"
       ],
-      "days_since_commit": 200,
+      "days_since_commit": 201,
       "evidence": [
         "https://github.com/keyonzeng/prompt_ark/tree/8d4c1b36fd11bc0cf653c3b95cbca276c9c95ccb",
         "https://github.com/keyonzeng/prompt_ark/blob/8d4c1b36fd11bc0cf653c3b95cbca276c9c95ccb/README.md",
@@ -657,7 +657,7 @@
       "repo_id": 793375104,
       "search_rank": 1,
       "sha": "152095ab55af8fcbba36ca560961aedec744ab54",
-      "stars": 147294,
+      "stars": 147361,
       "suggested_owner": "Wheel",
       "tests_found": 128,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
@@ -710,7 +710,7 @@
       "repo_id": 1342876750,
       "search_rank": 13,
       "sha": "7546c4337409f1f174e1ee95056b78eceb87b009",
-      "stars": 5918,
+      "stars": 5920,
       "suggested_owner": "Wheel",
       "tests_found": 567,
       "url": "https://github.com/totec448-spec/chat-on-steroids",
@@ -753,7 +753,7 @@
       "repo_id": 658928958,
       "search_rank": 0,
       "sha": "71716689cea7a39ea61fd0a27d4bb056c65ad001",
-      "stars": 189651,
+      "stars": 189682,
       "suggested_owner": null,
       "tests_found": 22,
       "url": "https://github.com/ollama/ollama",
@@ -763,7 +763,7 @@
       "api_evidence": [],
       "audited_elsewhere": null,
       "browser_evidence": [],
-      "days_since_commit": 5,
+      "days_since_commit": 6,
       "evidence": [
         "https://github.com/kyrolabs/awesome-agents/tree/187661b5798400f00a825d60a7665b0e93a0f0b9",
         "https://github.com/kyrolabs/awesome-agents/blob/187661b5798400f00a825d60a7665b0e93a0f0b9/README.md"
@@ -786,7 +786,7 @@
       "repo_id": 661283123,
       "search_rank": 4,
       "sha": "187661b5798400f00a825d60a7665b0e93a0f0b9",
-      "stars": 3039,
+      "stars": 3040,
       "suggested_owner": null,
       "tests_found": 0,
       "url": "https://github.com/kyrolabs/awesome-agents",
@@ -821,7 +821,7 @@
       "repo_id": 622569125,
       "search_rank": 7,
       "sha": "a798d8656b1efb6eec296d46c6be76816492b5c8",
-      "stars": 3420,
+      "stars": 3422,
       "suggested_owner": null,
       "tests_found": 0,
       "url": "https://github.com/taishi-i/awesome-ChatGPT-repositories",
@@ -926,7 +926,7 @@
       "words": "agent session manager"
     }
   ],
-  "run_at": "2026-12-09T01:40:17Z",
+  "run_at": "2026-12-09T07:51:20Z",
   "schema": 1,
   "searches": [
     {

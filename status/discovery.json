@@ -4,24 +4,24 @@
     "calls": {
       "graphql": 7,
       "rest": 44,
-      "rest_not_modified": 9
+      "rest_not_modified": 12
     },
     "rate": {
       "code_search": {
         "remaining": 7,
-        "reset_at": "2026-12-09T01:41:54Z"
+        "reset_at": "2026-12-09T07:52:57Z"
       },
       "core": {
-        "remaining": 4912,
-        "reset_at": "2026-12-09T02:10:32Z"
+        "remaining": 4926,
+        "reset_at": "2026-12-09T08:49:58Z"
       },
       "graphql": {
-        "remaining": 4993,
-        "reset_at": "2026-12-09T02:41:00Z"
+        "remaining": 4998,
+        "reset_at": "2026-12-09T08:52:24Z"
       },
       "search": {
-        "remaining": 20,
-        "reset_at": "2026-12-09T01:41:39Z"
+        "remaining": 21,
+        "reset_at": "2026-12-09T07:52:43Z"
       }
     }
   },
@@ -57,9 +57,9 @@
     {
       "repo": "alamops/agetor",
       "score": 100,
-      "sha": "3f4307b1863343fedc3a6c5376931826e9611887",
+      "sha": "9868e3946d897a669556cfe3c8dca23042007be8",
       "suggested_owner": "Wheel",
-      "task": "Pin alamops/agetor@3f4307b, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir (no installs on the Mac), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs (Hub PR #74 Bridge, #75 Wheel)."
+      "task": "Pin alamops/agetor@9868e39, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir (no installs on the Mac), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs (Hub PR #74 Bridge, #75 Wheel)."
     },
     {
       "repo": "AmethystLuna/embedded-workbench",
@@ -112,16 +112,16 @@
     }
   ],
   "counts": {
-    "actionable_backlog": 210,
+    "actionable_backlog": 211,
     "adopt": 0,
-    "events_this_run": 70,
-    "needs_test": 225,
+    "events_this_run": 67,
+    "needs_test": 227,
     "new_candidates_this_run": 30,
-    "new_releases_this_run": 8,
+    "new_releases_this_run": 7,
     "records": 600,
-    "reject": 177,
-    "repos_tracked": 402,
-    "updated_issues_this_run": 32
+    "reject": 174,
+    "repos_tracked": 401,
+    "updated_issues_this_run": 30
   },
   "feed_health": {
     "ok": 38
@@ -159,7 +159,7 @@
     },
     {
       "id": "search:roblox-tooling:5",
-      "items": 13,
+      "items": 14,
       "kind": "search",
       "status": "ok"
     },
@@ -385,10 +385,10 @@
     "stale_after_hours": 13
   },
   "last_run": {
-    "finished_at": "2026-12-09T01:41:56Z",
+    "finished_at": "2026-12-09T07:52:57Z",
     "outcome": "ok",
     "run_url": "",
-    "started_at": "2026-12-09T01:40:17Z",
+    "started_at": "2026-12-09T07:51:20Z",
     "trigger": "local"
   },
   "schema": 1
