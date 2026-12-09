@@ -1,7 +1,5 @@
 {
   "seen": [
-    "5d94da0408eb1e71fae150e7",
-    "97c638b4fdca481c1b4a1c26",
     "13a3dd063ddf8b41b2215ce4",
     "33d503f6867206ae8ffcd964",
     "71914fdfc930ade9f3b04180",
@@ -3999,7 +3997,9 @@
     "031a57a6da28bc17bfe5fdd9",
     "f07784a12f5d49e93f6c1bc1",
     "f9704b4bbc0dabebda3a5d2a",
-    "31bb6504156edd30ebc55e0d"
+    "31bb6504156edd30ebc55e0d",
+    "5c25ed287ef0a7149f840eb9",
+    "a146fce69957f94f76cf4152"
   ],
   "items": [
     {
@@ -4085,6 +4085,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/donation-terminal-zair-tool-free/5024377.rss",
       "id": "a1ba7f6c959d547434170a3d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[CLOSED] Literally Just Sand is looking for a Game Designer",
+      "url": "https://devforum.roblox.com/t/closed-literally-just-sand-is-looking-for-a-game-designer/5024180",
+      "published": "2026-12-09",
+      "excerpt": "About Us Hi! I’m @mg50050 , the solo developer behind Literally Just Sand , a cozy beach sandbox where players dig and shape sand, raise and breed crabs, and play together at shared sandboxes. I handle the programming, building, modelling, UI and analytics, and I’m looking for my first collaborator.",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/closed-literally-just-sand-is-looking-for-a-game-designer/5024180.rss",
+      "id": "a146fce69957f94f76cf4152"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4180,6 +4192,18 @@
       "excerpt": "",
       "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
       "id": "67a31ae1d32d158140275efa"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to force Rthro avatar type on join?",
+      "url": "https://devforum.roblox.com/t/how-to-force-rthro-avatar-type-on-join/5024531",
+      "published": "2026-12-09",
+      "excerpt": "Yo devs, quick question. How do I force every player’s avatar to spawn as Rthro right when they join the game? I’m trying to override their default blocky/R15 proportions so everyone has the Rthro rig on start. Do I just tweak the Game Settings, or do I gotta use a script with HumanoidDescription on",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-force-rthro-avatar-type-on-join/5024531.rss",
+      "id": "5c25ed287ef0a7149f840eb9"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11152,30 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/uploading-animation-pack-error/5007197.rss",
       "id": "555dce6d03064d0c313a6153"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feedback on \"Creator Events\"",
-      "url": "https://devforum.roblox.com/t/feedback-on-creator-events/5008267",
-      "published": "2026-11-28",
-      "excerpt": "The email link goes to https://create.roblox.com/docs/mailto%3Adev-events%40roblox.com instead mailto:dev-events@roblox.com Affected URL: Creator Events | Documentation - Roblox Creator Hub 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-on-creator-events/5008267.rss",
-      "id": "5129cada0ad3609f5d826ce6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Let creators apply the unrecovered balance of an item's publishing advance to a new item: more items, more sales, more Marketplace revenue",
-      "url": "https://devforum.roblox.com/t/let-creators-apply-the-unrecovered-balance-of-an-items-publishing-advance-to-a-new-item-more-items-more-sales-more-marketplace-revenue/5008229",
-      "published": "2026-11-28",
-      "excerpt": "As a UGC creator in a region where 1,000 Robux costs about 3.7% of a monthly minimum wage (Brazil), it is currently too hard to keep publishing, because the publishing advance stays locked in each item until that item sells enough to repay it. I have 23 items today and could have 50 to 70 selling, b",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/let-creators-apply-the-unrecovered-balance-of-an-items-publishing-advance-to-a-new-item-more-items-more-sales-more-marketplace-revenue/5008229.rss",
-      "id": "4f7a08925ee511dbb1f519cb"
     }
   ]
 }
