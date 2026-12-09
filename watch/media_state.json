@@ -1,6 +1,5 @@
 {
   "seen": [
-    "a581aad0f01b945dbc5b196d",
     "3e06b92fa9b97570b860309b",
     "3894cb365fd7b491e041e189",
     "cc81cdb29e987802ca9edc50",
@@ -3999,7 +3998,8 @@
     "715305d927d44ac129697579",
     "63cdaf87126388dbc1de549c",
     "7af27b2a3ef3f746395b1d46",
-    "dd898c7dacbe041737ab5ac3"
+    "dd898c7dacbe041737ab5ac3",
+    "0d8201ab79255e98e6d5b321"
   ],
   "items": [
     {
@@ -4336,6 +4336,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-to-export-blender-models-to-roblox-studio-with-colours/5024595.rss",
       "id": "1eb86af1e54b5adea8fe05a8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "StyleRules Nested Two or More Folders Deep Are Not Registered After Reopening a Place",
+      "url": "https://devforum.roblox.com/t/stylerules-nested-two-or-more-folders-deep-are-not-registered-after-reopening-a-place/5024788",
+      "published": "2026-12-09",
+      "excerpt": "StyleRules nested two or more folders deep inside a StyleSheet are not registered in the StyleSheet’s rule registry after saving and reopening a place. I confirmed this by comparing the StyleSheet’s rule registry against the actual instances in the Explorer tree. In a freshly reopened session, I obs",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/stylerules-nested-two-or-more-folders-deep-are-not-registered-after-reopening-a-place/5024788.rss",
+      "id": "0d8201ab79255e98e6d5b321"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11164,18 +11176,6 @@
       "creator": "",
       "publisher": "https://www.youtube.com",
       "id": "72a5c6309cb22650c1ea5a12"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "😱הקוד הסודי לדלת הסודית ב-Steal an Egg! - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGWWVZUzhyQmVWN1U2N0pDTXZPSTVzOGhmZnBiMm1TUUp3LXB3UW5lcWdoRi1XUWpLeHhIU3EyVjA4cWxXLTBKaU9aSmNhcUY4S1ZxbTR3?oc=5",
-      "published": "2026-11-28",
-      "excerpt": "😱הקוד הסודי לדלת הסודית ב-Steal an Egg! Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "6a1dc00590f9eec1bd117c84"
     }
   ]
 }
