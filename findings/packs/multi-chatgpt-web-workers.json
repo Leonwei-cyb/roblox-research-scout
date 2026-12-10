@@ -227,7 +227,7 @@
       },
       {
         "kind": "rest",
-        "outcome": "200",
+        "outcome": "304",
         "what": "GET /repos/ollama/ollama/git/trees/ffc796e2e84ee3f36111d4f2c56c92f432914c19?recursive=1"
       },
       {
@@ -468,7 +468,7 @@
         "extension host permissions",
         "chrome tabs/scripting API"
       ],
-      "days_since_commit": 224,
+      "days_since_commit": 225,
       "evidence": [
         "https://github.com/Robbings/chatgpt-graph-navigator/tree/a616cefd3fb6764ad25f0d50417fbebe14156660",
         "https://github.com/Robbings/chatgpt-graph-navigator/blob/a616cefd3fb6764ad25f0d50417fbebe14156660/README.md",
@@ -601,7 +601,7 @@
       "repo_id": 1179124545,
       "search_rank": 2,
       "sha": "238df6cefd307745d1fe49d10b96797903bf25ac",
-      "stars": 4803,
+      "stars": 4804,
       "suggested_owner": "Wheel",
       "tests_found": 9,
       "url": "https://github.com/NateBJones-Projects/OB1",
@@ -657,7 +657,7 @@
       "repo_id": 793375104,
       "search_rank": 1,
       "sha": "152095ab55af8fcbba36ca560961aedec744ab54",
-      "stars": 147502,
+      "stars": 147535,
       "suggested_owner": "Wheel",
       "tests_found": 128,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
@@ -710,7 +710,7 @@
       "repo_id": 1342876750,
       "search_rank": 13,
       "sha": "7546c4337409f1f174e1ee95056b78eceb87b009",
-      "stars": 5931,
+      "stars": 5933,
       "suggested_owner": "Wheel",
       "tests_found": 567,
       "url": "https://github.com/totec448-spec/chat-on-steroids",
@@ -753,7 +753,7 @@
       "repo_id": 658928958,
       "search_rank": 0,
       "sha": "ffc796e2e84ee3f36111d4f2c56c92f432914c19",
-      "stars": 189800,
+      "stars": 189838,
       "suggested_owner": null,
       "tests_found": 22,
       "url": "https://github.com/ollama/ollama",
@@ -763,7 +763,7 @@
       "api_evidence": [],
       "audited_elsewhere": null,
       "browser_evidence": [],
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "evidence": [
         "https://github.com/kyrolabs/awesome-agents/tree/0b1e8ba4b02026cab896a279304e241e547630ed",
         "https://github.com/kyrolabs/awesome-agents/blob/0b1e8ba4b02026cab896a279304e241e547630ed/README.md"
@@ -786,7 +786,7 @@
       "repo_id": 661283123,
       "search_rank": 4,
       "sha": "0b1e8ba4b02026cab896a279304e241e547630ed",
-      "stars": 3042,
+      "stars": 3043,
       "suggested_owner": null,
       "tests_found": 0,
       "url": "https://github.com/kyrolabs/awesome-agents",
@@ -926,7 +926,7 @@
       "words": "agent session manager"
     }
   ],
-  "run_at": "2026-12-10T08:46:08Z",
+  "run_at": "2026-12-10T14:59:25Z",
   "schema": 1,
   "searches": [
     {

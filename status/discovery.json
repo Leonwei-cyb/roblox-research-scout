@@ -4,24 +4,24 @@
     "calls": {
       "graphql": 7,
       "rest": 44,
-      "rest_not_modified": 11
+      "rest_not_modified": 12
     },
     "rate": {
       "code_search": {
         "remaining": 7,
-        "reset_at": "2026-12-10T08:47:46Z"
+        "reset_at": "2026-12-10T15:01:03Z"
       },
       "core": {
-        "remaining": 4925,
-        "reset_at": "2026-12-10T09:44:27Z"
+        "remaining": 4919,
+        "reset_at": "2026-12-10T15:57:02Z"
       },
       "graphql": {
-        "remaining": 4995,
-        "reset_at": "2026-12-10T09:46:53Z"
+        "remaining": 4975,
+        "reset_at": "2026-12-10T16:00:10Z"
       },
       "search": {
-        "remaining": 3,
-        "reset_at": "2026-12-10T08:47:11Z"
+        "remaining": 2,
+        "reset_at": "2026-12-10T15:00:27Z"
       }
     }
   },
@@ -112,19 +112,20 @@
     }
   ],
   "counts": {
-    "actionable_backlog": 211,
+    "actionable_backlog": 213,
     "adopt": 0,
-    "events_this_run": 69,
-    "needs_test": 227,
-    "new_candidates_this_run": 29,
-    "new_releases_this_run": 11,
+    "events_this_run": 55,
+    "needs_test": 229,
+    "new_candidates_this_run": 25,
+    "new_releases_this_run": 8,
     "records": 600,
-    "reject": 170,
+    "reject": 168,
     "repos_tracked": 397,
-    "updated_issues_this_run": 29
+    "updated_issues_this_run": 22
   },
   "feed_health": {
-    "ok": 38
+    "error": 1,
+    "ok": 37
   },
   "feeds": [
     {
@@ -359,11 +360,11 @@
       "status": "ok"
     },
     {
+      "detail": "GitHub HTTP 504 for graphql",
       "id": "graphql:batch3",
       "kind": "graphql",
       "repos": 15,
-      "resolved": 15,
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "graphql:batch4",
@@ -385,10 +386,10 @@
     "stale_after_hours": 13
   },
   "last_run": {
-    "finished_at": "2026-12-10T08:47:53Z",
-    "outcome": "ok",
+    "finished_at": "2026-12-10T15:01:14Z",
+    "outcome": "partial",
     "run_url": "",
-    "started_at": "2026-12-10T08:46:08Z",
+    "started_at": "2026-12-10T14:59:25Z",
     "trigger": "local"
   },
   "schema": 1
