@@ -16,8 +16,9 @@ Account provenance: [https://linktr.ee/Brockodile](https://linktr.ee/Brockodile)
 - [youtube](https://www.youtube.com/@brockkodile) — developer Linktree; direct posts: handle verified; UC channel ID not confirmed
 - [roblox](https://www.roblox.com/users/3889785873/profile) — developer Linktree; direct posts: public profile
 
-**Collected media leads:** 1 matched metadata records.
+**Collected media leads:** 2 matched metadata records.
 - [Brockodile - TikTok](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vVGMtX3A0QXBqWnU5elpCQkQ2cThhQnlZLXlVMFVxdXg1T0p2YS1IMU9qNmRtQjQzTUJyUWVoTm41cUlzNjlENWZWbzlfS0U?oc=5) — indexed public mention — authorship NOT verified · 2026-12-07
+- [🎁 FREE KING PRISMTUSK?! SECRET CODE FROM BEN & BROCKODILE! 🎄 (ONE USE ONLY!) \| Steal an EGG - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wMTJVcFV1YmxRcS1VWkljRWtJbnlWNGdqYUhhZjVsS3p4NG1XRmZ4ZzJNbjlKbHh3TTJJQ2dkZFpuWUNvbGdBUnc4bmFsb0Rtam15OW93?oc=5) — indexed public mention — authorship NOT verified · 2026-12-06
 
 ## Tizzy RBLX — Roblox game design
 
