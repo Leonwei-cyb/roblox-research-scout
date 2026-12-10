@@ -5,14 +5,19 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Steal An Egg
+
+- **[*NEW UPDATE* Onett Opened Test Realm For EVERYONE! How To Join Guide (Bee Swarm Simulator) #roblox #bananabss - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjS1dVTGt4VkZfR1IxbEFZRm02WVRDei1STk9OSEdIUDdQSHVnZE1tVjVBTG9vb0hMc2FEblZwdTJ2NXJfTnpkWENmdFNFUGRwaUg2Y213?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-08
+  - Feed excerpt: *NEW UPDATE* Onett Opened Test Realm For EVERYONE! How To Join Guide (Bee Swarm Simulator) #roblox #bananabss Instagram
+
 ## Roblox Updates
 
-- **[According to typechecker the CollectionHandle typeof is invalid](https://devforum.roblox.com/t/according-to-typechecker-the-collectionhandle-typeof-is-invalid/5025378)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: The typeof() function’s return type is not defined to include “CollectionHandle”, even though it demonstrably can return “CollectionHandle”: local Collection = game:GetService("CollectionService"):CreateCollection("Thing") print(typeof(Coll
-- **[Experience configs break past 500 keys (docs say 1,000)](https://devforum.roblox.com/t/experience-configs-break-past-500-keys-docs-say-1000/5025426)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: The Experience configs docs say “You can have up to 1,000 active configs at any given time”. We hit over 500 configs on Run a Restaurant on December 5 (the first time our config went over 500 keys) What happens once an experience has more t
-- **[SLIM far copies never show up for new models](https://devforum.roblox.com/t/slim-far-copies-never-show-up-for-new-models/5025415)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: New SLIM models in my place never get a far copy. Older SLIM models in the same place still have theirs, so past the streaming radius all the new stuff is just gone. What I did: Created a Model, put some anchored parts in it, set LevelOfDet
+- **[New studio title bar has visual glitches](https://devforum.roblox.com/t/new-studio-title-bar-has-visual-glitches/5025495)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: The drop down tabs in the title bar have these ugly black squares behind them. Also, when your mouse stops hovering over one of the drop downs, the black square stays visible for a brief moment. Another issue I noticed is when you click on 
+
+## Youtube
+
+- **[next stop: creator showdown. live from seoul dec 10, 11pm pdt on youtube.](https://www.youtube.com/shorts/V9JxYWJ1j-M)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-10
 
 ---
 

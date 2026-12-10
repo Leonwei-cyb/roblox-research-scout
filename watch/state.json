@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "f88ff80dc2af1c975cea5e77cd00d9e64f246ebb",
-      "head_subject": "mlx: fall back when a Metal tensor-op kernel fails to build (#20280)",
+      "head": "ffc796e2e84ee3f36111d4f2c56c92f432914c19",
+      "head_subject": "api: report incomplete chat and generate streams (#20109)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
