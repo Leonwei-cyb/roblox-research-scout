@@ -1,13 +1,5 @@
 {
   "seen": [
-    "c6c90e48e425a56175a4bbf8",
-    "582badde7a5b05ba6a446fa8",
-    "1ecb4c41e7ce393fd91ac12c",
-    "f8228e491e44ed45aa7627e0",
-    "7a6a4638d07f2cb5b3664bb8",
-    "73d59410eb1d613bf96b4288",
-    "cecb02c4e4e5dbac207aabe5",
-    "fe47a81bb6bea840b35e4cd0",
     "c2876aa3d2893707f264ec6b",
     "cd342fb32eb4b871b39f0ebc",
     "835ed33cd648957da1b8867d",
@@ -3999,7 +3991,15 @@
     "d69f16fcd2c3091d0ffefc59",
     "0066b32769b0e044306d3616",
     "507d901d154c28ad410ae15d",
-    "4a5e9d712a1cb418b5c136a7"
+    "4a5e9d712a1cb418b5c136a7",
+    "38c10f75562dc433908e99da",
+    "610cd73e738203f1494cc4b8",
+    "80202b4853584569dc6c86ac",
+    "8b9548612df51497dcca3402",
+    "76c42efa528734383bb1355a",
+    "a3aed7e1f37ffd8aa096d588",
+    "13165270c46c6a20e59fefbf",
+    "5be6e0e975def5aae8b7ed75"
   ],
   "items": [
     {
@@ -4162,6 +4162,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "WrapTextureTransfer projects textures wrong on faces that touch a UV seam in the WrapTarget cage",
+      "url": "https://devforum.roblox.com/t/wraptexturetransfer-projects-textures-wrong-on-faces-that-touch-a-uv-seam-in-the-wraptarget-cage/5026180",
+      "published": "2026-12-10",
+      "excerpt": "A Decal with a WrapTextureTransfer is mapped correctly onto most of a MeshPart. But faces that touch a UV seam of the WrapTarget’s cage show the texture stretched across a large part of the image, as if one corner of each face took its UV from the UV island on the other side of the seam (I think?) S",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/wraptexturetransfer-projects-textures-wrong-on-faces-that-touch-a-uv-seam-in-the-wraptarget-cage/5026180.rss",
+      "id": "a3aed7e1f37ffd8aa096d588"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Is there any way to blend tool animations with walk animations?",
       "url": "https://devforum.roblox.com/t/is-there-any-way-to-blend-tool-animations-with-walk-animations/5025328",
       "published": "2026-12-10",
@@ -4242,6 +4254,18 @@
       "id": "8c7f52383af160559d0f421e"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Ultimate WaitForChild Module",
+      "url": "https://devforum.roblox.com/t/ultimate-waitforchild-module/5026200",
+      "published": "2026-12-10",
+      "excerpt": "yes, you read that right, after 500 years of nonstop work, I finally managed to create the perfect module to use: https://create.roblox.com/store/asset/99683571174932/Ultimate-WaitForChild-module and here’s the code: local function prettyHarmlessStuffNoNeedToRead() while task.wait() do local part = ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ultimate-waitforchild-module/5026200.rss",
+      "id": "8b9548612df51497dcca3402"
+    },
+    {
       "source": "brock-ig-reels",
       "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
       "category": "Roblox creator / Steal An Egg",
@@ -4257,6 +4281,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "3D Importer - Dropdown Menus Fail to Open in Import Preview",
+      "url": "https://devforum.roblox.com/t/3d-importer-dropdown-menus-fail-to-open-in-import-preview/5026201",
+      "published": "2026-12-10",
+      "excerpt": "Dropdown menus within the 3D Importer’s Import Preview window are unresponsive. Clicking a dropdown causes it to receive focus indicated by a blue highlight, but the corresponding menu does not open. Other options within the window function as expected. All dropdowns within this window are affected,",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/3d-importer-dropdown-menus-fail-to-open-in-import-preview/5026201.rss",
+      "id": "80202b4853584569dc6c86ac"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How do I blend animations with walk animations?",
       "url": "https://devforum.roblox.com/t/how-do-i-blend-animations-with-walk-animations/5025323",
       "published": "2026-12-10",
@@ -4264,6 +4300,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-do-i-blend-animations-with-walk-animations/5025323.rss",
       "id": "7cbc33fd1cf14261e06c6f98"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to Handle a Tool That Interacts with Different Types of Objects?",
+      "url": "https://devforum.roblox.com/t/how-to-handle-a-tool-that-interacts-with-different-types-of-objects/5026188",
+      "published": "2026-12-10",
+      "excerpt": "Hello! I have one tool that serves multiple purposes: Damaging bosses. Hitting certain objects in the world to earn currencies. I’m wondering what would be the best way to handle these interactions. Should I create separate zones for bosses and those objects, where the tool’s Activated event is hand",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-handle-a-tool-that-interacts-with-different-types-of-objects/5026188.rss",
+      "id": "76c42efa528734383bb1355a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4317,6 +4365,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roblox Studio - Quality about certain changed updates in-general",
+      "url": "https://devforum.roblox.com/t/roblox-studio-quality-about-certain-changed-updates-in-general/5026217",
+      "published": "2026-12-10",
+      "excerpt": "As a Roblox developer, it is currently too hard to … Like, for every small issue someone finds. If it gets out of hand. I don’t really see one always having to go to the DevForum for every single bug, but I mean yeah it’s do-able. But no. Like for example, why was this changed? If you search for a g",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-studio-quality-about-certain-changed-updates-in-general/5026217.rss",
+      "id": "610cd73e738203f1494cc4b8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "No 2-Step Verification Codes for account made with Apple Login",
       "url": "https://devforum.roblox.com/t/no-2-step-verification-codes-for-account-made-with-apple-login/5025986",
       "published": "2026-12-10",
@@ -4324,6 +4384,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/no-2-step-verification-codes-for-account-made-with-apple-login/5025986.rss",
       "id": "5f89e2333e568a8bb1fdf793"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "ItzFireDeveloper - portfolio",
+      "url": "https://devforum.roblox.com/t/itzfiredeveloper-portfolio/5026163",
+      "published": "2026-12-10",
+      "excerpt": "About Me Hello! I am a Roblox-specialized programmer with over 5 years of experience developing games and efficient systems using Lua and Roblox Studio. I have collaborated on multiple projects and my main focus is on completing custom commissions tailored to each client’s needs. In addition, I exce",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/itzfiredeveloper-portfolio/5026163.rss",
+      "id": "5be6e0e975def5aae8b7ed75"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4412,6 +4484,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Experience stuck in \"Final review in progress\" (locked to Ages 16+) past 48 hours after TextChatService appeal approval (2,000 CCU affected)",
+      "url": "https://devforum.roblox.com/t/experience-stuck-in-final-review-in-progress-locked-to-ages-16-past-48-hours-after-textchatservice-appeal-approval-2000-ccu-affected/5026220",
+      "published": "2026-12-10",
+      "excerpt": "Experience Name: Oakland Psychiatric Facility: Realistic Asylum RP Universe ID: 10774115938 Place ID: 116290597432314 Existing Discussion Thread (with multiple affected devs): Oakland Psychiatric Facility (2K CCU) remains down due to Roblox's delayed <16 review, despite appeal approval. Affects many",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-stuck-in-final-review-in-progress-locked-to-ages-16-past-48-hours-after-textchatservice-appeal-approval-2000-ccu-affected/5026220.rss",
+      "id": "38c10f75562dc433908e99da"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Why can't I use my animation?",
       "url": "https://devforum.roblox.com/t/why-cant-i-use-my-animation/5025658",
       "published": "2026-12-10",
@@ -4455,6 +4539,18 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "17e3ed2fd0e3da71a82864c9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "UIBlur only renders on select GuiObject instances despite identical properties and hierarchy",
+      "url": "https://devforum.roblox.com/t/uiblur-only-renders-on-select-guiobject-instances-despite-identical-properties-and-hierarchy/5026168",
+      "published": "2026-12-10",
+      "excerpt": "When using the new UIBlur instance in Roblox Studio, the backdrop blur renders on only some GuiObjects elements while other elements with identical properties, children and hierarchy do not display any blur. Steps to reproduce: Enable the UIBlur Studio beta feature and restart Roblox Studio Create m",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/uiblur-only-renders-on-select-guiobject-instances-despite-identical-properties-and-hierarchy/5026168.rss",
+      "id": "13165270c46c6a20e59fefbf"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11079,102 +11175,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/funnels-load-very-slow/5010359.rss",
       "id": "46ce09e80ab23dffc7d8df42"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Dynamic Resolution Scaling - Pixels in 3D Render View",
-      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels-in-3d-render-view/5010086",
-      "published": "2026-11-30",
-      "excerpt": "Description Few weeks ago or something, I couldn’t tell if I was going crazy but it looks like Roblox released some sort of dynamic resolution scaling that downscales some portions of the 3D World Rendering Viewport so it is less sharp. This is even present in Studio, and how do you even turn it off",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels-in-3d-render-view/5010086.rss",
-      "id": "3f582661ed2271ac597ecff0"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Black and white + Color masking",
-      "url": "https://devforum.roblox.com/t/black-and-white-color-masking/5009737",
-      "published": "2026-11-30",
-      "excerpt": "Hello everyone. I am looking for anyone who has a better idea to get a similar effect. I am currently getting the effect by adding the objects I want to show their color into a viewport frame. However as you know with viewport frames, they are are always a frontmost UI layer, so other geometry can n",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/black-and-white-color-masking/5009737.rss",
-      "id": "3ca0ad2a9bbd22ac55ee3f9a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Style Editor unnecessarily truncating token names & token suggestions not working",
-      "url": "https://devforum.roblox.com/t/style-editor-unnecessarily-truncating-token-names-token-suggestions-not-working/5010019",
-      "published": "2026-11-30",
-      "excerpt": "When linking a token to a properly in the style editor a list of compatible tokens appears, but this list is stupidly truncated and I can’t tell the difference between any of the options due to my preferred naming scheme: As you can see there is plenty of space to the right, the size of this list sh",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/style-editor-unnecessarily-truncating-token-names-token-suggestions-not-working/5010019.rss",
-      "id": "3c9596d7be46524688248aea"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "AutomaticSize GuiObject in ScrollingFrame is culled at CanvasPosition = (0, 0) when its center is below viewport, reappears at (0, 1)",
-      "url": "https://devforum.roblox.com/t/automaticsize-guiobject-in-scrollingframe-is-culled-at-canvasposition-0-0-when-its-center-is-below-viewport-reappears-at-0-1/5010300",
-      "published": "2026-11-30",
-      "excerpt": "Summary When an AutomaticSize container (e.g., a tall card or list wrapper with AutomaticSize = Enum.AutomaticSize.Y ) sits inside a ScrollingFrame and grows tall enough that its center point falls outside the ScrollingFrame ’s clip rectangle: At CanvasPosition = Vector2.new(0, 0) , the entire Autom",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/automaticsize-guiobject-in-scrollingframe-is-culled-at-canvasposition-0-0-when-its-center-is-below-viewport-reappears-at-0-1/5010300.rss",
-      "id": "3a78cecb65528044d0a162af"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "VelocityPerpendicular ParticleEmitter renders nothing when EmissionDirection = Front points straight up or down (Back works)",
-      "url": "https://devforum.roblox.com/t/velocityperpendicular-particleemitter-renders-nothing-when-emissiondirection-front-points-straight-up-or-down-back-works/5010299",
-      "published": "2026-11-30",
-      "excerpt": "Summary When a ParticleEmitter has Orientation = Enum.ParticleOrientation.VelocityPerpendicular and emits straight up (0, 1, 0) or straight down (0, -1, 0) in world space: If EmissionDirection = Enum.NormalId.Back ( +Z local axis pointed straight up/down), the engine falls back to the emitter’s -X a",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/velocityperpendicular-particleemitter-renders-nothing-when-emissiondirection-front-points-straight-up-or-down-back-works/5010299.rss",
-      "id": "2d1e730b6889fbef2f776509"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Active 2D Particles crash studio if a play session starts from a Script Editor",
-      "url": "https://devforum.roblox.com/t/active-2d-particles-crash-studio-if-a-play-session-starts-from-a-script-editor/5010657",
-      "published": "2026-11-30",
-      "excerpt": "Pretty self explanatory but, If you have any sort of 2D UI Particle Enabled and you start a play session from a script editor window open, it’ll simply just crash. If you start it from the regular world overview it works just fine, and if you disable those particles and start it from a script editor",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/active-2d-particles-crash-studio-if-a-play-session-starts-from-a-script-editor/5010657.rss",
-      "id": "2cbb3735d2ef0a490f3dffe5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "ParticleEmitter with Shape = Sphere spawns particles in 15 horizontal bands and clumps them at the center and rim",
-      "url": "https://devforum.roblox.com/t/particleemitter-with-shape-sphere-spawns-particles-in-15-horizontal-bands-and-clumps-them-at-the-center-and-rim/5010156",
-      "published": "2026-11-30",
-      "excerpt": "Summary When a ParticleEmitter has Shape = Enum.ParticleEmitterShape.Sphere , particles are not distributed uniformly across the sphere’s surface or volume: Horizontal latitude banding ( Surface & Volume ): ~52% of all spawned particles collapse onto 15 discrete horizontal rings around EmissionDirec",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/particleemitter-with-shape-sphere-spawns-particles-in-15-horizontal-bands-and-clumps-them-at-the-center-and-rim/5010156.rss",
-      "id": "2ae11a449e0371693cec73b8"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Only today with Ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56ZThVOWU1S1NBYTNXS2RHd0JUX25rWV9YUEhTbEstdG5YbU1mczQ1LVNDVGVPRUkwME1HUEI3elBsZnFZT3EtellMZVBMWUJXR0pvYWJR?oc=5",
-      "published": "2026-11-30",
-      "excerpt": "Only today with Ben in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "2a18d1067f25ab908c021c88"
     }
   ]
 }

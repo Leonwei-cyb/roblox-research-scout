@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 590,
+  "unique_posts": 591,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -765,20 +765,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5010086:1",
-      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels-in-3d-render-view/5010086",
-      "title": "Dynamic Resolution Scaling - Pixels in 3D Render View",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5010323:1",
       "url": "https://devforum.roblox.com/t/curveanimation-with-only-a-rotation-curve-halves-another-animationtracks-translation/5010323",
       "title": "CurveAnimation with only a Rotation curve halves another AnimationTrack's translation",
@@ -802,20 +788,6 @@
       "signals": [
         "first-session and mobile",
         "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010657:1",
-      "url": "https://devforum.roblox.com/t/active-2d-particles-crash-studio-if-a-play-session-starts-from-a-script-editor/5010657",
-      "title": "Active 2D Particles crash studio if a play session starts from a Script Editor",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "tools and performance"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -1362,6 +1334,20 @@
       "signals": [
         "animation and audio",
         "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026201:1",
+      "url": "https://devforum.roblox.com/t/3d-importer-dropdown-menus-fail-to-open-in-import-preview/5026201",
+      "title": "3D Importer - Dropdown Menus Fail to Open in Import Preview",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "world and visual design"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -3002,9 +2988,49 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026217:1",
+      "url": "https://devforum.roblox.com/t/roblox-studio-quality-about-certain-changed-updates-in-general/5026217",
+      "title": "Roblox Studio - Quality about certain changed updates in-general",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026220:1",
+      "url": "https://devforum.roblox.com/t/experience-stuck-in-final-review-in-progress-locked-to-ages-16-past-48-hours-after-textchatservice-appeal-approval-2000-ccu-affected/5026220",
+      "title": "Experience stuck in \"Final review in progress\" (locked to Ages 16+) past 48 hours after TextChatService appeal approval (2,000 CCU affected)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5009641:1",
       "url": "https://devforum.roblox.com/t/lead-modeller-in-nexa-works-train-sim-for-hire/5009641",
       "title": "Lead Modeller in Nexa Works Train Sim For Hire!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-11-30",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5010086:1",
+      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels/5010086",
+      "title": "Dynamic Resolution Scaling Pixels",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
@@ -3630,19 +3656,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5009737:1",
-      "url": "https://devforum.roblox.com/t/black-and-white-color-masking/5009737",
-      "title": "Black and white + Color masking",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4868,6 +4881,45 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026163:1",
+      "url": "https://devforum.roblox.com/t/itzfiredeveloper-portfolio/5026163",
+      "title": "ItzFireDeveloper - portfolio",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026168:1",
+      "url": "https://devforum.roblox.com/t/uiblur-only-renders-on-select-guiobject-instances-despite-identical-properties-and-hierarchy/5026168",
+      "title": "UIBlur only renders on select GuiObject instances despite identical properties and hierarchy",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026188:1",
+      "url": "https://devforum.roblox.com/t/how-to-handle-a-tool-that-interacts-with-different-types-of-objects/5026188",
+      "title": "How to Handle a Tool That Interacts with Different Types of Objects?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "economy and income"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5009621:1",
       "url": "https://devforum.roblox.com/t/home-recommendations-dropped-by-72-after-a-two-day-ban/5009621",
       "title": "Home Recommendations Dropped by 72% After a Two-Day Ban",
@@ -4912,28 +4964,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5010019:1",
-      "url": "https://devforum.roblox.com/t/style-editor-unnecessarily-truncating-token-names-token-suggestions-not-working/5010019",
-      "title": "Style Editor unnecessarily truncating token names & token suggestions not working",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010156:1",
-      "url": "https://devforum.roblox.com/t/particleemitter-with-shape-sphere-spawns-particles-in-15-horizontal-bands-and-clumps-them-at-the-center-and-rim/5010156",
-      "title": "ParticleEmitter with Shape = Sphere spawns particles in 15 horizontal bands and clumps them at the center and rim",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5010158:1",
       "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-decreased-without-notice-and-didnt-move-to-available-balance/5010158",
       "title": "Creator Store Pending Revenue decreased without notice and didn't move to Available Balance",
@@ -4948,28 +4978,6 @@
       "key": "devforum:5010236:1",
       "url": "https://devforum.roblox.com/t/verified-badge-removed-after-payout-change-support-says-%E2%80%9Cineligible%E2%80%9D-with-no-reason/5010236",
       "title": "Verified Badge removed after payout change, support says “ineligible” with no reason",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010299:1",
-      "url": "https://devforum.roblox.com/t/velocityperpendicular-particleemitter-renders-nothing-when-emissiondirection-front-points-straight-up-or-down-back-works/5010299",
-      "title": "VelocityPerpendicular ParticleEmitter renders nothing when EmissionDirection = Front points straight up or down (Back works)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010300:1",
-      "url": "https://devforum.roblox.com/t/automaticsize-guiobject-in-scrollingframe-is-culled-at-canvasposition-0-0-when-its-center-is-below-viewport-reappears-at-0-1/5010300",
-      "title": "AutomaticSize GuiObject in ScrollingFrame is culled at CanvasPosition = (0, 0) when its center is below viewport, reappears at (0, 1)",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
@@ -6826,6 +6834,28 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026180:1",
+      "url": "https://devforum.roblox.com/t/wraptexturetransfer-projects-textures-wrong-on-faces-that-touch-a-uv-seam-in-the-wraptarget-cage/5026180",
+      "title": "WrapTextureTransfer projects textures wrong on faces that touch a UV seam in the WrapTarget cage",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026200:1",
+      "url": "https://devforum.roblox.com/t/ultimate-waitforchild-module/5026200",
+      "title": "Ultimate WaitForChild Module",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -6991,19 +7021,6 @@
       "published": "2026-12-07",
       "kind": "index-only",
       "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE56ZThVOWU1S1NBYTNXS2RHd0JUX25rWV9YUEhTbEstdG5YbU1mczQ1LVNDVGVPRUkwME1HUEI3elBsZnFZT3EtellMZVBMWUJXR0pvYWJR",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56ZThVOWU1S1NBYTNXS2RHd0JUX25rWV9YUEhTbEstdG5YbU1mczQ1LVNDVGVPRUkwME1HUEI3elBsZnFZT3EtellMZVBMWUJXR0pvYWJR?oc=5",
-      "title": "Only today with Ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-11-30",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
