@@ -1,8 +1,5 @@
 {
   "seen": [
-    "726c098689cbde9114c0fbc9",
-    "346442c07c0479bbfbfa0594",
-    "319982bfb52cfee23d8ee59d",
     "512b3810493ce59c79692084",
     "f960ec8d9c314df19d4807c3",
     "9a7a081b30316f413ee871c6",
@@ -3999,9 +3996,24 @@
     "2ed29026b4fb93d73ccfce6e",
     "a0c7007dfbb12da2cf683198",
     "7cbc33fd1cf14261e06c6f98",
-    "408766a25e8269f0206a208d"
+    "408766a25e8269f0206a208d",
+    "df94ff6bb4c2df8221afb86d",
+    "5197dab684d8e2b9ebde1d29",
+    "6cdcf85b1619c83d29725102"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experience configs break past 500 keys (docs say 1,000)",
+      "url": "https://devforum.roblox.com/t/experience-configs-break-past-500-keys-docs-say-1000/5025426",
+      "published": "2026-12-10",
+      "excerpt": "The Experience configs docs say “You can have up to 1,000 active configs at any given time”. We hit over 500 configs on Run a Restaurant on December 5 (the first time our config went over 500 keys) What happens once an experience has more than 500 keys Publishing still reports success. Through Open ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-configs-break-past-500-keys-docs-say-1000/5025426.rss",
+      "id": "df94ff6bb4c2df8221afb86d"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4030,6 +4042,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "According to typechecker the CollectionHandle typeof is invalid",
+      "url": "https://devforum.roblox.com/t/according-to-typechecker-the-collectionhandle-typeof-is-invalid/5025378",
+      "published": "2026-12-10",
+      "excerpt": "The typeof() function’s return type is not defined to include “CollectionHandle”, even though it demonstrably can return “CollectionHandle”: local Collection = game:GetService(\"CollectionService\"):CreateCollection(\"Thing\") print(typeof(Collection)) --> \"CollectionHandle\" As a result: 1 post - 1 part",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/according-to-typechecker-the-collectionhandle-typeof-is-invalid/5025378.rss",
+      "id": "6cdcf85b1619c83d29725102"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Titlebar caption buttons have inconsistant stroke width",
       "url": "https://devforum.roblox.com/t/titlebar-caption-buttons-have-inconsistant-stroke-width/5025284",
       "published": "2026-12-10",
@@ -4037,6 +4061,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/titlebar-caption-buttons-have-inconsistant-stroke-width/5025284.rss",
       "id": "53142a1b5f2904875729185d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "SLIM far copies never show up for new models",
+      "url": "https://devforum.roblox.com/t/slim-far-copies-never-show-up-for-new-models/5025415",
+      "published": "2026-12-10",
+      "excerpt": "New SLIM models in my place never get a far copy. Older SLIM models in the same place still have theirs, so past the streaming radius all the new stuff is just gone. What I did: Created a Model, put some anchored parts in it, set LevelOfDetail to SLIM Published, waited 10+ min, joined and walked out",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/slim-far-copies-never-show-up-for-new-models/5025415.rss",
+      "id": "5197dab684d8e2b9ebde1d29"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11141,42 +11177,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "69cc2d8edb0dc450854b74c4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Improved Group Payout and Transaction Management for Roblox Developers",
-      "url": "https://devforum.roblox.com/t/improved-group-payout-and-transaction-management-for-roblox-developers/5008674",
-      "published": "2026-11-29",
-      "excerpt": "As a Roblox developer, it is currently too hard to automate group payouts and monitor group transactions through officially supported APIs. Developers who manage Roblox groups, development teams, and compensation systems need reliable ways to distribute Robux to members and maintain accurate transac",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/improved-group-payout-and-transaction-management-for-roblox-developers/5008674.rss",
-      "id": "65e2799e439b238a7c763e81"
-    },
-    {
-      "source": "x-ui",
-      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
-      "category": "UI showcases",
-      "title": "The Piggy Rework update is out, which adds tons of new content (and makes the game much easier to play on mobile and console)!! Lots of these changes are in preparation for some future content, too 👀 ",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtd1Q0MHpQZHoxb3A2N0IycWlFaHc3V1pnY1p4ck0tV1BjWjhqVGpWa3hPUHp2T2FNY3FmTzYtNnlYVThjZzE3UmZLNEJpR2lxeHBQQXdCLVRiUkZ3UWJJSzUyN2c2QQ?oc=5",
-      "published": "2026-11-29",
-      "excerpt": "The Piggy Rework update is out, which adds tons of new content (and makes the game much easier to play on mobile and console)!! Lots of these changes are in preparation for some future content, too 👀 Huge thanks to @sasrbx_ @awsum_rblx for making thi X",
-      "creator": "",
-      "publisher": "https://x.com",
-      "id": "5d025c4ba2fc980efe6a0b8d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "UserInputService does not work for plugin widgets",
-      "url": "https://devforum.roblox.com/t/userinputservice-does-not-work-for-plugin-widgets/5008403",
-      "published": "2026-11-29",
-      "excerpt": "As a Roblox developer, it is currently too hard to handle input in a Studio plugin. UserInputService does not work for DockWidgetPluginGuis: InputBegan, InputChanged and InputEnded never fire for input inside a plugin widget. IsKeyDown and GetKeysPressed do not report keys pressed inside a plugin wi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/userinputservice-does-not-work-for-plugin-widgets/5008403.rss",
-      "id": "5a77c3ea25921ea86f8ee6ce"
     }
   ]
 }

@@ -5,17 +5,14 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Steal An Egg
-
-- **[Only today with ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wNWROdlJMdGdpTFBNdFlUXzByNUJueUVKeEZuREtRWTFDczVlVXR1bGYyNTBhX2VBUVF3VUR0aHlaZDBDMDBRYWxCVWR0TDRLbEMyNEVn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-07
-  - Feed excerpt: Only today with ben in Steal an egg #roblox #robloxfyp #stealanegg Instagram
-
 ## Roblox Updates
 
-- **[How do I blend animations with walk animations?](https://devforum.roblox.com/t/how-do-i-blend-animations-with-walk-animations/5025323)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: (topic deleted by author) 1 post - 1 participant Read full topic
-- **[Is there any way to blend tool animations with walk animations?](https://devforum.roblox.com/t/is-there-any-way-to-blend-tool-animations-with-walk-animations/5025328)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: I cant figure out how to combine a walk animation and a tool animation. In this video I give the player a tool animation with a higher priority, and it cancels out all the torso’s animation from the walk animation. Is there any way to blend
+- **[According to typechecker the CollectionHandle typeof is invalid](https://devforum.roblox.com/t/according-to-typechecker-the-collectionhandle-typeof-is-invalid/5025378)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: The typeof() function’s return type is not defined to include “CollectionHandle”, even though it demonstrably can return “CollectionHandle”: local Collection = game:GetService("CollectionService"):CreateCollection("Thing") print(typeof(Coll
+- **[Experience configs break past 500 keys (docs say 1,000)](https://devforum.roblox.com/t/experience-configs-break-past-500-keys-docs-say-1000/5025426)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: The Experience configs docs say “You can have up to 1,000 active configs at any given time”. We hit over 500 configs on Run a Restaurant on December 5 (the first time our config went over 500 keys) What happens once an experience has more t
+- **[SLIM far copies never show up for new models](https://devforum.roblox.com/t/slim-far-copies-never-show-up-for-new-models/5025415)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: New SLIM models in my place never get a far copy. Older SLIM models in the same place still have theirs, so past the streaming radius all the new stuff is just gone. What I did: Created a Model, put some anchored parts in it, set LevelOfDet
 
 ---
 
