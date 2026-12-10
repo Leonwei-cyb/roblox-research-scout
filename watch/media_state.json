@@ -1,7 +1,5 @@
 {
   "seen": [
-    "7d040e6abcd71a75e020c8cb",
-    "9ae3b6f5f166fd506b70596e",
     "bea8e9921497a39c8be5f4a4",
     "89bc48f0968ed812cc38b5c3",
     "3c46bbadd3bc00301bce93fd",
@@ -3999,7 +3997,9 @@
     "eb35e6c81b3f6d4c9b150f91",
     "e9e7892a72d227d64b063f39",
     "8b04de7ba1d5547c82e18dfa",
-    "05509682874192071771182a"
+    "05509682874192071771182a",
+    "e17679c0653a10c6493cb20b",
+    "8c7f52383af160559d0f421e"
   ],
   "items": [
     {
@@ -4025,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/issues-with-the-new-roblox-topbar/5025538.rss",
       "id": "e9e7892a72d227d64b063f39"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[HELP] Account Termination for game that i never affiliated - with no chances of appeal",
+      "url": "https://devforum.roblox.com/t/help-account-termination-for-game-that-i-never-affiliated-with-no-chances-of-appeal/5025594",
+      "published": "2026-12-10",
+      "excerpt": "Hi everyone I’m posting here because I want to share what happened to my account. @2DVRI that have been played for almost 6 years, was banned on December 7th for “Sexual Content,” tied to two games, Titan King Simulator (id: 74314301168872) and Boxing vs RNG (id:81086330303284), I have no connection",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/help-account-termination-for-game-that-i-never-affiliated-with-no-chances-of-appeal/5025594.rss",
+      "id": "e17679c0653a10c6493cb20b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4084,6 +4096,18 @@
       "excerpt": "",
       "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
       "id": "9116022a9edc0e00ca1463da"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "SLIM doesn't work on models inserted at runtime, only ones saved in the place",
+      "url": "https://devforum.roblox.com/t/slim-doesnt-work-on-models-inserted-at-runtime-only-ones-saved-in-the-place/5025583",
+      "published": "2026-12-10",
+      "excerpt": "my maps are Model assets that a server script inserts into Workspace on startup. if the map is saved in the place file, SLIM works on everything (terrain, buildings props etc) if the exact same map gets inserted at runtime, props still get their SLIM mesh but my terrain chunks get nothing. when past",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/slim-doesnt-work-on-models-inserted-at-runtime-only-ones-saved-in-the-place/5025583.rss",
+      "id": "8c7f52383af160559d0f421e"
     },
     {
       "source": "brock-ig-reels",
@@ -4795,10 +4819,10 @@
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
-      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg - TikTok",
+      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | roblox - TikTok",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCQ2E0THpZOWJEZ1ZuR1FwU3FIMFpXTWo4dVNwcjl2WFU5SDYxWDBUaVpYOWlXb0FJR29NTFJ2UVdRQk4wcmo3UDhRUFN2U0QwcHhteXNGSk1LTG5keWZNMVlGU1pTZzNKZFJaMg?oc=5",
       "published": "2026-12-09",
-      "excerpt": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg TikTok",
+      "excerpt": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | roblox TikTok",
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "141ce1002f9ce9dcc3fee5ba"
@@ -11152,30 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-to-handle-dimensions-and-space-travel-planets/5008428.rss",
       "id": "b2982c735540ab6df0f1706c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Recovery file found modal problem blocks studio function",
-      "url": "https://devforum.roblox.com/t/recovery-file-found-modal-problem-blocks-studio-function/5009407",
-      "published": "2026-11-29",
-      "excerpt": "There is a modal that will pop up when opening our game from Roblox when there is an autorecovery file found on disk. Normally if this happens you just click ignore and things go fine, but occassionally when you load instead it fails to render the modal in a functional way: no text, no buttons and n",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/recovery-file-found-modal-problem-blocks-studio-function/5009407.rss",
-      "id": "9ffa80b9fa2b836f922ff71b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Physics Simulator Review",
-      "url": "https://devforum.roblox.com/t/physics-simulator-review/5008833",
-      "published": "2026-11-29",
-      "excerpt": "Hello! I made a game called “Physics Playground”, where you got military vehicles, buildings, cars, electricity, liquids and you can mess around in it. Roblox Physics Playground Build it, blow it up and watch the physics fly! 💥 Physics Playground is a 2D sandbox with over 400 items. Spawn people and",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/physics-simulator-review/5008833.rss",
-      "id": "9f747eaf1c1ae6ef328428a9"
     }
   ]
 }

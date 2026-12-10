@@ -26,7 +26,7 @@ Records processed: 600; unique posts: 590; fully reviewed: 0.
 ## Building And Purchases
 
 - [Sunbrick Builders: a whole server builds one monument together. Reworked after forum feedback, what still feels off?](https://devforum.roblox.com/t/sunbrick-builders-a-whole-server-builds-one-monument-together-reworked-after-forum-feedback-what-still-feels-off/5022991) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Physics Simulator Review](https://devforum.roblox.com/t/physics-simulator-review/5008833) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [\[FEEDBACK\] The players are leaving the game way too early](https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Economy And Income
 
@@ -55,8 +55,8 @@ Records processed: 600; unique posts: 590; fully reviewed: 0.
 
 ## Player Feedback And Marketing
 
-- [\[FEEDBACK\] The players are leaving the game way too early](https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 - [\[Studio Beta\] Draft Status: Keep Building With Fewer Interruptions](https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Professional UI/UX Designer](https://devforum.roblox.com/t/professional-uiux-designer/5025049) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Tools And Performance
 

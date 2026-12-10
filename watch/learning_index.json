@@ -82,21 +82,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5008833:1",
-      "url": "https://devforum.roblox.com/t/physics-simulator-review/5008833",
-      "title": "Physics Simulator Review",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-29",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "genres and successful loops",
-        "player feedback and marketing"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5011992:1",
       "url": "https://devforum.roblox.com/t/feedback-on-rainbow-pet-dino-tower-obby-sky-slides-%E2%80%94-bezier-360%C2%B0-glass-slides-parachute-hoops-plaza-redesign/5011992",
       "title": "Feedback on Rainbow Pet & Dino Tower Obby [Sky Slides!] — Bezier 360° Glass Slides, Parachute Hoops & Plaza Redesign",
@@ -660,6 +645,21 @@
       "signals": [
         "building and purchases",
         "UI and menus",
+        "tools and performance"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5025583:1",
+      "url": "https://devforum.roblox.com/t/slim-doesnt-work-on-models-inserted-at-runtime-only-ones-saved-in-the-place/5025583",
+      "title": "SLIM doesn't work on models inserted at runtime, only ones saved in the place",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "world and visual design",
         "tools and performance"
       ],
       "score": 7,
@@ -1400,19 +1400,6 @@
       "kind": "devforum",
       "signals": [
         "UI and menus"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5009407:1",
-      "url": "https://devforum.roblox.com/t/recovery-file-found-modal-problem-blocks-studio-function/5009407",
-      "title": "Recovery file found modal problem blocks studio function",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-29",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -4867,6 +4854,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5025594:1",
+      "url": "https://devforum.roblox.com/t/help-account-termination-for-game-that-i-never-affiliated-with-no-chances-of-appeal/5025594",
+      "title": "[HELP] Account Termination for game that i never affiliated - with no chances of appeal",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5008473:1",
       "url": "https://devforum.roblox.com/t/ugc-emote-validation-error-curveanimation-could-not-be-evaluated/5008473",
       "title": "UGC emote validation error CurveAnimation could not be evaluated",
@@ -7347,7 +7347,7 @@
     {
       "key": "news.google.com/rss/articles/CBMibEFVX3lxTFBCQ2E0THpZOWJEZ1ZuR1FwU3FIMFpXTWo4dVNwcjl2WFU5SDYxWDBUaVpYOWlXb0FJR29NTFJ2UVdRQk4wcmo3UDhRUFN2U0QwcHhteXNGSk1LTG5keWZNMVlGU1pTZzNKZFJaMg",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCQ2E0THpZOWJEZ1ZuR1FwU3FIMFpXTWo4dVNwcjl2WFU5SDYxWDBUaVpYOWlXb0FJR29NTFJ2UVdRQk4wcmo3UDhRUFN2U0QwcHhteXNGSk1LTG5keWZNMVlGU1pTZzNKZFJaMg?oc=5",
-      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg - TikTok",
+      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | roblox - TikTok",
       "source": "brock-tiktok",
       "published": "2026-12-09",
       "kind": "index-only",

@@ -2,6 +2,7 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — api: report incomplete chat and generate streams (#20109).
+- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — CLI implement some passwords from file (#9745).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
