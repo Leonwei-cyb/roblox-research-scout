@@ -2,6 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Send the credentials of a feed only to its own origin when fetching articles (#9752).
+- **Source updated:** [Roblox/creator-docs](https://github.com/Roblox/creator-docs) — update Open Source Docs from Roblox internal teams.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

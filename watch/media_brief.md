@@ -5,10 +5,10 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
+## Roblox Updates
 
-- **[Can AI Make an Entire Roblox Christmas Game? (3D Game Assets with Meshy AI) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KbjJJZ21fd3FDd2VNbjhzM0pGZWxJNlJodXlXcmZPUXVQTkh2U0hYTmQtZE8xQkwxd2cxZnB2bFh4ZFh5djE3dUhTSUZSYW5lMlp5UzFB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-10
-  - Feed excerpt: Can AI Make an Entire Roblox Christmas Game? (3D Game Assets with Meshy AI) YouTube
+- **[Experience translating to Russian for Non-Russian Users](https://devforum.roblox.com/t/experience-translating-to-russian-for-non-russian-users/5025717)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: A large number of users have reported the games language switching to Russian, despite the primary language of the game being English, Auto Translation being enabled, and the users location not being set to a Russian Speaking country. This 
 
 ---
 
