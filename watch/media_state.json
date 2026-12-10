@@ -1,8 +1,5 @@
 {
   "seen": [
-    "dfec70eb65ae42412f6ca4bd",
-    "57e4908034f68b4a68f6bbbf",
-    "ff57dcb8465ed1ac45198d2c",
     "726c098689cbde9114c0fbc9",
     "346442c07c0479bbfbfa0594",
     "319982bfb52cfee23d8ee59d",
@@ -3999,9 +3996,36 @@
     "e8498db85078f9df6dd8bccd",
     "1171e91a39247aa201936897",
     "141ce1002f9ce9dcc3fee5ba",
-    "2ed29026b4fb93d73ccfce6e"
+    "2ed29026b4fb93d73ccfce6e",
+    "a0c7007dfbb12da2cf683198",
+    "7cbc33fd1cf14261e06c6f98",
+    "408766a25e8269f0206a208d"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Is there any way to blend tool animations with walk animations?",
+      "url": "https://devforum.roblox.com/t/is-there-any-way-to-blend-tool-animations-with-walk-animations/5025328",
+      "published": "2026-12-10",
+      "excerpt": "I cant figure out how to combine a walk animation and a tool animation. In this video I give the player a tool animation with a higher priority, and it cancels out all the torso’s animation from the walk animation. Is there any way to blend the rotation of an animation with the underlying walk anima",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/is-there-any-way-to-blend-tool-animations-with-walk-animations/5025328.rss",
+      "id": "a0c7007dfbb12da2cf683198"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How do I blend animations with walk animations?",
+      "url": "https://devforum.roblox.com/t/how-do-i-blend-animations-with-walk-animations/5025323",
+      "published": "2026-12-10",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-do-i-blend-animations-with-walk-animations/5025323.rss",
+      "id": "7cbc33fd1cf14261e06c6f98"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -6246,6 +6270,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5021256.rss",
       "id": "40b6936e8c70e1c62b437651"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "Only today with ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wNWROdlJMdGdpTFBNdFlUXzByNUJueUVKeEZuREtRWTFDczVlVXR1bGYyNTBhX2VBUVF3VUR0aHlaZDBDMDBRYWxCVWR0TDRLbEMyNEVn?oc=5",
+      "published": "2026-12-07",
+      "excerpt": "Only today with ben in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "408766a25e8269f0206a208d"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11141,42 +11177,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/userinputservice-does-not-work-for-plugin-widgets/5008403.rss",
       "id": "5a77c3ea25921ea86f8ee6ce"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox reporting a game with no blood as blood and making it 16+",
-      "url": "https://devforum.roblox.com/t/roblox-reporting-a-game-with-no-blood-as-blood-and-making-it-16/5009412",
-      "published": "2026-11-29",
-      "excerpt": "Game I’ve been working on( Untitled Battery Game | Play on Roblox ) has been recently a subject to new Roblox’s Content Rating, my game has NO BLOOD and the only violence is occasional and unrealistic which is basically Roblox classic item fighting. I can’t see any button to appeal this and I don’t ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-reporting-a-game-with-no-blood-as-blood-and-making-it-16/5009412.rss",
-      "id": "5441dcc11042dcaadd4d63a7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Constraints being affected by wind?",
-      "url": "https://devforum.roblox.com/t/constraints-being-affected-by-wind/5008559",
-      "published": "2026-11-29",
-      "excerpt": "Roblox studio is honestly a very nice place to build in, but when making myself a flag, I was making the rope part, where you can adjust the flag height, and I came into a problem. I wanted to make wind affect the ropes, but it didn’t work because I am pretty sure that Roblox Studio doesn’t support ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/constraints-being-affected-by-wind/5008559.rss",
-      "id": "407ac7e0e661450395cf7317"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Requesting large server access (300+ players) for community events",
-      "url": "https://devforum.roblox.com/t/requesting-large-server-access-300-players-for-community-events/5009416",
-      "published": "2026-11-29",
-      "excerpt": "I run a community that I host PvP events for, and over time these events have grown way more than I ever expected. We regularly get over 300 people wanting to play at the same time, which honestly still blows my mind. The problem Servers cap out at 200 players , so every event ends up getting split ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/requesting-large-server-access-300-players-for-community-events/5009416.rss",
-      "id": "3f5801fc3e4cd21872826d2e"
     }
   ]
 }

@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "7fa609f70a2768aad3dd00e41c55f38dff2593e1",
+      "head": "4b1d6d2175039c9271f45084c4c2c1a853ecde3e",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.341",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "852694dfbb5fdb7de79c57aca72334c36a5cde86",
-      "head_subject": "Merge pull request #20146 from ollama/docs_web_search_update",
+      "head": "aae8c4104084e4672a17e99f141702a94bbbe6a0",
+      "head_subject": "mlx: handle DeepSeek developer messages and mmap pressure (#20331)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",

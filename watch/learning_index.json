@@ -262,20 +262,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5009416:1",
-      "url": "https://devforum.roblox.com/t/requesting-large-server-access-300-players-for-community-events/5009416",
-      "title": "Requesting large server access (300+ players) for community events",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-29",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5009838:1",
       "url": "https://devforum.roblox.com/t/volunteer-looking-for-r15-animator-vfx-artist-and-builder-for-a-multiverse-jojo-standspec-game/5009838",
       "title": "[% / Volunteer] Looking for R15 Animator, VFX Artist and builder for a multiverse JoJo stand/spec game",
@@ -1334,6 +1320,20 @@
       "kind": "devforum",
       "signals": [
         "building and purchases",
+        "player feedback and marketing"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5025328:1",
+      "url": "https://devforum.roblox.com/t/is-there-any-way-to-blend-tool-animations-with-walk-animations/5025328",
+      "title": "Is there any way to blend tool animations with walk animations?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
         "player feedback and marketing"
       ],
       "score": 6,
@@ -3040,17 +3040,16 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5008559:1",
-      "url": "https://devforum.roblox.com/t/constraints-being-affected-by-wind/5008559",
-      "title": "Constraints being affected by wind?",
+      "key": "devforum:5025323:1",
+      "url": "https://devforum.roblox.com/t/how-do-i-blend-animations-with-walk-animations/5025323",
+      "title": "How do I blend animations with walk animations?",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-29",
+      "published": "2026-12-10",
       "kind": "devforum",
       "signals": [
-        "building and purchases",
-        "tools and performance"
+        "animation and audio"
       ],
-      "score": 4,
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4975,17 +4974,6 @@
       "key": "devforum:5009321:1",
       "url": "https://devforum.roblox.com/t/serious-child-safety-concern-custom-chat-systems-bypassing-age-restrictions-despite-repeated-reports/5009321",
       "title": "Serious Child Safety Concern: Custom Chat Systems Bypassing Age Restrictions Despite Repeated Reports",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-29",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5009412:1",
-      "url": "https://devforum.roblox.com/t/roblox-reporting-a-game-with-no-blood-as-blood-and-making-it-16/5009412",
-      "title": "Roblox reporting a game with no blood as blood and making it 16+",
       "source": "roblox-devforum-latest",
       "published": "2026-11-29",
       "kind": "devforum",
@@ -6929,6 +6917,19 @@
       "kind": "index-only",
       "signals": [
         "UI and menus"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE0wNWROdlJMdGdpTFBNdFlUXzByNUJueUVKeEZuREtRWTFDczVlVXR1bGYyNTBhX2VBUVF3VUR0aHlaZDBDMDBRYWxCVWR0TDRLbEMyNEVn",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wNWROdlJMdGdpTFBNdFlUXzByNUJueUVKeEZuREtRWTFDczVlVXR1bGYyNTBhX2VBUVF3VUR0aHlaZDBDMDBRYWxCVWR0TDRLbEMyNEVn?oc=5",
+      "title": "Only today with ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-07",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
