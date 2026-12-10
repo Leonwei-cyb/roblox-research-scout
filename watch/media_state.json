@@ -1,10 +1,5 @@
 {
   "seen": [
-    "97262d636887c15b52055e99",
-    "322e3f62a02f6622954ca465",
-    "fbc17348156c529018437a87",
-    "d85490ee8be1bd0ac5b09255",
-    "a5e6c485d9109e63ae4f8b92",
     "49631c3fb18fc95569ddb3c8",
     "5d500a6cfe35a732f4d8fb1c",
     "6b0d65814375e8e2584bb3d8",
@@ -3999,7 +3994,12 @@
     "68ce1f45e4a276cb1050eacc",
     "5b84aa95bdcf2ff2c6b70cd0",
     "c2e288de5e37110ec31f5f1e",
-    "17e3ed2fd0e3da71a82864c9"
+    "17e3ed2fd0e3da71a82864c9",
+    "478c2188a216d049bf3f5ad4",
+    "c83c4066c9f81c06fb43ddaf",
+    "61d8670eed8d67c4a4a9826d",
+    "d8d946fdadc2ea8a0ff311ff",
+    "6fdd227bbd49a0e2c2e142ab"
   ],
   "items": [
     {
@@ -4054,6 +4054,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Music rights we hold on roblox",
+      "url": "https://devforum.roblox.com/t/music-rights-we-hold-on-roblox/5025811",
+      "published": "2026-12-10",
+      "excerpt": "Hi all, a few questions on music licensing for experiences: Consent: If the composition and the master recording have different rights holders, do we need written consent from all of them before uploading? Does that consent need to cover Roblox’s royalty-free licence in the Creator Terms? Collecting",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/music-rights-we-hold-on-roblox/5025811.rss",
+      "id": "d8d946fdadc2ea8a0ff311ff"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[PAID / VOLUNTEER] Recruiting Developers for an Open-World Superhero RPG | The 616 — Beyond The Mask",
       "url": "https://devforum.roblox.com/t/paid-volunteer-recruiting-developers-for-an-open-world-superhero-rpg-the-616-%E2%80%94-beyond-the-mask/5025566",
       "published": "2026-12-10",
@@ -4061,6 +4073,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/paid-volunteer-recruiting-developers-for-an-open-world-superhero-rpg-the-616-%E2%80%94-beyond-the-mask/5025566.rss",
       "id": "d14807d6bc1022dd1f7a6520"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[ OPEN ] Full-stack Multitalented Developer FOR HIRE",
+      "url": "https://devforum.roblox.com/t/open-full-stack-multitalented-developer-for-hire/5025821",
+      "published": "2026-12-10",
+      "excerpt": "About Hello, I am GotorFI and I am 20-year-old multitalented developer. I am advanced full-stack programmer with over 7+ years of experience. I have been working on multiple commissions and game projects and I am known as a developer with optimized models, frameworks, systems, etc. I have been drawi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-full-stack-multitalented-developer-for-hire/5025821.rss",
+      "id": "c83c4066c9f81c06fb43ddaf"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4161,6 +4185,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Ads Manager: \"Roblox Ads Receipt\" email not sent for some card charges (100 USD threshold charges)",
+      "url": "https://devforum.roblox.com/t/ads-manager-roblox-ads-receipt-email-not-sent-for-some-card-charges-100-usd-threshold-charges/5025817",
+      "published": "2026-12-10",
+      "excerpt": "Our business ad account pays for ads by credit card. The card is charged on the 1st of each month and whenever the outstanding balance reaches the 100 USD threshold. All charges show as “Paid” in Ads Manager > Billing & payments > Payment activity > Credit card . However, some charges never trigger ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ads-manager-roblox-ads-receipt-email-not-sent-for-some-card-charges-100-usd-threshold-charges/5025817.rss",
+      "id": "61d8670eed8d67c4a4a9826d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Experience translating to Russian for Non-Russian Users",
       "url": "https://devforum.roblox.com/t/experience-translating-to-russian-for-non-russian-users/5025717",
       "published": "2026-12-10",
@@ -4204,6 +4240,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/add-a-setting-to-disable-the-custom-titlebar-chrome-for-studio/5025653.rss",
       "id": "4afcb6c3da9207e0ec9fb91c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Team Create - terrain desync",
+      "url": "https://devforum.roblox.com/t/team-create-terrain-desync/5025825",
+      "published": "2026-12-10",
+      "excerpt": "The issue that is happening is that chunks of terrain are sometimes gone, or has shifted around to random spots upon entering the map. Map is set to team create, with a common number of at least 3 people working at the same time. These places usually seem to be close to areas worked in earlier, but ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/team-create-terrain-desync/5025825.rss",
+      "id": "478c2188a216d049bf3f5ad4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11128,54 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/devex-eligibility-after-3-day-suspension/5009300.rss",
       "id": "de010c00fdc68f8881906caa"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "(FREE) 16 starter asset packs - sculpted pets, RPG bosses, 1K PBR materials, UI icons & props",
-      "url": "https://devforum.roblox.com/t/free-16-starter-asset-packs-sculpted-pets-rpg-bosses-1k-pbr-materials-ui-icons-props/5008647",
-      "published": "2026-11-29",
-      "excerpt": "Hey everyone, Over the past few weeks I’ve been putting together a big library of 3D packs, PBR materials, and UI icons on the Creator Store, and I decided to release a free starter pack for almost every theme I made so people can just grab them and use them right away without spending anything. Non",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-16-starter-asset-packs-sculpted-pets-rpg-bosses-1k-pbr-materials-ui-icons-props/5008647.rss",
-      "id": "d8c5cf2b23bb0e5f8b55d2c6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "UGC emote validation error CurveAnimation could not be evaluated",
-      "url": "https://devforum.roblox.com/t/ugc-emote-validation-error-curveanimation-could-not-be-evaluated/5008473",
-      "published": "2026-11-29",
-      "excerpt": "I’m having this error pop up when trying to validate a UGC to upload and this seems to be new. If anyone has seen this and know of a solution let me know or at least upvote to get more eyes on this. I’ve only tried reuploading and using different default rigs. Surprise surprise roblox messes somethi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ugc-emote-validation-error-curveanimation-could-not-be-evaluated/5008473.rss",
-      "id": "d78247f892e405af92bd31b4"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "The Only Video You Need to Make Roblox Games With AI - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TMzA2TllEY0wzajljODV3aXFvMVFBRmZtWjZoS1JqNHR4S1N6QVN1MVFnNzB3TEtFQTRfUW1qOUdMNGtkVld3N0JqRzJNWndqNGtkVlF3?oc=5",
-      "published": "2026-11-29",
-      "excerpt": "The Only Video You Need to Make Roblox Games With AI YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "d3c56afd1d82572e862093eb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How to Fix \"Failed to initiate transfer request\" (30-Day Transfer Cooldown)",
-      "url": "https://devforum.roblox.com/t/how-to-fix-failed-to-initiate-transfer-request-30-day-transfer-cooldown/5009481",
-      "published": "2026-11-29",
-      "excerpt": "Hi everyone! If you are having problems with the “Failed to initiate transfer request” error, I wanted to share how to fix it. My name is Annabel Exposito, my Roblox username is mateobloyha, and my Roblox group is uglyprincessmonster squad. When you are trying to send a game to another person or gro",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-fix-failed-to-initiate-transfer-request-30-day-transfer-cooldown/5009481.rss",
-      "id": "cc076a25a689571eb14371c1"
     }
   ]
 }
