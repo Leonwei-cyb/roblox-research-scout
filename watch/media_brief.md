@@ -7,14 +7,10 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Studio homepage minor UI improvement](https://devforum.roblox.com/t/studio-homepage-minor-ui-improvement/5025896)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: Hi there! I know this is a really minor issue, but there’s a problem with the new homepage UI. I really like the new Roblox Studio homepage UI apart from that one light gray line at the top that houses the notifications and profile settings
-- **[How would i make a Block Coding System like Scratch?](https://devforum.roblox.com/t/how-would-i-make-a-block-coding-system-like-scratch/5025890)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: How would i go around making a block coding language/system like scratch? I Already tried to look at other posts but everything i find is either too confusing for me or not related to what i want at all The stuff i’m trying to figure out: D
-- **[Limitations to roblox sounds, Changes Suggestion](https://devforum.roblox.com/t/limitations-to-roblox-sounds-changes-suggestion/5025887)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: As a Roblox developer, it is currently difficult to upload sounds with “swear words”. For basically all games it is not necessary , but i think there should be a way to upload sounds with less limitations. The idea is setting these sounds a
-- **[My game has been banned since Dec 5, the fix is ready, and nobody at Roblox will look at it](https://devforum.roblox.com/t/my-game-has-been-banned-since-dec-5-the-fix-is-ready-and-nobody-at-roblox-will-look-at-it/5025899)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: (Posting from my alt: the owner account Golden_DevBoi can’t create topics on the forum yet.) My experience TRUTH OR DARE (place 137637755143764) got moderated on Dec 5 for “Misusing Roblox Systems: failed to properly implement TextChatServi
+- **[\[Feedback\] +1 Pogo Jump Every Second - a solo-made simulator](https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: Hi everyone! I’m a solo developer behind Closelands , and I just released my latest game: +1 Pogo Jump Every Second The loop: every second you bounce, your Jump power grows. You charge a pogo jump (release in the green zone for a PERFECT ju
+- **[Game taken down for "Bullying and Discrimination"](https://devforum.roblox.com/t/game-taken-down-for-bullying-and-discrimination/5025939)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: Game (place) ID: 80120745517483 Reference ID: d51c6b2b-fe7d-4cd5-af87-d19b34f035f7 My game is a cartoon grand strategy game in the countryball style, it has nothing even remotely to do with bullying or discrimination, and there are far larg
 
 ---
 

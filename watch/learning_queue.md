@@ -51,7 +51,7 @@ Records processed: 600; unique posts: 590; fully reviewed: 0.
 ## Genres And Successful Loops
 
 - [My co-op clicker gets +50% HP every round, but the rewards never grow. Should they scale with the round? Feedback wanted](https://devforum.roblox.com/t/my-co-op-clicker-gets-50-hp-every-round-but-the-rewards-never-grow-should-they-scale-with-the-round-feedback-wanted/5020468) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Free Roblox UI Icon Pack - 100+ Essential Vector Icons (Simulator, Cartoon, Outlined)](https://devforum.roblox.com/t/free-roblox-ui-icon-pack-100-essential-vector-icons-simulator-cartoon-outlined/5020883) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [\[Feedback\] +1 Pogo Jump Every Second - a solo-made simulator](https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Player Feedback And Marketing
 

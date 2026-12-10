@@ -1,7 +1,5 @@
 {
   "seen": [
-    "3d55a6a3e2c756462675797a",
-    "5e3839c8b89e98b58235ef33",
     "71a234731b3aa69628e2e12e",
     "cb91e8da0c3135e6a844b558",
     "461e60f25c9d2e404f5a2e7f",
@@ -3999,7 +3997,9 @@
     "f662bb01d38cbea22391fccc",
     "48e697f8aeb49f0da7456541",
     "d279ea3390caf11e4afec38c",
-    "73f2e4f9d77883cd580830eb"
+    "73f2e4f9d77883cd580830eb",
+    "d1d62e792d743e174997bd38",
+    "9f9bbc4ea0aace16d40e665c"
   ],
   "items": [
     {
@@ -4090,6 +4090,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Game taken down for \"Bullying and Discrimination\"",
+      "url": "https://devforum.roblox.com/t/game-taken-down-for-bullying-and-discrimination/5025939",
+      "published": "2026-12-10",
+      "excerpt": "Game (place) ID: 80120745517483 Reference ID: d51c6b2b-fe7d-4cd5-af87-d19b34f035f7 My game is a cartoon grand strategy game in the countryball style, it has nothing even remotely to do with bullying or discrimination, and there are far larger games similar to mine on Roblox that hold 10k ccu that ha",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/game-taken-down-for-bullying-and-discrimination/5025939.rss",
+      "id": "d1d62e792d743e174997bd38"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[PAID / VOLUNTEER] Recruiting Developers for an Open-World Superhero RPG | The 616 — Beyond The Mask",
       "url": "https://devforum.roblox.com/t/paid-volunteer-recruiting-developers-for-an-open-world-superhero-rpg-the-616-%E2%80%94-beyond-the-mask/5025566",
       "published": "2026-12-10",
@@ -4121,6 +4133,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/is-there-any-way-to-blend-tool-animations-with-walk-animations/5025328.rss",
       "id": "a0c7007dfbb12da2cf683198"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Feedback] +1 Pogo Jump Every Second - a solo-made simulator",
+      "url": "https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907",
+      "published": "2026-12-10",
+      "excerpt": "Hi everyone! I’m a solo developer behind Closelands , and I just released my latest game: +1 Pogo Jump Every Second The loop: every second you bounce, your Jump power grows. You charge a pogo jump (release in the green zone for a PERFECT jump), clear a wall, land on a WIN pad and spend Wins on new p",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907.rss",
+      "id": "9f9bbc4ea0aace16d40e665c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11152,30 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-audio-is-extremely-quiet-in-properties-previews-and-playtests-while-toolbox-previews-play-normally/5008779.rss",
       "id": "fd8f1bff483988bf6e6a0dea"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Cannot close Device Simulator without being forced into automatic graphics quality",
-      "url": "https://devforum.roblox.com/t/cannot-close-device-simulator-without-being-forced-into-automatic-graphics-quality/5008661",
-      "published": "2026-11-29",
-      "excerpt": "This is a really annoying bug/feature, every time I try to close the Device Simulator, it forces me back to automatic graphics quality, then every time I try to change the graphics quality to 21, it then forces the Device Simulator back on. Are there any solutions to this? 1 post - 1 participant Rea",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/cannot-close-device-simulator-without-being-forced-into-automatic-graphics-quality/5008661.rss",
-      "id": "f720067dce48d9009538ad4a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Robux from DevEx 5.4 Rate randomly got moved to 3.8 Rate",
-      "url": "https://devforum.roblox.com/t/robux-from-devex-54-rate-randomly-got-moved-to-38-rate/5008577",
-      "published": "2026-11-29",
-      "excerpt": "I just now noticed this happened today…Yesterday and all days before, it was perfectly fine. I had X amount of robux that was eligible for 5.4 Rate but today I noticed that it doesn’t show any 5.4 Rate anymore and all that robux got moved to the 3.8 Rate. I’ve never experienced this before. Expected",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/robux-from-devex-54-rate-randomly-got-moved-to-38-rate/5008577.rss",
-      "id": "e9fda66dd4ba4a79f2b37ed0"
     }
   ]
 }
