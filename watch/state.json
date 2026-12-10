@@ -89,11 +89,11 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "6f73d17841b7ecd31dcbf366fe79b0692c923d54",
-      "head_subject": "UI - Watch list: main landmark, column header scope, names for checkboxes and icon-only sort links (#4075) (#4923)",
+      "head": "ef3d4c15275a344a01ae1670dfb0da52b433ac5e",
+      "head_subject": "0.71.2",
       "name": "dgtlmoon/changedetection.io",
-      "release_tag": "0.71.1",
-      "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.1",
+      "release_tag": "0.71.2",
+      "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2",
       "url": "https://github.com/dgtlmoon/changedetection.io"
     },
     "fagemx/gstack-game": {
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "41710fcbcdb4e21ca30733ae57ca463078efd750",
-      "head_subject": "fix: a paused watch runs nothing (#222)",
+      "head": "1da29addc2d144c4e35423a6dd1a154b01b98f41",
+      "head_subject": "feat: a time range picker on a watch's pages (#223)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "ffc796e2e84ee3f36111d4f2c56c92f432914c19",
-      "head_subject": "api: report incomplete chat and generate streams (#20109)",
+      "head": "b8711601f5ca8d65d88d7678f766a7236b829514",
+      "head_subject": "mlxthread: make the QoS tests robust (#20337)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
