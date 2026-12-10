@@ -3,7 +3,7 @@
 **Current stage: metadata triage only. No video watched, game tested, model inspected, or verified design finding.**
 This is a bounded reading queue, not an instruction to copy assets or automatically edit a Roblox game.
 
-Indexed entries: 590; direct candidates: 542;
+Indexed entries: 590; direct candidates: 543;
 Inspected videos: **0**; verified gameplay findings: **0**.
 
 On hold, NOT current work: Cat Magic. Their older report files are historical only.
@@ -12,7 +12,7 @@ On hold, NOT current work: Cat Magic. Their older report files are historical on
 
 - **P0 · first-session and mobile:** [the teams have arrived. only one will leave with the crown.](https://www.youtube.com/shorts/kET3z-P3aQE)
   - youtube · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
-- **P1 · UI and menus:** [Main Menu UI (unfinished)](https://devforum.roblox.com/t/main-menu-ui-unfinished/5009403)
+- **P1 · UI and menus:** [RoProfile UI Editor 2.0 – Free Browser-Based Roblox UI Editor \[Public Beta\]](https://devforum.roblox.com/t/roprofile-ui-editor-20-%E2%80%93-free-browser-based-roblox-ui-editor-public-beta/5019296)
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?
 - **P1 · world and visual design:** [Does anyone know how Voxel Terrain's Terrain:Autowedge() worked?](https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574)
   - devforum · **UNVIEWED_METADATA** · Check: Does the board read as one restrained 2D Colonist-style board (tiles, numbers, ports, pieces), not an asset collage?

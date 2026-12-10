@@ -5,21 +5,16 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[How to Make a Roblox Game with AI (No Coding) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE01bVdsa21GTlhmczlOWU5sMWdETzNFLW5qSk1DSmIxQnVDaG5tb21FMGUxNmR1R0NDeWljN0xiSlgweXNlUlBZeGl6Z0VBbHpSZkFvTHZn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-23
-  - Feed excerpt: How to Make a Roblox Game with AI (No Coding) YouTube
-
 ## Roblox Updates
 
-- **[Ads Manager: "Roblox Ads Receipt" email not sent for some card charges (100 USD threshold charges)](https://devforum.roblox.com/t/ads-manager-roblox-ads-receipt-email-not-sent-for-some-card-charges-100-usd-threshold-charges/5025817)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: Our business ad account pays for ads by credit card. The card is charged on the 1st of each month and whenever the outstanding balance reaches the 100 USD threshold. All charges show as “Paid” in Ads Manager > Billing & payments > Payment a
-- **[Music rights we hold on roblox](https://devforum.roblox.com/t/music-rights-we-hold-on-roblox/5025811)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: Hi all, a few questions on music licensing for experiences: Consent: If the composition and the master recording have different rights holders, do we need written consent from all of them before uploading? Does that consent need to cover Ro
-- **[Team Create - terrain desync](https://devforum.roblox.com/t/team-create-terrain-desync/5025825)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: The issue that is happening is that chunks of terrain are sometimes gone, or has shifted around to random spots upon entering the map. Map is set to team create, with a common number of at least 3 people working at the same time. These plac
-- **[\[ OPEN \] Full-stack Multitalented Developer FOR HIRE](https://devforum.roblox.com/t/open-full-stack-multitalented-developer-for-hire/5025821)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: About Hello, I am GotorFI and I am 20-year-old multitalented developer. I am advanced full-stack programmer with over 7+ years of experience. I have been working on multiple commissions and game projects and I am known as a developer with o
+- **[Studio homepage minor UI improvement](https://devforum.roblox.com/t/studio-homepage-minor-ui-improvement/5025896)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: Hi there! I know this is a really minor issue, but there’s a problem with the new homepage UI. I really like the new Roblox Studio homepage UI apart from that one light gray line at the top that houses the notifications and profile settings
+- **[How would i make a Block Coding System like Scratch?](https://devforum.roblox.com/t/how-would-i-make-a-block-coding-system-like-scratch/5025890)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: How would i go around making a block coding language/system like scratch? I Already tried to look at other posts but everything i find is either too confusing for me or not related to what i want at all The stuff i’m trying to figure out: D
+- **[Limitations to roblox sounds, Changes Suggestion](https://devforum.roblox.com/t/limitations-to-roblox-sounds-changes-suggestion/5025887)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: As a Roblox developer, it is currently difficult to upload sounds with “swear words”. For basically all games it is not necessary , but i think there should be a way to upload sounds with less limitations. The idea is setting these sounds a
+- **[My game has been banned since Dec 5, the fix is ready, and nobody at Roblox will look at it](https://devforum.roblox.com/t/my-game-has-been-banned-since-dec-5-the-fix-is-ready-and-nobody-at-roblox-will-look-at-it/5025899)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: (Posting from my alt: the owner account Golden_DevBoi can’t create topics on the forum yet.) My experience TRUTH OR DARE (place 137637755143764) got moderated on Dec 5 for “Misusing Roblox Systems: failed to properly implement TextChatServi
 
 ---
 
