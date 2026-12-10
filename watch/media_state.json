@@ -1,9 +1,5 @@
 {
   "seen": [
-    "e4bb8660835e1dea6b65b5c4",
-    "ff8be647dfb7ce1a8607968b",
-    "1b7d77b90234387f84a417a2",
-    "900b260d7c071e5b50d304cd",
     "c6c90e48e425a56175a4bbf8",
     "582badde7a5b05ba6a446fa8",
     "1ecb4c41e7ce393fd91ac12c",
@@ -3999,7 +3995,11 @@
     "8dc375e1a458e418e72e5bcd",
     "a62b3663ca31a3e7d3b109f6",
     "9d13cfe677de5e28309c2da2",
-    "5f89e2333e568a8bb1fdf793"
+    "5f89e2333e568a8bb1fdf793",
+    "d69f16fcd2c3091d0ffefc59",
+    "0066b32769b0e044306d3616",
+    "507d901d154c28ad410ae15d",
+    "4a5e9d712a1cb418b5c136a7"
   ],
   "items": [
     {
@@ -4073,6 +4073,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/music-rights-we-hold-on-roblox/5025811.rss",
       "id": "d8d946fdadc2ea8a0ff311ff"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Essentials - an All-in-One Plugin",
+      "url": "https://devforum.roblox.com/t/essentials-an-all-in-one-plugin/5026050",
+      "published": "2026-12-10",
+      "excerpt": "Essentials Description Hey all! I have decided to make a plugin that combines features that can be useful time-to-time, such as delete on click, welding and unwelding multiple tools, copying and pasting attributes from tool to tool, and so much more, called Essentials! As of now, Essentials only has",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/essentials-an-all-in-one-plugin/5026050.rss",
+      "id": "d69f16fcd2c3091d0ffefc59"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4362,6 +4374,17 @@
       "id": "4afcb6c3da9207e0ec9fb91c"
     },
     {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "Introducing Roblox Build",
+      "url": "https://www.youtube.com/watch?v=VECEsp73-p8",
+      "published": "2026-12-10",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "4a5e9d712a1cb418b5c136a7"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4468,6 +4491,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-universal-inspector-v3/5025289.rss",
       "id": "0798e98f7c24a2156dd76885"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "A controller obby map designed in a low-poly style",
+      "url": "https://devforum.roblox.com/t/a-controller-obby-map-designed-in-a-low-poly-style/5026036",
+      "published": "2026-12-10",
+      "excerpt": "1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/a-controller-obby-map-designed-in-a-low-poly-style/5026036.rss",
+      "id": "0066b32769b0e044306d3616"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11140,42 +11175,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "2a18d1067f25ab908c021c88"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Add 'Total' line to Impressions by thumbnail Graph",
-      "url": "https://devforum.roblox.com/t/add-total-line-to-impressions-by-thumbnail-graph/5010330",
-      "published": "2026-11-30",
-      "excerpt": "The graph on the Thumbnail Personalisation page has lines for each individual thumbnail but not a total line. The graph I am referring to is ' Impressions by thumbnail’ on the thumbnails page. When looking at the graph it can be hard to know if total Home Recommendations are going up or down on the ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/add-total-line-to-impressions-by-thumbnail-graph/5010330.rss",
-      "id": "28df56d319b1d0942a7d45b2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "BasePart.Color wraps modulo 256 when TweenService EasingStyle.Back/Elastic overshoots > 1, flashing black (Decal.Color3 does not)",
-      "url": "https://devforum.roblox.com/t/basepartcolor-wraps-modulo-256-when-tweenservice-easingstylebackelastic-overshoots-1-flashing-black-decalcolor3-does-not/5010324",
-      "published": "2026-11-30",
-      "excerpt": "Summary (Follow-up to closed thread t/3641499 where staff asked for a real developer use case and invited a fresh report.) When tweening BasePart.Color with TweenService using Enum.EasingStyle.Back or Enum.EasingStyle.Elastic (for example, flashing a part from dark to bright white on hit/collect, or",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/basepartcolor-wraps-modulo-256-when-tweenservice-easingstylebackelastic-overshoots-1-flashing-black-decalcolor3-does-not/5010324.rss",
-      "id": "1a851ad366c3feeca6362cfd"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Limited items appear invisible for some odd reason until purchasing an item from the Marketplace",
-      "url": "https://devforum.roblox.com/t/limited-items-appear-invisible-for-some-odd-reason-until-purchasing-an-item-from-the-marketplace/5009922",
-      "published": "2026-11-30",
-      "excerpt": "Hello Roblox Staff, For the past few months, the platform has been undergoing across this weird issue where a user is unable to see and trade any of their limited collectible items despite having an active Roblox Plus subscription and meeting the trading eligibility requirements The trading eligibil",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/limited-items-appear-invisible-for-some-odd-reason-until-purchasing-an-item-from-the-marketplace/5009922.rss",
-      "id": "1806896ba3a86503f2515780"
     }
   ]
 }

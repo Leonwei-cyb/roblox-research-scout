@@ -680,6 +680,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "youtube:VECEsp73-p8",
+      "url": "https://www.youtube.com/watch?v=VECEsp73-p8",
+      "title": "Introducing Roblox Build",
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "published": "2026-12-10",
+      "kind": "youtube",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:kET3z-P3aQE",
       "url": "https://www.youtube.com/shorts/kET3z-P3aQE",
       "title": "the teams have arrived. only one will leave with the crown.",
@@ -1406,19 +1419,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5009922:1",
-      "url": "https://devforum.roblox.com/t/limited-items-appear-invisible-for-some-odd-reason-until-purchasing-an-item-from-the-marketplace/5009922",
-      "title": "Limited items appear invisible for some odd reason until purchasing an item from the Marketplace",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5010302:1",
       "url": "https://devforum.roblox.com/t/instancedestroy-on-deep-hierarchies-scales-cubically-on3-bypasses-script-timeout-and-crashes-with-stack-overflow-at-depth-10k/5010302",
       "title": "Instance:Destroy() on deep hierarchies scales cubically O(N^3), bypasses Script Timeout, and crashes with stack overflow at depth 10k",
@@ -1427,32 +1427,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010324:1",
-      "url": "https://devforum.roblox.com/t/basepartcolor-wraps-modulo-256-when-tweenservice-easingstylebackelastic-overshoots-1-flashing-black-decalcolor3-does-not/5010324",
-      "title": "BasePart.Color wraps modulo 256 when TweenService EasingStyle.Back/Elastic overshoots > 1, flashing black (Decal.Color3 does not)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010330:1",
-      "url": "https://devforum.roblox.com/t/add-total-line-to-impressions-by-thumbnail-graph/5010330",
-      "title": "Add 'Total' line to Impressions by thumbnail Graph",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3005,6 +2979,19 @@
       "key": "devforum:5026005:1",
       "url": "https://devforum.roblox.com/t/new-studio-design-fullscreen-still-has-parts-of-the-background-visable/5026005",
       "title": "New Studio Design - Fullscreen still has parts of the Background visable",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026050:1",
+      "url": "https://devforum.roblox.com/t/essentials-an-all-in-one-plugin/5026050",
+      "title": "Essentials - an All-in-One Plugin",
       "source": "roblox-devforum-latest",
       "published": "2026-12-10",
       "kind": "devforum",
@@ -6820,6 +6807,17 @@
       "key": "devforum:5025993:1",
       "url": "https://devforum.roblox.com/t/account-gets-two-usernames-when-signing-up/5025993",
       "title": "Account gets two usernames when signing up",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026036:1",
+      "url": "https://devforum.roblox.com/t/a-controller-obby-map-designed-in-a-low-poly-style/5026036",
+      "title": "A controller obby map designed in a low-poly style",
       "source": "roblox-devforum-latest",
       "published": "2026-12-10",
       "kind": "devforum",
