@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-10T03:41:33Z (schedule, partial)
-- Repos tracked: 399; adopt 0, needs-test 227, reject 172
+- Last run: 2026-12-10T08:47:53Z (local, ok)
+- Repos tracked: 397; adopt 0, needs-test 227, reject 170
 - Actionable backlog: 211
-- Feed health: deferred 6, ok 30
+- Feed health: ok 38
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,5 +35,38 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​1470dab, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/e91f67d76079ae53f1348b6c4fef76b2183f1fea)
   - Pin IAPro-Community/Orquestrador-Maestro@​e91f67d, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+
+## Changes this run
+
+- Issue updated: open-mercato/cezar #2183 Agent step after a check node never settles: turn-end arrives without step-end and the run stalls \(0
+- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
+- Issue updated: obra/superpowers #2780 Skill Markdown: label lines run together into one paragraph, and lists start with no blank line abov
+- New candidate: steipete/pi-mono (reject)
+- Issue updated: earendil-works/pi #10924 Custom message can make a submitted prompt fail while its input handlers or auth check run
+- Issue updated: earendil-works/pi #6665 TUI pins a full core while streaming: uncached Intl.Segmenter + per-chunk Markdown rebuild
+- New candidate: OpenHands/OpenHands (reject)
+- New candidate: modelcontextprotocol/servers (reject)
+- New candidate: anthropics/claude-code (reject)
+- New candidate: openai/codex (reject)
+- New candidate: creosB/AI-Side-Panel-Extension (reject)
+- New candidate: Robbings/chatgpt-graph-navigator (reject)
+- New candidate: keyonzeng/prompt\_ark (reject)
+- New candidate: ollama/ollama (reject)
+- New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
+- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
+- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
+- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
+- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
+- Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
+- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
+- Release: midasmatterhorn/artcraft-skills v1.0.6 to v2.1.7
+- Release: oil-oil/oil-ui v0.33.4 to v0.35.2
+- Issue updated: oil-oil/oil-ui #43 python PySide6 设计界面支持
+- Release: phuryn/mini-harness v1.0.5 to v1.7.2
+- Issue updated: phuryn/mini-harness #3 Add OMP to the benchmark
+- Release: ohad6k/VibeRaven v1.20.2 to v1.21.0
+- Release: FiredMosquito831/my-claude-code v8.85.1 to v8.86.4
+- Issue updated: magnusfroste/flowwink #1127 📦 A release is due
+- Release: managedcode/dotnet-skills catalog-v2026.12.4.0 to catalog-v2026.12.8.0
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
