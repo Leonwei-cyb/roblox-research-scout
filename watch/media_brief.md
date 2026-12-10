@@ -7,10 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[SLIM doesn't work on models inserted at runtime, only ones saved in the place](https://devforum.roblox.com/t/slim-doesnt-work-on-models-inserted-at-runtime-only-ones-saved-in-the-place/5025583)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: my maps are Model assets that a server script inserts into Workspace on startup. if the map is saved in the place file, SLIM works on everything (terrain, buildings props etc) if the exact same map gets inserted at runtime, props still get 
-- **[\[HELP\] Account Termination for game that i never affiliated - with no chances of appeal](https://devforum.roblox.com/t/help-account-termination-for-game-that-i-never-affiliated-with-no-chances-of-appeal/5025594)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: Hi everyone I’m posting here because I want to share what happened to my account. @2DVRI that have been played for almost 6 years, was banned on December 7th for “Sexual Content,” tied to two games, Titan King Simulator (id: 74314301168872)
+- **[My anime crying face was wrongly moderated and removed from Roblox as wrongly called "sexual content", Roblox stole 80 robux for this outrage](https://devforum.roblox.com/t/my-anime-crying-face-was-wrongly-moderated-and-removed-from-roblox-as-wrongly-called-sexual-content-roblox-stole-80-robux-for-this-outrage/5025618)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: My anime crying face was wrongly moderated and removed from Roblox as wrongly declared as sexual content, Roblox stole 80 robux for this outrage. Does this crying face look sexual to you??? I cussed out the AI Moderation and threatened to s
 
 ---
 
