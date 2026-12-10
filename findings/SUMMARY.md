@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-10T01:32:22Z (local, ok)
+- Last run: 2026-12-10T03:41:33Z (schedule, partial)
 - Repos tracked: 399; adopt 0, needs-test 227, reject 172
 - Actionable backlog: 211
-- Feed health: ok 38
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​1470dab, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/e91f67d76079ae53f1348b6c4fef76b2183f1fea)
   - Pin IAPro-Community/Orquestrador-Maestro@​e91f67d, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: obra/superpowers #2777 Multi-repo workspace: execution skills resolve the planning repo, not the code repos \(follow-up to \#
-- Issue updated: obra/superpowers #2454 writing-skills: word-count targets that the shipped skills exceed
-- Issue updated: obra/superpowers #2178 'writing-plans' template teaches line-number citations, which go stale by construction
-- Issue updated: obra/superpowers #2771 writing-plans: Self-Review never asks the planner to run the check commands the plan names
-- Issue updated: obra/superpowers #2765 Hermes: using-superpowers bootstrap is lost after context compaction \(never re-injected\)
-- New candidate: steipete/pi-mono (reject)
-- Release: earendil-works/pi v1.8.0 to v1.9.0
-- Issue updated: earendil-works/pi #12616 Proposal: iterate committed model context without retaining message bodies
-- Issue updated: earendil-works/pi #11026 pi-durable: permanently delete a conversation from storage
-- Issue updated: earendil-works/pi #10702 fix\(coding-agent\): llama.cpp provider misses graded reasoning\_effort and drops thinking on unload
-- Issue updated: earendil-works/pi #12924 Support environment variables in baseUrl \(in models.json\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2561 Resource suggestion: FORED x402 & Tempo MPP Verification APIs + 479-Tool Remote MCP Server
-- New candidate: OpenHands/OpenHands (reject)
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- New candidate: openai/codex (reject)
-- New candidate: creosB/AI-Side-Panel-Extension (reject)
-- New candidate: Robbings/chatgpt-graph-navigator (reject)
-- New candidate: keyonzeng/prompt\_ark (reject)
-- New candidate: ollama/ollama (reject)
-- New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
-- Issue updated: totec448-spec/chat-on-steroids #2444 Question: update and support policy for locally modified builds
-- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
-- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
-- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
-- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
-- Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
-- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
-- Release: midasmatterhorn/artcraft-skills v1.0.6 to v2.1.7
-- Release: oil-oil/oil-ui v0.33.4 to v0.35.2
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
