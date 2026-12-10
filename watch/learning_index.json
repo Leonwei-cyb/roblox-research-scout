@@ -1367,19 +1367,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5008832:1",
-      "url": "https://devforum.roblox.com/t/leaving-hangs-for-minutes-then-the-client-is-killed-with-thousands-of-createdatamodelcontentasync-files-each-delete-scans-every-file/5008832",
-      "title": "Leaving hangs for minutes, then the client is killed, with thousands of CreateDataModelContentAsync files: each delete scans every file",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-29",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5008846:1",
       "url": "https://devforum.roblox.com/t/studio-takes-anywhere-from-30-seconds-to-5-minutes-to-return-to-edit-mode-after-playtesting/5008846",
       "title": "Studio takes anywhere from 30 seconds to 5 minutes to return to edit mode after playtesting",
@@ -7111,6 +7098,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9KbjJJZ21fd3FDd2VNbjhzM0pGZWxJNlJodXlXcmZPUXVQTkh2U0hYTmQtZE8xQkwxd2cxZnB2bFh4ZFh5djE3dUhTSUZSYW5lMlp5UzFB",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KbjJJZ21fd3FDd2VNbjhzM0pGZWxJNlJodXlXcmZPUXVQTkh2U0hYTmQtZE8xQkwxd2cxZnB2bFh4ZFh5djE3dUhTSUZSYW5lMlp5UzFB?oc=5",
+      "title": "Can AI Make an Entire Roblox Christmas Game? (3D Game Assets with Meshy AI) - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-12-10",
+      "kind": "index-only",
+      "signals": [
+        "world and visual design"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9TMzA2TllEY0wzajljODV3aXFvMVFBRmZtWjZoS1JqNHR4S1N6QVN1MVFnNzB3TEtFQTRfUW1qOUdMNGtkVld3N0JqRzJNWndqNGtkVlF3",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TMzA2TllEY0wzajljODV3aXFvMVFBRmZtWjZoS1JqNHR4S1N6QVN1MVFnNzB3TEtFQTRfUW1qOUdMNGtkVld3N0JqRzJNWndqNGtkVlF3?oc=5",
       "title": "The Only Video You Need to Make Roblox Games With AI - YouTube",
@@ -7350,7 +7350,7 @@
     {
       "key": "news.google.com/rss/articles/CBMibEFVX3lxTFBCQ2E0THpZOWJEZ1ZuR1FwU3FIMFpXTWo4dVNwcjl2WFU5SDYxWDBUaVpYOWlXb0FJR29NTFJ2UVdRQk4wcmo3UDhRUFN2U0QwcHhteXNGSk1LTG5keWZNMVlGU1pTZzNKZFJaMg",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCQ2E0THpZOWJEZ1ZuR1FwU3FIMFpXTWo4dVNwcjl2WFU5SDYxWDBUaVpYOWlXb0FJR29NTFJ2UVdRQk4wcmo3UDhRUFN2U0QwcHhteXNGSk1LTG5keWZNMVlGU1pTZzNKZFJaMg?oc=5",
-      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | roblox - TikTok",
+      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Roblox - TikTok",
       "source": "brock-tiktok",
       "published": "2026-12-09",
       "kind": "index-only",

@@ -1,6 +1,5 @@
 {
   "seen": [
-    "f27d8449fded687e776a0fce",
     "9337ef1d0168c3bea529cfd4",
     "cea6677facd667711eb327d8",
     "2034756ff73c077616984eca",
@@ -3999,7 +3998,8 @@
     "0c41c0084150b5ec21315c1c",
     "340dd0a088dc9e0010e8733f",
     "4afcb6c3da9207e0ec9fb91c",
-    "2d0c32deffa7a21c7e82fe05"
+    "2d0c32deffa7a21c7e82fe05",
+    "68ce1f45e4a276cb1050eacc"
   ],
   "items": [
     {
@@ -4144,6 +4144,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/according-to-typechecker-the-collectionhandle-typeof-is-invalid/5025378.rss",
       "id": "6cdcf85b1619c83d29725102"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "Can AI Make an Entire Roblox Christmas Game? (3D Game Assets with Meshy AI) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KbjJJZ21fd3FDd2VNbjhzM0pGZWxJNlJodXlXcmZPUXVQTkh2U0hYTmQtZE8xQkwxd2cxZnB2bFh4ZFh5djE3dUhTSUZSYW5lMlp5UzFB?oc=5",
+      "published": "2026-12-10",
+      "excerpt": "Can AI Make an Entire Roblox Christmas Game? (3D Game Assets with Meshy AI) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "68ce1f45e4a276cb1050eacc"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4867,10 +4879,10 @@
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
-      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | roblox - TikTok",
+      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Roblox - TikTok",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCQ2E0THpZOWJEZ1ZuR1FwU3FIMFpXTWo4dVNwcjl2WFU5SDYxWDBUaVpYOWlXb0FJR29NTFJ2UVdRQk4wcmo3UDhRUFN2U0QwcHhteXNGSk1LTG5keWZNMVlGU1pTZzNKZFJaMg?oc=5",
       "published": "2026-12-09",
-      "excerpt": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | roblox TikTok",
+      "excerpt": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Roblox TikTok",
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "141ce1002f9ce9dcc3fee5ba"
@@ -11164,18 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/legendary-weapon-rng-%E2%80%94-a-hack-and-slash-where-weapons-drop-from-enemies-not-gacha-solo-dev/5008603.rss",
       "id": "c7daaeea36a361504f00a68d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Leaving hangs for minutes, then the client is killed, with thousands of CreateDataModelContentAsync files: each delete scans every file",
-      "url": "https://devforum.roblox.com/t/leaving-hangs-for-minutes-then-the-client-is-killed-with-thousands-of-createdatamodelcontentasync-files-each-delete-scans-every-file/5008832",
-      "published": "2026-11-29",
-      "excerpt": "Every Content made by AssetService:CreateDataModelContentAsync is written to disk, in %LOCALAPPDATA%\\Roblox\\rbx-storage-sc\\<pid>\\p24\\ . When the last user of one goes, its file is deleted, and that delete takes about 22 µs times the number of baked files in the folder , with the DataModel stopped. S",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/leaving-hangs-for-minutes-then-the-client-is-killed-with-thousands-of-createdatamodelcontentasync-files-each-delete-scans-every-file/5008832.rss",
-      "id": "c0e24c19e9ed8ac66b10be8e"
     }
   ]
 }
