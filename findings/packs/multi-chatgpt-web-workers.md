@@ -2,7 +2,7 @@
 
 Problem-first GitHub search, one bounded run. Not full GitHub coverage: GitHub search returns at most 15 results per query here, ranked by GitHub's own relevance.
 
-- Run: 2026-12-09T19:10:45Z (local)
+- Run: 2026-12-10T01:30:47Z (local)
 - API calls: 51 total (graphql 7, rest 44)
 - Distinct repos found: 274; inspected: 12
 
@@ -25,7 +25,7 @@ Problem-first GitHub search, one bounded run. Not full GitHub coverage: GitHub s
 | 7 | [keyonzeng/prompt\_ark](https://github.com/keyonzeng/prompt_ark/tree/8d4c1b36fd11bc0cf653c3b95cbca276c9c95ccb) @ 8d4c1b3 | mixed | reject | 85 | no license: all rights reserved, ideas only, no code reuse. browser extension manifest targets chat sites \(manifest.json\); references chat web apps: chat.openai.com, chatgpt.com, claude.ai, gemini.google.com; content scr |
 | 8 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/152095ab55af8fcbba36ca560961aedec744ab54) @ 152095a | mixed | needs-test | 85 | drives browser sessions but also calls model APIs; check which path Leon would reuse. browser automation dependency: playwright; authenticated web session wording |
 | 9 | [totec448-spec/chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids/tree/7546c4337409f1f174e1ee95056b78eceb87b009) @ 7546c43 | mixed | needs-test | 85 | drives browser sessions but also calls model APIs; check which path Leon would reuse. browser extension manifest targets chat sites \(extension/manifest.json\); references chat web apps: chat.openai.com, chatgpt.com; conte |
-| 10 | [ollama/ollama](https://github.com/ollama/ollama/tree/6d4c6ada1504f6489e465c5159541621d04f8d9f) @ 6d4c6ad | unknown | reject | 50 | no evidence of browser-session orchestration in README, manifests or key source. no signals |
+| 10 | [ollama/ollama](https://github.com/ollama/ollama/tree/aae8c4104084e4672a17e99f141702a94bbbe6a0) @ aae8c41 | unknown | reject | 50 | no evidence of browser-session orchestration in README, manifests or key source. no signals |
 | 11 | [kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agents/tree/0b1e8ba4b02026cab896a279304e241e547630ed) @ 0b1e8ba | unknown | reject | 40 | no license: all rights reserved, ideas only, no code reuse. no signals |
 | 12 | [taishi-i/awesome-ChatGPT-repositories](https://github.com/taishi-i/awesome-ChatGPT-repositories/tree/a798d8656b1efb6eec296d46c6be76816492b5c8) @ a798d86 | api-only | reject | 40 | API-only multi-agent framework, not browser-session orchestration. needs a model API key |
 

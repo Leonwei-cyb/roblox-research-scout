@@ -3,8 +3,8 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-09T19:12:52Z (local, ok)
-- Repos tracked: 400; adopt 0, needs-test 227, reject 173
+- Last run: 2026-12-10T01:32:22Z (local, ok)
+- Repos tracked: 399; adopt 0, needs-test 227, reject 172
 - Actionable backlog: 211
 - Feed health: ok 38
 - Coverage: polling snapshots every few hours, **not** continuous.
@@ -38,35 +38,35 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 
 ## Changes this run
 
-- Issue updated: open-mercato/cezar #2738 Git → Branches lacks a way to check out a fetched remote branch when a local branch has the same nam
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- Issue updated: obra/superpowers #2776 Opt-out for the SessionStart bootstrap
+- Issue updated: obra/superpowers #2777 Multi-repo workspace: execution skills resolve the planning repo, not the code repos \(follow-up to \#
+- Issue updated: obra/superpowers #2454 writing-skills: word-count targets that the shipped skills exceed
+- Issue updated: obra/superpowers #2178 'writing-plans' template teaches line-number citations, which go stale by construction
+- Issue updated: obra/superpowers #2771 writing-plans: Self-Review never asks the planner to run the check commands the plan names
+- Issue updated: obra/superpowers #2765 Hermes: using-superpowers bootstrap is lost after context compaction \(never re-injected\)
 - New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #10956 cacheWarming "idle" stops silently once an extension handles turn\_end and the context holds a custom
-- Issue updated: earendil-works/pi #12483 Failed auto-compaction resumes work and retries indefinitely
-- Issue updated: earendil-works/pi #7547 \[Windows\] \[sink-thread\] How do you use Pi on windows? What issues are you seeing?
-- Issue updated: earendil-works/pi #9481 Align Pi with Codex's canonical turn-attribution metadata
-- Issue updated: ComposioHQ/awesome-claude-skills #2553 Skill submission: follow-up-writer \(Business & Marketing\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2552 Skill submission: lead-qualifier \(Business & Marketing\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2551 Skill submission: prospect-researcher \(Business & Marketing\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2559 Skill submission: maskrail-local-redaction \(Security & Systems\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2558 Skill submission: anti-slop-writing \(Communication & Writing\)
+- Release: earendil-works/pi v1.8.0 to v1.9.0
+- Issue updated: earendil-works/pi #12616 Proposal: iterate committed model context without retaining message bodies
+- Issue updated: earendil-works/pi #11026 pi-durable: permanently delete a conversation from storage
+- Issue updated: earendil-works/pi #10702 fix\(coding-agent\): llama.cpp provider misses graded reasoning\_effort and drops thinking on unload
+- Issue updated: earendil-works/pi #12924 Support environment variables in baseUrl \(in models.json\)
+- Issue updated: ComposioHQ/awesome-claude-skills #2561 Resource suggestion: FORED x402 & Tempo MPP Verification APIs + 479-Tool Remote MCP Server
 - New candidate: OpenHands/OpenHands (reject)
 - New candidate: modelcontextprotocol/servers (reject)
 - New candidate: anthropics/claude-code (reject)
 - New candidate: openai/codex (reject)
-- Issue updated: rojo-rbx/rojo #1046 Double clicking the Connect button in quick session can lead to a double call, and subseqeunt crash
-- Issue updated: Shubhamsaboo/awesome-llm-apps #1513 MCP Server & x402 Agent Resource: OLEG x402 Audit Tools \(407 MCP Tools + 206+ Base USDC APIs\)
 - New candidate: creosB/AI-Side-Panel-Extension (reject)
 - New candidate: Robbings/chatgpt-graph-navigator (reject)
 - New candidate: keyonzeng/prompt\_ark (reject)
 - New candidate: ollama/ollama (reject)
-- Issue updated: kyrolabs/awesome-agents #1098 Add OLEG x402 Audit Tools \(v2.29/v2.30\) — 226 Pay-Per-Call Security, DevSecOps & Web3 APIs + Remote
 - New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
 - Issue updated: totec448-spec/chat-on-steroids #2444 Question: update and support policy for locally modified builds
-- Issue updated: totec448-spec/chat-on-steroids #2356 Design: Verified built-in browser host binding for external integrations
-- Issue updated: totec448-spec/chat-on-steroids #2284 2.1.55: A turn whose page is gone can't be ended — queued messages never go out, recovery gives up,
-- Issue updated: totec448-spec/chat-on-steroids #2436 Turns written while no ChatGPT page is attached never reach the session record: adoption treats them
-- Issue updated: totec448-spec/chat-on-steroids #2437 An undelivered queued message is rendered as an ordinary user turn in the chat
+- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
+- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
+- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
+- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
+- Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
+- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
+- Release: midasmatterhorn/artcraft-skills v1.0.6 to v2.1.7
+- Release: oil-oil/oil-ui v0.33.4 to v0.35.2
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
