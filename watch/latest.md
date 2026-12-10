@@ -2,7 +2,7 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
-- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — Filters - "Render anchor tag content" can be set per watch, "Main settings" follows the system setting (#4899).
+- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — UI - Watch list: main landmark, column header scope, names for checkboxes and icon-only sort links (#4075) (#4923).
+- **Source updated:** [buriedsignals/scoutpost-os](https://github.com/buriedsignals/scoutpost-os) — mirror: sync from upstream (cdfca2edb3f6ad556e07a9b4540971c44015e30f).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

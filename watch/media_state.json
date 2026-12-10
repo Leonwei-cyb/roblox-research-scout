@@ -1,11 +1,5 @@
 {
   "seen": [
-    "71a234731b3aa69628e2e12e",
-    "cb91e8da0c3135e6a844b558",
-    "461e60f25c9d2e404f5a2e7f",
-    "5456246626bb5cda07df8df8",
-    "54447d62749931802c5a361f",
-    "2b80b8c98e3e518111f8668a",
     "e4bb8660835e1dea6b65b5c4",
     "ff8be647dfb7ce1a8607968b",
     "1b7d77b90234387f84a417a2",
@@ -3999,7 +3993,13 @@
     "d279ea3390caf11e4afec38c",
     "73f2e4f9d77883cd580830eb",
     "d1d62e792d743e174997bd38",
-    "9f9bbc4ea0aace16d40e665c"
+    "9f9bbc4ea0aace16d40e665c",
+    "096c12ea59b2f39b5c69d077",
+    "c2231cf129de4604314ade85",
+    "8dc375e1a458e418e72e5bcd",
+    "a62b3663ca31a3e7d3b109f6",
+    "9d13cfe677de5e28309c2da2",
+    "5f89e2333e568a8bb1fdf793"
   ],
   "items": [
     {
@@ -4126,6 +4126,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Inconsistent icons in simulation",
+      "url": "https://devforum.roblox.com/t/inconsistent-icons-in-simulation/5026002",
+      "published": "2026-12-10",
+      "excerpt": "This is only a minor issue but it confused me, the gamepad icon is the only one coloured in white, which gives the impression that it is currently activated. It should be an outline like the rest of them, or the icons should be made bigger if they have to, because this is poor readability. 1 post - ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/inconsistent-icons-in-simulation/5026002.rss",
+      "id": "c2231cf129de4604314ade85"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Account gets two usernames when signing up",
+      "url": "https://devforum.roblox.com/t/account-gets-two-usernames-when-signing-up/5025993",
+      "published": "2026-12-10",
+      "excerpt": "When making an account with the new google/apple login method, it gives me two usernames. This might have been caused because I clicked “Sign in to existing account” instead of “Create account” Then I went to “Other sign-in options” and either pressed “Google” or “Apple”. Sign in as normal on those ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/account-gets-two-usernames-when-signing-up/5025993.rss",
+      "id": "a62b3663ca31a3e7d3b109f6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Is there any way to blend tool animations with walk animations?",
       "url": "https://devforum.roblox.com/t/is-there-any-way-to-blend-tool-animations-with-walk-animations/5025328",
       "published": "2026-12-10",
@@ -4150,6 +4174,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "RTBF Deletion doesn’t work",
+      "url": "https://devforum.roblox.com/t/rtbf-deletion-doesn%E2%80%99t-work/5025988",
+      "published": "2026-12-10",
+      "excerpt": "I’ve setup RBTF deletion and double-checked everything, but it isn’t working and I still have to delete player data manually in Roblox Studio 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/rtbf-deletion-doesn%E2%80%99t-work/5025988.rss",
+      "id": "9d13cfe677de5e28309c2da2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "New studio title bar has visual glitches",
       "url": "https://devforum.roblox.com/t/new-studio-title-bar-has-visual-glitches/5025495",
       "published": "2026-12-10",
@@ -4168,6 +4204,18 @@
       "excerpt": "",
       "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
       "id": "9116022a9edc0e00ca1463da"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "New Studio bar causes Studio applications to open in windowed mode instead of fullscreen",
+      "url": "https://devforum.roblox.com/t/new-studio-bar-causes-studio-applications-to-open-in-windowed-mode-instead-of-fullscreen/5025996",
+      "published": "2026-12-10",
+      "excerpt": "Ever since the new Studio bar, I’ve had an issue that new applications that are opened will open in windowed mode and not fullscreen. Expected behavior I expect Studio to open in fullscreen like it did before this update. 2 posts - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/new-studio-bar-causes-studio-applications-to-open-in-windowed-mode-instead-of-fullscreen/5025996.rss",
+      "id": "8dc375e1a458e418e72e5bcd"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4252,6 +4300,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ads-manager-roblox-ads-receipt-email-not-sent-for-some-card-charges-100-usd-threshold-charges/5025817.rss",
       "id": "61d8670eed8d67c4a4a9826d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "No 2-Step Verification Codes for account made with Apple Login",
+      "url": "https://devforum.roblox.com/t/no-2-step-verification-codes-for-account-made-with-apple-login/5025986",
+      "published": "2026-12-10",
+      "excerpt": "I am trying to change the email address of an account I created using Login with Apple , and despite it saying a code was sent, it is not arriving in my inbox. The Roblox account was linked with a Private Relay address, which forwards it to the real iCloud address. Browser Information Brave 1.101.63",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/no-2-step-verification-codes-for-account-made-with-apple-login/5025986.rss",
+      "id": "5f89e2333e568a8bb1fdf793"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4384,6 +4444,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/my-anime-crying-face-was-wrongly-moderated-and-removed-from-roblox-as-wrongly-called-sexual-content-roblox-stole-80-robux-for-this-outrage/5025618.rss",
       "id": "0c41c0084150b5ec21315c1c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "New Studio Design - Fullscreen still has parts of the Background visable",
+      "url": "https://devforum.roblox.com/t/new-studio-design-fullscreen-still-has-parts-of-the-background-visable/5026005",
+      "published": "2026-12-10",
+      "excerpt": "Hey, In the New Studio Design, there’s still some parts of the window behind Roblox Studio visable even if fullscreen is enabled (in this case my Desktop). This is due to the rounded corners which are still rounded if fullscreen is enabled. (Look at the corners) (The red parts are my Desktop, white ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/new-studio-design-fullscreen-still-has-parts-of-the-background-visable/5026005.rss",
+      "id": "096c12ea59b2f39b5c69d077"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11104,78 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/limited-items-appear-invisible-for-some-odd-reason-until-purchasing-an-item-from-the-marketplace/5009922.rss",
       "id": "1806896ba3a86503f2515780"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Mouse is stuck when trying to move the camera",
-      "url": "https://devforum.roblox.com/t/mouse-is-stuck-when-trying-to-move-the-camera/5010161",
-      "published": "2026-11-30",
-      "excerpt": "Hi there, if anyone can help, ill need it. i was trying to move my camera after claude finished with something, and now when i try to move my mouse it goes for 1 frame and then it go’s back to the original spot. The video is Sell Clouds - Roblox Studio 2026-11-30 17-19-52 - Jumpshare What i have tri",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/mouse-is-stuck-when-trying-to-move-the-camera/5010161.rss",
-      "id": "1698286c47372390dfb09fd3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "URGENT! The \"edit in studio\" button does not work on the creator hub on mac. I need this to edit specific places in our game",
-      "url": "https://devforum.roblox.com/t/urgent-the-edit-in-studio-button-does-not-work-on-the-creator-hub-on-mac-i-need-this-to-edit-specific-places-in-our-game/5010406",
-      "published": "2026-11-30",
-      "excerpt": "I can NOT click the edit in studio button for a specific place in the creator hub. I have a game with multiple places and I can not edit them now. Please fix ASAP! When I click it, it says there is no app to open the url. In the second screeny I covered up some numbers because I wasn’t sure if they ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/urgent-the-edit-in-studio-button-does-not-work-on-the-creator-hub-on-mac-i-need-this-to-edit-specific-places-in-our-game/5010406.rss",
-      "id": "104e15dca4897ba64e6fd734"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Dead Ante | First Solo Project - Looking for Feedback & Playtesters",
-      "url": "https://devforum.roblox.com/t/dead-ante-first-solo-project-looking-for-feedback-playtesters/5009703",
-      "published": "2026-11-30",
-      "excerpt": "I’ve spent the past month working on Dead Ante , my first project developed entirely solo, and I’m finally looking to get people in-game to test it out! Discord Link I’ve put a lot of time into the atmosphere, mechanics, and overall experience, but there’s only so much you can test on your own. I wa",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/dead-ante-first-solo-project-looking-for-feedback-playtesters/5009703.rss",
-      "id": "0a6a16dd4619aeb8dfcadf57"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Script Failing to Get Child of Object",
-      "url": "https://devforum.roblox.com/t/script-failing-to-get-child-of-object/5009756",
-      "published": "2026-11-30",
-      "excerpt": "Relevant snippet: foundEntry = self.unitScrollbarTemplate:Clone() foundEntry.Parent = self.unitScrollbar foundEntry.Name = name for _, v in foundEntry:GetChildren() do print(v.ClassName, v.Name, #v.Name, v.Name == \"Title\") end foundEntry.Title.Text = name foundEntry.Visible = true foundEntry.Positio",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/script-failing-to-get-child-of-object/5009756.rss",
-      "id": "02927f87593340a63aaf53a1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "BeneVocon AI — AI thumbnails, icons and growth advice for Roblox games",
-      "url": "https://devforum.roblox.com/t/benevocon-ai-%E2%80%94-ai-thumbnails-icons-and-growth-advice-for-roblox-games/5010196",
-      "published": "2026-11-30",
-      "excerpt": "The picture decides the click. If you can’t draw and can’t book a GFX artist for every update, that picture usually ends up being a screenshot with text on it. We’re BeneVocon, a studio that works on Roblox games, and this is the tool we’ve been building: BeneVocon AI . You describe your game in one",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/benevocon-ai-%E2%80%94-ai-thumbnails-icons-and-growth-advice-for-roblox-games/5010196.rss",
-      "id": "0284e230038e871289f4a34c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Studio audio is extremely quiet in Properties previews and playtests, while Toolbox previews play normally",
-      "url": "https://devforum.roblox.com/t/studio-audio-is-extremely-quiet-in-properties-previews-and-playtests-while-toolbox-previews-play-normally/5008779",
-      "published": "2026-11-29",
-      "excerpt": "Audio in Roblox Studio is extremely quiet when previewing Sounds through the Properties panel or running a playtest. Audio previews inside the Toolbox play at a normal volume. The sounds are not completely silent: increasing a normally loud Sound’s Volume to 5 makes it barely audible. During playtes",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-audio-is-extremely-quiet-in-properties-previews-and-playtests-while-toolbox-previews-play-normally/5008779.rss",
-      "id": "fd8f1bff483988bf6e6a0dea"
     }
   ]
 }
