@@ -1,8 +1,8 @@
 # Public research feed coverage
 
 Feeds read successfully: 11
-Feeds unavailable: 5
-Feeds deferred (temporary cooldown): 3
+Feeds unavailable: 3
+Feeds deferred (temporary cooldown): 5
 
 Availability is not guaranteed for public Reddit, third-party indexed searches or YouTube feeds.
 
@@ -22,14 +22,14 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 
 ## Deferred feeds — retry after temporary cooldown
 
-- reddit-robloxdev: HTTP 429
+- brock-x: HTTP 429
 - roblox-dev-scripts: HTTP 429
 - roblox-news: HTTP 429
+- tizzy-roblox-design: HTTP 429
+- x-ui: HTTP 429
 
 ## Failures (not silently skipped)
 
-- brock-x: HTTP 429
-- reddit-robloxstudio: HTTP 404
-- tizzy-roblox-design: HTTP 429
-- x-ui: HTTP 429
+- reddit-robloxdev: HTTP 404
+- reddit-robloxstudio: HTTP 429
 - youtube-UC1g8RAPLVidtYUzZFFiX2GA: HTTP 404

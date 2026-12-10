@@ -2,7 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — CLI implement some passwords from file (#9745).
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Send the credentials of a feed only to its own origin when fetching articles (#9752).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

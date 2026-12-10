@@ -1,8 +1,5 @@
 {
   "seen": [
-    "89bc48f0968ed812cc38b5c3",
-    "3c46bbadd3bc00301bce93fd",
-    "480ea3b9988bc4cd0cd62f62",
     "f27d8449fded687e776a0fce",
     "9337ef1d0168c3bea529cfd4",
     "cea6677facd667711eb327d8",
@@ -3999,7 +3996,10 @@
     "05509682874192071771182a",
     "e17679c0653a10c6493cb20b",
     "8c7f52383af160559d0f421e",
-    "0c41c0084150b5ec21315c1c"
+    "0c41c0084150b5ec21315c1c",
+    "340dd0a088dc9e0010e8733f",
+    "4afcb6c3da9207e0ec9fb91c",
+    "2d0c32deffa7a21c7e82fe05"
   ],
   "items": [
     {
@@ -4168,6 +4168,42 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/slim-far-copies-never-show-up-for-new-models/5025415.rss",
       "id": "5197dab684d8e2b9ebde1d29"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Add a setting to disable the custom titlebar chrome for studio",
+      "url": "https://devforum.roblox.com/t/add-a-setting-to-disable-the-custom-titlebar-chrome-for-studio/5025653",
+      "published": "2026-12-10",
+      "excerpt": "As a Roblox developer, there is no way to disable the custom titlebar chrome for Studio. (as far as I can find) ^ this Why this is an issue: With the unofficial Linux version of studio (Vinegar) when maximized the DE’s titlebar overlaps the custom titlebar chrome Roblox has (because WINE) - making m",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/add-a-setting-to-disable-the-custom-titlebar-chrome-for-studio/5025653.rss",
+      "id": "4afcb6c3da9207e0ec9fb91c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Why can't I use my animation?",
+      "url": "https://devforum.roblox.com/t/why-cant-i-use-my-animation/5025658",
+      "published": "2026-12-10",
+      "excerpt": "Hi, I am new to animation and am using moon animator for my first proper animation. All I want is to use my animation in my game and have figured out that I need to publish it to Roblox and copy the asset id into my script. However, when I test in game, I get an error thrown saying: This is my scrip",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/why-cant-i-use-my-animation/5025658.rss",
+      "id": "340dd0a088dc9e0010e8733f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "3D Modeler needed for gorilla tag inspired monkeys",
+      "url": "https://devforum.roblox.com/t/3d-modeler-needed-for-gorilla-tag-inspired-monkeys/5025630",
+      "published": "2026-12-10",
+      "excerpt": "Hello there! Looking for a modeler who can model a few different evil monkeys in the gorilla tag style. (Torso, 2 arms, etc) Games that feature evil looking monkeys are ‘Gilla’, ‘Scary Baboon’ and ‘Lethal Ape’ Models do not need to be unwrapped, textured or rigged. Concepts will be given per monkey ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/3d-modeler-needed-for-gorilla-tag-inspired-monkeys/5025630.rss",
+      "id": "2d0c32deffa7a21c7e82fe05"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11140,42 +11176,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/leaving-hangs-for-minutes-then-the-client-is-killed-with-thousands-of-createdatamodelcontentasync-files-each-delete-scans-every-file/5008832.rss",
       "id": "c0e24c19e9ed8ac66b10be8e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Studio Toolbox Inserting failing to insert things",
-      "url": "https://devforum.roblox.com/t/roblox-studio-toolbox-inserting-failing-to-insert-things/5008444",
-      "published": "2026-11-29",
-      "excerpt": "I was recently trying to insert some stuff into my placefile to do some messing around until the toolbox won’t let me insert until 40 seconds later. Output Messages: 18:05:14.822 [Roblox][builtin_Toolbox.rbxm.Toolbox.Src.Util.InsertAsset] Dependency grants timed out after 40 seconds for asset 109888",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-studio-toolbox-inserting-failing-to-insert-things/5008444.rss",
-      "id": "bd63fd1a90a014fac1e4cdb3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Serious Child Safety Concern: Custom Chat Systems Bypassing Age Restrictions Despite Repeated Reports",
-      "url": "https://devforum.roblox.com/t/serious-child-safety-concern-custom-chat-systems-bypassing-age-restrictions-despite-repeated-reports/5009321",
-      "published": "2026-11-29",
-      "excerpt": "Hello Roblox Staff and Developers, I am reporting a serious issue concerning the enforcement of Roblox’s age-based communication restrictions and TextChatService requirements. I have documented four Roblox experiences operating custom chat systems that, based on my observations, bypass Roblox’s age-",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/serious-child-safety-concern-custom-chat-systems-bypassing-age-restrictions-despite-repeated-reports/5009321.rss",
-      "id": "b787f5ce52936f68182b0199"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Request for an increased AvatarEditorService rate limit",
-      "url": "https://devforum.roblox.com/t/request-for-an-increased-avatareditorservice-rate-limit/5008893",
-      "published": "2026-11-29",
-      "excerpt": "Hello Roblox Team, I would like to request a proactive increase to the experience-wide AvatarEditorService rate limit for my experience, Catalog Avatar Engine. Experience information: - Universe ID: 10765174195 - Place ID: 115910853212591 - Current CCU: 500–800+ - Total visits: Nearly 1 million - Cu",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/request-for-an-increased-avatareditorservice-rate-limit/5008893.rss",
-      "id": "b6e5faf02e44cbc344e835ed"
     }
   ]
 }

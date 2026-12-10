@@ -7,8 +7,12 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[My anime crying face was wrongly moderated and removed from Roblox as wrongly called "sexual content", Roblox stole 80 robux for this outrage](https://devforum.roblox.com/t/my-anime-crying-face-was-wrongly-moderated-and-removed-from-roblox-as-wrongly-called-sexual-content-roblox-stole-80-robux-for-this-outrage/5025618)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: My anime crying face was wrongly moderated and removed from Roblox as wrongly declared as sexual content, Roblox stole 80 robux for this outrage. Does this crying face look sexual to you??? I cussed out the AI Moderation and threatened to s
+- **[3D Modeler needed for gorilla tag inspired monkeys](https://devforum.roblox.com/t/3d-modeler-needed-for-gorilla-tag-inspired-monkeys/5025630)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: Hello there! Looking for a modeler who can model a few different evil monkeys in the gorilla tag style. (Torso, 2 arms, etc) Games that feature evil looking monkeys are ‘Gilla’, ‘Scary Baboon’ and ‘Lethal Ape’ Models do not need to be unwra
+- **[Add a setting to disable the custom titlebar chrome for studio](https://devforum.roblox.com/t/add-a-setting-to-disable-the-custom-titlebar-chrome-for-studio/5025653)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: As a Roblox developer, there is no way to disable the custom titlebar chrome for Studio. (as far as I can find) ^ this Why this is an issue: With the unofficial Linux version of studio (Vinegar) when maximized the DE’s titlebar overlaps the
+- **[Why can't I use my animation?](https://devforum.roblox.com/t/why-cant-i-use-my-animation/5025658)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: Hi, I am new to animation and am using moon animator for my first proper animation. All I want is to use my animation in my game and have figured out that I need to publish it to Roblox and copy the asset id into my script. However, when I 
 
 ---
 
