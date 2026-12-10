@@ -515,6 +515,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026459:1",
+      "url": "https://devforum.roblox.com/t/bmunop-%E2%80%94-luau-programming-building/5026459",
+      "title": "Bmunop — Luau Programming & Building",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "tools and performance"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5011274:1",
       "url": "https://devforum.roblox.com/t/roblox-creator-dashboard-mobile-app/5011274",
       "title": "Roblox Creator Dashboard Mobile App",
@@ -704,20 +718,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5009585:1",
-      "url": "https://devforum.roblox.com/t/should-carrying-bricks-in-a-co-op-building-game-ever-cost-you-bricks/5009585",
-      "title": "Should carrying bricks in a co-op building game ever cost you bricks?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5009693:1",
       "url": "https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693",
       "title": "Feedbacks for my monster game",
@@ -759,20 +759,6 @@
       "signals": [
         "first-session and mobile",
         "animation and audio"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010389:1",
-      "url": "https://devforum.roblox.com/t/why-is-everyone-leaving-so-quickly/5010389",
-      "title": "Why is everyone leaving so quickly?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "player feedback and marketing"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -1352,6 +1338,48 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026349:1",
+      "url": "https://devforum.roblox.com/t/roblox-player-v750-extreme-gpu-utilization-94%E2%80%93100-forced-drs-regression/5026349",
+      "title": "Roblox Player (v750) Extreme GPU Utilization (94–100%) & Forced DRS Regression",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026437:1",
+      "url": "https://devforum.roblox.com/t/support-for-noisy-terrain/5026437",
+      "title": "Support for \"noisy\" terrain",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "world and visual design"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026502:1",
+      "url": "https://devforum.roblox.com/t/studio-beta-grab-throw-and-use-objects-with-the-character-controller-library/5026502",
+      "title": "[Studio Beta] Grab, Throw, and Use Objects with the Character Controller Library",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5009649:1",
       "url": "https://devforum.roblox.com/t/mouse-leave-fires-only-when-the-cursor-is-far-from-the-surfacegui/5009649",
       "title": "Mouse leave fires only when the cursor is far from the surfaceGui",
@@ -1365,35 +1393,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5009684:1",
-      "url": "https://devforum.roblox.com/t/studio-main-thread-hang-parser-stack-overflow-sharedtable-issues/5009684",
-      "title": "Studio Main-Thread Hang, Parser Stack Overflow & SharedTable Issues",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5009753:1",
       "url": "https://devforum.roblox.com/t/ads-manager-upcharging-ad-cost/5009753",
       "title": "Ads manager upcharging ad cost",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5009887:1",
-      "url": "https://devforum.roblox.com/t/keepblox-player-data-that-survives-crashes-outages-and-rollouts/5009887",
-      "title": "KeepBlox | Player data that survives crashes, outages and rollouts",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
@@ -3405,6 +3407,34 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026355:1",
+      "url": "https://devforum.roblox.com/t/some-tooltips-and-context-menus-have-a-weird-rendering-issue/5026355",
+      "title": "Some tooltips and context menus have a weird rendering issue",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026500:1",
+      "url": "https://devforum.roblox.com/t/import-queue-failing-to-show/5026500",
+      "title": "Import Queue failing to show",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:-_74i7eA5Xw",
       "url": "https://www.youtube.com/watch?v=-_74i7eA5Xw",
       "title": "My Bike Life! (Dream Game) | 24 Hour Stream INCOMING!",
@@ -4943,6 +4973,58 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026424:1",
+      "url": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424",
+      "title": "[Full Release] Badges Updates: Awarded Dates, Rarity Stats, Badges Insights, and More",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026429:1",
+      "url": "https://devforum.roblox.com/t/roblox-keeps-freezing-my-entire-pc-a-couple-seconds-after-it-launches/5026429",
+      "title": "Roblox keeps freezing my entire PC a couple seconds after it launches",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026467:1",
+      "url": "https://devforum.roblox.com/t/introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices/5026467",
+      "title": "Introducing Cloud Play: Smoother, More Stable Gameplay on Lower-End Devices",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026478:1",
+      "url": "https://devforum.roblox.com/t/is-there-a-better-way-to-do-this/5026478",
+      "title": "Is there a better way to do this",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5009621:1",
       "url": "https://devforum.roblox.com/t/home-recommendations-dropped-by-72-after-a-two-day-ban/5009621",
       "title": "Home Recommendations Dropped by 72% After a Two-Day Ban",
@@ -4965,75 +5047,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5009872:1",
-      "url": "https://devforum.roblox.com/t/impossible-to-report-off-site-black-market-trading-website-scams-due-to-reporting-dead-ends/5009872",
-      "title": "Impossible to report off-site black market trading & website scams due to reporting dead-ends",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5010158:1",
       "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-decreased-without-notice-and-didnt-move-to-available-balance/5010158",
       "title": "Creator Store Pending Revenue decreased without notice and didn't move to Available Balance",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010236:1",
-      "url": "https://devforum.roblox.com/t/verified-badge-removed-after-payout-change-support-says-%E2%80%9Cineligible%E2%80%9D-with-no-reason/5010236",
-      "title": "Verified Badge removed after payout change, support says “ineligible” with no reason",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010306:1",
-      "url": "https://devforum.roblox.com/t/hiring-gfx-designer-%E2%80%94-richwood-prison-roleplay/5010306",
-      "title": "Hiring | GFX designer — Richwood Prison Roleplay",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010325:1",
-      "url": "https://devforum.roblox.com/t/statsphysicssteptime-docs-omit-units-seconds-while-deprecated-physicssteptimems-documents-milliseconds/5010325",
-      "title": "Stats.PhysicsStepTime docs omit units (seconds), while deprecated PhysicsStepTimeMs documents milliseconds",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010425:1",
-      "url": "https://devforum.roblox.com/t/transferring-group-ownership-before-verification/5010425",
-      "title": "Transferring Group Ownership Before Verification",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010445:1",
-      "url": "https://devforum.roblox.com/t/split-moderate-experiences-community-permission/5010445",
-      "title": "Split \"Moderate Experiences\" Community Permission",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
@@ -6846,6 +6862,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026434:1",
+      "url": "https://devforum.roblox.com/t/align-velocity-having-downward-force-on-remove/5026434",
+      "title": "Align velocity having downward force on remove",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -6875,17 +6902,6 @@
       "title": "HenryDillman (@HenryDillman0) - X",
       "source": "x-ui",
       "published": "2026-12-06",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiRkFVX3lxTE41Yy1DclEtNExza18tZXdKY0NuNGJuMXZIckZ6bVFMZDh0U1pPUUI4c3JJdFc4RHF3Ul84Z2FYaTVRQzRIN1E",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE41Yy1DclEtNExza18tZXdKY0NuNGJuMXZIckZ6bVFMZDh0U1pPUUI4c3JJdFc4RHF3Ul84Z2FYaTVRQzRIN1E?oc=5",
-      "title": "Dynabroth - Roblox Trivia - X",
-      "source": "x-ui",
-      "published": "2026-11-30",
       "kind": "index-only",
       "signals": [],
       "score": 0,

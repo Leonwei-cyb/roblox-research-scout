@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "a628b5f1ab1f3a2e485ee3756d397626b77a031c",
-      "head_subject": "Send the credentials of a feed only to its own origin when fetching articles (#9752)",
+      "head": "ed3e2109a1644cab3be0268470fca6a7738ccce8",
+      "head_subject": "Docker: refuse to start with an invalid OIDC_ENABLED (#9748)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "c726d7b6091b61f6424cfaecb6117b704c7b7f6c",
+      "head": "2f0faaf191e0939a83dc7c89550f03ea8e79409f",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.341",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "release_tag": "v2.1.345",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "ef3d4c15275a344a01ae1670dfb0da52b433ac5e",
-      "head_subject": "0.71.2",
+      "head": "3ddfdcb4eedda8e5fde46e6a961bdf6663c140d7",
+      "head_subject": "Docker - Add pip metadata for the app so plugins can depend on it",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.2",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "b8711601f5ca8d65d88d7678f766a7236b829514",
-      "head_subject": "mlxthread: make the QoS tests robust (#20337)",
+      "head": "fc0e77e9218a26803cb6662cf3870fcbcbd78e7b",
+      "head_subject": "mlxrunner: batched DFlash2 serving with packed Qwen4 and 3.8 flash next verification (#20296)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",

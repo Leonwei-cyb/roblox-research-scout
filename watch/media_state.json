@@ -1,16 +1,5 @@
 {
   "seen": [
-    "78653e9f60fe25609e6a698a",
-    "c3e36cc75fb05572731b99c1",
-    "57be66686888d68bebda2606",
-    "09670b6c58b5e68ed271439a",
-    "0c37f06c089920104b6c6848",
-    "084d70336a1d43ad7498c132",
-    "4dcfceabcfcd9edce0348b06",
-    "67ade6abc449b82d7bed9d40",
-    "61a5d4bfd6fab8292ef99e91",
-    "ee35d2b61716046fad61fcee",
-    "efd0752486ddc6631c369d95",
     "c1637404f42cc860569921b3",
     "4930846127f563f603b2e6d1",
     "0ed8b996523cbf32056f024a",
@@ -3999,7 +3988,18 @@
     "5e00c9547cfeccb15539525b",
     "763c6eb15bb3ed21da362474",
     "61f120616177d3a6d55799b0",
-    "27a657ad5f8536f206310107"
+    "27a657ad5f8536f206310107",
+    "bc3aa0326ac8be413a8d84f1",
+    "5bcc8d3f06fea678a160f51e",
+    "32ff4521579788cc34cc0619",
+    "f54f1a9add4ed8fd06e4a5c3",
+    "70208c28715d56ce3c486d17",
+    "6f0c00c9725f35ddc750bca1",
+    "8449539481bcc8333e4e7c03",
+    "f1ff39ae2ff1a7cd413e429d",
+    "804ef0bfbea4eaf1720dca8e",
+    "0094f5e09ed2564048dd04c4",
+    "6f38f295c44d545478cd177d"
   ],
   "items": [
     {
@@ -4013,6 +4013,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/my-game-has-been-banned-since-dec-5-the-fix-is-ready-and-nobody-at-roblox-will-look-at-it/5025899.rss",
       "id": "f662bb01d38cbea22391fccc"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "Introducing Cloud Play: Smoother, More Stable Gameplay on Lower-End Devices",
+      "url": "https://devforum.roblox.com/t/introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices/5026467",
+      "published": "2026-12-10",
+      "excerpt": "Key Takeaways Cloud Play is now rolling out to a small, random group of players. It runs gameplay in the cloud to cut crashes, raise frame rates, and sharpen visuals - especially for lower-end devices. It is currently available for Roblox Plus subscribers in North America with specific Android devic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices/5026467.rss",
+      "id": "f54f1a9add4ed8fd06e4a5c3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox keeps freezing my entire PC a couple seconds after it launches",
+      "url": "https://devforum.roblox.com/t/roblox-keeps-freezing-my-entire-pc-a-couple-seconds-after-it-launches/5026429",
+      "published": "2026-12-10",
+      "excerpt": "This didn’t use to happen before roblox updated the topbar of the studio, like the new custom one. Prior to that, when they were rolling it out, studio kept freezing my entire PC, like fully, had to shut down my PC through the physical button as I couldn’t do anything. Then I guess roblox rolled bac",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-keeps-freezing-my-entire-pc-a-couple-seconds-after-it-launches/5026429.rss",
+      "id": "f1ff39ae2ff1a7cd413e429d"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4145,6 +4169,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/inconsistent-icons-in-simulation/5026002.rss",
       "id": "c2231cf129de4604314ade85"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "[Studio Beta] Grab, Throw, and Use Objects with the Character Controller Library",
+      "url": "https://devforum.roblox.com/t/studio-beta-grab-throw-and-use-objects-with-the-character-controller-library/5026502",
+      "published": "2026-12-10",
+      "excerpt": "Key Takeaways New object interaction abilities for the Character Controller Library are now in Studio Beta. Players can now grab, hold, throw, and use objects as default abilities. Enable it as “AvatarAbilities Character Controller Library” under File > Beta Features in Studio. Hi Creators, Today we",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-beta-grab-throw-and-use-objects-with-the-character-controller-library/5026502.rss",
+      "id": "bc3aa0326ac8be413a8d84f1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4293,6 +4329,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Align velocity having downward force on remove",
+      "url": "https://devforum.roblox.com/t/align-velocity-having-downward-force-on-remove/5026434",
+      "published": "2026-12-10",
+      "excerpt": "When I remove aling position from part AND it has any velocity part gets pushed down. I only create and remove align (I think so). Here’s video with the problem (left part has less mass): External Media 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/align-velocity-having-downward-force-on-remove/5026434.rss",
+      "id": "8449539481bcc8333e4e7c03"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "[Full Release] Badges Updates: Awarded Dates, Rarity Stats, Badges Insights, and More",
+      "url": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424",
+      "published": "2026-12-10",
+      "excerpt": "Key Takeaways Badges now support 100-badge batch checks, awarded dates, rarity stats, API insights, and badge creation without uploading an icon. This helps you build richer badge showcases and spot failing badge calls in your game. Find badge insights on Creator Hub under Monitoring > Badges . Hell",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424.rss",
+      "id": "804ef0bfbea4eaf1720dca8e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "3D Importer - Dropdown Menus Fail to Open in Import Preview",
       "url": "https://devforum.roblox.com/t/3d-importer-dropdown-menus-fail-to-open-in-import-preview/5026201",
       "published": "2026-12-10",
@@ -4348,6 +4408,42 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/limitations-to-roblox-sounds-changes-suggestion/5025887.rss",
       "id": "73f2e4f9d77883cd580830eb"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Bmunop — Luau Programming & Building",
+      "url": "https://devforum.roblox.com/t/bmunop-%E2%80%94-luau-programming-building/5026459",
+      "published": "2026-12-10",
+      "excerpt": "// BMUNOP // PROGRAMMER | BUILDER I’m Bmunop. I’m mainly specialized in Luau scripting, with additional experience in building. Experience Programming/ Scripting | 5 Years |: Module Framework, FPS Gun Systems, NPCs, Tools, Data Store Systems. Building | 4 Years |: My profession before getting into p",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/bmunop-%E2%80%94-luau-programming-building/5026459.rss",
+      "id": "70208c28715d56ce3c486d17"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox Player (v750) Extreme GPU Utilization (94–100%) & Forced DRS Regression",
+      "url": "https://devforum.roblox.com/t/roblox-player-v750-extreme-gpu-utilization-94%E2%80%93100-forced-drs-regression/5026349",
+      "published": "2026-12-10",
+      "excerpt": "Following the update to Client Version 750, The Roblox Player is exhibiting Abnormally High GPU Utilization (94% - 100%) Alongside the ongoing Dynamic Resolution Scaling regression on Graphics Levels 1 - 9 Studio seems to have been resolved and renders at native resolution. Forced DRS Blur: Graphics",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-player-v750-extreme-gpu-utilization-94%E2%80%93100-forced-drs-regression/5026349.rss",
+      "id": "6f38f295c44d545478cd177d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Support for \"noisy\" terrain",
+      "url": "https://devforum.roblox.com/t/support-for-noisy-terrain/5026437",
+      "published": "2026-12-10",
+      "excerpt": "Issue After converting terrain in my game to the upgraded SDF, I noticed a lot of improvements and I’m excited for the possibilities that higher-fidelity terrain can bring. However, one of the features that seems to be missing is the “noisy” aspect of certain materials. In the old terrain system, ro",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/support-for-noisy-terrain/5026437.rss",
+      "id": "6f0c00c9725f35ddc750bca1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4432,6 +4528,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/itzfiredeveloper-portfolio/5026163.rss",
       "id": "5be6e0e975def5aae8b7ed75"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Import Queue failing to show",
+      "url": "https://devforum.roblox.com/t/import-queue-failing-to-show/5026500",
+      "published": "2026-12-10",
+      "excerpt": "Import queue is failing to pop up/show (after being closed) when importing assets from the assests menu - basically means i can’t import anything into studio… 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/import-queue-failing-to-show/5026500.rss",
+      "id": "5bcc8d3f06fea678a160f51e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4544,6 +4652,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Is there a better way to do this",
+      "url": "https://devforum.roblox.com/t/is-there-a-better-way-to-do-this/5026478",
+      "published": "2026-12-10",
+      "excerpt": "i was playing around with math since i want to know more about it and came up with this local RunService = game:GetService(\"RunService\") local Players = game:GetService(\"Players\") local Player = Players.LocalPlayer local Character = Player.Character or Player.CharacterAdded:Wait() local AnchorPart =",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/is-there-a-better-way-to-do-this/5026478.rss",
+      "id": "32ff4521579788cc34cc0619"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "3D Modeler needed for gorilla tag inspired monkeys",
       "url": "https://devforum.roblox.com/t/3d-modeler-needed-for-gorilla-tag-inspired-monkeys/5025630",
       "published": "2026-12-10",
@@ -4634,6 +4754,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-universal-inspector-v3/5025289.rss",
       "id": "0798e98f7c24a2156dd76885"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Some tooltips and context menus have a weird rendering issue",
+      "url": "https://devforum.roblox.com/t/some-tooltips-and-context-menus-have-a-weird-rendering-issue/5026355",
+      "published": "2026-12-10",
+      "excerpt": "Whenever I hover over specific buttons in studio to show the tooltip or I open context menus (mainly the ones on the topbar and device topbar), the tooltip or menu appears to have a black box behind it as seen in the images below: System information: AMD Ryzen 5 4600H with Radeon Graphics, 16.0 GB D",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/some-tooltips-and-context-menus-have-a-weird-rendering-issue/5026355.rss",
+      "id": "0094f5e09ed2564048dd04c4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11042,138 +11174,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/editor-quality-level-no-longer-works-without-device-emulator/5009795.rss",
       "id": "9428f0f098a9130fc1ad1e9b"
-    },
-    {
-      "source": "x-ui",
-      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
-      "category": "UI showcases",
-      "title": "Dynabroth - Roblox Trivia - X",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE41Yy1DclEtNExza18tZXdKY0NuNGJuMXZIckZ6bVFMZDh0U1pPUUI4c3JJdFc4RHF3Ul84Z2FYaTVRQzRIN1E?oc=5",
-      "published": "2026-11-30",
-      "excerpt": "Dynabroth - Roblox Trivia X",
-      "creator": "",
-      "publisher": "https://x.com",
-      "id": "8a3f80df9b1d2d8e19d3da9c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Why is everyone leaving so quickly?",
-      "url": "https://devforum.roblox.com/t/why-is-everyone-leaving-so-quickly/5010389",
-      "published": "2026-11-30",
-      "excerpt": "Hello everyone. I just released my game PROPHECY and started running sponsored ads. Basically my funnels are showing 50% of players are leaving before they get their first kill, and I’m not sure why. No one joining from ad’s is becoming a daily player and my D1 retention is 0%. Need some support and",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/why-is-everyone-leaving-so-quickly/5010389.rss",
-      "id": "8942ea947dc8f7e7227d24b3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Hiring | GFX designer — Richwood Prison Roleplay",
-      "url": "https://devforum.roblox.com/t/hiring-gfx-designer-%E2%80%94-richwood-prison-roleplay/5010306",
-      "published": "2026-11-30",
-      "excerpt": "HIRING | GFX DESIGNER — RICHWOOD PRISON ROLEPLAY Greetings! We are Extenders Interactive , an upcoming Roblox development team currently working on Richwood Prison Roleplay , and we’re looking for a talented and experienced GFX Designer to join our team! Our goal is to create an immersive, realistic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/hiring-gfx-designer-%E2%80%94-richwood-prison-roleplay/5010306.rss",
-      "id": "7ef9c36347937a1848b64219"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Impossible to report off-site black market trading & website scams due to reporting dead-ends",
-      "url": "https://devforum.roblox.com/t/impossible-to-report-off-site-black-market-trading-website-scams-due-to-reporting-dead-ends/5009872",
-      "published": "2026-11-30",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/impossible-to-report-off-site-black-market-trading-website-scams-due-to-reporting-dead-ends/5009872.rss",
-      "id": "7635e395b041161d98604cc9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Split \"Moderate Experiences\" Community Permission",
-      "url": "https://devforum.roblox.com/t/split-moderate-experiences-community-permission/5010445",
-      "published": "2026-11-30",
-      "excerpt": "As a Roblox developer, it is currently too hard to limit permissions for moderating experiences to moderators. The “Moderate experiences” permission is required to access the read-only chat, but it also grants banning in all experiences. There are a couple cases where this is a problem. You only gra",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/split-moderate-experiences-community-permission/5010445.rss",
-      "id": "73e8ed041656869495dd76f0"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Stats.PhysicsStepTime docs omit units (seconds), while deprecated PhysicsStepTimeMs documents milliseconds",
-      "url": "https://devforum.roblox.com/t/statsphysicssteptime-docs-omit-units-seconds-while-deprecated-physicssteptimems-documents-milliseconds/5010325",
-      "published": "2026-11-30",
-      "excerpt": "Summary On the Stats API reference page ( https://create.roblox.com/docs/reference/engine/classes/Stats#PhysicsStepTime ), Stats.PhysicsStepTime does not state what units it returns: “This property is a measurement of how long it takes for the physics engine to update its current state. If this valu",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/statsphysicssteptime-docs-omit-units-seconds-while-deprecated-physicssteptimems-documents-milliseconds/5010325.rss",
-      "id": "6db7d6e68a924fec0248d964"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Should carrying bricks in a co-op building game ever cost you bricks?",
-      "url": "https://devforum.roblox.com/t/should-carrying-bricks-in-a-co-op-building-game-ever-cost-you-bricks/5009585",
-      "published": "2026-11-30",
-      "excerpt": "Hi! I just opened a small co-op building game. Everyone on a server digs clay, presses it into bricks and carries them to one shared monument, which grows layer by layer. Every finished layer pays all its builders, and a finished monument pays everyone who helped. Here’s what I can’t decide alone. Y",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/should-carrying-bricks-in-a-co-op-building-game-ever-cost-you-bricks/5009585.rss",
-      "id": "6967a3fd1e286f8223d15b94"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Studio Main-Thread Hang, Parser Stack Overflow & SharedTable Issues",
-      "url": "https://devforum.roblox.com/t/studio-main-thread-hang-parser-stack-overflow-sharedtable-issues/5009684",
-      "published": "2026-11-30",
-      "excerpt": "Four reproduction cases covering engine/runtime hangs, a parser stack overflow, a SharedTable deadlock, and shallow freeze behavior: DraggerService Main-Thread Hang ( NaN Color3) Context: Studio Edit mode (or a Script) via execute_luau . Steps to reproduce: Run: game:GetService(\"DraggerService\").Geo",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-main-thread-hang-parser-stack-overflow-sharedtable-issues/5009684.rss",
-      "id": "687bb77bcc6ae02a17e5d1fd"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "KeepBlox | Player data that survives crashes, outages and rollouts",
-      "url": "https://devforum.roblox.com/t/keepblox-player-data-that-survives-crashes-outages-and-rollouts/5009887",
-      "published": "2026-11-30",
-      "excerpt": "KeepBlox Player data for Roblox that loses nothing, fails loudly, and never stutters a frame. GitHub · Documentation · Quick start I built it for my own game, maybe it will be useful to someone else. This is not a fork. KeepBlox keeps ProfileStore’s on-disk format and lock protocol, so a game can sw",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/keepblox-player-data-that-survives-crashes-outages-and-rollouts/5009887.rss",
-      "id": "6461413b3ae348342d43d285"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Transferring Group Ownership Before Verification",
-      "url": "https://devforum.roblox.com/t/transferring-group-ownership-before-verification/5010425",
-      "published": "2026-11-30",
-      "excerpt": "Hello everyone! I had some questions involving group ownership transfer and verification, since Roblox Support nor official documentation answered my queries sufficiently. I own a group on a separate business account (seainaru) to separate business from my personal account. However, I would like to ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/transferring-group-ownership-before-verification/5010425.rss",
-      "id": "5b747ae2772c88d2294a8b8b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Verified Badge removed after payout change, support says “ineligible” with no reason",
-      "url": "https://devforum.roblox.com/t/verified-badge-removed-after-payout-change-support-says-%E2%80%9Cineligible%E2%80%9D-with-no-reason/5010236",
-      "published": "2026-11-30",
-      "excerpt": "I’m trying to get the Verified Badge reinstated. It was revoked on Nov 25 after my payout share dropped below 10% due to team restructuring — this wasn’t a policy violation on my part. I’ve always met all eligibility requirements: ID verified, 2SV enabled, username and display name unchanged, accoun",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/verified-badge-removed-after-payout-change-support-says-%E2%80%9Cineligible%E2%80%9D-with-no-reason/5010236.rss",
-      "id": "4f23c4ea50169772afdcb026"
     }
   ]
 }
