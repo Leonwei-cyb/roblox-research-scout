@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "08a9ceaf0dc03df50fbbdd0ce94abce254181699",
-      "head_subject": "Halt further regex searching after a limit is hit once (#8922)",
+      "head": "621cc1142ed0441965eb0d742cd30a6f64de9052",
+      "head_subject": "CI: Label PRs with their size (#9760)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "f22c11b67e7ab33cc4efbfb4e9703e0802508e9e",
+      "head": "7fa609f70a2768aad3dd00e41c55f38dff2593e1",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.341",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "519525db6324d0200d67f42d71f0529f8e054af2",
-      "head_subject": "feat: a run's journey through its watch, in the run drawer (#216)",
+      "head": "21a2a7b542c15522f6efee61b0feea1670c04ac2",
+      "head_subject": "fix: a backfill of a digest step goes out as one batch (#220)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "6d4c6ada1504f6489e465c5159541621d04f8d9f",
-      "head_subject": "ci: add automated code review using Ollama cloud models (#20326)",
+      "head": "852694dfbb5fdb7de79c57aca72334c36a5cde86",
+      "head_subject": "Merge pull request #20146 from ollama/docs_web_search_update",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
