@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "21a2a7b542c15522f6efee61b0feea1670c04ac2",
-      "head_subject": "fix: a backfill of a digest step goes out as one batch (#220)",
+      "head": "41710fcbcdb4e21ca30733ae57ca463078efd750",
+      "head_subject": "fix: a paused watch runs nothing (#222)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "aae8c4104084e4672a17e99f141702a94bbbe6a0",
-      "head_subject": "mlx: handle DeepSeek developer messages and mmap pressure (#20331)",
+      "head": "f88ff80dc2af1c975cea5e77cd00d9e64f246ebb",
+      "head_subject": "mlx: fall back when a Metal tensor-op kernel fails to build (#20280)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
