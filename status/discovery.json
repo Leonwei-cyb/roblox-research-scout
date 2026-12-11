@@ -2,26 +2,18 @@
   "adopted": [],
   "api": {
     "calls": {
-      "graphql": 7,
-      "rest": 44,
-      "rest_not_modified": 9
+      "graphql": 5,
+      "rest": 32,
+      "rest_not_modified": 0
     },
     "rate": {
       "code_search": {
         "remaining": 7,
-        "reset_at": "2026-12-11T04:45:38Z"
-      },
-      "core": {
-        "remaining": 4923,
-        "reset_at": "2026-12-11T05:42:43Z"
-      },
-      "graphql": {
-        "remaining": 4998,
-        "reset_at": "2026-12-11T05:45:00Z"
+        "reset_at": "2026-12-11T10:56:47Z"
       },
       "search": {
-        "remaining": 20,
-        "reset_at": "2026-12-11T04:45:23Z"
+        "remaining": 23,
+        "reset_at": "2026-12-11T10:56:37Z"
       }
     }
   },
@@ -114,17 +106,18 @@
   "counts": {
     "actionable_backlog": 215,
     "adopt": 0,
-    "events_this_run": 78,
+    "events_this_run": 0,
     "needs_test": 231,
-    "new_candidates_this_run": 30,
-    "new_releases_this_run": 10,
+    "new_candidates_this_run": 0,
+    "new_releases_this_run": 0,
     "records": 600,
     "reject": 165,
     "repos_tracked": 396,
-    "updated_issues_this_run": 38
+    "updated_issues_this_run": 0
   },
   "feed_health": {
-    "ok": 38
+    "error": 5,
+    "ok": 33
   },
   "feeds": [
     {
@@ -337,40 +330,39 @@
       "status": "ok"
     },
     {
+      "detail": "GitHub HTTP 504 for graphql",
       "id": "graphql:batch0",
       "kind": "graphql",
       "repos": 15,
-      "resolved": 15,
-      "status": "ok"
+      "status": "error"
     },
     {
+      "detail": "GitHub HTTP 504 for graphql",
       "id": "graphql:batch1",
       "kind": "graphql",
       "repos": 15,
-      "resolved": 15,
-      "status": "ok"
+      "status": "error"
     },
     {
-      "detail": "6 repo(s) not found or not visible; 0 deferred after GraphQL field errors (prior record kept)",
+      "detail": "GitHub HTTP 504 for graphql",
       "id": "graphql:batch2",
       "kind": "graphql",
       "repos": 15,
-      "resolved": 9,
-      "status": "ok"
+      "status": "error"
     },
     {
+      "detail": "GitHub HTTP 504 for graphql",
       "id": "graphql:batch3",
       "kind": "graphql",
       "repos": 15,
-      "resolved": 15,
-      "status": "ok"
+      "status": "error"
     },
     {
+      "detail": "GitHub HTTP 504 for graphql",
       "id": "graphql:batch4",
       "kind": "graphql",
       "repos": 15,
-      "resolved": 15,
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "pack-inspect:multi-chatgpt-web-workers",
@@ -385,10 +377,10 @@
     "stale_after_hours": 13
   },
   "last_run": {
-    "finished_at": "2026-12-11T04:45:39Z",
-    "outcome": "ok",
+    "finished_at": "2026-12-11T10:56:51Z",
+    "outcome": "partial",
     "run_url": "",
-    "started_at": "2026-12-11T04:44:01Z",
+    "started_at": "2026-12-11T10:55:13Z",
     "trigger": "local"
   },
   "schema": 1
