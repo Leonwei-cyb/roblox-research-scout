@@ -15,13 +15,13 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 - roblox-news: 0
 - roblox-dev-scripts: 0
 - automation: 2
-- x-ui: 2
+- x-ui: 1
 - brock-ig-reels: 12
-- brock-tiktok: 8
 - brock-x: 0
 - roblox-animation-showcases: 0
-- tizzy-roblox-design: 0
 - syphodev-claude: 12
+- youtube-UCjiPEaapiHbJMoAdi_L8fNA: 12
+- youtube-UCl-BrQMfynC7mpPDsg6MqlQ: 12
 
 ## Deferred feeds — retry after temporary cooldown
 
@@ -29,7 +29,7 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 
 ## Failures (not silently skipped)
 
+- brock-tiktok: HTTP 429
 - reddit-robloxdev: HTTP 404
+- tizzy-roblox-design: HTTP 429
 - youtube-UC1g8RAPLVidtYUzZFFiX2GA: HTTP 404
-- youtube-UCjiPEaapiHbJMoAdi_L8fNA: HTTP 503
-- youtube-UCl-BrQMfynC7mpPDsg6MqlQ: HTTP 503
