@@ -1,12 +1,5 @@
 {
   "seen": [
-    "b5c9ec5d1b5f2dcc838e4e02",
-    "5ca45b8bc084728c93b71b9c",
-    "201ca5af2d319478857db76d",
-    "146f20d32e5a047e6bd3f2c8",
-    "b40c1270fff3ec2708dd60d1",
-    "14a3af19c4c20f3571894436",
-    "92636ba370fce2325aee7838",
     "6cb03e6952c4e85c2811d082",
     "1f8d64ec4899ce15b0b02689",
     "d032563226a7c2a82f149a90",
@@ -3999,7 +3992,14 @@
     "1869124f69b5e5333ad15e15",
     "57d6fd4eef05c389ddfa63e7",
     "430f755b5ef19532888baddd",
-    "7d652fc196c079deea48396b"
+    "7d652fc196c079deea48396b",
+    "2a89a4ad4c9c0a63393bc21b",
+    "9377e4c57e91df7ae8f6b6c3",
+    "10e7e6885b87548280b0c6c8",
+    "6f1753dded729f4d827cbde4",
+    "8ff6c50022a8eb27bee52426",
+    "eefaa4deae3be66ed2a7b105",
+    "98d143be772dace92f802141"
   ],
   "items": [
     {
@@ -4025,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5027256.rss",
       "id": "f60b70de5b10d82452a08e92"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experience ownership transferred under a temporary agreement, but not returned [Ticket #190085215]",
+      "url": "https://devforum.roblox.com/t/experience-ownership-transferred-under-a-temporary-agreement-but-not-returned-ticket-190085215/5027401",
+      "published": "2026-12-11",
+      "excerpt": "Experience ownership transferred under a temporary agreement, but the other user refuses to return it Hi everyone, I’m posting because I’m having a serious issue with the ownership of my Roblox experience. I originally created and developed it, but temporarily transferred its ownership to another us",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-ownership-transferred-under-a-temporary-agreement-but-not-returned-ticket-190085215/5027401.rss",
+      "id": "eefaa4deae3be66ed2a7b105"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4123,6 +4135,17 @@
       "id": "a1098f87b286f1d90613ad7e"
     },
     {
+      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
+      "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
+      "category": "Roblox build / 3D examples",
+      "title": "Roblox Is Removing DevEx...",
+      "url": "https://www.youtube.com/watch?v=WDsx3uLP-j0",
+      "published": "2026-12-11",
+      "excerpt": "",
+      "creator": "RoBuilder https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ",
+      "id": "98d143be772dace92f802141"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4157,6 +4180,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/can%E2%80%99t-scroll-far-enough-in-the-mobile-avatar-editor-to-select-r6r15/5026890.rss",
       "id": "95492d52cd9cda2cb458c2a5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Uploading / Creating assets gets blocked by Timeout",
+      "url": "https://devforum.roblox.com/t/uploading-creating-assets-gets-blocked-by-timeout/5027434",
+      "published": "2026-12-11",
+      "excerpt": "Uploading an animation consistently results in a timeout error. I have attempted multiple troubleshooting steps, including restarting Roblox Studio, but the issue persists. Steps to Reproduce: Open Roblox Studio. Attempt to upload an animation. Wait for the upload to try and complete. The upload fai",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/uploading-creating-assets-gets-blocked-by-timeout/5027434.rss",
+      "id": "9377e4c57e91df7ae8f6b6c3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Moderation Bug - possible Accidental ban evasion",
+      "url": "https://devforum.roblox.com/t/moderation-bug-possible-accidental-ban-evasion/5027407",
+      "published": "2026-12-11",
+      "excerpt": "Last night I uploaded a candy cane decal. I got warned for “No offsite links.” I didn’t see the link in the image, so I appealed it thinking it was a mistake. It wasn’t a mistake, I didn’t see there image included a link to the website at the bottom. My mistake. After I sent my appeal, Roblox then u",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/moderation-bug-possible-accidental-ban-evasion/5027407.rss",
+      "id": "8ff6c50022a8eb27bee52426"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4217,6 +4264,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/can-a-moderated-experience-be-reviewed-again-or-republished-after-removing-violating-content/5026646.rss",
       "id": "7a875e062546db8c03fd12d6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Is it possible to make different light settings for day and night?",
+      "url": "https://devforum.roblox.com/t/is-it-possible-to-make-different-light-settings-for-day-and-night/5027426",
+      "published": "2026-12-11",
+      "excerpt": "Hello my Night is a bit dark, ive seen it on UnrealEngine for example that you can change the nights graphics a bit so it isnt that dark, is this possible for Roblox Studio too? 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/is-it-possible-to-make-different-light-settings-for-day-and-night/5027426.rss",
+      "id": "6f1753dded729f4d827cbde4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4329,6 +4388,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Community-owned moderated texture cannot be appealed by the community owner",
+      "url": "https://devforum.roblox.com/t/community-owned-moderated-texture-cannot-be-appealed-by-the-community-owner/5027471",
+      "published": "2026-12-11",
+      "excerpt": "This report concerns a potential defect in the appeals system, rather than a request to overturn a moderation decision through the Developer Forum. We are experiencing an issue with the Roblox moderation and appeals system. A MetalnessMap texture owned by our community, has been moderated (details i",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/community-owned-moderated-texture-cannot-be-appealed-by-the-community-owner/5027471.rss",
+      "id": "2a89a4ad4c9c0a63393bc21b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How to make Anime Skyboxes?",
       "url": "https://devforum.roblox.com/t/how-to-make-anime-skyboxes/5027261",
       "published": "2026-12-11",
@@ -4348,6 +4419,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-r15-animator/5027360.rss",
       "id": "1869124f69b5e5333ad15e15"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox Core UI (Topbar) intermittently missing on mobile devices",
+      "url": "https://devforum.roblox.com/t/roblox-core-ui-topbar-intermittently-missing-on-mobile-devices/5027427",
+      "published": "2026-12-11",
+      "excerpt": "Description We have recently received multiple reports from mobile players experiencing an issue where the Roblox Core UI in the top-left corner of the screen does not appear at all, including the Roblox menu and chat icons. The issue appears to occur intermittently when joining an experience. Affec",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-core-ui-topbar-intermittently-missing-on-mobile-devices/5027427.rss",
+      "id": "10e7e6885b87548280b0c6c8"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11090,90 +11173,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/clouds-autocomplete-plugin/5011486.rss",
       "id": "66ac5eddb65b603faf9c3e12"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Looking for an advanced 2D clothing artist",
-      "url": "https://devforum.roblox.com/t/looking-for-an-advanced-2d-clothing-artist/5011614",
-      "published": "2026-12-01",
-      "excerpt": "I’m currently working on a recreation of ABBA’s wonderful 1976 Dancing Queen music video. For this production, I’m building the venue (Alexander’s Discotheque, Stockholm) and using my bots system with custom made animations to make cues for each scene. What I need: • 4 realistic suits in the colors:",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/looking-for-an-advanced-2d-clothing-artist/5011614.rss",
-      "id": "64bc41b4546bb1e7b2cab56f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Should I advertise my game? (Revolver Game)",
-      "url": "https://devforum.roblox.com/t/should-i-advertise-my-game-revolver-game/5011461",
-      "published": "2026-12-01",
-      "excerpt": "I recently released my game Revolver Game | Play on Roblox into alpha. I don’t know if i should advertise it lightly now or just leave it until i got a full more polish release out. I will link it again below Roblox Revolver Game (Alpha Release) Revolver game is a rounds based fps, you get only a fe",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/should-i-advertise-my-game-revolver-game/5011461.rss",
-      "id": "5ff4d5cd1c0fd56d34bf57a6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Hide Like Ratios Until a Minimum Number of Ratings Is Reached",
-      "url": "https://devforum.roblox.com/t/hide-like-ratios-until-a-minimum-number-of-ratings-is-reached/5011222",
-      "published": "2026-12-01",
-      "excerpt": "Roblox should consider hiding the public like ratio of experiences until they have received a statistically meaningful number of ratings (e.g. 100–1,000 votes). Currently, a single negative vote can have a disproportionately large impact on the displayed rating of a newly launched experience. For in",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/hide-like-ratios-until-a-minimum-number-of-ratings-is-reached/5011222.rss",
-      "id": "5ecef5730026c5ed3baba9f6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How would i play animations with Motor6D as a char mover",
-      "url": "https://devforum.roblox.com/t/how-would-i-play-animations-with-motor6d-as-a-char-mover/5011295",
-      "published": "2026-12-01",
-      "excerpt": "Simulating thousands of moving NPCs with humanoids/physics performantly Community Tutorials been months since i touched my npc system, just implemented the delta encoding + using UnreliableRemoteEvent but it now limits me to 50 NPC cuz once i passed more than 53, it’ll start to throw warnings and st",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-would-i-play-animations-with-motor6d-as-a-char-mover/5011295.rss",
-      "id": "598e92ed44642172cc2b9663"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Random Decal not made by me showing under my creations",
-      "url": "https://devforum.roblox.com/t/random-decal-not-made-by-me-showing-under-my-creations/5011609",
-      "published": "2026-12-01",
-      "excerpt": "A random decal that was not uploaded by me is showing in my creations. It also shows the wrong creation date of 2023 even though that asset was made in 2016 implying it may be showing the wrong item. I do own the item in my inventory which could be a factor but the creation date shown is not the rea",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/random-decal-not-made-by-me-showing-under-my-creations/5011609.rss",
-      "id": "5988c9ebcf7c3f43d1960838"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Shift camera speed modifier stops working outside viewport focus while WASD remains functional",
-      "url": "https://devforum.roblox.com/t/shift-camera-speed-modifier-stops-working-outside-viewport-focus-while-wasd-remains-functional/5011394",
-      "published": "2026-12-01",
-      "excerpt": "When interacting with Studio panels such as Explorer or Properties, holding Shift to slow down camera movement stops working, even though WASD camera movement remains fully functional. The camera continues moving at its normal speed regardless of whether Shift is held. To restore the Shift speed mod",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/shift-camera-speed-modifier-stops-working-outside-viewport-focus-while-wasd-remains-functional/5011394.rss",
-      "id": "5751b09be9722815a2cc50ff"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "[Action Required] Avatar Joint Upgrade on February 18",
-      "url": "https://devforum.roblox.com/t/action-required-avatar-joint-upgrade-on-february-18/5011479",
-      "published": "2026-12-01",
-      "excerpt": "Key Takeaways Avatar Joint Upgrade (AJU) will be enabled for all R15 games starting February 18, 2027. This changes how avatar joints work, so custom animation, ragdoll, accessory, and weapon systems may need updates. Find migration guidance in the Studio notification. Hi Creators, On February 18, 2",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/action-required-avatar-joint-upgrade-on-february-18/5011479.rss",
-      "id": "4fe915d407775cf75b05138c"
     }
   ]
 }

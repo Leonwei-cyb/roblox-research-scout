@@ -261,6 +261,21 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5027427:1",
+      "url": "https://devforum.roblox.com/t/roblox-core-ui-topbar-intermittently-missing-on-mobile-devices/5027427",
+      "title": "Roblox Core UI (Topbar) intermittently missing on mobile devices",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "UI and menus",
+        "player feedback and marketing"
+      ],
+      "score": 9,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5016596:1",
       "url": "https://devforum.roblox.com/t/closed-sezei-scripterui-designer/5016596",
       "title": "[CLOSED] Sezei | Scripter/UI Designer",
@@ -511,21 +526,6 @@
         "first-session and mobile",
         "building and purchases",
         "player feedback and marketing"
-      ],
-      "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011479:1",
-      "url": "https://devforum.roblox.com/t/action-required-avatar-joint-upgrade-on-february-18/5011479",
-      "title": "[Action Required] Avatar Joint Upgrade on February 18",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "animation and audio",
-        "tools and performance"
       ],
       "score": 7,
       "evidence": "UNVIEWED_METADATA"
@@ -1424,19 +1424,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011295:1",
-      "url": "https://devforum.roblox.com/t/how-would-i-play-animations-with-motor6d-as-a-char-mover/5011295",
-      "title": "How would i play animations with Motor6D as a char mover",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3027,20 +3014,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5011614:1",
-      "url": "https://devforum.roblox.com/t/looking-for-an-advanced-2d-clothing-artist/5011614",
-      "title": "Looking for an advanced 2D clothing artist",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "animation and audio"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5011791:1",
       "url": "https://devforum.roblox.com/t/extremely-compressed-sounding-audio-during-web-play/5011791",
       "title": "Extremely compressed sounding audio during web play",
@@ -3405,6 +3378,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5027434:1",
+      "url": "https://devforum.roblox.com/t/uploading-creating-assets-gets-blocked-by-timeout/5027434",
+      "title": "Uploading / Creating assets gets blocked by Timeout",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:-_74i7eA5Xw",
       "url": "https://www.youtube.com/watch?v=-_74i7eA5Xw",
       "title": "My Bike Life! (Dream Game) | 24 Hour Stream INCOMING!",
@@ -3542,6 +3529,17 @@
       "title": "I Played Roblox Games Nobody Knows About",
       "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
       "published": "2026-12-06",
+      "kind": "youtube",
+      "signals": [],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "youtube:WDsx3uLP-j0",
+      "url": "https://www.youtube.com/watch?v=WDsx3uLP-j0",
+      "title": "Roblox Is Removing DevEx...",
+      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
+      "published": "2026-12-11",
       "kind": "youtube",
       "signals": [],
       "score": 4,
@@ -3721,32 +3719,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5011394:1",
-      "url": "https://devforum.roblox.com/t/shift-camera-speed-modifier-stops-working-outside-viewport-focus-while-wasd-remains-functional/5011394",
-      "title": "Shift camera speed modifier stops working outside viewport focus while WASD remains functional",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011461:1",
-      "url": "https://devforum.roblox.com/t/should-i-advertise-my-game-revolver-game/5011461",
-      "title": "Should I advertise my game? (Revolver Game)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5011511:1",
       "url": "https://devforum.roblox.com/t/leshy-backdoor-reconnaissance-utility/5011511",
       "title": "Leshy - Backdoor Reconnaissance Utility",
@@ -3768,19 +3740,6 @@
       "kind": "devforum",
       "signals": [
         "building and purchases"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011609:1",
-      "url": "https://devforum.roblox.com/t/random-decal-not-made-by-me-showing-under-my-creations/5011609",
-      "title": "Random Decal not made by me showing under my creations",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -4995,6 +4954,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5027426:1",
+      "url": "https://devforum.roblox.com/t/is-it-possible-to-make-different-light-settings-for-day-and-night/5027426",
+      "title": "Is it possible to make different light settings for day and night?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5010755:1",
       "url": "https://devforum.roblox.com/t/meshpart-too-shiny/5010755",
       "title": "Meshpart Too Shiny",
@@ -5053,17 +5025,6 @@
       "key": "devforum:5011162:1",
       "url": "https://devforum.roblox.com/t/i-need-answers-about-appeals/5011162",
       "title": "I Need Answers About Appeals",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011222:1",
-      "url": "https://devforum.roblox.com/t/hide-like-ratios-until-a-minimum-number-of-ratings-is-reached/5011222",
-      "title": "Hide Like Ratios Until a Minimum Number of Ratings Is Reached",
       "source": "roblox-devforum-latest",
       "published": "2026-12-01",
       "kind": "devforum",
@@ -6846,6 +6807,39 @@
       "key": "devforum:5027349:1",
       "url": "https://devforum.roblox.com/t/game-removed-with-zero-notice-to-the-owner-and-support-is-unresponsive/5027349",
       "title": "Game removed with zero notice to the owner, and Support is unresponsive",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027401:1",
+      "url": "https://devforum.roblox.com/t/experience-ownership-transferred-under-a-temporary-agreement-but-not-returned-ticket-190085215/5027401",
+      "title": "Experience ownership transferred under a temporary agreement, but not returned [Ticket #190085215]",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027407:1",
+      "url": "https://devforum.roblox.com/t/moderation-bug-possible-accidental-ban-evasion/5027407",
+      "title": "Moderation Bug - possible Accidental ban evasion",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027471:1",
+      "url": "https://devforum.roblox.com/t/community-owned-moderated-texture-cannot-be-appealed-by-the-community-owner/5027471",
+      "title": "Community-owned moderated texture cannot be appealed by the community owner",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",

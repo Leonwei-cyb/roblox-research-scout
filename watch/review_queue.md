@@ -7,7 +7,6 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 ## Game loops / progression
 
 - **[Game Producer - Idle Factory, Sandbox Tycoon](https://devforum.roblox.com/t/game-producer-idle-factory-sandbox-tycoon/5016687)** — Public text/page, video not confirmed
-- **[\[Action Required\] Avatar Joint Upgrade on February 18](https://devforum.roblox.com/t/action-required-avatar-joint-upgrade-on-february-18/5011479)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 
