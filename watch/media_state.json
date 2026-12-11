@@ -1,11 +1,5 @@
 {
   "seen": [
-    "6cb03e6952c4e85c2811d082",
-    "1f8d64ec4899ce15b0b02689",
-    "d032563226a7c2a82f149a90",
-    "57c670e73e91e3e08c775616",
-    "b0eae4ce960b8089c5feb00d",
-    "c29965712489335fd2a1b386",
     "65bd9538ec76b521a4311922",
     "33f9f3fd2c8fe6f910ba6faf",
     "c4a8026aff7fea5ff9dabf5e",
@@ -3999,7 +3993,13 @@
     "6f1753dded729f4d827cbde4",
     "8ff6c50022a8eb27bee52426",
     "eefaa4deae3be66ed2a7b105",
-    "98d143be772dace92f802141"
+    "98d143be772dace92f802141",
+    "5cbb74c3a5b8fb00f46cfe1e",
+    "6fc41f5f469802388ecd3110",
+    "6c69c3314be21a2d37641ed2",
+    "076013b54e6484e79f93f956",
+    "abd4cdd2c6acf1d9fe30aaf1",
+    "f7e6c4e13987f9f51241bfc1"
   ],
   "items": [
     {
@@ -4013,6 +4013,17 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/community-and-experience-stolen-after-account-compromise-ticket-190035551/5026870.rss",
       "id": "f9b150eb8611f4e7f61f10d6"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "can’t stop dying in fated realms? try these tips. https://rblx.co/fatedrealms",
+      "url": "https://www.youtube.com/shorts/JoTf5rtfDs4",
+      "published": "2026-12-11",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "f7e6c4e13987f9f51241bfc1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4121,6 +4132,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-starts-in-fullscreen-mode/5026695.rss",
       "id": "badf180676a8b27a79aa5c00"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Unable to Publish Moderated Experience After Implementing Required TextChatService Fixes for Suspended Place",
+      "url": "https://devforum.roblox.com/t/unable-to-publish-moderated-experience-after-implementing-required-textchatservice-fixes-for-suspended-place/5027513",
+      "published": "2026-12-11",
+      "excerpt": "My experience was suspended for “Misusing Roblox Systems” with the moderation note that it “failed to properly implement Roblox’s TextChatService API.” After receiving instructions from Roblox Appeals (see private), I updated the game to comply with the requirements. However, I am now unable to publ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unable-to-publish-moderated-experience-after-implementing-required-textchatservice-fixes-for-suspended-place/5027513.rss",
+      "id": "abd4cdd2c6acf1d9fe30aaf1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4269,13 +4292,37 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Two Studio processes starting at the same time delete the saved login",
+      "url": "https://devforum.roblox.com/t/two-studio-processes-starting-at-the-same-time-delete-the-saved-login/5027529",
+      "published": "2026-12-11",
+      "excerpt": "When two Studio processes start within about a second of each other, and no Studio has been started in the previous 15 minutes, one of them fails to sign in and deletes the saved login. Every Studio started afterwards shows the login screen until I sign in again. Windows that were already open stay ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/two-studio-processes-starting-at-the-same-time-delete-the-saved-login/5027529.rss",
+      "id": "6fc41f5f469802388ecd3110"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Is it possible to make different light settings for day and night?",
       "url": "https://devforum.roblox.com/t/is-it-possible-to-make-different-light-settings-for-day-and-night/5027426",
       "published": "2026-12-11",
-      "excerpt": "Hello my Night is a bit dark, ive seen it on UnrealEngine for example that you can change the nights graphics a bit so it isnt that dark, is this possible for Roblox Studio too? 1 post - 1 participant Read full topic",
+      "excerpt": "Hello my Night is a bit dark, ive seen it on UnrealEngine for example that you can change the nights graphics a bit so it isnt that dark, is this possible for Roblox Studio too? 2 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/is-it-possible-to-make-different-light-settings-for-day-and-night/5027426.rss",
       "id": "6f1753dded729f4d827cbde4"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "Introducing Roblox Archives (.rbx)",
+      "url": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517",
+      "published": "2026-12-11",
+      "excerpt": "Key Takeaways We’re introducing Roblox Archives ( .rbx ), a new file format designed to make Roblox content easier to work with and build tools around. Starting today, we’re giving creators early access to the new format through local saves in Studio, ahead of our planned rollout for cloud saves in ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517.rss",
+      "id": "6c69c3314be21a2d37641ed2"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4288,6 +4335,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/thumbnailconfiguration-not-being-applied-now-uses-thumbnail-orientation-and-is-incorrect/5026894.rss",
       "id": "67c516ab116f755380ce3ace"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Horrific engine bug with ParticleEmitter:Emit()",
+      "url": "https://devforum.roblox.com/t/horrific-engine-bug-with-particleemitteremit/5027548",
+      "published": "2026-12-11",
+      "excerpt": "Unable to post in bug reports, posting here, hopefully it can be moved or seen. TL;DR: The snow falls from the sky, hits the ground, and sticks to it. Except that the snow won’t render on anchored parts with no rotation. I created a system that puts particle snowflakes on the ground using raycasts! ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/horrific-engine-bug-with-particleemitteremit/5027548.rss",
+      "id": "5cbb74c3a5b8fb00f46cfe1e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4455,6 +4514,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/more-stud-building/5026847.rss",
       "id": "084ca2aad5b2b059ded03d85"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "MisstiqCore — Appeals Failure and Child Safety Ban",
+      "url": "https://devforum.roblox.com/t/misstiqcore-%E2%80%94-appeals-failure-and-child-safety-ban/5027514",
+      "published": "2026-12-11",
+      "excerpt": "User: MisstiqCore ID: 298669570 Testimony And Request For Manual Human Review MisstiqCore was permanently banned on November 11th by roblox’s automated artificial intelligence system under the category “Child Safety”, Without being provided with any evidence in the moderation dashboard. the only mes",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/misstiqcore-%E2%80%94-appeals-failure-and-child-safety-ban/5027514.rss",
+      "id": "076013b54e6484e79f93f956"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11102,77 +11173,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/qa-testers-feedback-for-new-game-smash-a-safe/5010854.rss",
       "id": "83a4019a56b05e8c10af6f64"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "(Studio MCP) crashes Studio with STATUS_STACK_OVERFLOW on deeply nested Luau source",
-      "url": "https://devforum.roblox.com/t/studio-mcp-crashes-studio-with-statusstackoverflow-on-deeply-nested-luau-source/5010839",
-      "published": "2026-12-01",
-      "excerpt": "The Studio MCP server’s execute_luau tool compiles its code argument without the parser’s recursion-depth guard. Deeply nested source that the DataModel compile paths (Command Bar, Script / ModuleScript source, require() ) reject with a clean error instead overflows the native stack and crashes Stud",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-mcp-crashes-studio-with-statusstackoverflow-on-deeply-nested-luau-source/5010839.rss",
-      "id": "823426369dac0b0a14cea7be"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "mark your calendar for plus days, dec 3–7, with limited-time items dropping every single day.",
-      "url": "https://www.youtube.com/shorts/q_UHPXdgW4k",
-      "published": "2026-12-01",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "7e3c9ed5e8352fa90e8f282e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How to make Typewrite effects? ( EX: Shake )",
-      "url": "https://devforum.roblox.com/t/how-to-make-typewrite-effects-ex-shake/5011181",
-      "published": "2026-12-01",
-      "excerpt": "I wanna know how to improve my dialog systems, and i want to add some shake effect to my dialogs. The problem is: I have NO idea how to do it. Do i need to seperate EACH letter? Or theres a simplier way to do it? Also, would be cool if i will see only shake/text animation functions instead of change",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-make-typewrite-effects-ex-shake/5011181.rss",
-      "id": "7c3e85ab0e7ccc2b1c495d11"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Kids & Select \"Final review in progress\" stuck since Nov 20 (11 days), Universe ID 10773728704",
-      "url": "https://devforum.roblox.com/t/kids-select-final-review-in-progress-stuck-since-nov-20-11-days-universe-id-10773728704/5010899",
-      "published": "2026-12-01",
-      "excerpt": "Since November 20, 2026 , the Manage audience page of my experience has shown “ Final review in progress. We’re confirming your game is appropriate for players under 16. This can take up to 48 hours.” It has now been 11 days, and the experience is still available to players ages 16+ only. Experience",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/kids-select-final-review-in-progress-stuck-since-nov-20-11-days-universe-id-10773728704/5010899.rss",
-      "id": "7133e7b96cc89c4c643ee8ea"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Leshy - Backdoor Reconnaissance Utility",
-      "url": "https://devforum.roblox.com/t/leshy-backdoor-reconnaissance-utility/5011511",
-      "published": "2026-12-01",
-      "excerpt": "Leshy - Backdoor Reconnaissance Utility Wanted to find backdoors in the good old toolbox? Too lazy to do it yourself? Maybe you want to scan your CURRENT game for backdoors? Guess what, there’s now a plugin just for that. Link: https://create.roblox.com/store/asset/112153955712367/Leshy Changelog Ve",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/leshy-backdoor-reconnaissance-utility/5011511.rss",
-      "id": "6e4c532e193a95cf96f31b0b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Cloud's Autocomplete Plugin",
-      "url": "https://devforum.roblox.com/t/clouds-autocomplete-plugin/5011486",
-      "published": "2026-12-01",
-      "excerpt": "Link: https://create.roblox.com/store/asset/86682897215164/ A tool for faster script writing. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/clouds-autocomplete-plugin/5011486.rss",
-      "id": "66ac5eddb65b603faf9c3e12"
     }
   ]
 }

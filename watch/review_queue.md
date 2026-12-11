@@ -20,5 +20,5 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Claude / automation / testing
 
-- **[(Studio MCP) crashes Studio with STATUS_STACK_OVERFLOW on deeply nested Luau source](https://devforum.roblox.com/t/studio-mcp-crashes-studio-with-statusstackoverflow-on-deeply-nested-luau-source/5010839)** — Public text/page, video not confirmed
+- **[How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206)** — Public text/page, video not confirmed
 - **[Observability: A New Set of Tools to Debug with Session Browser, Client Logs and Server Management](https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158)** — Public text/page, video not confirmed
