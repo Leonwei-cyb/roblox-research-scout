@@ -2,6 +2,7 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Unreviewed lead:** [bgizdov/awesome-mcp-servers](https://github.com/bgizdov/awesome-mcp-servers) (15 stars). This awesome list is automatically generated and regularly updated to ensure you have access to the latest and most comprehensive collection of MCP servers available.
+- **Release:** [Roblox/luau](https://github.com/Roblox/luau) 0.749 → 0.750.
+- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — docs: add missing fields to ChatStreamEvent in openapi.yaml (#16218).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

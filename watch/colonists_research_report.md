@@ -3,7 +3,7 @@
 **Current stage: metadata triage only. No video watched, game tested, model inspected, or verified design finding.**
 This is a bounded reading queue, not an instruction to copy assets or automatically edit a Roblox game.
 
-Indexed entries: 591; direct candidates: 545;
+Indexed entries: 590; direct candidates: 545;
 Inspected videos: **0**; verified gameplay findings: **0**.
 
 On hold, NOT current work: Cat Magic. Their older report files are historical only.
@@ -12,7 +12,7 @@ On hold, NOT current work: Cat Magic. Their older report files are historical on
 
 - **P0 · first-session and mobile:** [the teams have arrived. only one will leave with the crown.](https://www.youtube.com/shorts/kET3z-P3aQE)
   - youtube · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
-- **P1 · UI and menus:** [\[Releasing Dec 15 • Free for 24H\] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace](https://devforum.roblox.com/t/releasing-dec-15-%E2%80%A2-free-for-24h-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684)
+- **P1 · UI and menus:** [\[FREE\] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace](https://devforum.roblox.com/t/free-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684)
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?
 - **P1 · world and visual design:** [Does anyone know how Voxel Terrain's Terrain:Autowedge() worked?](https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574)
   - devforum · **UNVIEWED_METADATA** · Check: Does the board read as one restrained 2D Colonist-style board (tiles, numbers, ports, pieces), not an asset collage?

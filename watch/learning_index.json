@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 591,
+  "unique_posts": 590,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -20,8 +20,8 @@
     },
     {
       "key": "devforum:5027684:1",
-      "url": "https://devforum.roblox.com/t/releasing-dec-15-%E2%80%A2-free-for-24h-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684",
-      "title": "[Releasing Dec 15 • Free for 24H] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace",
+      "url": "https://devforum.roblox.com/t/free-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684",
+      "title": "[FREE] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -531,21 +531,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5011274:1",
-      "url": "https://devforum.roblox.com/t/roblox-creator-dashboard-mobile-app/5011274",
-      "title": "Roblox Creator Dashboard Mobile App",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "building and purchases",
-        "player feedback and marketing"
-      ],
-      "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5011868:1",
       "url": "https://devforum.roblox.com/t/quik-motor6d-easily-animate-things-like-aircraft-and-vehicles-etc-with-ease/5011868",
       "title": "Quik Motor6D | Easily animate things like aircraft and vehicles etc with ease",
@@ -717,20 +702,6 @@
         "building and purchases"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010839:1",
-      "url": "https://devforum.roblox.com/t/luau-parser-stack-overflow-0xc00000fd-crashes-studio-on-deeply-nested-parentheses/5010839",
-      "title": "Luau parser stack overflow (0xC00000FD) crashes Studio on deeply nested parentheses",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "tools and performance"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1359,6 +1330,20 @@
       "signals": [
         "economy and income",
         "animation and audio"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027730:1",
+      "url": "https://devforum.roblox.com/t/roblox-studio-not-actually-fullscreening/5027730",
+      "title": "Roblox Studio not actually fullscreening?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "tools and performance"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -2986,6 +2971,45 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5027713:1",
+      "url": "https://devforum.roblox.com/t/video-thumbnail-uploading-drops-my-upload-no-error-message-or-feedback-why/5027713",
+      "title": "Video Thumbnail Uploading - Drops my upload. No error message or feedback why",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027738:1",
+      "url": "https://devforum.roblox.com/t/is-it-possible-to-import-a-honey-texture-in-roblox-studio-using-blender/5027738",
+      "title": "Is it possible to import a honey texture in Roblox Studio using Blender?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027755:1",
+      "url": "https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755",
+      "title": "New Visual Audio Debugging Tools in Studio",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5010669:1",
       "url": "https://devforum.roblox.com/t/worldbuilding-narrative-architect-rpg-mmo-partner/5010669",
       "title": "Worldbuilding & Narrative Architect (RPG / MMO Partner)",
@@ -3678,19 +3702,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011288:1",
-      "url": "https://devforum.roblox.com/t/i-have-recieved-a-false-right-to-be-forgotten-request-for-2-of-my-games-what-do-i-do/5011288",
-      "title": "I have recieved a false Right To Be Forgotten request for 2 of my games, what do I do?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4942,14 +4953,16 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5010755:1",
-      "url": "https://devforum.roblox.com/t/meshpart-too-shiny/5010755",
-      "title": "Meshpart Too Shiny",
+      "key": "devforum:5027758:1",
+      "url": "https://devforum.roblox.com/t/weird-cabbage-glitch/5027758",
+      "title": "Weird cabbage glitch",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
+      "published": "2026-12-11",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4967,17 +4980,6 @@
       "key": "devforum:5010843:1",
       "url": "https://devforum.roblox.com/t/sharedtablefreeze-is-shallow-nested-sharedtables-remain-mutable/5010843",
       "title": "SharedTable.freeze is shallow: nested SharedTables remain mutable",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010869:1",
-      "url": "https://devforum.roblox.com/t/destructible-pillars-by-me-and-canyonjack/5010869",
-      "title": "Destructible pillars by me and CanyonJack",
       "source": "roblox-devforum-latest",
       "published": "2026-12-01",
       "kind": "devforum",
@@ -5011,17 +5013,6 @@
       "key": "devforum:5011377:1",
       "url": "https://devforum.roblox.com/t/add-a-7-day-grace-period-before-permanent-account-deletion/5011377",
       "title": "Add a 7-Day Grace Period Before Permanent Account Deletion",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011378:1",
-      "url": "https://devforum.roblox.com/t/roprofile-%E2%80%94-free-all-in-one-roblox-developer-toolkit/5011378",
-      "title": "RoProfile — Free All-in-One Roblox Developer Toolkit",
       "source": "roblox-devforum-latest",
       "published": "2026-12-01",
       "kind": "devforum",
@@ -6856,6 +6847,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5027773:1",
+      "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
+      "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -7114,19 +7116,6 @@
       "kind": "index-only",
       "signals": [
         "building and purchases"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9EVWZwZHF6Qm5XX2JXNUxETFlfSjJHTElVM2ZpMEZRWEl4WFRHb3ZlQkZOWUplLWQxV2tBQnBYMXpFa1NwaUF4OFliRThpWmF5YWp0RzZ3",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EVWZwZHF6Qm5XX2JXNUxETFlfSjJHTElVM2ZpMEZRWEl4WFRHb3ZlQkZOWUplLWQxV2tBQnBYMXpFa1NwaUF4OFliRThpWmF5YWp0RzZ3?oc=5",
-      "title": "STEAL DIFFERENT EGG FROM NEW BIOME TUNDRA NEW UPDATE STEAL AN EGG #roblox #robloxedit #stealanegg #fyp #viral - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-01",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"

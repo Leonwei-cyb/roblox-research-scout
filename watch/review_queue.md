@@ -15,10 +15,10 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## 3D / models / environments
 
-- **[3D Modeler needed for gorilla tag inspired monkeys](https://devforum.roblox.com/t/3d-modeler-needed-for-gorilla-tag-inspired-monkeys/5025630)** — Public text/page, video not confirmed
+- **[Is it possible to import a honey texture in Roblox Studio using Blender?](https://devforum.roblox.com/t/is-it-possible-to-import-a-honey-texture-in-roblox-studio-using-blender/5027738)** — Public text/page, video not confirmed
 - **[Open Cloud Memory Stores: Hash Map Is Now Available](https://devforum.roblox.com/t/open-cloud-memory-stores-hash-map-is-now-available/5025268)** — Public text/page, video not confirmed
 
 ## Claude / automation / testing
 
 - **[How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206)** — Public text/page, video not confirmed
-- **[Observability: A New Set of Tools to Debug with Session Browser, Client Logs and Server Management](https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158)** — Public text/page, video not confirmed
+- **[New Visual Audio Debugging Tools in Studio](https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755)** — Public text/page, video not confirmed
