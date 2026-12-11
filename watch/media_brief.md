@@ -5,9 +5,10 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Youtube
+## Roblox Updates
 
-- **[Creator Showdown Seoul (English)](https://www.youtube.com/watch?v=9jF36lrp5-4)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-03
+- **[How to get a TextBox text after player press Enter](https://devforum.roblox.com/t/how-to-get-a-textbox-text-after-player-press-enter/5027005)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: I am making a terminal / command bar. Somehow nothing triggers when I use user input service with enum keycode Return. I was wondering if there was any property or keyword that allow to connect a function when text is entered and finish in 
 
 ---
 

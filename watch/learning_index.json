@@ -1391,19 +1391,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5010837:1",
-      "url": "https://devforum.roblox.com/t/setting-draggerservicegeometrysnapcolor-to-a-nan-color3-hangs-the-studio-main-thread/5010837",
-      "title": "Setting DraggerService.GeometrySnapColor to a NaN Color3 hangs the Studio main thread",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5010899:1",
       "url": "https://devforum.roblox.com/t/kids-select-final-review-in-progress-stuck-since-nov-20-11-days-universe-id-10773728704/5010899",
       "title": "Kids & Select \"Final review in progress\" stuck since Nov 20 (11 days), Universe ID 10773728704",
@@ -2990,6 +2977,19 @@
       "key": "devforum:5026894:1",
       "url": "https://devforum.roblox.com/t/thumbnailconfiguration-not-being-applied-now-uses-thumbnail-orientation-and-is-incorrect/5026894",
       "title": "ThumbnailConfiguration not being applied, now uses \"Thumbnail Orientation\" and is incorrect",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027005:1",
+      "url": "https://devforum.roblox.com/t/how-to-get-a-textbox-text-after-player-press-enter/5027005",
+      "title": "How to get a TextBox text after player press Enter",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",

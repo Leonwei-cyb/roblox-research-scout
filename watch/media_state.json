@@ -1,6 +1,5 @@
 {
   "seen": [
-    "e71f66f15a9a3b4cf1649a85",
     "e3e503056e34abbf427fc213",
     "88cdfeddfd040d77d3c26f2f",
     "827a88d90ed26f966eac47d8",
@@ -3999,7 +3998,8 @@
     "f9b150eb8611f4e7f61f10d6",
     "0a151331acf1dd95a7a4c3d2",
     "3d63d523542984df1763962e",
-    "5a1fa0ad08660e118112adb6"
+    "5a1fa0ad08660e118112adb6",
+    "a1098f87b286f1d90613ad7e"
   ],
   "items": [
     {
@@ -4061,6 +4061,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-starts-in-fullscreen-mode/5026695.rss",
       "id": "badf180676a8b27a79aa5c00"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to get a TextBox text after player press Enter",
+      "url": "https://devforum.roblox.com/t/how-to-get-a-textbox-text-after-player-press-enter/5027005",
+      "published": "2026-12-11",
+      "excerpt": "I am making a terminal / command bar. Somehow nothing triggers when I use user input service with enum keycode Return. I was wondering if there was any property or keyword that allow to connect a function when text is entered and finish in a TextBox if you see what I mean. Yes I’m hoping for magic a",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-get-a-textbox-text-after-player-press-enter/5027005.rss",
+      "id": "a1098f87b286f1d90613ad7e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11162,18 +11174,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-do-i-get-lighting-like-this/5011601.rss",
       "id": "22a0f087da63498e40707918"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Setting DraggerService.GeometrySnapColor to a NaN Color3 hangs the Studio main thread",
-      "url": "https://devforum.roblox.com/t/setting-draggerservicegeometrysnapcolor-to-a-nan-color3-hangs-the-studio-main-thread/5010837",
-      "published": "2026-12-01",
-      "excerpt": "Setting DraggerService.GeometrySnapColor to a Color3 with any NaN component permanently hangs Studio’s main thread. The process stays alive as “Not Responding” and has to be force-closed. This is specific to DraggerService. Assigning NaN to other Color3 properties does not hang: Instance.new(\"Part\",",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/setting-draggerservicegeometrysnapcolor-to-a-nan-color3-hangs-the-studio-main-thread/5010837.rss",
-      "id": "192eef52d45b9b751709f36a"
     }
   ]
 }
