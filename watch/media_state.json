@@ -1,8 +1,5 @@
 {
   "seen": [
-    "dd3b9728f67281976284a5fd",
-    "c6a048b935fe6f157694bc8c",
-    "ac5a53b17fe24cefadb463c9",
     "96bca1cda9e21a433308b6ab",
     "39c6a1d0ef4476329be714d0",
     "70b2886c534b5790bc084804",
@@ -3999,9 +3996,24 @@
     "12ba7792911d3aeeaa96ea32",
     "fce3c3d564d9536d8b71de65",
     "c6078515df96c991f1660323",
-    "084ca2aad5b2b059ded03d85"
+    "084ca2aad5b2b059ded03d85",
+    "67c516ab116f755380ce3ace",
+    "95492d52cd9cda2cb458c2a5",
+    "f9b150eb8611f4e7f61f10d6"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Community and experience stolen after account compromise - Ticket 190035551",
+      "url": "https://devforum.roblox.com/t/community-and-experience-stolen-after-account-compromise-ticket-190035551/5026870",
+      "published": "2026-12-11",
+      "excerpt": "Hi everyone, My account QriosiT (User ID 72727793) was compromised early on December 11, 2026 (PHT). I’ve recovered and secured it, but the attacker used it to take my community and my main experience, and they are still selling gamepasses in it. I opened Support ticket #190035551 within hours and s",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/community-and-experience-stolen-after-account-compromise-ticket-190035551/5026870.rss",
+      "id": "f9b150eb8611f4e7f61f10d6"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4066,6 +4078,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Can’t scroll far enough in the mobile Avatar Editor to select R6./R15",
+      "url": "https://devforum.roblox.com/t/can%E2%80%99t-scroll-far-enough-in-the-mobile-avatar-editor-to-select-r6r15/5026890",
+      "published": "2026-12-11",
+      "excerpt": "Im unable to scroll all the way down in order to switch my avatar from r6 to r15. 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/can%E2%80%99t-scroll-far-enough-in-the-mobile-avatar-editor-to-select-r6r15/5026890.rss",
+      "id": "95492d52cd9cda2cb458c2a5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "At this point it's getting ANNOYING. TextChatService needs to be resolved fast as possible",
       "url": "https://devforum.roblox.com/t/at-this-point-its-getting-annoying-textchatservice-needs-to-be-resolved-fast-as-possible/5026817",
       "published": "2026-12-11",
@@ -4097,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/can-a-moderated-experience-be-reviewed-again-or-republished-after-removing-violating-content/5026646.rss",
       "id": "7a875e062546db8c03fd12d6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "ThumbnailConfiguration not being applied, now uses \"Thumbnail Orientation\" and is incorrect",
+      "url": "https://devforum.roblox.com/t/thumbnailconfiguration-not-being-applied-now-uses-thumbnail-orientation-and-is-incorrect/5026894",
+      "published": "2026-12-11",
+      "excerpt": "When uploading a new accessory to Roblox with a ThumbnailConfiguration, it displays correctly until the accessories asset category is selected, in which a new tab called Thumbnail Orientation shows up, and I’m only able to select from the six of them, which are all incorrect. I’ve tried it out with ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/thumbnailconfiguration-not-being-applied-now-uses-thumbnail-orientation-and-is-incorrect/5026894.rss",
+      "id": "67c516ab116f755380ce3ace"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11138,42 +11174,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cframe-knowers-and-or-math-enjoyers-help-me-please/5010844.rss",
       "id": "099b5d91c6de44eb5870aa12"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Plugin] Camera Timeline Pro — Cinematic Camera Paths, Transitions & Effects for Roblox Studio",
-      "url": "https://devforum.roblox.com/t/plugin-camera-timeline-pro-%E2%80%94-cinematic-camera-paths-transitions-effects-for-roblox-studio/5011450",
-      "published": "2026-12-01",
-      "excerpt": "Camera Timeline Pro is a Roblox Studio plugin for authoring cinematic camera sequences directly in the viewport. You place camera parts and points, drag a timeline, and preview the shot in real time — no scripting required. All data is stored on the CameraRig instance attributes, so it survives save",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/plugin-camera-timeline-pro-%E2%80%94-cinematic-camera-paths-transitions-effects-for-roblox-studio/5011450.rss",
-      "id": "086f19dd8be7363081a60f1d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "QPTR collapsed to ~0.5% on every thumbnail and has killed my game",
-      "url": "https://devforum.roblox.com/t/qptr-collapsed-to-05-on-every-thumbnail-and-has-killed-my-game/5011256",
-      "published": "2026-12-01",
-      "excerpt": "My game’s QPTR has collapsed and I can’t find anything that explains it. It started around 4%, then held around 2% for a while nicely within benchmark, then Roblox increased my Home impressions and it fell off a cliff (I assumed due to a wider audience). I’ve tested over twenty new varied thumbnails",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/qptr-collapsed-to-05-on-every-thumbnail-and-has-killed-my-game/5011256.rss",
-      "id": "07d33fa23eddc0396e0de4b5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Ads manager upcharging ad cost",
-      "url": "https://devforum.roblox.com/t/ads-manager-upcharging-ad-cost/5009753",
-      "published": "2026-11-30",
-      "excerpt": "I think its pretty self-explanatory. I’m getting scammed by Roblox. 64.52 AC spent, but Roblox trying to charge 67.73 for it. Same for the other ad I ran, which I didn’t notice until now. 40.01 spent and 40.12 charged. Not as bad as the 3.21 AC upcharge of the last one. Which represents almost 1000 ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ads-manager-upcharging-ad-cost/5009753.rss",
-      "id": "f61e30936cc7e45b2086d402"
     }
   ]
 }

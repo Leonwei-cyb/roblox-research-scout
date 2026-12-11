@@ -7,10 +7,12 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[More stud building](https://devforum.roblox.com/t/more-stud-building/5026847)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: It’s been a while since I’ve built anything on Studio, let alone touch it at all. This is a follow up with this post just to show my progress on it, since it’s been a few months. It’s a small update, figured I might as well show it off. by 
-- **[Community and 6.9M-visit experience stolen after account compromise - Kalye \[BETA\] - Ticket 190035551](https://devforum.roblox.com/t/community-and-69m-visit-experience-stolen-after-account-compromise-kalye-beta-ticket-190035551/5026870)** · Roblox Developer Forum latest · 2026-12-11
+- **[Can’t scroll far enough in the mobile Avatar Editor to select R6./R15](https://devforum.roblox.com/t/can%E2%80%99t-scroll-far-enough-in-the-mobile-avatar-editor-to-select-r6r15/5026890)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Im unable to scroll all the way down in order to switch my avatar from r6 to r15. 2 posts - 2 participants Read full topic
+- **[Community and experience stolen after account compromise - Ticket 190035551](https://devforum.roblox.com/t/community-and-experience-stolen-after-account-compromise-ticket-190035551/5026870)** · Roblox Developer Forum latest · 2026-12-11
   - Feed excerpt: Hi everyone, My account QriosiT (User ID 72727793) was compromised early on December 11, 2026 (PHT). I’ve recovered and secured it, but the attacker used it to take my community and my main experience, and they are still selling gamepasses 
+- **[ThumbnailConfiguration not being applied, now uses "Thumbnail Orientation" and is incorrect](https://devforum.roblox.com/t/thumbnailconfiguration-not-being-applied-now-uses-thumbnail-orientation-and-is-incorrect/5026894)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: When uploading a new accessory to Roblox with a ThumbnailConfiguration, it displays correctly until the accessories asset category is selected, in which a new tab called Thumbnail Orientation shows up, and I’m only able to select from the s
 
 ---
 
