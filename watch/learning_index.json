@@ -1363,19 +1363,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5009649:1",
-      "url": "https://devforum.roblox.com/t/mouse-leave-fires-only-when-the-cursor-is-far-from-the-surfacegui/5009649",
-      "title": "Mouse leave fires only when the cursor is far from the surfaceGui",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5009753:1",
       "url": "https://devforum.roblox.com/t/ads-manager-upcharging-ad-cost/5009753",
       "title": "Ads manager upcharging ad cost",
@@ -2993,6 +2980,19 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026695:1",
+      "url": "https://devforum.roblox.com/t/studio-starts-in-fullscreen-mode/5026695",
+      "title": "Studio starts in fullscreen mode",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"

@@ -1,6 +1,5 @@
 {
   "seen": [
-    "92c0a6b7c0321e4293a85467",
     "3171f8be6885b3ccf147e32d",
     "e7a6da93176dce6d94e27cf4",
     "66a5272357485a4343b5218d",
@@ -3999,7 +3998,8 @@
     "e49ef9c30fa14e346d7ceef5",
     "d252115fc4dcf6a8a061f139",
     "7a875e062546db8c03fd12d6",
-    "6e86ae18608efa8a20372f5b"
+    "6e86ae18608efa8a20372f5b",
+    "badf180676a8b27a79aa5c00"
   ],
   "items": [
     {
@@ -4025,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/potential-false-positive-in-sexual-content-moderation-%E2%80%93-normal-animal-gameplay/5026654.rss",
       "id": "d252115fc4dcf6a8a061f139"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio starts in fullscreen mode",
+      "url": "https://devforum.roblox.com/t/studio-starts-in-fullscreen-mode/5026695",
+      "published": "2026-12-11",
+      "excerpt": "Currently, when you open Studio, if the window were to initially start out maximized, then it will appear to start out in fullscreen mode instead. The View > Full Screen toggle won’t be on, but Studio acts functionally identical to if it were enabled. When this happens, double-clicking on the title ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-starts-in-fullscreen-mode/5026695.rss",
+      "id": "badf180676a8b27a79aa5c00"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11162,18 +11174,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/stuck-on-parsing-file/5010659.rss",
       "id": "e500b3c6338513f6a8787e23"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Mouse leave fires only when the cursor is far from the surfaceGui",
-      "url": "https://devforum.roblox.com/t/mouse-leave-fires-only-when-the-cursor-is-far-from-the-surfacegui/5009649",
-      "published": "2026-11-30",
-      "excerpt": "You can write your topic however you want, but you need to answer these questions: What do you want to achieve? Keep it simple and clear! --I want MouseLeave to fire when the mouse ACTUALLY leaves What is the issue? Include screenshots / videos if possible! --MouseLeave only fires when the mouse get",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/mouse-leave-fires-only-when-the-cursor-is-far-from-the-surfacegui/5009649.rss",
-      "id": "e44e80cdc9b48a5ab83a9b7c"
     }
   ]
 }
