@@ -1,7 +1,5 @@
 {
   "seen": [
-    "96bca1cda9e21a433308b6ab",
-    "39c6a1d0ef4476329be714d0",
     "70b2886c534b5790bc084804",
     "e71f66f15a9a3b4cf1649a85",
     "e3e503056e34abbf427fc213",
@@ -3999,7 +3997,9 @@
     "084ca2aad5b2b059ded03d85",
     "67c516ab116f755380ce3ace",
     "95492d52cd9cda2cb458c2a5",
-    "f9b150eb8611f4e7f61f10d6"
+    "f9b150eb8611f4e7f61f10d6",
+    "0a151331acf1dd95a7a4c3d2",
+    "3d63d523542984df1763962e"
   ],
   "items": [
     {
@@ -4169,6 +4169,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/103-images-rejected-by-moderation-on-account-somecrets-while-identical-images-were-approved/5026684.rss",
       "id": "41fa52109032c4a55f5cb0d3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experience randomly hit with reduced exposure flag without any transparency as to what content is restricted (Universe ID: 10780674233)",
+      "url": "https://devforum.roblox.com/t/experience-randomly-hit-with-reduced-exposure-flag-without-any-transparency-as-to-what-content-is-restricted-universe-id-10780674233/5026932",
+      "published": "2026-12-11",
+      "excerpt": "An experience I heavily develop for (ID: 10780674233) was recently slapped with a reduced exposure flag shortly after I had reverted it’s name back to normal and given a Holiday-themed icon as we have a special Holiday event in the works inspired by the film “Home Alone.” I was never given any forma",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-randomly-hit-with-reduced-exposure-flag-without-any-transparency-as-to-what-content-is-restricted-universe-id-10780674233/5026932.rss",
+      "id": "3d63d523542984df1763962e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Emerald Voxel Plugin - Free & Supporter editions",
+      "url": "https://devforum.roblox.com/t/emerald-voxel-plugin-free-supporter-editions/5026944",
+      "published": "2026-12-11",
+      "excerpt": "Hi all! I have just released a little voxel editor tool and thought I should share it here. Create voxel models block by block to more easily prototype and explore game ideas. While editing, the blocks will be separate but when you hit done, the parts will be unioned by material set. Models save the",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/emerald-voxel-plugin-free-supporter-editions/5026944.rss",
+      "id": "0a151331acf1dd95a7a4c3d2"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11151,29 +11175,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/release-notes-for-749/5011481.rss",
       "id": "13925bd8633193263ecb6a3e"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "over 21 million messages of gratitude make a tall tower. thanks to everyone who helped stack it up.",
-      "url": "https://www.youtube.com/shorts/93msxnfbzAs",
-      "published": "2026-12-01",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "0c3879e3ca28f73717807a51"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Cframe knowers and or math enjoyers, help me please",
-      "url": "https://devforum.roblox.com/t/cframe-knowers-and-or-math-enjoyers-help-me-please/5010844",
-      "published": "2026-12-01",
-      "excerpt": "Okay, so – to clarify – I’m working on a game with movement that allows the player to walk up and down walls and ceilings, and I had some help on a previous post with the calculations for the player’s Move Direction (so the player Isn’t locked onto the X and Z axis). PROBLEM IS that – because I didn",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/cframe-knowers-and-or-math-enjoyers-help-me-please/5010844.rss",
-      "id": "099b5d91c6de44eb5870aa12"
     }
   ]
 }

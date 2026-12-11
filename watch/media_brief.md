@@ -7,12 +7,10 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Can’t scroll far enough in the mobile Avatar Editor to select R6./R15](https://devforum.roblox.com/t/can%E2%80%99t-scroll-far-enough-in-the-mobile-avatar-editor-to-select-r6r15/5026890)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Im unable to scroll all the way down in order to switch my avatar from r6 to r15. 2 posts - 2 participants Read full topic
-- **[Community and experience stolen after account compromise - Ticket 190035551](https://devforum.roblox.com/t/community-and-experience-stolen-after-account-compromise-ticket-190035551/5026870)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Hi everyone, My account QriosiT (User ID 72727793) was compromised early on December 11, 2026 (PHT). I’ve recovered and secured it, but the attacker used it to take my community and my main experience, and they are still selling gamepasses 
-- **[ThumbnailConfiguration not being applied, now uses "Thumbnail Orientation" and is incorrect](https://devforum.roblox.com/t/thumbnailconfiguration-not-being-applied-now-uses-thumbnail-orientation-and-is-incorrect/5026894)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: When uploading a new accessory to Roblox with a ThumbnailConfiguration, it displays correctly until the accessories asset category is selected, in which a new tab called Thumbnail Orientation shows up, and I’m only able to select from the s
+- **[Emerald Voxel Plugin - Free & Supporter editions](https://devforum.roblox.com/t/emerald-voxel-plugin-free-supporter-editions/5026944)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Hi all! I have just released a little voxel editor tool and thought I should share it here. Create voxel models block by block to more easily prototype and explore game ideas. While editing, the blocks will be separate but when you hit done
+- **[Experience randomly hit with reduced exposure flag without any transparency as to what content is restricted (Universe ID: 10780674233)](https://devforum.roblox.com/t/experience-randomly-hit-with-reduced-exposure-flag-without-any-transparency-as-to-what-content-is-restricted-universe-id-10780674233/5026932)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: An experience I heavily develop for (ID: 10780674233) was recently slapped with a reduced exposure flag shortly after I had reverted it’s name back to normal and given a Holiday-themed icon as we have a special Holiday event in the works in
 
 ---
 
