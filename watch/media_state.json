@@ -1,13 +1,5 @@
 {
   "seen": [
-    "1157bfe44bd06a3de1bd88d1",
-    "ac05e42bb23e405e0cf2dbb2",
-    "05d0254afc58fe061ba3f2b3",
-    "9fc9e7a4541fead1fe1d28df",
-    "64cfd1aa80b5fe82f61b668d",
-    "2dea4cd90549453adfa69673",
-    "249504d0312702056da795e4",
-    "4f1d4056fa1ec60a1616707e",
     "92c0a6b7c0321e4293a85467",
     "3171f8be6885b3ccf147e32d",
     "e7a6da93176dce6d94e27cf4",
@@ -3999,9 +3991,101 @@
     "86a79dea96436c20e0d52cda",
     "3fd6068cd6b6e9ae194fc778",
     "8120e40604c1a2ae0d0edd83",
-    "7d26ae858c68a3901c8ba9f6"
+    "7d26ae858c68a3901c8ba9f6",
+    "41fa52109032c4a55f5cb0d3",
+    "8814fe8eea4801cb9ebf8a54",
+    "98bcdcf78d735687b7705e2b",
+    "4b3e16d35fdc67976497f6b3",
+    "e49ef9c30fa14e346d7ceef5",
+    "d252115fc4dcf6a8a061f139",
+    "7a875e062546db8c03fd12d6",
+    "6e86ae18608efa8a20372f5b"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Inside Roblox Warp: the UV distortion maths behind Base Warp Strength",
+      "url": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660",
+      "published": "2026-12-11",
+      "excerpt": "Hey everyone! I wanted to know the exact formula Roblox uses for Warp, the UV distortion behind ParticleEmitter’s warp texture feature. It’s not in the docs, so.. It started with one small thing that didn’t make sense. The rule: the Red channel of a warp texture moves things left and right, and the ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660.rss",
+      "id": "e49ef9c30fa14e346d7ceef5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Potential False Positive in Sexual Content Moderation – Normal Animal Gameplay",
+      "url": "https://devforum.roblox.com/t/potential-false-positive-in-sexual-content-moderation-%E2%80%93-normal-animal-gameplay/5026654",
+      "published": "2026-12-11",
+      "excerpt": "I am experiencing a potential false positive in Roblox’s moderation system. On December 10, 2026, I received a warning for “Romance or Sexual Content” while playing and testing my own experience, +1 Animal Leveling. The experience is a simulator focused on training, fighting animal bosses, and colle",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/potential-false-positive-in-sexual-content-moderation-%E2%80%93-normal-animal-gameplay/5026654.rss",
+      "id": "d252115fc4dcf6a8a061f139"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "SurfaceGUI doesn't become invisible?",
+      "url": "https://devforum.roblox.com/t/surfacegui-doesnt-become-invisible/5026677",
+      "published": "2026-12-11",
+      "excerpt": "Hello, I’m working on a computer that activates when you sit on a seat. Upon sitting on that seat, a remote event will fire making the a frame in the SurfaceGui of the computer only visible to the player, and when the player gets out of the seat, the frame in the SurfaceGui will become invisible. Th",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/surfacegui-doesnt-become-invisible/5026677.rss",
+      "id": "98bcdcf78d735687b7705e2b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Kids & Select Final Review Stuck for Over a Week After Content Maturity Questionnaire Resubmission",
+      "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-over-a-week-after-content-maturity-questionnaire-resubmission/5026680",
+      "published": "2026-12-11",
+      "excerpt": "My experience, Ragdoll Powers, has been stuck in the final review process for over a week despite meeting all displayed eligibility requirements for Kids and Select audiences. The initial final review remained pending for over 96 hours, exceeding the stated timeframe of up to 48 hours. After contact",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-over-a-week-after-content-maturity-questionnaire-resubmission/5026680.rss",
+      "id": "8814fe8eea4801cb9ebf8a54"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Can a moderated experience be reviewed again or republished after removing violating content?",
+      "url": "https://devforum.roblox.com/t/can-a-moderated-experience-be-reviewed-again-or-republished-after-removing-violating-content/5026646",
+      "published": "2026-12-11",
+      "excerpt": "1. What do you want to achieve? I would like to have our updated experience manually reviewed for reinstatement or receive clarification on whether we can republish a corrected version of the experience. 2. What is the issue? Our experience, Defeat Ragdolls for Powers, was recently taken down for Vi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/can-a-moderated-experience-be-reviewed-again-or-republished-after-removing-violating-content/5026646.rss",
+      "id": "7a875e062546db8c03fd12d6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "New HUD system - seeking feedback",
+      "url": "https://devforum.roblox.com/t/new-hud-system-seeking-feedback/5026671",
+      "published": "2026-12-11",
+      "excerpt": "I was working on this Kiroshi optics/dead space-inspired HUD for this futsal game I’ve been solo devving for a couple of months now. In the video I showcase the new HUD as well as the boot sequence (wip). the hud features fully customizable 14 segment display modules. I also show the 2k style icon p",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/new-hud-system-seeking-feedback/5026671.rss",
+      "id": "4b3e16d35fdc67976497f6b3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "103 images rejected by moderation on account \"somecrets\" while identical images were approved",
+      "url": "https://devforum.roblox.com/t/103-images-rejected-by-moderation-on-account-somecrets-while-identical-images-were-approved/5026684",
+      "published": "2026-12-11",
+      "excerpt": "Account: somecrets (User ID 11681446075) Between December 4 and December 6, 2026, I uploaded 389 images to my account. 103 of them were rejected by moderation and now show a warning icon in Creator Hub > Creations > Development Items > Images. The other 286 images, uploaded the same days, were appro",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/103-images-rejected-by-moderation-on-account-somecrets-while-identical-images-were-approved/5026684.rss",
+      "id": "41fa52109032c4a55f5cb0d3"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4492,6 +4576,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/support-for-noisy-terrain/5026437.rss",
       "id": "6f0c00c9725f35ddc750bca1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "The email for 'W-8BEN form will expire in X days', still sending after resubmitting tax form. Also uses out-of-date information",
+      "url": "https://devforum.roblox.com/t/the-email-for-w-8ben-form-will-expire-in-x-days-still-sending-after-resubmitting-tax-form-also-uses-out-of-date-information/5026603",
+      "published": "2026-12-10",
+      "excerpt": "As seen in the email above, I keep getting these emails to update my W-8BEN form, however, i already did via the tax page on the creator hub. Also, the instructions for updating the form simply takes you to tipalti, however; Following the steps in the email is impossible as there is literally no “re",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/the-email-for-w-8ben-form-will-expire-in-x-days-still-sending-after-resubmitting-tax-form-also-uses-out-of-date-information/5026603.rss",
+      "id": "6e86ae18608efa8a20372f5b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -5465,10 +5561,10 @@
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
-      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Roblox - TikTok",
+      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | roblox - TikTok",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCQ2E0THpZOWJEZ1ZuR1FwU3FIMFpXTWo4dVNwcjl2WFU5SDYxWDBUaVpYOWlXb0FJR29NTFJ2UVdRQk4wcmo3UDhRUFN2U0QwcHhteXNGSk1LTG5keWZNMVlGU1pTZzNKZFJaMg?oc=5",
       "published": "2026-12-09",
-      "excerpt": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Roblox TikTok",
+      "excerpt": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | roblox TikTok",
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "141ce1002f9ce9dcc3fee5ba"
@@ -11078,102 +11174,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/mouse-leave-fires-only-when-the-cursor-is-far-from-the-surfacegui/5009649.rss",
       "id": "e44e80cdc9b48a5ab83a9b7c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Home Recommendations Dropped by 72% After a Two-Day Ban",
-      "url": "https://devforum.roblox.com/t/home-recommendations-dropped-by-72-after-a-two-day-ban/5009621",
-      "published": "2026-11-30",
-      "excerpt": "Our experience was banned from October 12–14 due to an asset name. We removed the asset, and the ban was lifted. However, our home recommendation exposure dropped significantly and remains well below its previous levels, even after several recommendation signals recovered or exceeded their pre-ban a",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/home-recommendations-dropped-by-72-after-a-two-day-ban/5009621.rss",
-      "id": "e0401e4ac64a5753f62b639b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "workspace.ReplicationFrequency and workspace.ReplicationThroughput are completely missing from Documentation",
-      "url": "https://devforum.roblox.com/t/workspacereplicationfrequency-and-workspacereplicationthroughput-are-completely-missing-from-documentation/5010455",
-      "published": "2026-11-30",
-      "excerpt": "Missing links: https://create.roblox.com/docs/reference/engine/classes/Workspace#ReplicationFrequency and https://create.roblox.com/docs/reference/engine/classes/Workspace#ReplicationThroughput In the 742 release notes it states, “When Workspace.NextGenerationReplication is enabled (Server Authority",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/workspacereplicationfrequency-and-workspacereplicationthroughput-are-completely-missing-from-documentation/5010455.rss",
-      "id": "d75ef90f5dcc308985a3a9ef"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[% / Volunteer] Looking for R15 Animator, VFX Artist and builder for a multiverse JoJo stand/spec game",
-      "url": "https://devforum.roblox.com/t/volunteer-looking-for-r15-animator-vfx-artist-and-builder-for-a-multiverse-jojo-standspec-game/5009838",
-      "published": "2026-11-30",
-      "excerpt": "About The Project: This game is meant to be a remaster/iteration of those old A Bizzare Day Modded-like games around 2020 (especially a game called Extraordinary Adventure). But, with advanced modern features and is built from scratch instead of copying, see these below. Game has complete design doc",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/volunteer-looking-for-r15-animator-vfx-artist-and-builder-for-a-multiverse-jojo-standspec-game/5009838.rss",
-      "id": "d73d319c1daed9235496f31a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Moderation Systems Falsely Terminating Users",
-      "url": "https://devforum.roblox.com/t/moderation-systems-falsely-terminating-users/5010623",
-      "published": "2026-11-30",
-      "excerpt": "On October 28th of 2026 my account (@ FIorilegia | User ID: 105243084 ) was permanently terminated on Roblox by automated systems I believe to have been falsely terminated, especially after reviewing crucial chatlog evidence. I believe this bug may be happening due to the unfiltered private chat bet",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/moderation-systems-falsely-terminating-users/5010623.rss",
-      "id": "c6d0fbc9a688a3c44fda91e9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Dynamic Resolution Scaling Pixels",
-      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels/5010086",
-      "published": "2026-11-30",
-      "excerpt": "Description Few weeks ago or something, I couldn’t tell if I was going crazy but it looks like Roblox released some sort of dynamic resolution scaling that downscales some portions of the 3D World Rendering Viewport so it is less sharp. This is even present in Studio, and how do you even turn it off",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels/5010086.rss",
-      "id": "c27d77debb927d7cf0c0765d"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "THIS Is Why Claude Makes Your Roblox Game Look Like AI Slop - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YU3pXYjlEMmszeml6OTlTelBCcmxmc2xmN0NWUlkzRzVJU2hGUDhUOWlsUnVfakRPZURBZ0paWS1kWEVNNnREYU8xVXJOR01Wc25ZU01R?oc=5",
-      "published": "2026-11-30",
-      "excerpt": "THIS Is Why Claude Makes Your Roblox Game Look Like AI Slop YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "bdffd19f94c03b73cdf255df"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Top bar never shows on iOS",
-      "url": "https://devforum.roblox.com/t/top-bar-never-shows-on-ios/5010419",
-      "published": "2026-11-30",
-      "excerpt": "Sometimes when I join a game on iPhone the top bar never shows after I joined the game. I am not sure if this can happen on other platforms but I know it is a iOS bug. Expected behavior The top bar should show once you join the game so that you can access chat, leave the game, etc. 1 post - 1 partic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/top-bar-never-shows-on-ios/5010419.rss",
-      "id": "b250abc15614c3b7cd11eda6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "CurveAnimation with only a Rotation curve halves another AnimationTrack's translation",
-      "url": "https://devforum.roblox.com/t/curveanimation-with-only-a-rotation-curve-halves-another-animationtracks-translation/5010323",
-      "published": "2026-11-30",
-      "excerpt": "Summary CurveAnimation tracks handle missing Position and Rotation channels asymmetrically during multi-track blending: A CurveAnimation joint folder containing only a Position curve ( Vector3Curve ) leaves rotation completely untouched for other playing AnimationTrack s. A CurveAnimation joint fold",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/curveanimation-with-only-a-rotation-curve-halves-another-animationtracks-translation/5010323.rss",
-      "id": "adb9f34b2ca1d3f58a4cf06d"
     }
   ]
 }

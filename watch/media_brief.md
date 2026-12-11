@@ -5,23 +5,24 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[How to make a game with AI. Claude Fable 5.2 & Opus 5.5 - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CTzhLRjg5ZXBIaVBqQ1Jpd08tZHgzM0tSUHJFX05tdTZZd0FJRGxJRGdsanRybGMzZV9fSklmbVBoc1RMUUQ0MmtUYV9PQTRwdTI0bXVB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-25
-  - Feed excerpt: How to make a game with AI. Claude Fable 5.2 & Opus 5.5 YouTube
-
 ## Roblox Updates
 
-- **[The email for 'W-8BEN form will expire in X days', uses out-of-date information and is not helpful](https://devforum.roblox.com/t/the-email-for-w-8ben-form-will-expire-in-x-days-uses-out-of-date-information-and-is-not-helpful/5026603)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: As seen in the email above, the instructions for updating the W-8BEN form simply takes you to tipalti, however; Following the steps in the email is impossible as there is literally no “resubmit form” or “update form” button on the Tipalti w
-- **[\[LF Investor\] Pizza Panic! — Playable Arcade Restaurant Tycoon \| ragequit softworks](https://devforum.roblox.com/t/lf-investor-pizza-panic-%E2%80%94-playable-arcade-restaurant-tycoon-ragequit-softworks/5026576)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: Pizza Panic! — Playable Arcade Restaurant Tycoon \| ragequit softworks Playable Alpha: Pizza Panic! \| Play on Roblox Studio: ragequit softworks Contact: Discord: @eszn About the Project Pizza Panic! is a fast-paced, mobile-inspired isometric
-- **[Would you keep playing Player Danger after the first five minutes?](https://devforum.roblox.com/t/would-you-keep-playing-player-danger-after-the-first-five-minutes/5026589)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: Hey, I’m trying to figure out why people leave Player Danger before they finish the tutorial. I’ve played it so many times myself that I already know what to do, so I’d really like to hear from someone going in blind. If you’ve never played
-- **["Watch" was translated quite wrong into Dutch](https://devforum.roblox.com/t/watch-was-translated-quite-wrong-into-dutch/5026599)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: Due to ROBLOX it’s (notable) AI translation of Studio into Dutch, Watch (In the Scripts menu) was mistranslated into “Horloge”. (Please, just hire Dutch translators for this instead of letting a automatic translator do this. Prevents some e
-- **[Parts of SLIM LODs are visible while standing on top of them, and have part offsets](https://devforum.roblox.com/t/parts-of-slim-lods-are-visible-while-standing-on-top-of-them-and-have-part-offsets/5026602)** · Roblox Developer Forum latest · 2026-12-10
-  - Feed excerpt: I have chunks of the world’s part terrain broken into models so that they can LOD and be shown at a distance. They’re using SLIM. Many of them seem to have offset pieces which are visible from a distance as seams. When the client is right u
+- **[The email for 'W-8BEN form will expire in X days', still sending after resubmitting tax form. Also uses out-of-date information](https://devforum.roblox.com/t/the-email-for-w-8ben-form-will-expire-in-x-days-still-sending-after-resubmitting-tax-form-also-uses-out-of-date-information/5026603)** · Roblox Developer Forum latest · 2026-12-10
+  - Feed excerpt: As seen in the email above, I keep getting these emails to update my W-8BEN form, however, i already did via the tax page on the creator hub. Also, the instructions for updating the form simply takes you to tipalti, however; Following the s
+- **[103 images rejected by moderation on account "somecrets" while identical images were approved](https://devforum.roblox.com/t/103-images-rejected-by-moderation-on-account-somecrets-while-identical-images-were-approved/5026684)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Account: somecrets (User ID 11681446075) Between December 4 and December 6, 2026, I uploaded 389 images to my account. 103 of them were rejected by moderation and now show a warning icon in Creator Hub > Creations > Development Items > Imag
+- **[Can a moderated experience be reviewed again or republished after removing violating content?](https://devforum.roblox.com/t/can-a-moderated-experience-be-reviewed-again-or-republished-after-removing-violating-content/5026646)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: 1. What do you want to achieve? I would like to have our updated experience manually reviewed for reinstatement or receive clarification on whether we can republish a corrected version of the experience. 2. What is the issue? Our experience
+- **[Inside Roblox Warp: the UV distortion maths behind Base Warp Strength](https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Hey everyone! I wanted to know the exact formula Roblox uses for Warp, the UV distortion behind ParticleEmitter’s warp texture feature. It’s not in the docs, so.. It started with one small thing that didn’t make sense. The rule: the Red cha
+- **[Kids & Select Final Review Stuck for Over a Week After Content Maturity Questionnaire Resubmission](https://devforum.roblox.com/t/kids-select-final-review-stuck-for-over-a-week-after-content-maturity-questionnaire-resubmission/5026680)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: My experience, Ragdoll Powers, has been stuck in the final review process for over a week despite meeting all displayed eligibility requirements for Kids and Select audiences. The initial final review remained pending for over 96 hours, exc
+- **[New HUD system - seeking feedback](https://devforum.roblox.com/t/new-hud-system-seeking-feedback/5026671)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: I was working on this Kiroshi optics/dead space-inspired HUD for this futsal game I’ve been solo devving for a couple of months now. In the video I showcase the new HUD as well as the boot sequence (wip). the hud features fully customizable
+- **[Potential False Positive in Sexual Content Moderation – Normal Animal Gameplay](https://devforum.roblox.com/t/potential-false-positive-in-sexual-content-moderation-%E2%80%93-normal-animal-gameplay/5026654)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: I am experiencing a potential false positive in Roblox’s moderation system. On December 10, 2026, I received a warning for “Romance or Sexual Content” while playing and testing my own experience, +1 Animal Leveling. The experience is a simu
+- **[SurfaceGUI doesn't become invisible?](https://devforum.roblox.com/t/surfacegui-doesnt-become-invisible/5026677)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Hello, I’m working on a computer that activates when you sit on a seat. Upon sitting on that seat, a remote event will fire making the a frame in the SurfaceGui of the computer only visible to the player, and when the player gets out of the
 
 ---
 

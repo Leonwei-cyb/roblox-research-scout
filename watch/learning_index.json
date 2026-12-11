@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 591,
+  "unique_posts": 590,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -244,20 +244,6 @@
         "player feedback and marketing"
       ],
       "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5009838:1",
-      "url": "https://devforum.roblox.com/t/volunteer-looking-for-r15-animator-vfx-artist-and-builder-for-a-multiverse-jojo-standspec-game/5009838",
-      "title": "[% / Volunteer] Looking for R15 Animator, VFX Artist and builder for a multiverse JoJo stand/spec game",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "animation and audio"
-      ],
-      "score": 8,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -529,6 +515,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026671:1",
+      "url": "https://devforum.roblox.com/t/new-hud-system-seeking-feedback/5026671",
+      "title": "New HUD system - seeking feedback",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "player feedback and marketing"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5011274:1",
       "url": "https://devforum.roblox.com/t/roblox-creator-dashboard-mobile-app/5011274",
       "title": "Roblox Creator Dashboard Mobile App",
@@ -730,20 +730,6 @@
         "building and purchases"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010323:1",
-      "url": "https://devforum.roblox.com/t/curveanimation-with-only-a-rotation-curve-halves-another-animationtracks-translation/5010323",
-      "title": "CurveAnimation with only a Rotation curve halves another AnimationTrack's translation",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "animation and audio"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -2999,23 +2985,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5009641:1",
-      "url": "https://devforum.roblox.com/t/lead-modeller-in-nexa-works-train-sim-for-hire/5009641",
-      "title": "Lead Modeller in Nexa Works Train Sim For Hire!",
+      "key": "devforum:5026680:1",
+      "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-over-a-week-after-content-maturity-questionnaire-resubmission/5026680",
+      "title": "Kids & Select Final Review Stuck for Over a Week After Content Maturity Questionnaire Resubmission",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
+      "published": "2026-12-11",
       "kind": "devforum",
       "signals": [
-        "world and visual design",
-        "tools and performance"
+        "player feedback and marketing"
       ],
-      "score": 4,
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5010086:1",
-      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-pixels/5010086",
-      "title": "Dynamic Resolution Scaling Pixels",
+      "key": "devforum:5009641:1",
+      "url": "https://devforum.roblox.com/t/lead-modeller-in-nexa-works-train-sim-for-hire/5009641",
+      "title": "Lead Modeller in Nexa Works Train Sim For Hire!",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
@@ -3700,32 +3685,6 @@
       "key": "devforum:5010321:1",
       "url": "https://devforum.roblox.com/t/setting-collisionfidelity-tunable-and-collisionprecision-in-the-same-frame-overwrites-collisionprecision-a-frame-later/5010321",
       "title": "Setting CollisionFidelity = Tunable and CollisionPrecision in the same frame overwrites CollisionPrecision a frame later",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010419:1",
-      "url": "https://devforum.roblox.com/t/top-bar-never-shows-on-ios/5010419",
-      "title": "Top bar never shows on iOS",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010455:1",
-      "url": "https://devforum.roblox.com/t/workspacereplicationfrequency-and-workspacereplicationthroughput-are-completely-missing-from-documentation/5010455",
-      "title": "workspace.ReplicationFrequency and workspace.ReplicationThroughput are completely missing from Documentation",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
@@ -5023,14 +4982,29 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5009621:1",
-      "url": "https://devforum.roblox.com/t/home-recommendations-dropped-by-72-after-a-two-day-ban/5009621",
-      "title": "Home Recommendations Dropped by 72% After a Two-Day Ban",
+      "key": "devforum:5026654:1",
+      "url": "https://devforum.roblox.com/t/potential-false-positive-in-sexual-content-moderation-%E2%80%93-normal-animal-gameplay/5026654",
+      "title": "Potential False Positive in Sexual Content Moderation – Normal Animal Gameplay",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
+      "published": "2026-12-11",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026677:1",
+      "url": "https://devforum.roblox.com/t/surfacegui-doesnt-become-invisible/5026677",
+      "title": "SurfaceGUI doesn't become invisible?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5048,17 +5022,6 @@
       "key": "devforum:5010510:1",
       "url": "https://devforum.roblox.com/t/the-december-giftcard-items-not-uploaded/5010510",
       "title": "The December Giftcard Items Not Uploaded!",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010623:1",
-      "url": "https://devforum.roblox.com/t/moderation-systems-falsely-terminating-users/5010623",
-      "title": "Moderation Systems Falsely Terminating Users",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
@@ -6871,6 +6834,39 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026646:1",
+      "url": "https://devforum.roblox.com/t/can-a-moderated-experience-be-reviewed-again-or-republished-after-removing-violating-content/5026646",
+      "title": "Can a moderated experience be reviewed again or republished after removing violating content?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026660:1",
+      "url": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660",
+      "title": "Inside Roblox Warp: the UV distortion maths behind Base Warp Strength",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026684:1",
+      "url": "https://devforum.roblox.com/t/103-images-rejected-by-moderation-on-account-somecrets-while-identical-images-were-approved/5026684",
+      "title": "103 images rejected by moderation on account \"somecrets\" while identical images were approved",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -7184,17 +7180,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9YU3pXYjlEMmszeml6OTlTelBCcmxmc2xmN0NWUlkzRzVJU2hGUDhUOWlsUnVfakRPZURBZ0paWS1kWEVNNnREYU8xVXJOR01Wc25ZU01R",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YU3pXYjlEMmszeml6OTlTelBCcmxmc2xmN0NWUlkzRzVJU2hGUDhUOWlsUnVfakRPZURBZ0paWS1kWEVNNnREYU8xVXJOR01Wc25ZU01R?oc=5",
-      "title": "THIS Is Why Claude Makes Your Roblox Game Look Like AI Slop - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-11-30",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9kREFseC1jSTVDdFVzdTNGaDdYOXBMbFJVVjdKemhheE1tNmg1OXU2bzJFOVRFUGFEYS02Zm8zbFFVMVNIWTl5Z3J0VzVMeFR5SksybE53",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kREFseC1jSTVDdFVzdTNGaDdYOXBMbFJVVjdKemhheE1tNmg1OXU2bzJFOVRFUGFEYS02Zm8zbFFVMVNIWTl5Z3J0VzVMeFR5SksybE53?oc=5",
       "title": "How to Make a Roblox Game with AI (Roblox Studio New Plugin) - YouTube",
@@ -7388,7 +7373,7 @@
     {
       "key": "news.google.com/rss/articles/CBMibEFVX3lxTFBCQ2E0THpZOWJEZ1ZuR1FwU3FIMFpXTWo4dVNwcjl2WFU5SDYxWDBUaVpYOWlXb0FJR29NTFJ2UVdRQk4wcmo3UDhRUFN2U0QwcHhteXNGSk1LTG5keWZNMVlGU1pTZzNKZFJaMg",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCQ2E0THpZOWJEZ1ZuR1FwU3FIMFpXTWo4dVNwcjl2WFU5SDYxWDBUaVpYOWlXb0FJR29NTFJ2UVdRQk4wcmo3UDhRUFN2U0QwcHhteXNGSk1LTG5keWZNMVlGU1pTZzNKZFJaMg?oc=5",
-      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Roblox - TikTok",
+      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | roblox - TikTok",
       "source": "brock-tiktok",
       "published": "2026-12-09",
       "kind": "index-only",

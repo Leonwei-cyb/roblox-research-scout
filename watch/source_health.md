@@ -15,7 +15,7 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 - roblox-news: 0
 - roblox-dev-scripts: 0
 - automation: 2
-- x-ui: 3
+- x-ui: 2
 - brock-tiktok: 9
 - brock-x: 0
 - roblox-animation-showcases: 0

@@ -11,7 +11,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## UI / menus / effects
 
-- **[Is there any way to blend tool animations with walk animations?](https://devforum.roblox.com/t/is-there-any-way-to-blend-tool-animations-with-walk-animations/5025328)** — Public text/page, video not confirmed
+- **[New HUD system - seeking feedback](https://devforum.roblox.com/t/new-hud-system-seeking-feedback/5026671)** — Public text/page, video not confirmed
 - **[\[Studio Beta\] UIBlur](https://devforum.roblox.com/t/studio-beta-uiblur/5025072)** — Public text/page, video not confirmed
 
 ## 3D / models / environments
