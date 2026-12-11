@@ -11,7 +11,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## UI / menus / effects
 
-- **[How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206)** — Public text/page, video not confirmed
+- **[Severe UI freeze, unresponsive File menu, and GPU driver crash when opening 2 Studio tabs/sessions (Acer Aspire A315-41 / AMD Radeon Vega)](https://devforum.roblox.com/t/severe-ui-freeze-unresponsive-file-menu-and-gpu-driver-crash-when-opening-2-studio-tabssessions-acer-aspire-a315-41-amd-radeon-vega/5027304)** — Public text/page, video not confirmed
 - **[\[Studio Beta\] UIBlur](https://devforum.roblox.com/t/studio-beta-uiblur/5025072)** — Public text/page, video not confirmed
 
 ## 3D / models / environments

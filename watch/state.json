@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "60c5be488794b0b88473ba56ddf8653690572753",
+      "head": "06f442e9ebf1cea901a420b6ea7b09e4fb34073c",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.345",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "d05c4112532ecc0508ffacf749ec8cf7c91f7016",
-      "head_subject": "Settings - A proxy or browser saved before the private address limit was refused at check time without the settings page saying so, the settings page now warns about it by name (GH",
+      "head": "74392c969936ae191e85cedfefc3969d4e56d3d1",
+      "head_subject": "Plugins - Settings Info tab points to the plugin list, and PLUGIN_README refers to changedetection.io/plugins (#4946)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.2",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2",
@@ -132,8 +132,8 @@
       "head": "41f5fe100f885aee7cf57b4b88292525d1e1739a",
       "head_subject": "Merge pull request #20368 from ollama/api_error_docs_improvement",
       "name": "ollama/ollama",
-      "release_tag": "v0.40.21",
-      "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "release_tag": "v0.40.22",
+      "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
       "url": "https://github.com/ollama/ollama"
     }
   },
@@ -267,6 +267,7 @@
     "hope1026/weppy-roblox-mcp",
     "huginn/huginn",
     "huytran1120/vie-agentic-skills",
+    "inspectsoftware/RoALT",
     "isaiahagi/roblox-ai",
     "ivar-anon/roblox-dev",
     "iwankh/Roblox-Utility-Vault",

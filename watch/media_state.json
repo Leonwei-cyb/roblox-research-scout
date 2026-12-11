@@ -1,9 +1,5 @@
 {
   "seen": [
-    "e53f561d28163c4a5619f476",
-    "695cab33b2779df16c2bdfbe",
-    "ea02ab3b68bcb0a5b0da2fda",
-    "ebd32ae4228a5a9ef6b2fb75",
     "b5c9ec5d1b5f2dcc838e4e02",
     "5ca45b8bc084728c93b71b9c",
     "201ca5af2d319478857db76d",
@@ -3999,7 +3995,11 @@
     "97ed2e0ae1323f242ebbc3cf",
     "20a82c3432bb7a07e182d00b",
     "f60b70de5b10d82452a08e92",
-    "4f87b46d742787394a3e03a3"
+    "4f87b46d742787394a3e03a3",
+    "1869124f69b5e5333ad15e15",
+    "57d6fd4eef05c389ddfa63e7",
+    "430f755b5ef19532888baddd",
+    "7d652fc196c079deea48396b"
   ],
   "items": [
     {
@@ -4198,6 +4198,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Severe UI freeze, unresponsive File menu, and GPU driver crash when opening 2 Studio tabs/sessions (Acer Aspire A315-41 / AMD Radeon Vega)",
+      "url": "https://devforum.roblox.com/t/severe-ui-freeze-unresponsive-file-menu-and-gpu-driver-crash-when-opening-2-studio-tabssessions-acer-aspire-a315-41-amd-radeon-vega/5027304",
+      "published": "2026-12-11",
+      "excerpt": "After updating to the December 2026 Roblox Studio build, most of the top ribbon and dropdown UI (including the File menu) becomes completely unresponsive on my Acer Aspire A315-41, while keyboard shortcuts like Ctrl + S still execute in the background. Opening a second Roblox Studio tab or session c",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/severe-ui-freeze-unresponsive-file-menu-and-gpu-driver-crash-when-opening-2-studio-tabssessions-acer-aspire-a315-41-amd-radeon-vega/5027304.rss",
+      "id": "7d652fc196c079deea48396b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Can a moderated experience be reviewed again or republished after removing violating content?",
       "url": "https://devforum.roblox.com/t/can-a-moderated-experience-be-reviewed-again-or-republished-after-removing-violating-content/5026646",
       "published": "2026-12-11",
@@ -4245,6 +4257,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roblox Studio Constant Crashing",
+      "url": "https://devforum.roblox.com/t/roblox-studio-constant-crashing/5027357",
+      "published": "2026-12-11",
+      "excerpt": "So after I downloaded Roblox Studio, the first session I open up is very smooth, but the next session I open up becomes very laggy. After getting laggy, opening Roblox Studio is a nightmare because it freezes just after 3 seconds of opening so. My specs are fine as it is NVIDIA RTX 5060, i7 13th gen",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-studio-constant-crashing/5027357.rss",
+      "id": "57d6fd4eef05c389ddfa63e7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Type is not a type in Luau",
       "url": "https://devforum.roblox.com/t/type-is-not-a-type-in-luau/5027245",
       "published": "2026-12-11",
@@ -4264,6 +4288,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/new-hud-system-seeking-feedback/5026671.rss",
       "id": "4b3e16d35fdc67976497f6b3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Game removed with zero notice to the owner, and Support is unresponsive",
+      "url": "https://devforum.roblox.com/t/game-removed-with-zero-notice-to-the-owner-and-support-is-unresponsive/5027349",
+      "published": "2026-12-11",
+      "excerpt": "Our game was removed from the platform with zero notice. The owner was never told why: there’s been no email, inbox message or ban note, and View violation just opens an Issues & appeals page that says “No issues found”. We’ve been contacting Support for days and have only had automated or unrelated",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/game-removed-with-zero-notice-to-the-owner-and-support-is-unresponsive/5027349.rss",
+      "id": "430f755b5ef19532888baddd"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4300,6 +4336,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-to-make-anime-skyboxes/5027261.rss",
       "id": "20a82c3432bb7a07e182d00b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Looking for R15 animator",
+      "url": "https://devforum.roblox.com/t/looking-for-r15-animator/5027360",
+      "published": "2026-12-11",
+      "excerpt": "Hello! I’m looking for an animator who can animate in R15 for my game. The things that I want for animations are mostly animations for the zombies, like the walking, idle, attack animation, etc. But it might also include guns or weapon animations too! If you’re interested, please contact me here on ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/looking-for-r15-animator/5027360.rss",
+      "id": "1869124f69b5e5333ad15e15"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11126,54 +11174,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/action-required-avatar-joint-upgrade-on-february-18/5011479.rss",
       "id": "4fe915d407775cf75b05138c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Marketplace search returns irrelevant results when using sort filters",
-      "url": "https://devforum.roblox.com/t/marketplace-search-returns-irrelevant-results-when-using-sort-filters/5011026",
-      "published": "2026-12-01",
-      "excerpt": "Browser information: bug happens on both chrome 158 and edge 158 for me Additional info: only affects certain words When applying any sort other than “relevant” and searching for a term, the results aren’t relevant. It happens for the word “hime” or “shoujo”, there could be other words affected, the",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/marketplace-search-returns-irrelevant-results-when-using-sort-filters/5011026.rss",
-      "id": "4d8106cb2e88d84045823299"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "FULL AI GUIDE to make a ROBLOX game or ANY GAME (no experience needed) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tZmFyV29LVndDLVBVZ1YwRFVRVzRwZWlDdHkyN0NFX3J1eG00RHJXR09fRlQ4WHR6UGhOTGRfMEt0emZ6WE9vRk1ZVmZGdmZvelF6MDlR?oc=5",
-      "published": "2026-12-01",
-      "excerpt": "FULL AI GUIDE to make a ROBLOX game or ANY GAME (no experience needed) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "4d093936781343e118f82e30"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Free Plugin] Pixel Perfect Lite | Measure, snap, and panning right on the canvas",
-      "url": "https://devforum.roblox.com/t/free-plugin-pixel-perfect-lite-measure-snap-and-panning-right-on-the-canvas/5010687",
-      "published": "2026-12-01",
-      "excerpt": "# #Pixel Perfect Lite: UI design tools Pixel Perfect Lite is the free version of Pixel Perfect . It puts real pixel distances on the canvas, selects exactly what you click and snaps your UI into place. No setup, no panels to learn: turn on Pixel Select and start moving things. Get it free on the Cre",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-plugin-pixel-perfect-lite-measure-snap-and-panning-right-on-the-canvas/5010687.rss",
-      "id": "48944b7aadbe2f6cdaae7c06"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Server Authority] Character repeatedly corrected/shoved and phantom jump inputs on mobile, until a camera input is given",
-      "url": "https://devforum.roblox.com/t/server-authority-character-repeatedly-correctedshoved-and-phantom-jump-inputs-on-mobile-until-a-camera-input-is-given/5010795",
-      "published": "2026-12-01",
-      "excerpt": "My game uses server authority (Workspace.AuthorityMode = Server). In live servers, the local player’s character gets stuck in a correction loop (shoved/rubber banded around the map from ordinary movement). In happens on and off throughout a session, not only right at joining. Environment: Live serve",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/server-authority-character-repeatedly-correctedshoved-and-phantom-jump-inputs-on-mobile-until-a-camera-input-is-given/5010795.rss",
-      "id": "4050c03f27b8ce2289339dc9"
     }
   ]
 }

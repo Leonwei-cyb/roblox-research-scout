@@ -19,22 +19,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5010795:1",
-      "url": "https://devforum.roblox.com/t/server-authority-character-repeatedly-correctedshoved-and-phantom-jump-inputs-on-mobile-until-a-camera-input-is-given/5010795",
-      "title": "[Server Authority] Character repeatedly corrected/shoved and phantom jump inputs on mobile, until a camera input is given",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "world and visual design",
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 10,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5012654:1",
       "url": "https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654",
       "title": "[Studio Beta] AnimatedImage: Bring Your 2D Animations to Roblox",
@@ -256,6 +240,21 @@
       "signals": [
         "economy and income",
         "animation and audio",
+        "tools and performance"
+      ],
+      "score": 9,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027304:1",
+      "url": "https://devforum.roblox.com/t/severe-ui-freeze-unresponsive-file-menu-and-gpu-driver-crash-when-opening-2-studio-tabssessions-acer-aspire-a315-41-amd-radeon-vega/5027304",
+      "title": "Severe UI freeze, unresponsive File menu, and GPU driver crash when opening 2 Studio tabs/sessions (Acer Aspire A315-41 / AMD Radeon Vega)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "UI and menus",
         "tools and performance"
       ],
       "score": 9,
@@ -703,20 +702,6 @@
         "building and purchases"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010687:1",
-      "url": "https://devforum.roblox.com/t/free-plugin-pixel-perfect-lite-measure-snap-and-panning-right-on-the-canvas/5010687",
-      "title": "[Free Plugin] Pixel Perfect Lite | Measure, snap, and panning right on the canvas",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "tools and performance"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1373,6 +1358,20 @@
       "signals": [
         "world and visual design",
         "player feedback and marketing"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027360:1",
+      "url": "https://devforum.roblox.com/t/looking-for-r15-animator/5027360",
+      "title": "Looking for R15 animator",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "economy and income",
+        "animation and audio"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -2977,6 +2976,19 @@
       "key": "devforum:5027245:1",
       "url": "https://devforum.roblox.com/t/type-is-not-a-type-in-luau/5027245",
       "title": "Type is not a type in Luau",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027357:1",
+      "url": "https://devforum.roblox.com/t/roblox-studio-constant-crashing/5027357",
+      "title": "Roblox Studio Constant Crashing",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -5027,17 +5039,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5011026:1",
-      "url": "https://devforum.roblox.com/t/marketplace-search-returns-irrelevant-results-when-using-sort-filters/5011026",
-      "title": "Marketplace search returns irrelevant results when using sort filters",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5011158:1",
       "url": "https://devforum.roblox.com/t/provide-a-way-to-change-country-for-priced-assets-payouts/5011158",
       "title": "Provide a way to change country for priced assets payouts",
@@ -6842,6 +6843,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5027349:1",
+      "url": "https://devforum.roblox.com/t/game-removed-with-zero-notice-to-the-owner-and-support-is-unresponsive/5027349",
+      "title": "Game removed with zero notice to the owner, and Support is unresponsive",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -6958,17 +6970,6 @@
       "signals": [
         "genres and successful loops"
       ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE4tZmFyV29LVndDLVBVZ1YwRFVRVzRwZWlDdHkyN0NFX3J1eG00RHJXR09fRlQ4WHR6UGhOTGRfMEt0emZ6WE9vRk1ZVmZGdmZvelF6MDlR",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tZmFyV29LVndDLVBVZ1YwRFVRVzRwZWlDdHkyN0NFX3J1eG00RHJXR09fRlQ4WHR6UGhOTGRfMEt0emZ6WE9vRk1ZVmZGdmZvelF6MDlR?oc=5",
-      "title": "FULL AI GUIDE to make a ROBLOX game or ANY GAME (no experience needed) - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-12-01",
-      "kind": "index-only",
-      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

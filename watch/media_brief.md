@@ -7,12 +7,14 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[How to make Anime Skyboxes?](https://devforum.roblox.com/t/how-to-make-anime-skyboxes/5027261)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Hey Roblox Developers. ​I’ve been wanting to make/paint my own Skyboxes for Roblox studio. I have tried Blender, which wasn’t that good. Then I tried Photoshop but the Panorama stretched the Skybox weirdly. Delus recommended IMAKE Skybox to
-- **[Type is not a type in Luau](https://devforum.roblox.com/t/type-is-not-a-type-in-luau/5027245)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: For the start please check this script: --!strict type A = {} type B = {} local function fa(a: A) end local function fb(b: B) end local a: A = {} local b: B = {} local aArray: {A} = {} fa(a) fb(a) fa(b) fb(b) fa(aArray) fb(aArray) Main prob
-- **[Looking for feedback on my game](https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5027256)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Hey I made a horror game im wondering if I can get some feedback on it? Roblox Move Out Quietly.{NEW!} Check out Move Out Quietly.{NEW!}. It’s one of the millions of unique, user-generated 3D experiences created on Roblox. The owners are ho
+- **[Roblox Studio Constant Crashing](https://devforum.roblox.com/t/roblox-studio-constant-crashing/5027357)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: So after I downloaded Roblox Studio, the first session I open up is very smooth, but the next session I open up becomes very laggy. After getting laggy, opening Roblox Studio is a nightmare because it freezes just after 3 seconds of opening
+- **[Severe UI freeze, unresponsive File menu, and GPU driver crash when opening 2 Studio tabs/sessions (Acer Aspire A315-41 / AMD Radeon Vega)](https://devforum.roblox.com/t/severe-ui-freeze-unresponsive-file-menu-and-gpu-driver-crash-when-opening-2-studio-tabssessions-acer-aspire-a315-41-amd-radeon-vega/5027304)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: After updating to the December 2026 Roblox Studio build, most of the top ribbon and dropdown UI (including the File menu) becomes completely unresponsive on my Acer Aspire A315-41, while keyboard shortcuts like Ctrl + S still execute in the
+- **[Game removed with zero notice to the owner, and Support is unresponsive](https://devforum.roblox.com/t/game-removed-with-zero-notice-to-the-owner-and-support-is-unresponsive/5027349)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Our game was removed from the platform with zero notice. The owner was never told why: there’s been no email, inbox message or ban note, and View violation just opens an Issues & appeals page that says “No issues found”. We’ve been contacti
+- **[Looking for R15 animator](https://devforum.roblox.com/t/looking-for-r15-animator/5027360)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Hello! I’m looking for an animator who can animate in R15 for my game. The things that I want for animations are mostly animations for the zombies, like the walking, idle, attack animation, etc. But it might also include guns or weapon anim
 
 ---
 
