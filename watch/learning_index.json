@@ -679,6 +679,21 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026576:1",
+      "url": "https://devforum.roblox.com/t/lf-investor-pizza-panic-%E2%80%94-playable-arcade-restaurant-tycoon-ragequit-softworks/5026576",
+      "title": "[LF Investor] Pizza Panic! — Playable Arcade Restaurant Tycoon | ragequit softworks",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "building and purchases",
+        "tools and performance"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:VECEsp73-p8",
       "url": "https://www.youtube.com/watch?v=VECEsp73-p8",
       "title": "Introducing Roblox Build",
@@ -715,38 +730,6 @@
         "building and purchases"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5009693:1",
-      "url": "https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693",
-      "title": "Feedbacks for my monster game",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "economy and income",
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010072:1",
-      "url": "https://devforum.roblox.com/t/portfolio-sunvli-roblox-qa-bug-analysis/5010072",
-      "title": "[Portfolio] Sunvli | Roblox QA & Bug Analysis",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "building and purchases",
-        "UI and menus",
-        "tools and performance"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1380,6 +1363,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026589:1",
+      "url": "https://devforum.roblox.com/t/would-you-keep-playing-player-danger-after-the-first-five-minutes/5026589",
+      "title": "Would you keep playing Player Danger after the first five minutes?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "player feedback and marketing"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5009649:1",
       "url": "https://devforum.roblox.com/t/mouse-leave-fires-only-when-the-cursor-is-far-from-the-surfacegui/5009649",
       "title": "Mouse leave fires only when the cursor is far from the surfaceGui",
@@ -1409,19 +1406,6 @@
       "key": "devforum:5010302:1",
       "url": "https://devforum.roblox.com/t/instancedestroy-on-deep-hierarchies-scales-cubically-on3-bypasses-script-timeout-and-crashes-with-stack-overflow-at-depth-10k/5010302",
       "title": "Instance:Destroy() on deep hierarchies scales cubically O(N^3), bypasses Script Timeout, and crashes with stack overflow at depth 10k",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010603:1",
-      "url": "https://devforum.roblox.com/t/code-a-luau-editor-for-studio-and-your-game-with-live-type-checking-and-stylua/5010603",
-      "title": "Code: a Luau editor for Studio and your game, with live type checking and StyLua",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
@@ -3435,6 +3419,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026599:1",
+      "url": "https://devforum.roblox.com/t/watch-was-translated-quite-wrong-into-dutch/5026599",
+      "title": "\"Watch\" was translated quite wrong into Dutch",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:-_74i7eA5Xw",
       "url": "https://www.youtube.com/watch?v=-_74i7eA5Xw",
       "title": "My Bike Life! (Dream Game) | 24 Hour Stream INCOMING!",
@@ -3696,19 +3694,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010301:1",
-      "url": "https://devforum.roblox.com/t/getanimationclipasync-returns-a-shared-cached-instance-destroy-poisons-future-calls-and-hangs-forever-if-archivable-false/5010301",
-      "title": "GetAnimationClipAsync returns a shared cached instance (Destroy poisons future calls) and hangs forever if Archivable = false",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5025,20 +5010,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5009621:1",
-      "url": "https://devforum.roblox.com/t/home-recommendations-dropped-by-72-after-a-two-day-ban/5009621",
-      "title": "Home Recommendations Dropped by 72% After a Two-Day Ban",
+      "key": "devforum:5026602:1",
+      "url": "https://devforum.roblox.com/t/parts-of-slim-lods-are-visible-while-standing-on-top-of-them-and-have-part-offsets/5026602",
+      "title": "Parts of SLIM LODs are visible while standing on top of them, and have part offsets",
       "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
+      "published": "2026-12-10",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "world and visual design"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5009795:1",
-      "url": "https://devforum.roblox.com/t/editor-quality-level-no-longer-works-without-device-emulator/5009795",
-      "title": "\"Editor Quality Level\" no longer works without device emulator",
+      "key": "devforum:5009621:1",
+      "url": "https://devforum.roblox.com/t/home-recommendations-dropped-by-72-after-a-two-day-ban/5009621",
+      "title": "Home Recommendations Dropped by 72% After a Two-Day Ban",
       "source": "roblox-devforum-latest",
       "published": "2026-11-30",
       "kind": "devforum",
@@ -6865,6 +6852,17 @@
       "key": "devforum:5026434:1",
       "url": "https://devforum.roblox.com/t/align-velocity-having-downward-force-on-remove/5026434",
       "title": "Align velocity having downward force on remove",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-10",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026603:1",
+      "url": "https://devforum.roblox.com/t/the-email-for-w-8ben-form-will-expire-in-x-days-uses-out-of-date-information-and-is-not-helpful/5026603",
+      "title": "The email for 'W-8BEN form will expire in X days', uses out-of-date information and is not helpful",
       "source": "roblox-devforum-latest",
       "published": "2026-12-10",
       "kind": "devforum",

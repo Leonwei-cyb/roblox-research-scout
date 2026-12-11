@@ -1,11 +1,5 @@
 {
   "seen": [
-    "c1637404f42cc860569921b3",
-    "4930846127f563f603b2e6d1",
-    "0ed8b996523cbf32056f024a",
-    "3feb6d07879026fabe40872e",
-    "5561c50a216af193c21795fc",
-    "9f54dde2088a0b7043f11028",
     "1157bfe44bd06a3de1bd88d1",
     "ac05e42bb23e405e0cf2dbb2",
     "05d0254afc58fe061ba3f2b3",
@@ -3999,7 +3993,13 @@
     "f1ff39ae2ff1a7cd413e429d",
     "804ef0bfbea4eaf1720dca8e",
     "0094f5e09ed2564048dd04c4",
-    "6f38f295c44d545478cd177d"
+    "6f38f295c44d545478cd177d",
+    "a602f4fc68cd44c0dbb2c396",
+    "f1a9a6905a911fb4d895a1b2",
+    "86a79dea96436c20e0d52cda",
+    "3fd6068cd6b6e9ae194fc778",
+    "8120e40604c1a2ae0d0edd83",
+    "7d26ae858c68a3901c8ba9f6"
   ],
   "items": [
     {
@@ -4037,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-keeps-freezing-my-entire-pc-a-couple-seconds-after-it-launches/5026429.rss",
       "id": "f1ff39ae2ff1a7cd413e429d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Parts of SLIM LODs are visible while standing on top of them, and have part offsets",
+      "url": "https://devforum.roblox.com/t/parts-of-slim-lods-are-visible-while-standing-on-top-of-them-and-have-part-offsets/5026602",
+      "published": "2026-12-10",
+      "excerpt": "I have chunks of the world’s part terrain broken into models so that they can LOD and be shown at a distance. They’re using SLIM. Many of them seem to have offset pieces which are visible from a distance as seams. When the client is right up close sometimes they are not replaced, so the offset piece",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/parts-of-slim-lods-are-visible-while-standing-on-top-of-them-and-have-part-offsets/5026602.rss",
+      "id": "f1a9a6905a911fb4d895a1b2"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4198,6 +4210,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "The email for 'W-8BEN form will expire in X days', uses out-of-date information and is not helpful",
+      "url": "https://devforum.roblox.com/t/the-email-for-w-8ben-form-will-expire-in-x-days-uses-out-of-date-information-and-is-not-helpful/5026603",
+      "published": "2026-12-10",
+      "excerpt": "As seen in the email above, the instructions for updating the W-8BEN form simply takes you to tipalti, however; Following the steps in the email is impossible as there is literally no “resubmit form” or “update form” button on the Tipalti website: This should be updated to use the new creator hub ta",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/the-email-for-w-8ben-form-will-expire-in-x-days-uses-out-of-date-information-and-is-not-helpful/5026603.rss",
+      "id": "a602f4fc68cd44c0dbb2c396"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "WrapTextureTransfer projects textures wrong on faces that touch a UV seam in the WrapTarget cage",
       "url": "https://devforum.roblox.com/t/wraptexturetransfer-projects-textures-wrong-on-faces-that-touch-a-uv-seam-in-the-wraptarget-cage/5026180",
       "published": "2026-12-10",
@@ -4329,6 +4353,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "\"Watch\" was translated quite wrong into Dutch",
+      "url": "https://devforum.roblox.com/t/watch-was-translated-quite-wrong-into-dutch/5026599",
+      "published": "2026-12-10",
+      "excerpt": "Due to ROBLOX it’s (notable) AI translation of Studio into Dutch, Watch (In the Scripts menu) was mistranslated into “Horloge”. (Please, just hire Dutch translators for this instead of letting a automatic translator do this. Prevents some easily-noticable language errors like this ). Watch can mean ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/watch-was-translated-quite-wrong-into-dutch/5026599.rss",
+      "id": "86a79dea96436c20e0d52cda"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Align velocity having downward force on remove",
       "url": "https://devforum.roblox.com/t/align-velocity-having-downward-force-on-remove/5026434",
       "published": "2026-12-10",
@@ -4336,6 +4372,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/align-velocity-having-downward-force-on-remove/5026434.rss",
       "id": "8449539481bcc8333e4e7c03"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[LF Investor] Pizza Panic! — Playable Arcade Restaurant Tycoon | ragequit softworks",
+      "url": "https://devforum.roblox.com/t/lf-investor-pizza-panic-%E2%80%94-playable-arcade-restaurant-tycoon-ragequit-softworks/5026576",
+      "published": "2026-12-10",
+      "excerpt": "Pizza Panic! — Playable Arcade Restaurant Tycoon | ragequit softworks Playable Alpha: Pizza Panic! | Play on Roblox Studio: ragequit softworks Contact: Discord: @eszn About the Project Pizza Panic! is a fast-paced, mobile-inspired isometric arcade restaurant tycoon built for Desktop, Mobile, and Tab",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/lf-investor-pizza-panic-%E2%80%94-playable-arcade-restaurant-tycoon-ragequit-softworks/5026576.rss",
+      "id": "8120e40604c1a2ae0d0edd83"
     },
     {
       "source": "roblox-devforum-updates",
@@ -4623,6 +4671,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/team-create-terrain-desync/5025825.rss",
       "id": "478c2188a216d049bf3f5ad4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Would you keep playing Player Danger after the first five minutes?",
+      "url": "https://devforum.roblox.com/t/would-you-keep-playing-player-danger-after-the-first-five-minutes/5026589",
+      "published": "2026-12-10",
+      "excerpt": "Hey, I’m trying to figure out why people leave Player Danger before they finish the tutorial. I’ve played it so many times myself that I already know what to do, so I’d really like to hear from someone going in blind. If you’ve never played it, could you give it up to five minutes? If you’d normally",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/would-you-keep-playing-player-danger-after-the-first-five-minutes/5026589.rss",
+      "id": "3fd6068cd6b6e9ae194fc778"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11114,66 +11174,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/curveanimation-with-only-a-rotation-curve-halves-another-animationtracks-translation/5010323.rss",
       "id": "adb9f34b2ca1d3f58a4cf06d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Code: a Luau editor for Studio and your game, with live type checking and StyLua",
-      "url": "https://devforum.roblox.com/t/code-a-luau-editor-for-studio-and-your-game-with-live-type-checking-and-stylua/5010603",
-      "published": "2026-11-30",
-      "excerpt": "Code is a script editor that runs inside Studio. It opens your place’s own scripts, checks them with Luau’s real type checker while you type, and formats them with StyLua. It does all of that without a second app or a sync server. Get it on the Creator Store · Free · Earlier thread with the dev hist",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/code-a-luau-editor-for-studio-and-your-game-with-live-type-checking-and-stylua/5010603.rss",
-      "id": "a4b7de1612eb5ca4920732f1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feedbacks for my monster game",
-      "url": "https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693",
-      "published": "2026-11-30",
-      "excerpt": "Hello, I worked since a long time on a game where the player must find an exit and avoid the monster & impostor. The game feature special skills as well that can be unlocked/upgraded later with coins. And there also special gamemodes. If the amount of players on a server is low, there bots to substi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedbacks-for-my-monster-game/5009693.rss",
-      "id": "a1d69dc79a08c5a3c5ee1d70"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "GetAnimationClipAsync returns a shared cached instance (Destroy poisons future calls) and hangs forever if Archivable = false",
-      "url": "https://devforum.roblox.com/t/getanimationclipasync-returns-a-shared-cached-instance-destroy-poisons-future-calls-and-hangs-forever-if-archivable-false/5010301",
-      "published": "2026-11-30",
-      "excerpt": "Summary AnimationClipProvider:GetAnimationClipAsync(id) (and KeyframeSequenceProvider:GetKeyframeSequenceAsync(id) ) have two related bugs when working with registered clips: Shared mutable cache poisoning: Every call to GetAnimationClipAsync(id) returns the exact same Instance reference rather than",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/getanimationclipasync-returns-a-shared-cached-instance-destroy-poisons-future-calls-and-hangs-forever-if-archivable-false/5010301.rss",
-      "id": "9b3be61142276ce2122b5e3e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Portfolio] Sunvli | Roblox QA & Bug Analysis",
-      "url": "https://devforum.roblox.com/t/portfolio-sunvli-roblox-qa-bug-analysis/5010072",
-      "published": "2026-11-30",
-      "excerpt": "I’m currently focused on Roblox Quality Assurance and looking to collaborate with developers on Roblox projects. I’ve been part of the Roblox community since 2016, exploring different aspects of game development, including scripting, building, UI/UX design, and quality assurance. I previously worked",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/portfolio-sunvli-roblox-qa-bug-analysis/5010072.rss",
-      "id": "967248945acceec6171fcb14"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "\"Editor Quality Level\" no longer works without device emulator",
-      "url": "https://devforum.roblox.com/t/editor-quality-level-no-longer-works-without-device-emulator/5009795",
-      "published": "2026-11-30",
-      "excerpt": "Setting ‘Editor Quality Level’ forcefully enables the new Device Emulator, and turning it off sets the editor quality back to Automatic. This makes it much more difficult to properly test the graphics for my project. Expected behavior Editor Quality Level should be detached from the device emulator.",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/editor-quality-level-no-longer-works-without-device-emulator/5009795.rss",
-      "id": "9428f0f098a9130fc1ad1e9b"
     }
   ]
 }

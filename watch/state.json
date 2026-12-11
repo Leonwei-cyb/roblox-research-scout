@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "3ddfdcb4eedda8e5fde46e6a961bdf6663c140d7",
-      "head_subject": "Docker - Add pip metadata for the app so plugins can depend on it",
+      "head": "6d392ae86c3e4b1553fa1f709e79eece3f542938",
+      "head_subject": "Tests - Skin unit tests allow for the Bookstyle skin that ships with the app",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.2",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "fc0e77e9218a26803cb6662cf3870fcbcbd78e7b",
-      "head_subject": "mlxrunner: batched DFlash2 serving with packed Qwen4 and 3.8 flash next verification (#20296)",
+      "head": "41f5fe100f885aee7cf57b4b88292525d1e1739a",
+      "head_subject": "Merge pull request #20368 from ollama/api_error_docs_improvement",
       "name": "ollama/ollama",
       "release_tag": "v0.40.21",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
