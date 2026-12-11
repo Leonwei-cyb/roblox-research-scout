@@ -12,7 +12,7 @@ On hold, NOT current work: Cat Magic. Their older report files are historical on
 
 - **P0 · first-session and mobile:** [the teams have arrived. only one will leave with the crown.](https://www.youtube.com/shorts/kET3z-P3aQE)
   - youtube · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
-- **P1 · UI and menus:** [RoProfile UI Editor 2.0 – Free Browser-Based Roblox UI Editor \[Public Beta\]](https://devforum.roblox.com/t/roprofile-ui-editor-20-%E2%80%93-free-browser-based-roblox-ui-editor-public-beta/5019296)
+- **P1 · UI and menus:** [\[Releasing Dec 15 • Free for 24H\] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace](https://devforum.roblox.com/t/releasing-dec-15-%E2%80%A2-free-for-24h-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684)
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?
 - **P1 · world and visual design:** [Does anyone know how Voxel Terrain's Terrain:Autowedge() worked?](https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574)
   - devforum · **UNVIEWED_METADATA** · Check: Does the board read as one restrained 2D Colonist-style board (tiles, numbers, ports, pieces), not an asset collage?

@@ -1,9 +1,5 @@
 {
   "seen": [
-    "438b4c269bbb0b12dbab0180",
-    "613025f368a7127f56318f1d",
-    "de73bb964bb68f07b22626ca",
-    "f432871e2fc399a3c4bf5303",
     "67a8cf0c8a744e9ef088cd32",
     "01181e7a36cb37d283afc78e",
     "97c8643b9b3b1589e0cbcec0",
@@ -3999,7 +3995,11 @@
     "c21ead91e3232471fb005491",
     "1419992607604e401b8374b3",
     "c20b118eba3c474079930a98",
-    "a6d6a325dcaf667412e4169c"
+    "a6d6a325dcaf667412e4169c",
+    "cfc950dab72ad382e3a7c660",
+    "84f5f2a55b818e0b5b9f72a8",
+    "d97b147989a5737499058262",
+    "543ac251db8992ddc930cf93"
   ],
   "items": [
     {
@@ -4077,6 +4077,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Rollback denied for a same-day-reported cookie-logged trade (1.29M RAP), with inconsistent reasons from Support",
+      "url": "https://devforum.roblox.com/t/rollback-denied-for-a-same-day-reported-cookie-logged-trade-129m-rap-with-inconsistent-reasons-from-support/5027651",
+      "published": "2026-12-11",
+      "excerpt": "Hi everyone, I’m posting this because I’ve exhausted every option through Support, and I think my case shows a gap in how cookie-logged compromises are reviewed. What happened On October 1, 2020, someone sent me a link on Discord and I clicked it. Later that day, my account made a trade I never sent",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/rollback-denied-for-a-same-day-reported-cookie-logged-trade-129m-rap-with-inconsistent-reasons-from-support/5027651.rss",
+      "id": "d97b147989a5737499058262"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How put in a walking animation that only overrides the idle animation into a tool?",
       "url": "https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206",
       "published": "2026-12-11",
@@ -4108,6 +4120,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/potential-false-positive-in-sexual-content-moderation-%E2%80%93-normal-animal-gameplay/5026654.rss",
       "id": "d252115fc4dcf6a8a061f139"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Content Questionnaire in Manage Audience has no Subgenre field and locks Subgenre as None",
+      "url": "https://devforum.roblox.com/t/content-questionnaire-in-manage-audience-has-no-subgenre-field-and-locks-subgenre-as-none/5027701",
+      "published": "2026-12-11",
+      "excerpt": "There is a UI bug in the Content Questionnaire inside Manage Audience. On Step 1 (Game details), the form only shows the Genre dropdown and completely omits the Subgenre field: Because Roblox’s own questionnaire does not give any option to pick a Subgenre, completing it immediately locks both Genre ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/content-questionnaire-in-manage-audience-has-no-subgenre-field-and-locks-subgenre-as-none/5027701.rss",
+      "id": "cfc950dab72ad382e3a7c660"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4292,6 +4316,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "[Releasing Dec 15 • Free for 24H] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace",
+      "url": "https://devforum.roblox.com/t/releasing-dec-15-%E2%80%A2-free-for-24h-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684",
+      "published": "2026-12-11",
+      "excerpt": "Kroma UI Studio — Launching December 15 (Free for the First 24 Hours!) Release Date: Tuesday, December 15, 2026 at 8:00 PM GMT+2 (6:00 PM UTC) Launch Window: 100% FREE for the first 24 hours (until Wednesday, December 16 at 8:00 PM GMT+2 / 6:00 PM UTC ), after which it moves to $12.99 USD on the Cre",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/releasing-dec-15-%E2%80%A2-free-for-24h-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684.rss",
+      "id": "84f5f2a55b818e0b5b9f72a8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How can I report suspected downvote botting across 18 Roblox experiences?",
       "url": "https://devforum.roblox.com/t/how-can-i-report-suspected-downvote-botting-across-18-roblox-experiences/5027138",
       "published": "2026-12-11",
@@ -4418,6 +4454,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-studio-constant-crashing/5027357.rss",
       "id": "57d6fd4eef05c389ddfa63e7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Your experience has failed to properly implement Roblox’s TextChatService API",
+      "url": "https://devforum.roblox.com/t/your-experience-has-failed-to-properly-implement-roblox%E2%80%99s-textchatservice-api/5027640",
+      "published": "2026-12-11",
+      "excerpt": "Hello! My game Life in Olympus was taken down on December 8th, 2026. https://www.roblox.com/games/112177392585645/Life-in-Olympus The reason was it failed to implement TextChatService API, I have a lot of places where I use this and forgot one, I’m aware of the issue now and can quickly fix it but u",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/your-experience-has-failed-to-properly-implement-roblox%E2%80%99s-textchatservice-api/5027640.rss",
+      "id": "543ac251db8992ddc930cf93"
     },
     {
       "source": "roblox-devforum-latest",
@@ -6050,10 +6098,10 @@
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
-      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | roblox - TikTok",
+      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Roblox - TikTok",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCQ2E0THpZOWJEZ1ZuR1FwU3FIMFpXTWo4dVNwcjl2WFU5SDYxWDBUaVpYOWlXb0FJR29NTFJ2UVdRQk4wcmo3UDhRUFN2U0QwcHhteXNGSk1LTG5keWZNMVlGU1pTZzNKZFJaMg?oc=5",
       "published": "2026-12-09",
-      "excerpt": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | roblox TikTok",
+      "excerpt": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Roblox TikTok",
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "141ce1002f9ce9dcc3fee5ba"
@@ -8702,10 +8750,10 @@
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
-      "title": "How to unlock the underground bunker in Steal an Egg #Roblox #StealanEgg - TikTok",
+      "title": "How to Unlock the Underground Bunker in Steal an Egg (Roblox) - TikTok",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50eDBBSDhCX1o3NHNNODQ0MlRYUVN1cFNnTUlXdzRvakJ5SFUwNUl4czhjMHo5T01CVkZCdEdOUm5XT2pEMlQ5SDNjMERaUHhSNDZVaGtZaTlTOVFpaUU0cTg0LWhlMC1YLURRbw?oc=5",
       "published": "2026-12-05",
-      "excerpt": "How to unlock the underground bunker in Steal an Egg #Roblox #StealanEgg TikTok",
+      "excerpt": "How to Unlock the Underground Bunker in Steal an Egg (Roblox) TikTok",
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "a571378fd1b94dd38b7b8482"
@@ -8930,10 +8978,10 @@
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
-      "title": "How to use the Admin Keycard in Steal an Egg #Roblox #StealanEgg | roblox - TikTok",
+      "title": "How to use the Admin Keycard in Steal an Egg #Roblox #StealanEgg | admin keycard in steel an egg - TikTok",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MeEhQa0c4YVp0aFJFZXNNTVN3UVFtQ1NlcENiSm42c0ZvWV9aSEZrS0ExWXdDbzJGRmhpdWE5dHJuX01ZdEkwMTVmN21mRUVOYnpfdEJhd1ZsZjhmd0JRZ1RFRnJMdTBrU3E4YQ?oc=5",
       "published": "2026-12-05",
-      "excerpt": "How to use the Admin Keycard in Steal an Egg #Roblox #StealanEgg | roblox TikTok",
+      "excerpt": "How to use the Admin Keycard in Steal an Egg #Roblox #StealanEgg | admin keycard in steel an egg TikTok",
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "49575e46fd55885343c0bea5"
@@ -11125,54 +11173,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "ae276bad65726bce095dae53"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Rain Weather Effect",
-      "url": "https://devforum.roblox.com/t/rain-weather-effect/5011170",
-      "published": "2026-12-01",
-      "excerpt": "Recently I came across a game just called RainTest21. I opened it and wow there rain affects the character model and the accessories how in the world have they done that then. I really wanna figure out how this effect is achieved for a project I am working on. If someone can help that would be much ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/rain-weather-effect/5011170.rss",
-      "id": "a97b59600a253693feeab90c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Team Create place fails to open since Studio 0.749 – \"Disconnected from game, please reconnect\" (1029), RbxTransport ERR_INTERNAL",
-      "url": "https://devforum.roblox.com/t/team-create-place-fails-to-open-since-studio-0749-%E2%80%93-disconnected-from-game-please-reconnect-1029-rbxtransport-errinternal/5011700",
-      "published": "2026-12-01",
-      "excerpt": "Since Studio auto-updated to 0.749.0.7491426 (Dec 1, 2026), I can no longer open one of my Team Create places. Every attempt fails a few seconds after connecting with: “We couldn’t join the Team Create session for place [102742995571270]. Disconnected from game, please reconnect” Affected place: htt",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/team-create-place-fails-to-open-since-studio-0749-%E2%80%93-disconnected-from-game-please-reconnect-1029-rbxtransport-errinternal/5011700.rss",
-      "id": "a42d6d686534cad720a09eba"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Portals (Zair System) [FREE]",
-      "url": "https://devforum.roblox.com/t/portals-zair-system-free/5011702",
-      "published": "2026-12-01",
-      "excerpt": "A smooth portal system with customizable loading screens, streaming presets and easy configuration. SETUP Plug & play. Drag the Portals folder into Workspace . Customize your portals, destinations and loading screens. A README is included in both English and Spanish, explaining every feature and con",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/portals-zair-system-free/5011702.rss",
-      "id": "9cacc24e334afbc11e041e3e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feature Request: Custom Sky Spheres, Animated Clouds, and Planet Systems",
-      "url": "https://devforum.roblox.com/t/feature-request-custom-sky-spheres-animated-clouds-and-planet-systems/5011722",
-      "published": "2026-12-01",
-      "excerpt": "Feature Request: Custom Sky Spheres, Animated Clouds, and Planet Environments in Roblox Studio I would like to suggest adding a new sky system to Roblox Studio that gives developers more control over how their game’s sky and atmosphere look and behave. Currently, Roblox uses the Sky object, which cr",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feature-request-custom-sky-spheres-animated-clouds-and-planet-systems/5011722.rss",
-      "id": "9b0bcf23a2eae8cc67693bd2"
     }
   ]
 }
