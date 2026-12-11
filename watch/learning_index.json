@@ -1363,6 +1363,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5026847:1",
+      "url": "https://devforum.roblox.com/t/more-stud-building/5026847",
+      "title": "More stud building",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5009753:1",
       "url": "https://devforum.roblox.com/t/ads-manager-upcharging-ad-cost/5009753",
       "title": "Ads manager upcharging ad cost",
@@ -1371,19 +1385,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010302:1",
-      "url": "https://devforum.roblox.com/t/instancedestroy-on-deep-hierarchies-scales-cubically-on3-bypasses-script-timeout-and-crashes-with-stack-overflow-at-depth-10k/5010302",
-      "title": "Instance:Destroy() on deep hierarchies scales cubically O(N^3), bypasses Script Timeout, and crashes with stack overflow at depth 10k",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3665,19 +3666,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5010321:1",
-      "url": "https://devforum.roblox.com/t/setting-collisionfidelity-tunable-and-collisionprecision-in-the-same-frame-overwrites-collisionprecision-a-frame-later/5010321",
-      "title": "Setting CollisionFidelity = Tunable and CollisionPrecision in the same frame overwrites CollisionPrecision a frame later",
-      "source": "roblox-devforum-latest",
-      "published": "2026-11-30",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -6834,6 +6822,17 @@
       "key": "devforum:5026817:1",
       "url": "https://devforum.roblox.com/t/at-this-point-its-getting-annoying-textchatservice-needs-to-be-resolved-fast-as-possible/5026817",
       "title": "At this point it's getting ANNOYING. TextChatService needs to be resolved fast as possible",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5026870:1",
+      "url": "https://devforum.roblox.com/t/community-and-69m-visit-experience-stolen-after-account-compromise-kalye-beta-ticket-190035551/5026870",
+      "title": "Community and 6.9M-visit experience stolen after account compromise - Kalye [BETA] - Ticket 190035551",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
