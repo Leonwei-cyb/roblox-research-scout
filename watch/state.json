@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "bc494be5029457f3dc44d502e07ba9ac5cc7b60e",
-      "head_subject": "docs: add missing fields to ChatStreamEvent in openapi.yaml (#16218)",
+      "head": "1d3e7b7cc6b70af7816cf832f30f6901d66a06bb",
+      "head_subject": "Merge pull request #20369 from ollama/document_audio_capability",
       "name": "ollama/ollama",
       "release_tag": "v0.40.22",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
@@ -147,6 +147,7 @@
     "Aaron617/agent-arXiv-daily",
     "Adolanium/hermes-tripo",
     "AnEntrypoint/awesome-github",
+    "Anime-Vanguards/r-object",
     "Anime-Vanguards/roblox-object-renderer",
     "Anime-Vanguards/roblox-ui-renderer",
     "AppitStudio/awesome-jev",
@@ -308,6 +309,7 @@
     "mvanhorn/printing-press-library",
     "nishaj0/claude-for-everything",
     "nocodehack/nocodehack-roblox-engine",
+    "nonlooped/roblox-suite",
     "nowork-studio/awesome-ai-startups",
     "obra/superpowers",
     "obris-dev/openmagpie",

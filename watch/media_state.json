@@ -1,11 +1,5 @@
 {
   "seen": [
-    "0d02a2ff112f70802b64bf57",
-    "879e89146cf99d7698c65f06",
-    "d91108fd87bb598f8e00bc12",
-    "262935421d1338c7fa286925",
-    "f8e55d401aa73cae444499a8",
-    "5c72380f9e7d69c052b11929",
     "7c7db9b477d521067d1cbb92",
     "7742648be75e4956adc0b0f9",
     "0c982bf21a633721d9e18b54",
@@ -3999,7 +3993,13 @@
     "83dbfbb2f90888edf44c96ac",
     "17308f041c9a80abfed4d911",
     "5a60fa9b1999ec1400bbfa52",
-    "a4027676fabd2d26179c3410"
+    "a4027676fabd2d26179c3410",
+    "74bb6aef87d103b7a9c0aef2",
+    "d69c0491bf3f17b26f4f43db",
+    "d9b50c7a6352af0b0c313d1d",
+    "e1fb0866d73abf5eb0391fb9",
+    "7fad82c77a18e16b9a784c29",
+    "9f657503e7c4c7ffd43e30ff"
   ],
   "items": [
     {
@@ -4009,7 +4009,7 @@
       "title": "Weird cabbage glitch",
       "url": "https://devforum.roblox.com/t/weird-cabbage-glitch/5027758",
       "published": "2026-12-11",
-      "excerpt": "my friend was loading into my game here: Obby for Big Surprise | Play on Roblox , and this is going to sound actually insane, but this image of CABBAGE randomly popped up on the screen, none of us have ever seen this before, it sounds like im lying but im dead serious what is happening 3 posts - 2 p",
+      "excerpt": "my friend was loading into my game and this is going to sound actually insane, but this image of CABBAGE randomly popped up on the screen, none of us have ever seen this before, it sounds like im lying but im dead serious what is happening 5 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/weird-cabbage-glitch/5027758.rss",
       "id": "fb3ab00c3dc7a2c7250fe214"
@@ -4089,6 +4089,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Contagion Detector - ANTI VIRUS",
+      "url": "https://devforum.roblox.com/t/contagion-detector-anti-virus/5027804",
+      "published": "2026-12-11",
+      "excerpt": "CONTAGION DETECTOR [BETA] - V.1.0.0 (2026) \"So you’re a Skid huh? You can’t make your own assets and you resort to using free assets. You keep finding viruses. Don’t fear any viruses any longer. With Contagion Detector it automatically detects known viruses and will keep your skidding safe.\" Contagi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/contagion-detector-anti-virus/5027804.rss",
+      "id": "e1fb0866d73abf5eb0391fb9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Output is spammed for using our custom rigs",
+      "url": "https://devforum.roblox.com/t/output-is-spammed-for-using-our-custom-rigs/5027806",
+      "published": "2026-12-11",
+      "excerpt": "Our game Notoriety uses custom rigs (we refer to them as R7), recently (as of appx Dec. 9th), we found that our output is being spammed with the same message repeatedly, hundreds of times per second. We don’t really have an easy way to fix it without disrupting our own animations according to our in",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/output-is-spammed-for-using-our-custom-rigs/5027806.rss",
+      "id": "d9b50c7a6352af0b0c313d1d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Rollback denied for a same-day-reported cookie-logged trade (1.29M RAP), with inconsistent reasons from Support",
       "url": "https://devforum.roblox.com/t/rollback-denied-for-a-same-day-reported-cookie-logged-trade-129m-rap-with-inconsistent-reasons-from-support/5027651",
       "published": "2026-12-11",
@@ -4108,6 +4132,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206.rss",
       "id": "d7d532bc2fc720768e6631b5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback on \"Solid modeling\"",
+      "url": "https://devforum.roblox.com/t/feedback-on-solid-modeling/5027960",
+      "published": "2026-12-11",
+      "excerpt": "really awesome update, especially for destruction games, but there is an error in one of the example scripts, there is a space between the “r” and the “eturn” in the “return” on line 22. Affected URL: Solid modeling | Documentation - Roblox Creator Hub 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-solid-modeling/5027960.rss",
+      "id": "d69c0491bf3f17b26f4f43db"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4254,6 +4290,18 @@
       "id": "9f938c535d3696d22a7a6c5e"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[ParticleEmitter2D] particles on particle emitter 2d are blurryyyy",
+      "url": "https://devforum.roblox.com/t/particleemitter2d-particles-on-particle-emitter-2d-are-blurryyyy/5027790",
+      "published": "2026-12-11",
+      "excerpt": "the particles on my particle emitter 2d are very blurry for some reason, the actual asset is much clearer. if i turn the size up, and then turn it back down, it becomes clear until i reset studio, and its not clear when playtesting in studio nor in the roblox application 3: 1 post - 1 participant Re",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/particleemitter2d-particles-on-particle-emitter-2d-are-blurryyyy/5027790.rss",
+      "id": "9f657503e7c4c7ffd43e30ff"
+    },
+    {
       "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
       "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
       "category": "Roblox build / 3D examples",
@@ -4385,6 +4433,18 @@
       "id": "81a60bc5ef008a38d929b338"
     },
     {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "Sunsetting ProductId in GetProductInfoAsync()",
+      "url": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794",
+      "published": "2026-12-11",
+      "excerpt": "Key Takeaways Starting January 21, 2027, MarketplaceService:GetProductInfoAsync() stops populating ProductId for assets and game passes. If your game reads it, use the asset ID or game pass ID you passed into the call instead. Developer Products and paid access places aren’t affected. Hi Creators, S",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794.rss",
+      "id": "7fad82c77a18e16b9a784c29"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4407,6 +4467,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/can-a-moderated-experience-be-reviewed-again-or-republished-after-removing-violating-content/5026646.rss",
       "id": "7a875e062546db8c03fd12d6"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "Weekly Recap: December 7 - December 11, 2026",
+      "url": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988",
+      "published": "2026-12-11",
+      "excerpt": "Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls, and richer materials. Creators should also review the updated guidance for third",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988.rss",
+      "id": "74bb6aef87d103b7a9c0aef2"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11101,78 +11173,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/provide-a-way-to-change-country-for-priced-assets-payouts/5011158.rss",
       "id": "d95844db91b8b28794ce4852"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Web Play Public Beta Now Rolling Out",
-      "url": "https://devforum.roblox.com/t/web-play-public-beta-now-rolling-out/5011667",
-      "published": "2026-12-01",
-      "excerpt": "Key Takeaways Web Play Public Beta is gradually rolling out globally to let anyone play your games in Chrome. Please provide feedback and bug reports before the full release. Once it’s rolled out to your account, click **Play in browser** on the game detail page to play. Hi Creators, Thank you for y",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/web-play-public-beta-now-rolling-out/5011667.rss",
-      "id": "d92c087d72f973f1f61a6486"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "SharedTable.freeze is shallow: nested SharedTables remain mutable",
-      "url": "https://devforum.roblox.com/t/sharedtablefreeze-is-shallow-nested-sharedtables-remain-mutable/5010843",
-      "published": "2026-12-01",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/sharedtablefreeze-is-shallow-nested-sharedtables-remain-mutable/5010843.rss",
-      "id": "d7c813340c15af2dc0af9379"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Studio places do not render in, I am met with a black screen upon opening any place",
-      "url": "https://devforum.roblox.com/t/studio-places-do-not-render-in-i-am-met-with-a-black-screen-upon-opening-any-place/5011444",
-      "published": "2026-12-01",
-      "excerpt": "Expected behavior I have reinstalled everything multiple times, and cleared studio from my system entirely, aswell as changing render and beta settings to trouble shoot. None of this is making the viewport or the missing ui actually appear. 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-places-do-not-render-in-i-am-met-with-a-black-screen-upon-opening-any-place/5011444.rss",
-      "id": "d4d332dc80feb05cf7c25e23"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Manage audience stuck on \"Final review in progress\" for 5+ days (says up to 48 hours)",
-      "url": "https://devforum.roblox.com/t/manage-audience-stuck-on-final-review-in-progress-for-5-days-says-up-to-48-hours/5011094",
-      "published": "2026-12-01",
-      "excerpt": "@BetterHashbrowns My game’s under-16 review has been stuck on “Final review in progress” for more than 5 days since I submitted the content rating questionnaire and paid the expedited review fee. Manage audience says this “can take up to 48 hours,” but I still don’t have a decision or an explanation",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/manage-audience-stuck-on-final-review-in-progress-for-5-days-says-up-to-48-hours/5011094.rss",
-      "id": "cc22a8e496337c9f39bd65e0"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Worldbuilding & Narrative Architect (RPG / MMO Partner)",
-      "url": "https://devforum.roblox.com/t/worldbuilding-narrative-architect-rpg-mmo-partner/5010669",
-      "published": "2026-12-01",
-      "excerpt": "About Us We’re building a fantasy action RPG/MMO. The core engine and combat systems are up and running, so now comes the fun part, bringing the world to life with cool factions, fun quests, memorable NPCs and places players actually want to explore. Real talk: I tend to throw out a lot of raw ideas",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/worldbuilding-narrative-architect-rpg-mmo-partner/5010669.rss",
-      "id": "ca12610b5206767244eae0f1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "I Need Answers About Appeals",
-      "url": "https://devforum.roblox.com/t/i-need-answers-about-appeals/5011162",
-      "published": "2026-12-01",
-      "excerpt": "Nombre de Usuario : 31qxtn terminación de la cuenta: mi cuenta fue baneada inicialmente como “Other”. Cambio de Categoría: Aproximadamente 10 Días antes de que cierre la ventana de apelación, mi ban fue modificado automáticamente a “Child Safety” . Actualmente figura Child Safety. Falta de Pruebas: ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/i-need-answers-about-appeals/5011162.rss",
-      "id": "c08b6f76f744fcfcca5889d8"
     }
   ]
 }

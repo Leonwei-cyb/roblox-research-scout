@@ -7,24 +7,22 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Is it possible to import a honey texture in Roblox Studio using Blender?](https://devforum.roblox.com/t/is-it-possible-to-import-a-honey-texture-in-roblox-studio-using-blender/5027738)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Hello, I am uncertain about the current state of the roblox engine and It’s capabilities on materials As I haven’t really messed around with that aspect of it alot. The Goal Is Simple: I want to recreate this blender texture in Roblox Studi
-- **[Roblox Studio not actually fullscreening?](https://devforum.roblox.com/t/roblox-studio-not-actually-fullscreening/5027730)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Basically I was on roblox studio, and I full screened it by pressing F11, but it doesn’t actually full screen. What happens is, it goes into full screen, but leaves a few pixels still on the edge. It isn’t a huge crazy problem, but it does 
-- **[\[FREE\] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace](https://devforum.roblox.com/t/free-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Kroma UI Studio — Launching December 15 (Free for the First 24 Hours!) Release Date: Tuesday, December 15, 2026 at 8:00 PM GMT+2 (6:00 PM UTC) Launch Window: 100% FREE for the first 24 hours (until Wednesday, December 16 at 8:00 PM GMT+2 / 
-- **[A Reminder About Third-Party Apps, Launchers, and Extensions](https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Key Takeaways Third-party apps like bootstrappers, launchers, and browser extensions used with Roblox are subject to our Terms of Use. Be cautious when installing external tools, as software that modifies the client, changes platform featur
-- **[A Reminder About Third-Party Apps, Launchers, and Extensions](https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773)** · Roblox updates category (availability may vary) · 2026-12-11
-  - Feed excerpt: Key Takeaways Third-party apps like bootstrappers, launchers, and browser extensions used with Roblox are subject to our Terms of Use. Be cautious when installing external tools, as software that modifies the client, changes platform featur
-- **[New Visual Audio Debugging Tools in Studio](https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Key Takeaways New plugins Audio Viewport Visualizations and Audio Activity Monitor show where every audio source sits, its range and volume, and list all playing audio for debugging. Find them under Visualization Modes > Audio and Window > 
-- **[New Visual Audio Debugging Tools in Studio](https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755)** · Roblox updates category (availability may vary) · 2026-12-11
-  - Feed excerpt: Key Takeaways New plugins Audio Viewport Visualizations and Audio Activity Monitor show where every audio source sits, its range and volume, and list all playing audio for debugging. Find them under Visualization Modes > Audio and Window > 
-- **[Video Thumbnail Uploading - Drops my upload. No error message or feedback why](https://devforum.roblox.com/t/video-thumbnail-uploading-drops-my-upload-no-error-message-or-feedback-why/5027713)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: In this video I start it right after the selected video was confirmed for my file directory privacy. Then I speed it up since it took about a minute to pend uploading. Expected behavior The expected behavior is you see that it uploaded and 
-- **[Weird cabbage glitch](https://devforum.roblox.com/t/weird-cabbage-glitch/5027758)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: my friend was loading into my game here: Obby for Big Surprise \| Play on Roblox , and this is going to sound actually insane, but this image of CABBAGE randomly popped up on the screen, none of us have ever seen this before, it sounds like 
+- **[Feedback on "Solid modeling"](https://devforum.roblox.com/t/feedback-on-solid-modeling/5027960)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: really awesome update, especially for destruction games, but there is an error in one of the example scripts, there is a space between the “r” and the “eturn” in the “return” on line 22. Affected URL: Solid modeling \| Documentation - Roblox
+- **[\[ParticleEmitter2D\] particles on particle emitter 2d are blurryyyy](https://devforum.roblox.com/t/particleemitter2d-particles-on-particle-emitter-2d-are-blurryyyy/5027790)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: the particles on my particle emitter 2d are very blurry for some reason, the actual asset is much clearer. if i turn the size up, and then turn it back down, it becomes clear until i reset studio, and its not clear when playtesting in studi
+- **[Contagion Detector - ANTI VIRUS](https://devforum.roblox.com/t/contagion-detector-anti-virus/5027804)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: CONTAGION DETECTOR \[BETA\] - V.1.0.0 (2026) "So you’re a Skid huh? You can’t make your own assets and you resort to using free assets. You keep finding viruses. Don’t fear any viruses any longer. With Contagion Detector it automatically dete
+- **[Output is spammed for using our custom rigs](https://devforum.roblox.com/t/output-is-spammed-for-using-our-custom-rigs/5027806)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Our game Notoriety uses custom rigs (we refer to them as R7), recently (as of appx Dec. 9th), we found that our output is being spammed with the same message repeatedly, hundreds of times per second. We don’t really have an easy way to fix 
+- **[Sunsetting ProductId in GetProductInfoAsync()](https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Key Takeaways Starting January 21, 2027, MarketplaceService:GetProductInfoAsync() stops populating ProductId for assets and game passes. If your game reads it, use the asset ID or game pass ID you passed into the call instead. Developer Pro
+- **[Sunsetting ProductId in GetProductInfoAsync()](https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794)** · Roblox updates category (availability may vary) · 2026-12-11
+  - Feed excerpt: Key Takeaways Starting January 21, 2027, MarketplaceService:GetProductInfoAsync() stops populating ProductId for assets and game passes. If your game reads it, use the asset ID or game pass ID you passed into the call instead. Developer Pro
+- **[Weekly Recap: December 7 - December 11, 2026](https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls, and richer materials
+- **[Weekly Recap: December 7 - December 11, 2026](https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988)** · Roblox updates category (availability may vary) · 2026-12-11
+  - Feed excerpt: Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls, and richer materials
 
 ---
 

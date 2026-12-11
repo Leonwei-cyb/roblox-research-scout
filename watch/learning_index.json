@@ -705,20 +705,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5011444:1",
-      "url": "https://devforum.roblox.com/t/studio-places-do-not-render-in-i-am-met-with-a-black-screen-upon-opening-any-place/5011444",
-      "title": "Studio places do not render in, I am met with a black screen upon opening any place",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5012055:1",
       "url": "https://devforum.roblox.com/t/thief-game-devlog-looking-for-feedback/5012055",
       "title": "Thief game | Devlog | Looking for feedback",
@@ -1349,16 +1335,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5011094:1",
-      "url": "https://devforum.roblox.com/t/manage-audience-stuck-on-final-review-in-progress-for-5-days-says-up-to-48-hours/5011094",
-      "title": "Manage audience stuck on \"Final review in progress\" for 5+ days (says up to 48 hours)",
+      "key": "devforum:5027960:1",
+      "url": "https://devforum.roblox.com/t/feedback-on-solid-modeling/5027960",
+      "title": "Feedback on \"Solid modeling\"",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
+      "published": "2026-12-11",
       "kind": "devforum",
       "signals": [
-        "player feedback and marketing"
+        "player feedback and marketing",
+        "tools and performance"
       ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3010,20 +2997,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5010669:1",
-      "url": "https://devforum.roblox.com/t/worldbuilding-narrative-architect-rpg-mmo-partner/5010669",
-      "title": "Worldbuilding & Narrative Architect (RPG / MMO Partner)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "player feedback and marketing"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5011791:1",
       "url": "https://devforum.roblox.com/t/extremely-compressed-sounding-audio-during-web-play/5011791",
       "title": "Extremely compressed sounding audio during web play",
@@ -3430,6 +3403,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5027988:1",
+      "url": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988",
+      "title": "Weekly Recap: December 7 - December 11, 2026",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:-_74i7eA5Xw",
       "url": "https://www.youtube.com/watch?v=-_74i7eA5Xw",
       "title": "My Bike Life! (Dream Game) | 24 Hour Stream INCOMING!",
@@ -3702,19 +3689,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011667:1",
-      "url": "https://devforum.roblox.com/t/web-play-public-beta-now-rolling-out/5011667",
-      "title": "Web Play Public Beta Now Rolling Out",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4966,6 +4940,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5027790:1",
+      "url": "https://devforum.roblox.com/t/particleemitter2d-particles-on-particle-emitter-2d-are-blurryyyy/5027790",
+      "title": "[ParticleEmitter2D] particles on particle emitter 2d are blurryyyy",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027806:1",
+      "url": "https://devforum.roblox.com/t/output-is-spammed-for-using-our-custom-rigs/5027806",
+      "title": "Output is spammed for using our custom rigs",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5010812:1",
       "url": "https://devforum.roblox.com/t/payouts-from-some-groups-i-own-are-subject-to-a-10-day-hold-when-i-pay-myself/5010812",
       "title": "Payouts from some groups I own are subject to a 10 day hold when I pay myself",
@@ -4977,31 +4977,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5010843:1",
-      "url": "https://devforum.roblox.com/t/sharedtablefreeze-is-shallow-nested-sharedtables-remain-mutable/5010843",
-      "title": "SharedTable.freeze is shallow: nested SharedTables remain mutable",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5011158:1",
       "url": "https://devforum.roblox.com/t/provide-a-way-to-change-country-for-priced-assets-payouts/5011158",
       "title": "Provide a way to change country for priced assets payouts",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011162:1",
-      "url": "https://devforum.roblox.com/t/i-need-answers-about-appeals/5011162",
-      "title": "I Need Answers About Appeals",
       "source": "roblox-devforum-latest",
       "published": "2026-12-01",
       "kind": "devforum",
@@ -6851,6 +6829,28 @@
       "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
       "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
       "source": "roblox-devforum-updates",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027794:1",
+      "url": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794",
+      "title": "Sunsetting ProductId in GetProductInfoAsync()",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5027804:1",
+      "url": "https://devforum.roblox.com/t/contagion-detector-anti-virus/5027804",
+      "title": "Contagion Detector - ANTI VIRUS",
+      "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
       "signals": [],
