@@ -2,18 +2,18 @@
   "adopted": [],
   "api": {
     "calls": {
-      "graphql": 5,
-      "rest": 32,
+      "graphql": 0,
+      "rest": 30,
       "rest_not_modified": 0
     },
     "rate": {
       "code_search": {
-        "remaining": 7,
-        "reset_at": "2026-12-11T10:56:47Z"
+        "remaining": 10,
+        "reset_at": "2026-12-11T15:50:38Z"
       },
       "search": {
-        "remaining": 23,
-        "reset_at": "2026-12-11T10:56:37Z"
+        "remaining": 1,
+        "reset_at": "2026-12-11T15:50:15Z"
       }
     }
   },
@@ -116,8 +116,8 @@
     "updated_issues_this_run": 0
   },
   "feed_health": {
-    "error": 5,
-    "ok": 33
+    "deferred": 6,
+    "ok": 30
   },
   "feeds": [
     {
@@ -152,7 +152,7 @@
     },
     {
       "id": "search:roblox-tooling:5",
-      "items": 14,
+      "items": 15,
       "kind": "search",
       "status": "ok"
     },
@@ -309,60 +309,45 @@
       "status": "ok"
     },
     {
+      "detail": "GitHub rate limit for /search/code",
       "id": "pack:multi-chatgpt-web-workers:s1:source",
-      "items": 50,
       "kind": "code_search",
-      "query": "\"chatgpt.com\" content_scripts sidePanel filename:manifest.json",
-      "status": "ok"
+      "status": "deferred"
     },
     {
-      "id": "pack:multi-chatgpt-web-workers:s2:source",
-      "items": 50,
-      "kind": "code_search",
-      "query": "\"chat.openai.com\" tabs scripting filename:manifest.json",
-      "status": "ok"
-    },
-    {
-      "id": "pack:multi-chatgpt-web-workers:s3:source",
-      "items": 50,
-      "kind": "code_search",
-      "query": "\"chatgpt.com\" launchPersistentContext",
-      "status": "ok"
-    },
-    {
-      "detail": "GitHub HTTP 504 for graphql",
+      "detail": "GitHub rate limit for /search/code",
       "id": "graphql:batch0",
       "kind": "graphql",
       "repos": 15,
-      "status": "error"
+      "status": "deferred"
     },
     {
-      "detail": "GitHub HTTP 504 for graphql",
+      "detail": "GitHub rate limit for /search/code",
       "id": "graphql:batch1",
       "kind": "graphql",
       "repos": 15,
-      "status": "error"
+      "status": "deferred"
     },
     {
-      "detail": "GitHub HTTP 504 for graphql",
+      "detail": "GitHub rate limit for /search/code",
       "id": "graphql:batch2",
       "kind": "graphql",
       "repos": 15,
-      "status": "error"
+      "status": "deferred"
     },
     {
-      "detail": "GitHub HTTP 504 for graphql",
+      "detail": "GitHub rate limit for /search/code",
       "id": "graphql:batch3",
       "kind": "graphql",
       "repos": 15,
-      "status": "error"
+      "status": "deferred"
     },
     {
-      "detail": "GitHub HTTP 504 for graphql",
+      "detail": "GitHub rate limit for /search/code",
       "id": "graphql:batch4",
       "kind": "graphql",
       "repos": 15,
-      "status": "error"
+      "status": "deferred"
     },
     {
       "id": "pack-inspect:multi-chatgpt-web-workers",
@@ -377,11 +362,11 @@
     "stale_after_hours": 13
   },
   "last_run": {
-    "finished_at": "2026-12-11T10:56:51Z",
+    "finished_at": "2026-12-11T15:49:38Z",
     "outcome": "partial",
-    "run_url": "",
-    "started_at": "2026-12-11T10:55:13Z",
-    "trigger": "local"
+    "run_url": "https://github.com/Leonwei-cyb/roblox-research-scout/actions/runs/48817871171",
+    "started_at": "2026-12-11T15:49:14Z",
+    "trigger": "schedule"
   },
   "schema": 1
 }

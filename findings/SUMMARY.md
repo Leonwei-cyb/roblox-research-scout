@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-11T10:56:51Z (local, partial)
+- Last run: 2026-12-11T15:49:38Z (schedule, partial)
 - Repos tracked: 396; adopt 0, needs-test 231, reject 165
 - Actionable backlog: 215
-- Feed health: error 5, ok 33
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
