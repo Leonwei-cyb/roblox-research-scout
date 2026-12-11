@@ -7,12 +7,12 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Hair accessory auto-categorized as Head Accessory, and charged 500 Robux more to publish](https://devforum.roblox.com/t/hair-accessory-auto-categorized-as-head-accessory-and-charged-500-robux-more-to-publish/5027192)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Asset: Thugnificent Fro, ID 91428497262783 Roblox Thugnificent Fro Customize your avatar with the Thugnificent Fro and millions of other items. Mix & match this hair accessory with other items to create an avatar that is unique to you! Crea
-- **[How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: this is my second message on this platform! Anyways, I’ve looked everywhere to help me with this problem. (Dev Forums, Roblox’s Lua Script Learning Etc.) I’m still a newbie at this scripting thing.. I can’t seem to do things correctly.. I k
-- **[Roughness map image asset falsely flagged for sexual content](https://devforum.roblox.com/t/roughness-map-image-asset-falsely-flagged-for-sexual-content/5027230)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: I am writing this on behalf of @warriorgoku (613106) after he got falsely banned for 7 days uploading an asset (120457795586953) that was meant to serve as the roughness map for one of his gun skins and having his appeals get auto denied by
+- **[How to make Anime Skyboxes?](https://devforum.roblox.com/t/how-to-make-anime-skyboxes/5027261)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Hey Roblox Developers. ​I’ve been wanting to make/paint my own Skyboxes for Roblox studio. I have tried Blender, which wasn’t that good. Then I tried Photoshop but the Panorama stretched the Skybox weirdly. Delus recommended IMAKE Skybox to
+- **[Type is not a type in Luau](https://devforum.roblox.com/t/type-is-not-a-type-in-luau/5027245)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: For the start please check this script: --!strict type A = {} type B = {} local function fa(a: A) end local function fb(b: B) end local a: A = {} local b: B = {} local aArray: {A} = {} fa(a) fb(a) fa(b) fb(b) fa(aArray) fb(aArray) Main prob
+- **[Looking for feedback on my game](https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5027256)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Hey I made a horror game im wondering if I can get some feedback on it? Roblox Move Out Quietly.{NEW!} Check out Move Out Quietly.{NEW!}. It’s one of the millions of unique, user-generated 3D experiences created on Roblox. The owners are ho
 
 ---
 

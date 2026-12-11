@@ -1,8 +1,5 @@
 {
   "seen": [
-    "c78853780cdf28b62bd10002",
-    "f9c93c13d6be645b7c28143c",
-    "d85b4a14486a2750bca95a19",
     "e53f561d28163c4a5619f476",
     "695cab33b2779df16c2bdfbe",
     "ea02ab3b68bcb0a5b0da2fda",
@@ -3999,7 +3996,10 @@
     "bed0dc3c58a1fec957d2c702",
     "e885594fd0f4e40cb88a6c4f",
     "d7d532bc2fc720768e6631b5",
-    "97ed2e0ae1323f242ebbc3cf"
+    "97ed2e0ae1323f242ebbc3cf",
+    "20a82c3432bb7a07e182d00b",
+    "f60b70de5b10d82452a08e92",
+    "4f87b46d742787394a3e03a3"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/community-and-experience-stolen-after-account-compromise-ticket-190035551/5026870.rss",
       "id": "f9b150eb8611f4e7f61f10d6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Looking for feedback on my game",
+      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5027256",
+      "published": "2026-12-11",
+      "excerpt": "Hey I made a horror game im wondering if I can get some feedback on it? Roblox Move Out Quietly.{NEW!} Check out Move Out Quietly.{NEW!}. It’s one of the millions of unique, user-generated 3D experiences created on Roblox. The owners are home. Don't wake them. 🔦🚚 Move Out Quietly is a 1–4 player co-",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5027256.rss",
+      "id": "f60b70de5b10d82452a08e92"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4233,6 +4245,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Type is not a type in Luau",
+      "url": "https://devforum.roblox.com/t/type-is-not-a-type-in-luau/5027245",
+      "published": "2026-12-11",
+      "excerpt": "For the start please check this script: --!strict type A = {} type B = {} local function fa(a: A) end local function fb(b: B) end local a: A = {} local b: B = {} local aArray: {A} = {} fa(a) fb(a) fa(b) fb(b) fa(aArray) fb(aArray) Main problem here is: with script analysis enabled it has no warnings",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/type-is-not-a-type-in-luau/5027245.rss",
+      "id": "4f87b46d742787394a3e03a3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "New HUD system - seeking feedback",
       "url": "https://devforum.roblox.com/t/new-hud-system-seeking-feedback/5026671",
       "published": "2026-12-11",
@@ -4264,6 +4288,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/experience-randomly-hit-with-reduced-exposure-flag-without-any-transparency-as-to-what-content-is-restricted-universe-id-10780674233/5026932.rss",
       "id": "3d63d523542984df1763962e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to make Anime Skyboxes?",
+      "url": "https://devforum.roblox.com/t/how-to-make-anime-skyboxes/5027261",
+      "published": "2026-12-11",
+      "excerpt": "Hey Roblox Developers. ​I’ve been wanting to make/paint my own Skyboxes for Roblox studio. I have tried Blender, which wasn’t that good. Then I tried Photoshop but the Panorama stretched the Skybox weirdly. Delus recommended IMAKE Skybox to me, which was great (If anyone knows Delus) you can create ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-make-anime-skyboxes/5027261.rss",
+      "id": "20a82c3432bb7a07e182d00b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11138,42 +11174,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/server-authority-character-repeatedly-correctedshoved-and-phantom-jump-inputs-on-mobile-until-a-camera-input-is-given/5010795.rss",
       "id": "4050c03f27b8ce2289339dc9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Help me, every image is blurry",
-      "url": "https://devforum.roblox.com/t/help-me-every-image-is-blurry/5010815",
-      "published": "2026-12-01",
-      "excerpt": "Hello everyone, this issue started for me since they released those 4k textures n streaming this year. zoom in to see how blurry the avatar n game thumbnails are, also look at the boblox logo In game textures are like that too, recently i try out a avatar and this how it looked like mesh textures, u",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/help-me-every-image-is-blurry/5010815.rss",
-      "id": "3d9d483f95a1060335f1abe3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FREE] Building System: snapping, stacking, paint, undo/redo + a placement animation that feels good",
-      "url": "https://devforum.roblox.com/t/free-building-system-snapping-stacking-paint-undoredo-a-placement-animation-that-feels-good/5011649",
-      "published": "2026-12-01",
-      "excerpt": "Hey, I’m Duphalak from Vanta Systems. Releasing our building system for free. What it does Smooth snapping ghost, green / red with the reason it can’t place Stack on any surface, rotate, move, duplicate, delete Hold to paint a line, Shift + drag to fill an area Box-select + delete with a domino shat",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-building-system-snapping-stacking-paint-undoredo-a-placement-animation-that-feels-good/5011649.rss",
-      "id": "3d38977b59be965304d3f278"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "OPEN Kai Portoflio [MODELER] [BUILDER] - [RIG] - [TEXTURES]",
-      "url": "https://devforum.roblox.com/t/open-kai-portoflio-modeler-builder-rig-textures/5011647",
-      "published": "2026-12-01",
-      "excerpt": "About Me I’m a 3D modeler with over 6 years of experience, specializing in the Roblox ecosystem. I create UGC items for the marketplace, full environments, weapons, and — my favorite — characters and monsters, including rigging and textures. I work with both low-poly and mid-poly styles, always bala",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/open-kai-portoflio-modeler-builder-rig-textures/5011647.rss",
-      "id": "3aafddc150fc048db7f513e6"
     }
   ]
 }

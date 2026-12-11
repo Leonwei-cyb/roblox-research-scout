@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "b81b263679ea6b3a94f9536d98dfa9a531a978e1",
-      "head_subject": "Security - /static/plugin/ asked the filesystem about a filename before checking it, on Windows that could be a UNC path; the name is now checked first (GHSA-w586-hcjq-33q6) (#4934",
+      "head": "d05c4112532ecc0508ffacf749ec8cf7c91f7016",
+      "head_subject": "Settings - A proxy or browser saved before the private address limit was refused at check time without the settings page saying so, the settings page now warns about it by name (GH",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.2",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2",
