@@ -5,17 +5,14 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[ChatGPT ULTIMATE SECRET to make ANY AAA game asset - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wdWp4VjFJMXdfMnh1aTFLT1g5MzdKUlRPa1pVSU1XUHIzMnpIUmFBeDVTbmVDQ1g2cEVFcVl5LUpOWk52dkZnNnY5QmRFZXRyTlUyVUNB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-29
-  - Feed excerpt: ChatGPT ULTIMATE SECRET to make ANY AAA game asset YouTube
-
 ## Roblox Updates
 
-- **[How can I report suspected downvote botting across 18 Roblox experiences?](https://devforum.roblox.com/t/how-can-i-report-suspected-downvote-botting-across-18-roblox-experiences/5027138)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Hi everyone, Since early October, I’ve noticed a pattern across 18 Roblox experiences I’ve released. It usually happens on the first or second day of a sponsored ad campaign. A new experience picks up around 20–30 downvotes within 10–15 min
-- **[Is it possible to have a Tool in your backpack to enable disabled scripts from ReplicatedStorage, ServerStorage, etc.?](https://devforum.roblox.com/t/is-it-possible-to-have-a-tool-in-your-backpack-to-enable-disabled-scripts-from-replicatedstorage-serverstorage-etc/5027169)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Hey, it’s my first time typing a message!! I’m so happy to be on here to ask for tons of help! Anyways I’m a new scripter trying to do some awesome stuff. I’ll make it quick, even though I talk a lot. Is it possible to have a Tool in your b
+- **[Hair accessory auto-categorized as Head Accessory, and charged 500 Robux more to publish](https://devforum.roblox.com/t/hair-accessory-auto-categorized-as-head-accessory-and-charged-500-robux-more-to-publish/5027192)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Asset: Thugnificent Fro, ID 91428497262783 Roblox Thugnificent Fro Customize your avatar with the Thugnificent Fro and millions of other items. Mix & match this hair accessory with other items to create an avatar that is unique to you! Crea
+- **[How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: this is my second message on this platform! Anyways, I’ve looked everywhere to help me with this problem. (Dev Forums, Roblox’s Lua Script Learning Etc.) I’m still a newbie at this scripting thing.. I can’t seem to do things correctly.. I k
+- **[Roughness map image asset falsely flagged for sexual content](https://devforum.roblox.com/t/roughness-map-image-asset-falsely-flagged-for-sexual-content/5027230)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: I am writing this on behalf of @warriorgoku (613106) after he got falsely banned for 7 days uploading an asset (120457795586953) that was meant to serve as the roughness map for one of his gun skins and having his appeals get auto denied by
 
 ---
 

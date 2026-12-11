@@ -6,11 +6,11 @@ Active game: **Colonists**.
 Every captured public lead was triaged and deduplicated; this is NOT every post
 on X, Instagram, TikTok or the wider internet. Inaccessible sources stay UNKNOWN.
 
-Records processed: 600; unique posts: 589; fully reviewed: 0.
+Records processed: 600; unique posts: 590; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 515
+- devforum: 516
 - index-only: 47
 - youtube: 27
 
@@ -61,13 +61,13 @@ Records processed: 600; unique posts: 589; fully reviewed: 0.
 ## Tools And Performance
 
 - [Blob. Canvas: a UI editor plugin for Roblox Studio (v2.5)](https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [\[Free UI Plugin\] Pixel Perfect Lite | Measure, snap, and panning right on the canvas](https://devforum.roblox.com/t/free-ui-plugin-pixel-perfect-lite-measure-snap-and-panning-right-on-the-canvas/5010687) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one \[Free UI Plugin\] Pixel Perfect Lite | Measure, snap, and panning right on the canvas test with measurable pass/fail.
+3. Explain WHY it matters and propose one How put in a walking animation that only overrides the idle animation into a tool? test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 

@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "2dbbed43dccce46f39d15c2e7747c8b0560d36a6",
-      "head_subject": "Skins - Catppuccin skins pinned to 0.1.0 or newer could install an old build, the pin is now 0.1.4",
+      "head": "b81b263679ea6b3a94f9536d98dfa9a531a978e1",
+      "head_subject": "Security - /static/plugin/ asked the filesystem about a filename before checking it, on Windows that could be a UNC path; the name is now checked first (GHSA-w586-hcjq-33q6) (#4934",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.2",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2",
@@ -173,6 +173,7 @@
     "EL4CTEO/rbx-studio-mcp",
     "Emmanuel448/mcp-rojo-bridge",
     "Er2oneousbit/claude-code-game-kit",
+    "EvoLinkAI/Awesome-Nano-Banana-3-usecases-library",
     "FigureSultanLast/roblox-ai-studio-agent",
     "Frank-ZY-Dou/awesome-ai-3d-modeling-robotics",
     "FreshRSS/FreshRSS",

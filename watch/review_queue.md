@@ -11,7 +11,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## UI / menus / effects
 
-- **[New HUD system - seeking feedback](https://devforum.roblox.com/t/new-hud-system-seeking-feedback/5026671)** — Public text/page, video not confirmed
+- **[How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206)** — Public text/page, video not confirmed
 - **[\[Studio Beta\] UIBlur](https://devforum.roblox.com/t/studio-beta-uiblur/5025072)** — Public text/page, video not confirmed
 
 ## 3D / models / environments

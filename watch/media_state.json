@@ -1,8 +1,5 @@
 {
   "seen": [
-    "a2ba55173ddc74ff687f39b4",
-    "4553037133d361d11fbfff7a",
-    "8753a147a6721da3044eaf26",
     "c78853780cdf28b62bd10002",
     "f9c93c13d6be645b7c28143c",
     "d85b4a14486a2750bca95a19",
@@ -3999,7 +3996,10 @@
     "54b510e81b77834622df0ff5",
     "d2fd9bbd95b543ea6ea75afb",
     "81a60bc5ef008a38d929b338",
-    "bed0dc3c58a1fec957d2c702"
+    "bed0dc3c58a1fec957d2c702",
+    "e885594fd0f4e40cb88a6c4f",
+    "d7d532bc2fc720768e6631b5",
+    "97ed2e0ae1323f242ebbc3cf"
   ],
   "items": [
     {
@@ -4018,6 +4018,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roughness map image asset falsely flagged for sexual content",
+      "url": "https://devforum.roblox.com/t/roughness-map-image-asset-falsely-flagged-for-sexual-content/5027230",
+      "published": "2026-12-11",
+      "excerpt": "I am writing this on behalf of @warriorgoku (613106) after he got falsely banned for 7 days uploading an asset (120457795586953) that was meant to serve as the roughness map for one of his gun skins and having his appeals get auto denied by the AI moderation system on the Violations & Appeals form a",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roughness-map-image-asset-falsely-flagged-for-sexual-content/5027230.rss",
+      "id": "e885594fd0f4e40cb88a6c4f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Inside Roblox Warp: the UV distortion maths behind Base Warp Strength",
       "url": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660",
       "published": "2026-12-11",
@@ -4025,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660.rss",
       "id": "e49ef9c30fa14e346d7ceef5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How put in a walking animation that only overrides the idle animation into a tool?",
+      "url": "https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206",
+      "published": "2026-12-11",
+      "excerpt": "this is my second message on this platform! Anyways, I’ve looked everywhere to help me with this problem. (Dev Forums, Roblox’s Lua Script Learning Etc.) I’m still a newbie at this scripting thing.. I can’t seem to do things correctly.. I know there was probably another discussion for it, but it wou",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206.rss",
+      "id": "d7d532bc2fc720768e6631b5"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4097,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/surfacegui-doesnt-become-invisible/5026677.rss",
       "id": "98bcdcf78d735687b7705e2b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Hair accessory auto-categorized as Head Accessory, and charged 500 Robux more to publish",
+      "url": "https://devforum.roblox.com/t/hair-accessory-auto-categorized-as-head-accessory-and-charged-500-robux-more-to-publish/5027192",
+      "published": "2026-12-11",
+      "excerpt": "Asset: Thugnificent Fro, ID 91428497262783 Roblox Thugnificent Fro Customize your avatar with the Thugnificent Fro and millions of other items. Mix & match this hair accessory with other items to create an avatar that is unique to you! Creator: group #SICKO ’S Uploader (paid the publishing fee): sry",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/hair-accessory-auto-categorized-as-head-accessory-and-charged-500-robux-more-to-publish/5027192.rss",
+      "id": "97ed2e0ae1323f242ebbc3cf"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11138,42 +11174,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/open-kai-portoflio-modeler-builder-rig-textures/5011647.rss",
       "id": "3aafddc150fc048db7f513e6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Free UI Plugin] Pixel Perfect Lite | Measure, snap, and panning right on the canvas",
-      "url": "https://devforum.roblox.com/t/free-ui-plugin-pixel-perfect-lite-measure-snap-and-panning-right-on-the-canvas/5010687",
-      "published": "2026-12-01",
-      "excerpt": "# #Pixel Perfect Lite: UI design tools Pixel Perfect Lite is the free version of Pixel Perfect . It puts real pixel distances on the canvas, selects exactly what you click and snaps your UI into place. No setup, no panels to learn: turn on Pixel Select and start moving things. Get it free on the Cre",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-ui-plugin-pixel-perfect-lite-measure-snap-and-panning-right-on-the-canvas/5010687.rss",
-      "id": "3943e7eea9288fe258fb5df7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Long display names overflow friend cards horizontally without truncation",
-      "url": "https://devforum.roblox.com/t/long-display-names-overflow-friend-cards-horizontally-without-truncation/5011697",
-      "published": "2026-12-01",
-      "excerpt": "Visual Aids: Direct Links: roblox.com Log in to Roblox Login to your Roblox account or sign up to create a new account. Expected behavior Trunctuate the user with … and show the full name when hovering over it. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/long-display-names-overflow-friend-cards-horizontally-without-truncation/5011697.rss",
-      "id": "378af07648fe731e2fa9c7a9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Manage audience stuck on \"Final review in progress\" for 5+ days (says up to 48 hours)",
-      "url": "https://devforum.roblox.com/t/manage-audience-stuck-on-final-review-in-progress-for-5-days-says-up-to-48-hours/5011041",
-      "published": "2026-12-01",
-      "excerpt": "Tags: @BetterHashbrowns My game’s under-16 review has been stuck on “Final review in progress” for more than 5 days since I submitted the content rating questionnaire and paid the expedited review fee. Manage audience says this “can take up to 48 hours,” but I still don’t have a decision or an expla",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/manage-audience-stuck-on-final-review-in-progress-for-5-days-says-up-to-48-hours/5011041.rss",
-      "id": "34feddb52bb89a139d7bf9f3"
     }
   ]
 }
