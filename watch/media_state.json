@@ -1,9 +1,5 @@
 {
   "seen": [
-    "65bd9538ec76b521a4311922",
-    "33f9f3fd2c8fe6f910ba6faf",
-    "c4a8026aff7fea5ff9dabf5e",
-    "f8b5c9799e930366e3e8a7bd",
     "438b4c269bbb0b12dbab0180",
     "613025f368a7127f56318f1d",
     "de73bb964bb68f07b22626ca",
@@ -3999,7 +3995,11 @@
     "6c69c3314be21a2d37641ed2",
     "076013b54e6484e79f93f956",
     "abd4cdd2c6acf1d9fe30aaf1",
-    "f7e6c4e13987f9f51241bfc1"
+    "f7e6c4e13987f9f51241bfc1",
+    "c21ead91e3232471fb005491",
+    "1419992607604e401b8374b3",
+    "c20b118eba3c474079930a98",
+    "a6d6a325dcaf667412e4169c"
   ],
   "items": [
     {
@@ -4125,6 +4125,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Mouse movement is heavily delayed and camera movement does not work over remote connections",
+      "url": "https://devforum.roblox.com/t/mouse-movement-is-heavily-delayed-and-camera-movement-does-not-work-over-remote-connections/5027623",
+      "published": "2026-12-11",
+      "excerpt": "As of recently (within the past few days at most) mouse movement has become a lot worse in studio especially compared to the player, when on a remote connection (specifically I tested on Chrome Remote Desktop while I was trying to check something from my laptop on my home pc), you cannot move your c",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/mouse-movement-is-heavily-delayed-and-camera-movement-does-not-work-over-remote-connections/5027623.rss",
+      "id": "c21ead91e3232471fb005491"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Need someone to help me fix studio ASAP",
+      "url": "https://devforum.roblox.com/t/need-someone-to-help-me-fix-studio-asap/5027588",
+      "published": "2026-12-11",
+      "excerpt": "i cant uninstall the app becuase it says its not there i try to reinstall it just opens studio and doesnt do nothing help 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/need-someone-to-help-me-fix-studio-asap/5027588.rss",
+      "id": "c20b118eba3c474079930a98"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Studio starts in fullscreen mode",
       "url": "https://devforum.roblox.com/t/studio-starts-in-fullscreen-mode/5026695",
       "published": "2026-12-11",
@@ -4144,6 +4168,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/unable-to-publish-moderated-experience-after-implementing-required-textchatservice-fixes-for-suspended-place/5027513.rss",
       "id": "abd4cdd2c6acf1d9fe30aaf1"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
+      "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
+      "published": "2026-12-11",
+      "excerpt": "Key Takeaways Coat, Occlusion, and new surface controls for SurfaceAppearance are now in Early Access. Add a glossy top layer, bring out depth in seams, and tune finishes without re-uploading textures. Apply now to our Early Access Program . Hi Creators, As shared at RDC 2026 , we’re improving the e",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583.rss",
+      "id": "a6d6a325dcaf667412e4169c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4478,6 +4514,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-r15-animator/5027360.rss",
       "id": "1869124f69b5e5333ad15e15"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[URGENT] Clothing textures fail to load on our custom rigs, resulting in EVERY PLAYER seeing characters naked. Unable to fix",
+      "url": "https://devforum.roblox.com/t/urgent-clothing-textures-fail-to-load-on-our-custom-rigs-resulting-in-every-player-seeing-characters-naked-unable-to-fix/5027608",
+      "published": "2026-12-11",
+      "excerpt": "My game HELLMET ( HELLMET | Play on Roblox ) has just launched its code rewrite update, which includes a fully artificial character engine that uses no Humanoids and MeshPart s for character limbs. For clothing, we render the clothing textures onto the character’s individual limbs via SurfaceAppeara",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/urgent-clothing-textures-fail-to-load-on-our-custom-rigs-resulting-in-every-player-seeing-characters-naked-unable-to-fix/5027608.rss",
+      "id": "1419992607604e401b8374b3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11125,54 +11173,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feature-request-custom-sky-spheres-animated-clouds-and-planet-systems/5011722.rss",
       "id": "9b0bcf23a2eae8cc67693bd2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Do u want to play test my game?",
-      "url": "https://devforum.roblox.com/t/do-u-want-to-play-test-my-game/5011576",
-      "published": "2026-12-01",
-      "excerpt": "Hey everyone! After a few weeks of solo work bringing all the pieces of Sell Pens together, Ive just released a major new update (plus a few smaller follow up patches when I fix bugs). Roblox Sell Pens 📝 🖊 Sell Pens. Get rich. 🏭 Build your pen factory 📦 Pack boxes and load the truck 🚚 Fill the truck",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/do-u-want-to-play-test-my-game/5011576.rss",
-      "id": "98689e03360b907cef428266"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": ".OnClientEvent() not working?",
-      "url": "https://devforum.roblox.com/t/onclientevent-not-working/5011301",
-      "published": "2026-12-01",
-      "excerpt": "Helo! I am currently trying to make a character loader for teams, so currently in the code the server prepares and sets the players character to the rig which is the teams uniform, body and accesories. The current issue am facing is the camera, right now i am using the server to fire the client afte",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/onclientevent-not-working/5011301.rss",
-      "id": "960e9c0b4e9dd159cb0ac6f9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "SharedTable.update deadlocks the VM thread when the callback modifies the same table",
-      "url": "https://devforum.roblox.com/t/sharedtableupdate-deadlocks-the-vm-thread-when-the-callback-modifies-the-same-table/5010840",
-      "published": "2026-12-01",
-      "excerpt": "Calling another SharedTable operation on the same table from inside a SharedTable.update callback (e.g. SharedTable.clear ) re-enters a non-reentrant lock that update is still holding. The VM thread deadlocks permanently. Reproduction Steps Start a Play session. Run on the server: local t = SharedTa",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/sharedtableupdate-deadlocks-the-vm-thread-when-the-callback-modifies-the-same-table/5010840.rss",
-      "id": "858e242c7745aec4f90485a9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "QA Testers + Feedback for New Game - Smash a Safe",
-      "url": "https://devforum.roblox.com/t/qa-testers-feedback-for-new-game-smash-a-safe/5010854",
-      "published": "2026-12-01",
-      "excerpt": "Looking for Playtesters! We’re looking for active playtesters to help test our upcoming Roblox simulator, Smash a Safe! , ahead of its release, it is currently a work in progress, notably awaiting the map to be completed, there is a lot of placehoders right now. You’ll receive early access to the ga",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/qa-testers-feedback-for-new-game-smash-a-safe/5010854.rss",
-      "id": "83a4019a56b05e8c10af6f64"
     }
   ]
 }
