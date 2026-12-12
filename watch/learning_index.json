@@ -1349,58 +1349,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5011239:1",
-      "url": "https://devforum.roblox.com/t/established-games-with-stable-retention-are-losing-most-home-recommendations-since-augsept/5011239",
-      "title": "Established games with stable retention are losing most Home recommendations since Aug/Sept",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011263:1",
-      "url": "https://devforum.roblox.com/t/studio-draggers-no-longer-align-parts-to-dragged-surface-after-most-recent-update-074907491426/5011263",
-      "title": "Studio draggers no longer align parts to dragged surface after most recent update (0.749.0.7491426)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011363:1",
-      "url": "https://devforum.roblox.com/t/visual-bug-with-editablemeshes-within-studio-testing/5011363",
-      "title": "Visual bug with EditableMeshes within studio testing",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011558:1",
-      "url": "https://devforum.roblox.com/t/roblox-studio-freezes-for-up-to-two-minutes-when-stopping-a-playtest/5011558",
-      "title": "Roblox Studio freezes for up to two minutes when stopping a playtest",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5011760:1",
       "url": "https://devforum.roblox.com/t/an-animationtrack-paused-with-adjustspeed0-still-costs-the-animator-60-of-a-playing-tracks-frame-time/5011760",
       "title": "An AnimationTrack paused with AdjustSpeed(0) still costs the Animator 60% of a playing track's frame time",
@@ -2992,6 +2940,97 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5028057:1",
+      "url": "https://devforum.roblox.com/t/for-hire-dreamforce-delusion-roblox-luau-scripting-bug-fixes-systems/5028057",
+      "title": "[FOR HIRE] Dreamforce Delusion | Roblox Luau scripting, bug fixes & systems",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5028061:1",
+      "url": "https://devforum.roblox.com/t/ad-campaign-not-generating-impressions/5028061",
+      "title": "Ad campaign not generating impressions",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-11",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5028077:1",
+      "url": "https://devforum.roblox.com/t/build-feature-help/5028077",
+      "title": "Build feature help",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-12",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5028096:1",
+      "url": "https://devforum.roblox.com/t/can-you-give-me-feedback-on-my-game/5028096",
+      "title": "Can you give me feedback on my game?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-12",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5028097:1",
+      "url": "https://devforum.roblox.com/t/playersgetnamefromuseridasync-demands-user-instead-of-a-number-or-numberuser/5028097",
+      "title": "Players:GetNameFromUserIdAsync demands User instead of a number or number|User",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-12",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5028107:1",
+      "url": "https://devforum.roblox.com/t/team-create-fails-to-load-and-roblox-hosted-servers-run-out-of-memory-on-previously-working-place/5028107",
+      "title": "Team Create fails to load and Roblox-hosted servers run Out of Memory on previously working place",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-12",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5028142:1",
+      "url": "https://devforum.roblox.com/t/ultimate-combat-vfx-pack-%E2%80%93-480-high-quality-vfx/5028142",
+      "title": "Ultimate Combat VFX Pack – 480+ High-Quality VFX",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-12",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -4966,53 +5005,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5010812:1",
-      "url": "https://devforum.roblox.com/t/payouts-from-some-groups-i-own-are-subject-to-a-10-day-hold-when-i-pay-myself/5010812",
-      "title": "Payouts from some groups I own are subject to a 10 day hold when I pay myself",
+      "key": "devforum:5028036:1",
+      "url": "https://devforum.roblox.com/t/falsely-terminated-id-verified-account-empty-violation-dashboard-loop-and-lack-of-evidence/5028036",
+      "title": "Falsely Terminated ID-Verified Account, Empty Violation Dashboard Loop, and Lack of Evidence",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
+      "published": "2026-12-11",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011158:1",
-      "url": "https://devforum.roblox.com/t/provide-a-way-to-change-country-for-priced-assets-payouts/5011158",
-      "title": "Provide a way to change country for priced assets payouts",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011377:1",
-      "url": "https://devforum.roblox.com/t/add-a-7-day-grace-period-before-permanent-account-deletion/5011377",
-      "title": "Add a 7-Day Grace Period Before Permanent Account Deletion",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "first-session and mobile"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
       "key": "devforum:5011459:1",
       "url": "https://devforum.roblox.com/t/vector-library-and-vector3-are-incompatible-types-in-strict-mode/5011459",
       "title": "Vector library and Vector3 are incompatible types in strict mode",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-01",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5011565:1",
-      "url": "https://devforum.roblox.com/t/moderation-notice-issue/5011565",
-      "title": "Moderation notice issue",
       "source": "roblox-devforum-latest",
       "published": "2026-12-01",
       "kind": "devforum",
@@ -6858,6 +6866,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5028084:1",
+      "url": "https://devforum.roblox.com/t/game-taken-down-for-sexual-content-without-any-further-details-as-to-what-got-flagged-as-such/5028084",
+      "title": "Game taken down for \"sexual content\" without any further details as to what got flagged as such",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-12",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -7370,19 +7389,6 @@
       "kind": "index-only",
       "signals": [
         "animation and audio",
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMibEFVX3lxTFBpQWF1M2paU21idFAtUURWMUtHTHZjN1FoNGw0UU1QS2RFY21CVFVYOUdGOVY2Wk9PU0FIOEFWTFA5aUdjUlRock1yZXVhVlVWa0lCcmU1Q3RESkJSc3BaVjBZemE3UGd6RlgtcA",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpQWF1M2paU21idFAtUURWMUtHTHZjN1FoNGw0UU1QS2RFY21CVFVYOUdGOVY2Wk9PU0FIOEFWTFA5aUdjUlRock1yZXVhVlVWa0lCcmU1Q3RESkJSc3BaVjBZemE3UGd6RlgtcA?oc=5",
-      "title": "How to get the Divine King Prismtusk in Steal an Egg #Roblox #StealanEgg - TikTok",
-      "source": "brock-tiktok",
-      "published": "2026-12-01",
-      "kind": "index-only",
-      "signals": [
         "genres and successful loops"
       ],
       "score": 0,

@@ -7,22 +7,24 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Feedback on "Solid modeling"](https://devforum.roblox.com/t/feedback-on-solid-modeling/5027960)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: really awesome update, especially for destruction games, but there is an error in one of the example scripts, there is a space between the “r” and the “eturn” in the “return” on line 22. Affected URL: Solid modeling \| Documentation - Roblox
-- **[\[ParticleEmitter2D\] particles on particle emitter 2d are blurryyyy](https://devforum.roblox.com/t/particleemitter2d-particles-on-particle-emitter-2d-are-blurryyyy/5027790)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: the particles on my particle emitter 2d are very blurry for some reason, the actual asset is much clearer. if i turn the size up, and then turn it back down, it becomes clear until i reset studio, and its not clear when playtesting in studi
-- **[Contagion Detector - ANTI VIRUS](https://devforum.roblox.com/t/contagion-detector-anti-virus/5027804)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: CONTAGION DETECTOR \[BETA\] - V.1.0.0 (2026) "So you’re a Skid huh? You can’t make your own assets and you resort to using free assets. You keep finding viruses. Don’t fear any viruses any longer. With Contagion Detector it automatically dete
-- **[Output is spammed for using our custom rigs](https://devforum.roblox.com/t/output-is-spammed-for-using-our-custom-rigs/5027806)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Our game Notoriety uses custom rigs (we refer to them as R7), recently (as of appx Dec. 9th), we found that our output is being spammed with the same message repeatedly, hundreds of times per second. We don’t really have an easy way to fix 
-- **[Sunsetting ProductId in GetProductInfoAsync()](https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Key Takeaways Starting January 21, 2027, MarketplaceService:GetProductInfoAsync() stops populating ProductId for assets and game passes. If your game reads it, use the asset ID or game pass ID you passed into the call instead. Developer Pro
-- **[Sunsetting ProductId in GetProductInfoAsync()](https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794)** · Roblox updates category (availability may vary) · 2026-12-11
-  - Feed excerpt: Key Takeaways Starting January 21, 2027, MarketplaceService:GetProductInfoAsync() stops populating ProductId for assets and game passes. If your game reads it, use the asset ID or game pass ID you passed into the call instead. Developer Pro
-- **[Weekly Recap: December 7 - December 11, 2026](https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988)** · Roblox Developer Forum latest · 2026-12-11
-  - Feed excerpt: Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls, and richer materials
-- **[Weekly Recap: December 7 - December 11, 2026](https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988)** · Roblox updates category (availability may vary) · 2026-12-11
-  - Feed excerpt: Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls, and richer materials
+- **[\[FOR HIRE\] Dreamforce Delusion \| Roblox Luau scripting, bug fixes & systems](https://devforum.roblox.com/t/for-hire-dreamforce-delusion-roblox-luau-scripting-bug-fixes-systems/5028057)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Hello! I’m HybridY2K, representing Dreamforce Delusion, an independent Roblox development studio. We are accepting scoped, paid Luau development commissions. Portfolio: our original AI-assisted developer asset collection includes ten reusab
+- **[Build feature help](https://devforum.roblox.com/t/build-feature-help/5028077)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: what is this? can anyone show me the update post to this because i cant find it. 1 post - 1 participant Read full topic
+- **[Ad campaign not generating impressions](https://devforum.roblox.com/t/ad-campaign-not-generating-impressions/5028061)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: Hello, I launched an ad campaign two hours ago which hasn’t yet generated any impressions. From my experience, campaigns start to generate a large amount of impressions around 30 minutes after launch, before slowing down until ad credits ru
+- **[Falsely Terminated ID-Verified Account, Empty Violation Dashboard Loop, and Lack of Evidence](https://devforum.roblox.com/t/falsely-terminated-id-verified-account-empty-violation-dashboard-loop-and-lack-of-evidence/5028036)** · Roblox Developer Forum latest · 2026-12-11
+  - Feed excerpt: I am writing this post to draw attention to critical issues within the current moderation and appeal systems on Roblox, which are falsely terminating accounts and leaving users trapped in a broken appeal loop with no real way to defend them
+- **[Can you give me feedback on my game?](https://devforum.roblox.com/t/can-you-give-me-feedback-on-my-game/5028096)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Hey there! i am a solo dev, and ive had this game ever since august of this year, and ever since then, no feedback has been given to me on this game (well to be fair, there was SOME but basically nothing). can you give me your feedback on i
+- **[Game taken down for "sexual content" without any further details as to what got flagged as such](https://devforum.roblox.com/t/game-taken-down-for-sexual-content-without-any-further-details-as-to-what-got-flagged-as-such/5028084)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: My game ( https://www.roblox.com/games/6788434697/AniPhobia ) was taken down for “sexual content” without me being told what was flagged as such. From my understanding there is nothing in my game that could be flagged for said content, howe
+- **[Players:GetNameFromUserIdAsync demands User instead of a number or number\|User](https://devforum.roblox.com/t/playersgetnamefromuseridasync-demands-user-instead-of-a-number-or-numberuser/5028097)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: 1 post - 1 participant Read full topic
+- **[Team Create fails to load and Roblox-hosted servers run Out of Memory on previously working place](https://devforum.roblox.com/t/team-create-fails-to-load-and-roblox-hosted-servers-run-out-of-memory-on-previously-working-place/5028107)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Since 22 November 2026, a previously working, group-owned place has repeatedly failed to open reliably in Team Create. Studio may accept the connection and receive a join snapshot, then remain waiting for initial streaming. Other sessions d
+- **[Ultimate Combat VFX Pack – 480+ High-Quality VFX](https://devforum.roblox.com/t/ultimate-combat-vfx-pack-%E2%80%93-480-high-quality-vfx/5028142)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Hey developers! I’m excited to showcase my Ultimate Combat VFX Pack , a collection of 480+ combat and movement visual effects designed to help developers create more polished, satisfying, and impactful combat systems. Whether you’re develop
 
 ---
 
