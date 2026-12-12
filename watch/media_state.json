@@ -1,9 +1,5 @@
 {
   "seen": [
-    "8bcc2107ed76f36baac6f123",
-    "c85d2b0c43b4879db7b36e0d",
-    "115ffc38b04059971be36e7b",
-    "ffd155f5b9fbc178d553c674",
     "4fcc7d3927882af49066f536",
     "d8c4bc8c6f3aa76a1786b590",
     "7c67f147131d78d7cef56e5a",
@@ -3999,7 +3995,11 @@
     "897fc8188c8f79f47c50cf9f",
     "1617a2c97f5a6467675fb1a5",
     "c285af968d837834402e1b60",
-    "2b685b05c4fd4dbea405a151"
+    "2b685b05c4fd4dbea405a151",
+    "87fbbfad67ba6fdd606fb0f0",
+    "11c42d81dbe4b25aabe2d674",
+    "aacf37d41f71f332bdff6d5a",
+    "339d98942241bb3826a4acc2"
   ],
   "items": [
     {
@@ -4057,7 +4057,7 @@
       "title": "BoxSignal v3.1 — Ultra-Low RAM, Zero-Alloc Signal for Luau New Type Solver",
       "url": "https://devforum.roblox.com/t/boxsignal-v31-%E2%80%94-ultra-low-ram-zero-alloc-signal-for-luau-new-type-solver/5029454",
       "published": "2026-12-12",
-      "excerpt": "Tested in Roblox Studio with --!native and --!optimize 2 enabled against Roblox’s BindableEvent : Benchmark BoxSignal v3.1 BindableEvent Speedup Fire Mem Delta Tight Loop (100k fires × 1 listener, 4 args) 23.83 ms (238 ns/fire) 94.65 ms* 3.97x 0.00 KB Fan-Out (10k fires × 10 listeners = 100k cbs) 6.",
+      "excerpt": "BoxSignal v3.1 — Ultra-Low RAM, Zero-Alloc Signal with Luau New Type Solver BoxSignal is a lightweight, --!strict / --!native / --!optimize 2 Signal library for Roblox built specifically for the Luau New Type Solver . It focuses on minimal memory footprint, zero-allocation real-time firing, and stri",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/boxsignal-v31-%E2%80%94-ultra-low-ram-zero-alloc-signal-for-luau-new-type-solver/5029454.rss",
       "id": "f6af66f6a48d65f931547924"
@@ -4081,7 +4081,7 @@
       "title": "Will newly approved video trailers automatically be added to my existing active ad campaigns?",
       "url": "https://devforum.roblox.com/t/will-newly-approved-video-trailers-automatically-be-added-to-my-existing-active-ad-campaigns/5029467",
       "published": "2026-12-12",
-      "excerpt": "Hey everyone, my trailer video has been approved but my already running ad still shows “Video not found”, does this just take time or do I have to create an new ad? 1 post - 1 participant Read full topic",
+      "excerpt": "Hey everyone, my trailer video has been approved but my already running ad still shows “Video not found”, does this just take time or do I have to create an new ad? 2 posts - 1 participant Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/will-newly-approved-video-trailers-automatically-be-added-to-my-existing-active-ad-campaigns/5029467.rss",
       "id": "f18000eb9822f9ca83e013ce"
@@ -4201,7 +4201,7 @@
       "title": "Cannot Jump in Studio Play test",
       "url": "https://devforum.roblox.com/t/cannot-jump-in-studio-play-test/5029465",
       "published": "2026-12-12",
-      "excerpt": "Before I report this as a bug, I just wanted to make sure that I didn’t click on any specific setting. I am unable to jump in studio. I’m not really sure what docs to be looking at as there isn’t much info. External Media 1 post - 1 participant Read full topic",
+      "excerpt": "Before I report this as a bug, I just wanted to make sure that I didn’t click on any specific setting. I am unable to jump in studio. I’m not really sure what docs to be looking at as there isn’t much info. External Media 2 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cannot-jump-in-studio-play-test/5029465.rss",
       "id": "cdaccda5ec26cb9463f1739e"
@@ -4471,6 +4471,18 @@
       "id": "897fc8188c8f79f47c50cf9f"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Change Studio Mouse Sensitivity",
+      "url": "https://devforum.roblox.com/t/change-studio-mouse-sensitivity/5029510",
+      "published": "2026-12-12",
+      "excerpt": "Changing things for the sake of changing them has never been a good idea. But since we’re past that, let’s add something that might actually help (not hinder) developers. Just let me change my camera drag sensitivity. I use my mouse’s second-to-last DPI setting all the time. The only time I have cha",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/change-studio-mouse-sensitivity/5029510.rss",
+      "id": "87fbbfad67ba6fdd606fb0f0"
+    },
+    {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
       "category": "youtube",
@@ -4641,6 +4653,18 @@
       "source": "syphodev-claude",
       "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
       "category": "Roblox creator / AI development",
+      "title": "Claude Code mein Nano Banana 3 se Ads Kaise Banayein - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56SE5WZ3lTZGNUb0tweklpQVF0RGRRTXZsd253M2dYcFBYQ2RpbFhaQWNITWhYUVEycGctM2ExeU82NXBDUWxsQjhTX1ZCaTNxOER1REpn?oc=5",
+      "published": "2026-12-12",
+      "excerpt": "Claude Code mein Nano Banana 3 se Ads Kaise Banayein YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "339d98942241bb3826a4acc2"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
       "title": "How to Code a Zombie AI in Roblox Studio Part 4A - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iTkhyYUI1OWRGRDFGdWRGMlJjck5tbENxR1ZrWWlCam1QR3pNajM1dUwzdE5XVFVzZFQ3OVRjVThpUFpVMHdvalFxMUhuTlh0ZEFjR2Jn?oc=5",
       "published": "2026-12-12",
@@ -4696,6 +4720,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/inconsistent-moderation-decisions-between-linked-accountss/5029435.rss",
       "id": "1617a2c97f5a6467675fb1a5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "GUI Animator Plugin V2 is finally complete!",
+      "url": "https://devforum.roblox.com/t/gui-animator-plugin-v2-is-finally-complete/5029489",
+      "published": "2026-12-12",
+      "excerpt": "GUI Animator Plugin V2 is now available! [ Plugin ] GUI Animator V2 is a plugin that lets you create GUI animations directly inside Roblox Studio. It’s an update to my original GUI Animator, now with support for animating multiple GUIs at once, different keyframe styles, and a lot more customization",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/gui-animator-plugin-v2-is-finally-complete/5029489.rss",
+      "id": "11c42d81dbe4b25aabe2d674"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11142,42 +11178,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/verified-badge-visibility-inconsistency-across-the-roblox-website/5012995.rss",
       "id": "b30db9c54532e18833eb6409"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "My experiences received reduced exposure (Universe ID: 10059815923)",
-      "url": "https://devforum.roblox.com/t/my-experiences-received-reduced-exposure-universe-id-10059815923/5013042",
-      "published": "2026-12-03",
-      "excerpt": "aMy experience has received a reduced exposure flag, and despite multiple attempts to resolve the issue, I have been unable to get it cleared. I have already made several changes to address potential issues, including updating the thumbnails, game icon, game content, title, and description. However,",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/my-experiences-received-reduced-exposure-universe-id-10059815923/5013042.rss",
-      "id": "b2151038b49ceb45fd3f735d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Selene Alternative",
-      "url": "https://devforum.roblox.com/t/selene-alternative/5014227",
-      "published": "2026-12-03",
-      "excerpt": "I heard selene isn’t getting any upgrades anymore, eg, export function or export constant just doesn’t exist there. Is there open source and currently updating alternatives inside vs code? 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/selene-alternative/5014227.rss",
-      "id": "a86df1d69266277ff2fa394f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "It’s been 3 months since my account got locked - no help from support",
-      "url": "https://devforum.roblox.com/t/it%E2%80%99s-been-3-months-since-my-account-got-locked-no-help-from-support/5014319",
-      "published": "2026-12-03",
-      "excerpt": "It has now been 3 months since I have gotten locked out of @FastMagpie277 . This occurred due to the email I had connected to it, being a school email, being deleted and not longer existing. This has made it impossible for me to get through 2FA. I have proof of ownership and would like assistance wi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/it%E2%80%99s-been-3-months-since-my-account-got-locked-no-help-from-support/5014319.rss",
-      "id": "a13efbb825033e2bb22e00e9"
     }
   ]
 }
