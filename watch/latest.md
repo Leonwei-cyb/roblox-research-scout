@@ -2,7 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [huginn/huginn](https://github.com/huginn/huginn) — Update github actions (#3874).
-- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat: edit or remove a step from its own page (#225).
+- **Unreviewed lead:** [Pivxel/Pivxel](https://github.com/Pivxel/Pivxel) (21 stars). Aseprite for Claude: a pixel-art editor where Claude draws real, grid-exact pixel art over MCP, live in a desktop app you can draw in too. Rust + wgpu.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

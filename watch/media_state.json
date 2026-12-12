@@ -1,12 +1,5 @@
 {
   "seen": [
-    "ead6f0e360fdac6e853af85d",
-    "ccf36e3ff1e235917fd079ae",
-    "b9f7c185fe110f23439a1ef4",
-    "b22cfc0ecdbe75921f6b0c82",
-    "14bffe1daecc42e58d8bfdca",
-    "589b8a5cc5e8d6d043c18483",
-    "5c21432453c7aeb9b031405e",
     "8bcc2107ed76f36baac6f123",
     "c85d2b0c43b4879db7b36e0d",
     "115ffc38b04059971be36e7b",
@@ -3999,7 +3992,14 @@
     "c54d8a11346e5c93911ee734",
     "66e1ce2db07f4447a9cd9785",
     "cba3227619cbfe295635eb86",
-    "a26c51678b4df38c92eb7239"
+    "a26c51678b4df38c92eb7239",
+    "f18000eb9822f9ca83e013ce",
+    "cdaccda5ec26cb9463f1739e",
+    "f6af66f6a48d65f931547924",
+    "897fc8188c8f79f47c50cf9f",
+    "1617a2c97f5a6467675fb1a5",
+    "c285af968d837834402e1b60",
+    "2b685b05c4fd4dbea405a151"
   ],
   "items": [
     {
@@ -4054,6 +4054,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "BoxSignal v3.1 — Ultra-Low RAM, Zero-Alloc Signal for Luau New Type Solver",
+      "url": "https://devforum.roblox.com/t/boxsignal-v31-%E2%80%94-ultra-low-ram-zero-alloc-signal-for-luau-new-type-solver/5029454",
+      "published": "2026-12-12",
+      "excerpt": "Tested in Roblox Studio with --!native and --!optimize 2 enabled against Roblox’s BindableEvent : Benchmark BoxSignal v3.1 BindableEvent Speedup Fire Mem Delta Tight Loop (100k fires × 1 listener, 4 args) 23.83 ms (238 ns/fire) 94.65 ms* 3.97x 0.00 KB Fan-Out (10k fires × 10 listeners = 100k cbs) 6.",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/boxsignal-v31-%E2%80%94-ultra-low-ram-zero-alloc-signal-for-luau-new-type-solver/5029454.rss",
+      "id": "f6af66f6a48d65f931547924"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "UGC Copyright Enforcement Not Affecting Groups Repeatedly Reuploading Other Creators' Emotes",
       "url": "https://devforum.roblox.com/t/ugc-copyright-enforcement-not-affecting-groups-repeatedly-reuploading-other-creators-emotes/5028616",
       "published": "2026-12-12",
@@ -4061,6 +4073,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ugc-copyright-enforcement-not-affecting-groups-repeatedly-reuploading-other-creators-emotes/5028616.rss",
       "id": "f69aba48c7a9573bc5d8d40b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Will newly approved video trailers automatically be added to my existing active ad campaigns?",
+      "url": "https://devforum.roblox.com/t/will-newly-approved-video-trailers-automatically-be-added-to-my-existing-active-ad-campaigns/5029467",
+      "published": "2026-12-12",
+      "excerpt": "Hey everyone, my trailer video has been approved but my already running ad still shows “Video not found”, does this just take time or do I have to create an new ad? 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/will-newly-approved-video-trailers-automatically-be-added-to-my-existing-active-ad-campaigns/5029467.rss",
+      "id": "f18000eb9822f9ca83e013ce"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4174,6 +4198,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Cannot Jump in Studio Play test",
+      "url": "https://devforum.roblox.com/t/cannot-jump-in-studio-play-test/5029465",
+      "published": "2026-12-12",
+      "excerpt": "Before I report this as a bug, I just wanted to make sure that I didn’t click on any specific setting. I am unable to jump in studio. I’m not really sure what docs to be looking at as there isn’t much info. External Media 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/cannot-jump-in-studio-play-test/5029465.rss",
+      "id": "cdaccda5ec26cb9463f1739e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Expand the group system to all categories",
       "url": "https://devforum.roblox.com/t/expand-the-group-system-to-all-categories/5029265",
       "published": "2026-12-12",
@@ -4217,6 +4253,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/what-are-bigger-games-doing-better-than-mine/5029343.rss",
       "id": "c54d8a11346e5c93911ee734"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "New Game: Chance Eggs!",
+      "url": "https://devforum.roblox.com/t/new-game-chance-eggs/5029425",
+      "published": "2026-12-12",
+      "excerpt": "I have a new game called Chance Eggs! Please provide feedback: Chance Eggs | Play on Roblox . 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/new-game-chance-eggs/5029425.rss",
+      "id": "c285af968d837834402e1b60"
     },
     {
       "source": "syphodev-claude",
@@ -4411,6 +4459,18 @@
       "id": "9463187d252b1af0dac68a33"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Home Recommendations barely show my game and only ~1% of viewers play it. What am I doing wrong with my thumbnails?",
+      "url": "https://devforum.roblox.com/t/home-recommendations-barely-show-my-game-and-only-1-of-viewers-play-it-what-am-i-doing-wrong-with-my-thumbnails/5029450",
+      "published": "2026-12-12",
+      "excerpt": "Hi everyone! I’m making “Anime Forest”, an idle/collection game for kids and young teens: you collect anime heroes, they chop trees for you (even while you’re offline), you sell the logs, level up heroes and axes and unlock new forests. Game: Anime Forest | Play on Roblox I want Home Recommendations",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/home-recommendations-barely-show-my-game-and-only-1-of-viewers-play-it-what-am-i-doing-wrong-with-my-thumbnails/5029450.rss",
+      "id": "897fc8188c8f79f47c50cf9f"
+    },
+    {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
       "category": "youtube",
@@ -4593,6 +4653,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Road to Ashford [FEEDBACK]",
+      "url": "https://devforum.roblox.com/t/road-to-ashford-feedback/5029391",
+      "published": "2026-12-12",
+      "excerpt": "Hi everyone, i was hoping to get some feedback for a game that me and a friend is working on. the game is called “Road to Ashford” the game is still in alpha, so every free model you see would be replaced. hold f to start the car. Road To Ashford | Play on Roblox and feedback would be apreciated. 1 ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/road-to-ashford-feedback/5029391.rss",
+      "id": "2b685b05c4fd4dbea405a151"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Ultimate Combat VFX Pack – 480+ High-Quality VFX",
       "url": "https://devforum.roblox.com/t/ultimate-combat-vfx-pack-%E2%80%93-480-high-quality-vfx/5028142",
       "published": "2026-12-12",
@@ -4612,6 +4684,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/characteradded-playerleaving-connection-not-firing/5029078.rss",
       "id": "16c5b2e4841e41bdf19604c6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "\"Inconsistent Moderation Decisions Between Linked Accounts\"s",
+      "url": "https://devforum.roblox.com/t/inconsistent-moderation-decisions-between-linked-accountss/5029435",
+      "published": "2026-12-12",
+      "excerpt": "POSTING FOR A FRIEND On September 17, 2026, at 2:20 PM, both my main account and alternate account were permanently terminated for Terrorism/Extremism violations related to an item description. I will provide the item names and descriptions for review. After submitting evidence and providing the inf",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/inconsistent-moderation-decisions-between-linked-accountss/5029435.rss",
+      "id": "1617a2c97f5a6467675fb1a5"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11094,90 +11178,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/it%E2%80%99s-been-3-months-since-my-account-got-locked-no-help-from-support/5014319.rss",
       "id": "a13efbb825033e2bb22e00e9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[OPEN] FPS animator needed, expertise in COD MW",
-      "url": "https://devforum.roblox.com/t/open-fps-animator-needed-expertise-in-cod-mw/5012831",
-      "published": "2026-12-03",
-      "excerpt": "I am looking for an animator to commission for an FPS game. I’m looking for someone who can confidently match and recreate the aggressive and shakey yet fluid animation style as seen in Call of Duty: Modern Warfare (reboot). The following animations will be asked of you to create for a multitude of ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/open-fps-animator-needed-expertise-in-cod-mw/5012831.rss",
-      "id": "a00e516d3b537514b2103bd8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Visual effect feedback",
-      "url": "https://devforum.roblox.com/t/visual-effect-feedback/5014683",
-      "published": "2026-12-03",
-      "excerpt": "External Media The shader-like visual is done with forcefield parts and heavy lighting alteration, our character and any other character’s within the space are replicated on the player’s gui as viewports so that the effect of the lighting does not alter their appearance 1 post - 1 participant Read f",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/visual-effect-feedback/5014683.rss",
-      "id": "9c62631aaa716648f2d694d1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "SO I'm making a backrooms game",
-      "url": "https://devforum.roblox.com/t/so-im-making-a-backrooms-game/5012994",
-      "published": "2026-12-03",
-      "excerpt": "Or rather, I just started making one. This is my first post so just BEAR WITH ME HERE. So first I want to introduce myself. I am mralpaca8 but people call me mral. I’m kinda inexperienced and making a backrooms game has, as silly as it sounds, been my dream for a very long time. I’ve tried doing it ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/so-im-making-a-backrooms-game/5012994.rss",
-      "id": "95185967cab5ddce9a357dcc"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Policies for filtering player written code in my sandbox game..?",
-      "url": "https://devforum.roblox.com/t/policies-for-filtering-player-written-code-in-my-sandbox-game/5012948",
-      "published": "2026-12-03",
-      "excerpt": "I have a plot-based multiplayer sandbox game where players have a wide number of different types of objects they can place to build vehicles and mechanical systems. When it comes to filtering displayable text, that’s all covered. I enforce it on the editor level (not the sign level) because players ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/policies-for-filtering-player-written-code-in-my-sandbox-game/5012948.rss",
-      "id": "8fd09a0c7b2f0e606e90ab52"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Assistant Version 9062069 R is not very compitent",
-      "url": "https://devforum.roblox.com/t/assistant-version-9062069-r-is-not-very-compitent/5014693",
-      "published": "2026-12-03",
-      "excerpt": "The new assistant version I just updated to does not seem to fully understand how Roblox works. The first issue I have is that the agent is a little too dumb. I gave it a script path and asked it to read it to understand how it should implement a feature. But instead, it decides to ask me if my game",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/assistant-version-9062069-r-is-not-very-compitent/5014693.rss",
-      "id": "82c1cf6b7eaba4180c669366"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Group Profile Tab 404 error",
-      "url": "https://devforum.roblox.com/t/group-profile-tab-404-error/5012924",
-      "published": "2026-12-03",
-      "excerpt": "As stated, trying to look at a group profile tab leads to a 404 error. I am trying to transfer the ownership of my community. Page URL: https://create.roblox.com/dashboard/group/profile?activeTab=GroupProfileTab 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/group-profile-tab-404-error/5012924.rss",
-      "id": "80919e9a10b89480e61c4859"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Server authority and Responsive Knockbacks/Hit Detection",
-      "url": "https://devforum.roblox.com/t/server-authority-and-responsive-knockbackshit-detection/5014530",
-      "published": "2026-12-03",
-      "excerpt": "Hello, I’ve been experimenting with server authority aiming to reap the benefits of it’s inherent anti cheat, client prediction and responsive player input. However I’m still new to it, and don’t know the best approaches/techniques for certain things, specifically knockbacks, In the images below, I’",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/server-authority-and-responsive-knockbackshit-detection/5014530.rss",
-      "id": "78710146fd0e4aaea1cab4e8"
     }
   ]
 }

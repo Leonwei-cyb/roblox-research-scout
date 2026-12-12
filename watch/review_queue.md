@@ -20,5 +20,5 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Claude / automation / testing
 
-- **[Deoxys-II-256 LuaU Port](https://devforum.roblox.com/t/deoxys-ii-256-luau-port/5028858)** — Public text/page, video not confirmed
+- **[BoxSignal v3.1 — Ultra-Low RAM, Zero-Alloc Signal for Luau New Type Solver](https://devforum.roblox.com/t/boxsignal-v31-%E2%80%94-ultra-low-ram-zero-alloc-signal-for-luau-new-type-solver/5029454)** — Public text/page, video not confirmed
 - **[New Visual Audio Debugging Tools in Studio](https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755)** — Public text/page, video not confirmed

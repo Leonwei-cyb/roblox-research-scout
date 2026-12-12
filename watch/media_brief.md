@@ -5,19 +5,22 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[My AI-Built Game Broke—Here’s How I Fixed It Without Coding #shorts - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5WXVYTnhWYlBmbnJxbHd2VS1qWm02TzRUS01rSHZaZHdpdUtTNVQzdEc2bEt3OHNLcXNxUkV3dzI2aGtCNmhNUXRVVXNyWGt5S2tXalJB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-12
-  - Feed excerpt: My AI-Built Game Broke—Here’s How I Fixed It Without Coding #shorts YouTube
-
 ## Roblox Updates
 
-- **[Switching between keyboard and controller freezes the client for about 1 second while StyleEngine re-matches every styled instance](https://devforum.roblox.com/t/switching-between-keyboard-and-controller-freezes-the-client-for-about-1-second-while-styleengine-re-matches-every-styled-instance/5029278)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: Each time a PC player switches between keyboard/mouse and a controller, the client freezes for 1.0 to 1.2 seconds. It happens in both directions, on every switch. The MicroProfiler shows one StyleEngine::update inside PreRender taking up th
-- **[Expand the group system to all categories](https://devforum.roblox.com/t/expand-the-group-system-to-all-categories/5029265)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: Currently, becoming a “Member” on the forum is sufficient for having access to most categories. This allows new members to post into various categories, ranging from Help and Feedback , to Development Discussion . For certain categories, th
-- **[What are bigger games doing better than mine?](https://devforum.roblox.com/t/what-are-bigger-games-doing-better-than-mine/5029343)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: I released my first game , which I don’t take credit for since it is more or less a clone of an existing game not on Roblox I wanted to make it because I thought it would have potential since it has a lot of similar elements to these bigger
+- **[BoxSignal v3.1 — Ultra-Low RAM, Zero-Alloc Signal for Luau New Type Solver](https://devforum.roblox.com/t/boxsignal-v31-%E2%80%94-ultra-low-ram-zero-alloc-signal-for-luau-new-type-solver/5029454)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Tested in Roblox Studio with --!native and --!optimize 2 enabled against Roblox’s BindableEvent : Benchmark BoxSignal v3.1 BindableEvent Speedup Fire Mem Delta Tight Loop (100k fires × 1 listener, 4 args) 23.83 ms (238 ns/fire) 94.65 ms* 3.
+- **["Inconsistent Moderation Decisions Between Linked Accounts"s](https://devforum.roblox.com/t/inconsistent-moderation-decisions-between-linked-accountss/5029435)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: POSTING FOR A FRIEND On September 17, 2026, at 2:20 PM, both my main account and alternate account were permanently terminated for Terrorism/Extremism violations related to an item description. I will provide the item names and descriptions
+- **[Cannot Jump in Studio Play test](https://devforum.roblox.com/t/cannot-jump-in-studio-play-test/5029465)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Before I report this as a bug, I just wanted to make sure that I didn’t click on any specific setting. I am unable to jump in studio. I’m not really sure what docs to be looking at as there isn’t much info. External Media 1 post - 1 partici
+- **[Home Recommendations barely show my game and only ~1% of viewers play it. What am I doing wrong with my thumbnails?](https://devforum.roblox.com/t/home-recommendations-barely-show-my-game-and-only-1-of-viewers-play-it-what-am-i-doing-wrong-with-my-thumbnails/5029450)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Hi everyone! I’m making “Anime Forest”, an idle/collection game for kids and young teens: you collect anime heroes, they chop trees for you (even while you’re offline), you sell the logs, level up heroes and axes and unlock new forests. Gam
+- **[New Game: Chance Eggs!](https://devforum.roblox.com/t/new-game-chance-eggs/5029425)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: I have a new game called Chance Eggs! Please provide feedback: Chance Eggs \| Play on Roblox . 1 post - 1 participant Read full topic
+- **[Road to Ashford \[FEEDBACK\]](https://devforum.roblox.com/t/road-to-ashford-feedback/5029391)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Hi everyone, i was hoping to get some feedback for a game that me and a friend is working on. the game is called “Road to Ashford” the game is still in alpha, so every free model you see would be replaced. hold f to start the car. Road To A
+- **[Will newly approved video trailers automatically be added to my existing active ad campaigns?](https://devforum.roblox.com/t/will-newly-approved-video-trailers-automatically-be-added-to-my-existing-active-ad-campaigns/5029467)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Hey everyone, my trailer video has been approved but my already running ad still shows “Video not found”, does this just take time or do I have to create an new ad? 1 post - 1 participant Read full topic
 
 ---
 
