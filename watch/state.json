@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "a37590f5b18dd613e3677532dcff60573c0843e9",
-      "head_subject": "Keep feeds when saving their metadata fails during a refresh (#9751)",
+      "head": "971e68444c367971de12ea96835d5255e40aac3e",
+      "head_subject": "Fix RTLCSS flakiness (#9771)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "0e942f2fb4f6f3e7b84426bc2aee111eae26d5ee",
-      "head_subject": "Settings - There was no way to end the logins of other browsers without changing the password, there is now \"Log out all sessions\" (#4950)",
+      "head": "bdc294c30aa2399bc3fcaa2d942b95d9f08c7b20",
+      "head_subject": "UI - Notification activity - Failed notifications were hard to find and the selected one could be out of view, there is now a \"Failed (n)\" tab and links end in the #anchor of the r",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.3",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3",
