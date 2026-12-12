@@ -1,8 +1,5 @@
 {
   "seen": [
-    "363598e732e09ce456af14ae",
-    "c1472be153ea94ca1f3f22a0",
-    "4497f41876629f0312430f4e",
     "db74c35f740039dfce57a3b8",
     "6e202ae76bba6170223de2d7",
     "9606e30a4efb49f33dce0a3d",
@@ -3999,7 +3996,10 @@
     "9463187d252b1af0dac68a33",
     "16c5b2e4841e41bdf19604c6",
     "c6a2f99ce03ff2a50ac7e175",
-    "828faaccc8377a34ad898c84"
+    "828faaccc8377a34ad898c84",
+    "6516c7dd183d812c5a8dc905",
+    "728d59e4b9d7722550b5fe26",
+    "74bd56b1b37c338eed3806d6"
   ],
   "items": [
     {
@@ -4389,6 +4389,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "[FREE!] BLOXMA - A UI EDITOR with PROTOTYPE, UILINTER etc",
+      "url": "https://devforum.roblox.com/t/free-bloxma-a-ui-editor-with-prototype-uilinter-etc/5029162",
+      "published": "2026-12-12",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/free-bloxma-a-ui-editor-with-prototype-uilinter-etc/5029162.rss",
+      "id": "74bd56b1b37c338eed3806d6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[FREE] Bloxma - Roblox UI Editor | Design, Prototype & Animate Roblox GUIs",
+      "url": "https://devforum.roblox.com/t/free-bloxma-roblox-ui-editor-design-prototype-animate-roblox-guis/5029164",
+      "published": "2026-12-12",
+      "excerpt": "The Roblox UI editor that lives inside Studio. Design in a Figma-style canvas, ship real, native Roblox UI. Creator Store Link: https://create.roblox.com/store/asset/91023834791131 Learn More about Bloxma: talegates.io/bloxma What is Bloxma? Bloxma is a visual Roblox UI editor built right into Roblo",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/free-bloxma-roblox-ui-editor-design-prototype-animate-roblox-guis/5029164.rss",
+      "id": "728d59e4b9d7722550b5fe26"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Can you give me feedback on my game?",
       "url": "https://devforum.roblox.com/t/can-you-give-me-feedback-on-my-game/5028096",
       "published": "2026-12-12",
@@ -4408,6 +4432,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/unable-to-verify-my-account-ownership/5028894.rss",
       "id": "68dbf9ac69eddc05687b8133"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Group payout Robux go to Pending Robux instead of the recipient's balance",
+      "url": "https://devforum.roblox.com/t/group-payout-robux-go-to-pending-robux-instead-of-the-recipients-balance/5029191",
+      "published": "2026-12-12",
+      "excerpt": "Community payouts from my community “Luca’s” to my own account are going into Pending Robux instead of my available Robux balance. In my transaction history, both recent payouts show as pending. 12/10/26, 7:40 PM : 13,000 Robux, Community Payout 12/12/26, 2:27 PM : 6,000 Robux, Community Payout I’ve",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/group-payout-robux-go-to-pending-robux-instead-of-the-recipients-balance/5029191.rss",
+      "id": "6516c7dd183d812c5a8dc905"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11141,42 +11177,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/assistant-version-r-is-not-very-competent/5014693.rss",
       "id": "6b5a9a77ea8564d71e07735b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Terrain Editor, Ignore Parts NOT Ignoring Parts",
-      "url": "https://devforum.roblox.com/t/terrain-editor-ignore-parts-not-ignoring-parts/5012908",
-      "published": "2026-12-03",
-      "excerpt": "i turn on ignore parts in terrain editor and even CanQuery in part properties and it doesnt ignore it. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/terrain-editor-ignore-parts-not-ignoring-parts/5012908.rss",
-      "id": "66343ad5ad6dd4319963da28"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Looking for advice with script activity in my health system framework",
-      "url": "https://devforum.roblox.com/t/looking-for-advice-with-script-activity-in-my-health-system-framework/5013041",
-      "published": "2026-12-03",
-      "excerpt": "Hi all. Recently, I decided it would be funny to make some silly sandbox game where you make drinks and foods that inflict horrible consequences to your character, who has a somewhat advanced/realistic body system (limb damage, brain stuff, heart stuff, whatnot). I’ve been coding for some time, but ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/looking-for-advice-with-script-activity-in-my-health-system-framework/5013041.rss",
-      "id": "513ff62436a55e923ba9c5ee"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Major Exploits allowing malicious users to terminate anyone they desire",
-      "url": "https://devforum.roblox.com/t/major-exploits-allowing-malicious-users-to-terminate-anyone-they-desire/5013011",
-      "published": "2026-12-03",
-      "excerpt": "Recently, I’ve been made aware of numerous methods users have discovered which allow them to permanently ban anyone they desire on Roblox. In this report, I will cover the major ones I’ve been made aware of. I will provide all the details I can along with as many of the victims as I’ve been able to ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/major-exploits-allowing-malicious-users-to-terminate-anyone-they-desire/5013011.rss",
-      "id": "4af6d71545829d588855e0b3"
     }
   ]
 }
