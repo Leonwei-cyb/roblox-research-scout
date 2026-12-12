@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "bdc294c30aa2399bc3fcaa2d942b95d9f08c7b20",
-      "head_subject": "UI - Notification activity - Failed notifications were hard to find and the selected one could be out of view, there is now a \"Failed (n)\" tab and links end in the #anchor of the r",
+      "head": "52bf24f4830d384077e4affefa761829ce394a53",
+      "head_subject": "Security - The add-watch preview answered a refused URL as HTML with the URL in it, its refusals are plain text now (GHSA-pggv-vxjf-c8rh) (#4953)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.3",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3",

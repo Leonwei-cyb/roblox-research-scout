@@ -5,22 +5,14 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[How To Vibe Code Roblox Games With Claude (2026) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Lc2JWN3ZGRWRSaVNISXNMY0dqc1pNR01XTDJTNFBIbnliZzlIclptNFp0Q3UxV1lEUnRqSEpEaVpZUkVseVRpUXNmYzhoSnhOZmktd2J3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-11
-  - Feed excerpt: How To Vibe Code Roblox Games With Claude (2026) YouTube
-
-## Roblox Creator / Steal An Egg
-
-- **[Secret admin today for players in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MbnJqcWFKOGJUbjN3Nnkzd01LeE9PbzFWSnBxa1o3dlBlakJGV3kwMVhPbnoxX20zMkptUlJEeGREODhVb3VQWkFiOVVwbVMyYmZmZE5R?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-11
-  - Feed excerpt: Secret admin today for players in my game Steal an egg #roblox #robloxfyp #stealanegg Instagram
-
 ## Roblox Updates
 
-- **[Roblox studio proprieties text bug](https://devforum.roblox.com/t/roblox-studio-proprieties-text-bug/5028685)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: I’ve been getting this bug on roblox studio for the past 2 weeks, The way this bug happens is when I turn off my monitor and turn it on again the text turns like this, I was able to fix it is restarting roblox studio but it gets annoying be
-- **[Hyper Realistic scale elevator hub game on Roblox (Also known as VDC Elevator Hub or Carloyael's Elevators/Lifts)](https://devforum.roblox.com/t/hyper-realistic-scale-elevator-hub-game-on-roblox-also-known-as-vdc-elevator-hub-or-carloyaels-elevatorslifts/5028677)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: This is a brand new showcase that’s open to the general public in Roblox by the way. VDC Elevator Hub, also known as Carloyael’s Elevators/Lifts is a brand new elevator game located in a fictional city inside Roblox that features real scale
+- **[Feedback on STARLIGHT Aston Headquaters](https://devforum.roblox.com/t/feedback-on-starlight-aston-headquaters/5028776)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Hello Devfourm! I would like to ask for feedback after refurbishing our old hamston to a new state of art map ASTON St. Here are some photos of Aston St Here are the old Hamston photos: On the new Aston ST, we’ve installed a new fire alarm 
+- **[Games moderated for having "Roblox" in the game's title, despite being exceptions](https://devforum.roblox.com/t/games-moderated-for-having-roblox-in-the-games-title-despite-being-exceptions/5028775)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Two of my games ( \[ Content Deleted \] \| Play on Roblox and \[ Content Deleted \] \| Play on Roblox ) have received a moderation strike for violating intellectual property of Roblox themselves. I’m assuming this is because they contained “Roblo
+- **[UICorner wrongly applies to ImageLabel](https://devforum.roblox.com/t/uicorner-wrongly-applies-to-imagelabel/5028761)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Reproduce the problem: Create a SurfaceGui Create an ImageLabel inside it Change the Size property to {0, 250},{0, 250} Change the ScaleType property to Fit Change the ImageContent property to any image with an aspect ratio of 4.1:1 reproIm
 
 ---
 
