@@ -1,9 +1,5 @@
 {
   "seen": [
-    "db74c35f740039dfce57a3b8",
-    "6e202ae76bba6170223de2d7",
-    "9606e30a4efb49f33dce0a3d",
-    "c6a4f7ca78d661f32601bfb2",
     "ead6f0e360fdac6e853af85d",
     "ccf36e3ff1e235917fd079ae",
     "b9f7c185fe110f23439a1ef4",
@@ -3999,7 +3995,11 @@
     "828faaccc8377a34ad898c84",
     "6516c7dd183d812c5a8dc905",
     "728d59e4b9d7722550b5fe26",
-    "74bd56b1b37c338eed3806d6"
+    "74bd56b1b37c338eed3806d6",
+    "c54d8a11346e5c93911ee734",
+    "66e1ce2db07f4447a9cd9785",
+    "cba3227619cbfe295635eb86",
+    "a26c51678b4df38c92eb7239"
   ],
   "items": [
     {
@@ -4171,6 +4171,18 @@
       "id": "ce2717bb96a43f4fa8b3ee42"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Expand the group system to all categories",
+      "url": "https://devforum.roblox.com/t/expand-the-group-system-to-all-categories/5029265",
+      "published": "2026-12-12",
+      "excerpt": "Currently, becoming a “Member” on the forum is sufficient for having access to most categories. This allows new members to post into various categories, ranging from Help and Feedback , to Development Discussion . For certain categories, this is normal. For example, if a user has a scripting problem",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/expand-the-group-system-to-all-categories/5029265.rss",
+      "id": "cba3227619cbfe295635eb86"
+    },
+    {
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
@@ -4193,6 +4205,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/still-open-need-team-for-helicopter-sim-game-refer-to-attachments/5028236.rss",
       "id": "c5f0a6126c4156e4d56bc27b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "What are bigger games doing better than mine?",
+      "url": "https://devforum.roblox.com/t/what-are-bigger-games-doing-better-than-mine/5029343",
+      "published": "2026-12-12",
+      "excerpt": "I released my first game , which I don’t take credit for since it is more or less a clone of an existing game not on Roblox I wanted to make it because I thought it would have potential since it has a lot of similar elements to these bigger games. It has a simple loop, it’s easy to learn/understand,",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/what-are-bigger-games-doing-better-than-mine/5029343.rss",
+      "id": "c54d8a11346e5c93911ee734"
     },
     {
       "source": "syphodev-claude",
@@ -4351,6 +4375,18 @@
       "id": "a7f528d490d63523292dddba"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "My AI-Built Game Broke—Here’s How I Fixed It Without Coding #shorts - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5WXVYTnhWYlBmbnJxbHd2VS1qWm02TzRUS01rSHZaZHdpdUtTNVQzdEc2bEt3OHNLcXNxUkV3dzI2aGtCNmhNUXRVVXNyWGt5S2tXalJB?oc=5",
+      "published": "2026-12-12",
+      "excerpt": "My AI-Built Game Broke—Here’s How I Fixed It Without Coding #shorts YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "a26c51678b4df38c92eb7239"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4432,6 +4468,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/unable-to-verify-my-account-ownership/5028894.rss",
       "id": "68dbf9ac69eddc05687b8133"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Switching between keyboard and controller freezes the client for about 1 second while StyleEngine re-matches every styled instance",
+      "url": "https://devforum.roblox.com/t/switching-between-keyboard-and-controller-freezes-the-client-for-about-1-second-while-styleengine-re-matches-every-styled-instance/5029278",
+      "published": "2026-12-12",
+      "excerpt": "Each time a PC player switches between keyboard/mouse and a controller, the client freezes for 1.0 to 1.2 seconds. It happens in both directions, on every switch. The MicroProfiler shows one StyleEngine::update inside PreRender taking up the whole freeze. In that update, every instance under every S",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/switching-between-keyboard-and-controller-freezes-the-client-for-about-1-second-while-styleengine-re-matches-every-styled-instance/5029278.rss",
+      "id": "66e1ce2db07f4447a9cd9785"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11130,53 +11178,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/server-authority-and-responsive-knockbackshit-detection/5014530.rss",
       "id": "78710146fd0e4aaea1cab4e8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Platinum Domino Crown with: Make the \"Platinum Domino Crown\" a Limited / Tradable Item",
-      "url": "https://devforum.roblox.com/t/platinum-domino-crown-with-make-the-platinum-domino-crown-a-limited-tradable-item/5014690",
-      "published": "2026-12-03",
-      "excerpt": "As a Roblox developer, it is currently too hard to… Acquire or trade the Platinum Domino Crown (Created: Nov 18, 2024), as it is currently marked Off Sale and Tradable: No . Because it is part of the classic Domino Crown series—historically among the most sought-after Limited items on the platform—k",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/platinum-domino-crown-with-make-the-platinum-domino-crown-a-limited-tradable-item/5014690.rss",
-      "id": "6f7e1453ea17b46ab02c0bdf"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Free collection of sounds & vfx textures",
-      "url": "https://devforum.roblox.com/t/free-collection-of-sounds-vfx-textures/5014584",
-      "published": "2026-12-03",
-      "excerpt": "Hello everyone! I recently built a website where I collect all the SFX and VFX textures I find. You don’t have to download anything or re-upload it to your own account: every sound and texture is handpicked from Roblox’s Creator Store, so you can use the ids straight away. I’ve also added an MCP ser",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-collection-of-sounds-vfx-textures/5014584.rss",
-      "id": "6f3a1ee5329d66192409b666"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "plus days are here and the people have spoken. welcome back viridian clockwork shades.",
-      "url": "https://www.youtube.com/shorts/N8LrbX69VrE",
-      "published": "2026-12-03",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "6e5fb94c7d0f3f98e326950a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Assistant Version R is not very competent",
-      "url": "https://devforum.roblox.com/t/assistant-version-r-is-not-very-competent/5014693",
-      "published": "2026-12-03",
-      "excerpt": "The new assistant version I just updated to does not seem to fully understand how Roblox works. The first issue I have is that the agent is a little too dumb. I gave it a script path and asked it to read it to understand how it should implement a feature. But instead, it decides to ask me if my game",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/assistant-version-r-is-not-very-competent/5014693.rss",
-      "id": "6b5a9a77ea8564d71e07735b"
     }
   ]
 }
