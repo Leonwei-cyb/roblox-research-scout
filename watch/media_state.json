@@ -1,7 +1,5 @@
 {
   "seen": [
-    "f686797f7bbb059ad8969b4a",
-    "a166f56c5e4c40d4a8c4d1d2",
     "5f146ff1f53a8d477cd9f96f",
     "4ad53a7e8c4c10298b955cf3",
     "029318b65723f9954a4996c2",
@@ -3999,7 +3997,9 @@
     "fde904d7e6c0cd09239470d9",
     "63960d62b59af3c9e4bb6b80",
     "c5f0a6126c4156e4d56bc27b",
-    "abedb9e50330e641d2335002"
+    "abedb9e50330e641d2335002",
+    "63f3c2b251420445dc5b9798",
+    "f09bf1d4d943231f0fdf8643"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/pixel-arena-seeking-honestbrutal-feedback/5028255.rss",
       "id": "fde904d7e6c0cd09239470d9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "ID verification status lost following mandatory age reverification, affecting publishing eligibility",
+      "url": "https://devforum.roblox.com/t/id-verification-status-lost-following-mandatory-age-reverification-affecting-publishing-eligibility/5028345",
+      "published": "2026-12-12",
+      "excerpt": "Earlier this week, Roblox prompted my account to complete another age verification despite previously displaying ID-verified status. On December 11, 2026, I completed the requested facial age check. Following this, my previous ID verification status was no longer present. This directly affects my ex",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/id-verification-status-lost-following-mandatory-age-reverification-affecting-publishing-eligibility/5028345.rss",
+      "id": "f09bf1d4d943231f0fdf8643"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4109,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/can-you-give-me-feedback-on-my-game/5028096.rss",
       "id": "6cec3da604cda3f918afdb5d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Investigation: Possible Attribution Errors in Roblox Moderation and Detection Systems",
+      "url": "https://devforum.roblox.com/t/investigation-possible-attribution-errors-in-roblox-moderation-and-detection-systems/5028356",
+      "published": "2026-12-12",
+      "excerpt": "EL ANTECEDENTE DE ENFORCEMENT: ASOCIACIONES INCORRECTAS ENTRE CUENTAS En Enforcement, Roblox puede terminar una cuenta por considerarla relacionada con otra que habría cometido una infracción. Sin embargo, algunos usuarios afectados afirmaron que no conocían las cuentas con las que Roblox los relaci",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/investigation-possible-attribution-errors-in-roblox-moderation-and-detection-systems/5028356.rss",
+      "id": "63f3c2b251420445dc5b9798"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11149,30 +11173,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "63a2d8197e03afe21cea9d8f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Quik Motor6D | Easily animate things like aircraft and vehicles etc with ease",
-      "url": "https://devforum.roblox.com/t/quik-motor6d-easily-animate-things-like-aircraft-and-vehicles-etc-with-ease/5011868",
-      "published": "2026-12-02",
-      "excerpt": "This plugin allows for ease for creating Motor 6Ds especially on objects with werid orientations and awkward locations I created this plugin to fix my own problems as im working on a flight simulator and constantly manually calculating motor angles takes hour i can fully animate a aircraft in under ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/quik-motor6d-easily-animate-things-like-aircraft-and-vehicles-etc-with-ease/5011868.rss",
-      "id": "5aa2ca49c7e23cefa1a78957"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Create Expansive, Immersive Worlds: Signed Distance Fields, Virtual Texturing, and Projected Decals",
-      "url": "https://devforum.roblox.com/t/create-expansive-immersive-worlds-signed-distance-fields-virtual-texturing-and-projected-decals/5012799",
-      "published": "2026-12-02",
-      "excerpt": "Key Takeaways Signed Distance Fields, Virtual Texturing, and Projected Decals for Terrain are now in Early Access. These updates give you smoother terrain, sharper materials at far distances, and decals that follow terrain curves. Apply to the program , opt in from your account settings , and click ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/create-expansive-immersive-worlds-signed-distance-fields-virtual-texturing-and-projected-decals/5012799.rss",
-      "id": "4ecaebef9db6c2907a37215b"
     }
   ]
 }
