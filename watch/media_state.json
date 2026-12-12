@@ -1,13 +1,5 @@
 {
   "seen": [
-    "82462424343e4e02d8bce7e1",
-    "8e92cb67426ba3fb158b9747",
-    "3f029a98120ca76af8c6345f",
-    "176dc47ab6d7ef1a77bc2640",
-    "c2244f8db7421f4c52256a6c",
-    "23bdc50c5d2999dfd07e51f1",
-    "93609269ffb19ca011417f96",
-    "e4aa7ac934228adbdfab3d85",
     "adb64b17cfaef71c1824b074",
     "6477145504dfc0cc9afee799",
     "d2adde40f2b2da83bc40d3cb",
@@ -3999,7 +3991,15 @@
     "d5fdc0c31b1effad8c84ac84",
     "fd0dc901e9a9dbf3e6923fc5",
     "4f915660208f94f3d2aa64e9",
-    "4e175b30dce00b130c5157ce"
+    "4e175b30dce00b130c5157ce",
+    "e9fd971a580a2840ea13ae72",
+    "e2a090f06245681841d79ef1",
+    "f69aba48c7a9573bc5d8d40b",
+    "f820f84c4b9a0872bdc5712f",
+    "35c19081a849ed64ae76fad3",
+    "b09bd76b7802223979d9c024",
+    "fe8ddf8e8223107ace9ae2ce",
+    "32086551294a23003f371247"
   ],
   "items": [
     {
@@ -4021,10 +4021,34 @@
       "title": "Reducing friction in roblox studio",
       "url": "https://devforum.roblox.com/t/reducing-friction-in-roblox-studio/5028491",
       "published": "2026-12-12",
-      "excerpt": "When missclicking a Baseplate make it so you can cancel this prompt and make it so you don’t get this popup if nothing was edited, send straight back to game list 1 post - 1 participant Read full topic",
+      "excerpt": "When missclicking a Baseplate make it so you can cancel this prompt and make it so you don’t get this popup if nothing was edited, send straight back to game list 2 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/reducing-friction-in-roblox-studio/5028491.rss",
       "id": "fd0dc901e9a9dbf3e6923fc5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Image incorrectly moderated for violent content and gore",
+      "url": "https://devforum.roblox.com/t/image-incorrectly-moderated-for-violent-content-and-gore/5028597",
+      "published": "2026-12-12",
+      "excerpt": "Back in September, I had an image moderated for violent content and gore, which I believe may have been a mistake. Whilst I understand that the character is intended to look creepy, there isn’t any blood, gore or violence depicted in the image itself. It’s simply a horror character designed for an e",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/image-incorrectly-moderated-for-violent-content-and-gore/5028597.rss",
+      "id": "f820f84c4b9a0872bdc5712f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "UGC Copyright Enforcement Not Affecting Groups Repeatedly Reuploading Other Creators' Emotes",
+      "url": "https://devforum.roblox.com/t/ugc-copyright-enforcement-not-affecting-groups-repeatedly-reuploading-other-creators-emotes/5028616",
+      "published": "2026-12-12",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ugc-copyright-enforcement-not-affecting-groups-repeatedly-reuploading-other-creators-emotes/5028616.rss",
+      "id": "f69aba48c7a9573bc5d8d40b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4037,6 +4061,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/id-verification-status-lost-following-mandatory-age-reverification-affecting-publishing-eligibility/5028345.rss",
       "id": "f09bf1d4d943231f0fdf8643"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox Studio – Scrollbar and Script Tab Issues",
+      "url": "https://devforum.roblox.com/t/roblox-studio-%E2%80%93-scrollbar-and-script-tab-issues/5028626",
+      "published": "2026-12-12",
+      "excerpt": "Two UI issues in Roblox Studio: extremely small scrollbars and incorrect script tab switching Describe the issue I am experiencing two separate UI issues in Roblox Studio. Scrollbars are extremely small I use a large monitor with a high screen resolution, and the scrollbar handles throughout Roblox ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-studio-%E2%80%93-scrollbar-and-script-tab-issues/5028626.rss",
+      "id": "e9fd971a580a2840ea13ae72"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "UGC Moderation not catching reuploaded emotes from group AnonymousGroupHolder",
+      "url": "https://devforum.roblox.com/t/ugc-moderation-not-catching-reuploaded-emotes-from-group-anonymousgroupholder/5028618",
+      "published": "2026-12-12",
+      "excerpt": "This group has uploaded emotes that appear to be reuploads of other creators’ emotes, and moderation does not seem to be catching them: Roblox AnonymousGroupHolder AnonymousGroupHolder is a community on Roblox owned by Vok5r with 2363 members. All creations by AnonymousGroupHolder are protected unde",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ugc-moderation-not-catching-reuploaded-emotes-from-group-anonymousgroupholder/5028618.rss",
+      "id": "e2a090f06245681841d79ef1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4205,6 +4253,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/robloxs-automated-moderation-system-has-consistently-falsely-moderated-my-games/5028260.rss",
       "id": "39f0958471a1f554442f7d2f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Best way to balance sound volumes in game?",
+      "url": "https://devforum.roblox.com/t/best-way-to-balance-sound-volumes-in-game/5028564",
+      "published": "2026-12-12",
+      "excerpt": "So the sounds in my game are very imbalanced and I’m always getting complaints about some being too loud and some being too quiet. Does anyone have any tips on how to balance the volume because I use a mix of library assets and my own sounds which all have different default output volumes. 2 posts -",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/best-way-to-balance-sound-volumes-in-game/5028564.rss",
+      "id": "35c19081a849ed64ae76fad3"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How to Code a Zombie AI in Roblox Studio Part 4A - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iTkhyYUI1OWRGRDFGdWRGMlJjck5tbENxR1ZrWWlCam1QR3pNajM1dUwzdE5XVFVzZFQ3OVRjVThpUFpVMHdvalFxMUhuTlh0ZEFjR2Jn?oc=5",
+      "published": "2026-12-12",
+      "excerpt": "How to Code a Zombie AI in Roblox Studio Part 4A YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "32086551294a23003f371247"
     },
     {
       "source": "roblox-devforum-latest",
@@ -6657,6 +6729,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/for-hire-woaow-roblox-3d-artist-for-characters-maps-props-ugc-animation/5024445.rss",
       "id": "031a57a6da28bc17bfe5fdd9"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How to Use Claude AI with Roblox Studio (Full Setup Tutorial) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSjRGNTZjNU03aG5Vd1BaM0VPM242S1lnYWQ3YlIyYUlnR05FMHVfZGFPMmMtZDJfUVdZcmlFeFNfcndaNVU0LWJPS2xKQUZ2SUNQSVJR?oc=5",
+      "published": "2026-12-08",
+      "excerpt": "How to Use Claude AI with Roblox Studio (Full Setup Tutorial) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "fe8ddf8e8223107ace9ae2ce"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11091,89 +11175,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/is-it-possible-to-join-logs-crash-dumps-other-log-files-group/5011780.rss",
       "id": "d2eb7ce0636980bc966a3826"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Creator Store transactions are missing buyer country information, so sellers cannot meet their GST/VAT obligations",
-      "url": "https://devforum.roblox.com/t/creator-store-transactions-are-missing-buyer-country-information-so-sellers-cannot-meet-their-gstvat-obligations/5011916",
-      "published": "2026-12-02",
-      "excerpt": "Creator Store sellers are not given the information needed to handle GST/VAT on their sales, and it’s unclear whether Stripe/Roblox already handles it for us. The Creator Store Terms state that Roblox facilitates transactions between the creator and the buyer, and that reporting and paying applicabl",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/creator-store-transactions-are-missing-buyer-country-information-so-sellers-cannot-meet-their-gstvat-obligations/5011916.rss",
-      "id": "bfd9aa9144e456853b00f3fd"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How to make pathfinding be more accurate?",
-      "url": "https://devforum.roblox.com/t/how-to-make-pathfinding-be-more-accurate/5011945",
-      "published": "2026-12-02",
-      "excerpt": "Hello, I’m working on making a zombie AI for my game and so far I’ve done pretty good with doing the pathfinding for it as it’s my first time using the PathFindingService, however, I’m coming across an issue that I can’t seem to figure out how to solve. My zombie moves good and all but the problem I",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-make-pathfinding-be-more-accurate/5011945.rss",
-      "id": "bdad2e073945558f1a63fcf5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Creating an unanchored clock operating on in-game TOD",
-      "url": "https://devforum.roblox.com/t/creating-an-unanchored-clock-operating-on-in-game-tod/5011887",
-      "published": "2026-12-02",
-      "excerpt": "Figure 1, hierarchy of the model local clock = script.Parent.Parent local minuteHand = clock.Parts:WaitForChild(\"MinuteHand\") local motors = clock.Motors local TOD = nil local TODSplit = {} local hours = nil local minutes = nil local seconds = nil -- clock:WaitForChild(\"Motors\"):GetChildren() local ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/creating-an-unanchored-clock-operating-on-in-game-tod/5011887.rss",
-      "id": "b456290362eb2693a34012cf"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Combat game questions",
-      "url": "https://devforum.roblox.com/t/combat-game-questions/5011856",
-      "published": "2026-12-02",
-      "excerpt": "Okay so I have two questions. First, how do you handle velocities like dashes or slides on non-preforming clients? Do you have some sort of special replication for just predicting velocities, or do you use something like Chronos for full replaced replication? I have tried both and they always turn o",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/combat-game-questions/5011856.rss",
-      "id": "9e585640f2bac777b796be0f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "River Valley Scene in Studio",
-      "url": "https://devforum.roblox.com/t/river-valley-scene-in-studio/5012072",
-      "published": "2026-12-02",
-      "excerpt": "River Valley scene in Roblox Studio. Trees are free models but I modeled the other stuff like the road and guardrails. I mostly wanted to practice my terrain and environmental atmosphere work. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/river-valley-scene-in-studio/5012072.rss",
-      "id": "96a151466b9a14ab157abb54"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "put simply, it’s five days with a lot of pluses.",
-      "url": "https://www.youtube.com/shorts/PiLEGvqsDUk",
-      "published": "2026-12-02",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "93dfd4dd9dd808170cd5736b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Thief game | Devlog | Looking for feedback",
-      "url": "https://devforum.roblox.com/t/thief-game-devlog-looking-for-feedback/5012055",
-      "published": "2026-12-02",
-      "excerpt": "Hello! I am making a Thief style game, the idea is to steal from other houses and make sure the homeowners don’t hear you, see you, or find broken things (windows) Progress so far (click for more details) Some images and videos of the game. (click for more details) But you can see that the npcs are ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/thief-game-devlog-looking-for-feedback/5012055.rss",
-      "id": "902ca2d29ab29d755c113c16"
     }
   ]
 }
