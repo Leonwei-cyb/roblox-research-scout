@@ -1,9 +1,5 @@
 {
   "seen": [
-    "f7f22b6b5ea42e0be8b2922f",
-    "6208cad9cc9b95d300eaf9e1",
-    "32b30523592474e26292dc72",
-    "90b52e4bad44753c1f1fc4ba",
     "4439cf35d1c1698cf981b121",
     "3a2a545b19adad5b515190fa",
     "705df14ebffce13513f470b6",
@@ -3999,7 +3995,11 @@
     "b00b2a3af9c16528a2dbaa45",
     "b045a4ac3b1c718f46f6c301",
     "e9646e12b1d97d123221dbba",
-    "d204a4b9b97f6c0d6b53395b"
+    "d204a4b9b97f6c0d6b53395b",
+    "3605816ad10b7d6f3006faac",
+    "b96906181241edc5227d96a3",
+    "68dbf9ac69eddc05687b8133",
+    "c0f07b8ac4be4867a1d326ed"
   ],
   "items": [
     {
@@ -4183,6 +4183,18 @@
       "id": "c5f0a6126c4156e4d56bc27b"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How to Make a Daily Reward System in Roblox Studio (7-Day Streak + Saving) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1od0p4QnYyMG1vT3hPLWp1QW9mMjBla1pha24zQWNTSDMxclRkeGRLVkFLem1sWlVndFMtd1lFTnBSeXFsQUNiMnY4djZYeVNPWGRhNmZB?oc=5",
+      "published": "2026-12-12",
+      "excerpt": "How to Make a Daily Reward System in Roblox Studio (7-Day Streak + Saving) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "c0f07b8ac4be4867a1d326ed"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4217,6 +4229,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/team-create-fails-to-load-and-roblox-hosted-servers-run-out-of-memory-on-previously-working-place/5028107.rss",
       "id": "bb313ce23ec3ecec763541de"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experienced Builder | Custom Maps, Lobbies & Assets (100 - 3,000 Robux)",
+      "url": "https://devforum.roblox.com/t/experienced-builder-custom-maps-lobbies-assets-100-3000-robux/5028897",
+      "published": "2026-12-12",
+      "excerpt": "About Me Hi everyone! I’m enenbatu00 , a dedicated Roblox builder with experience working on many different games. I am very passionate about what I do and always put a lot of hard work and care into every project. Currently, I am actively working on a large, realistic Roleplay (RP) game. Whether yo",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experienced-builder-custom-maps-lobbies-assets-100-3000-robux/5028897.rss",
+      "id": "b96906181241edc5227d96a3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4318,6 +4342,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Unable to verify my account ownership",
+      "url": "https://devforum.roblox.com/t/unable-to-verify-my-account-ownership/5028894",
+      "published": "2026-12-12",
+      "excerpt": "hello. Recently, I contacted Roblox Support to request the removal of personal information (PII) from my account. However, Support told me that I need to verify account ownership before they can process my request. I have already verified the email address associated with my Roblox account. However,",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unable-to-verify-my-account-ownership/5028894.rss",
+      "id": "68dbf9ac69eddc05687b8133"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Investigation: Possible Attribution Errors in Roblox Moderation and Detection Systems",
       "url": "https://devforum.roblox.com/t/investigation-possible-attribution-errors-in-roblox-moderation-and-detection-systems/5028356",
       "published": "2026-12-12",
@@ -4373,6 +4409,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/robloxs-automated-moderation-system-has-consistently-falsely-moderated-my-games/5028260.rss",
       "id": "39f0958471a1f554442f7d2f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "AddService - REVOLUTIONARY Invention for Roblox developers",
+      "url": "https://devforum.roblox.com/t/addservice-revolutionary-invention-for-roblox-developers/5028947",
+      "published": "2026-12-12",
+      "excerpt": "We have designed for tens of hours. We have coded for days without break. We are happy to present AddService: A carefully crafted module, designed to save users time from writing code. Are you tired of typing this over and over? local x = 1 + 2 Watch the brilliance of AddService and how its done wit",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/addservice-revolutionary-invention-for-roblox-developers/5028947.rss",
+      "id": "3605816ad10b7d6f3006faac"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4796,10 +4844,10 @@
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
-      "title": "I'm Adding Secret Mines To Steal An Egg #Roblox #StealanEgg | Roblox - TikTok",
+      "title": "I'm Adding Secret Mines To Steal An Egg #Roblox #StealanEgg | roblox - TikTok",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hdnlIc3EzXzY4OWlsOG15X1BKN0V6VE9mOVBidEd5R1VMQ0hjRlZwNzhHR2t2NmxXZVJhQWJWTGZKYmVBeXRxejRMaHdobEJDejc5YU9wel9PU3ZXbGFKRWloaHJUMlJlY3FtVA?oc=5",
       "published": "2026-12-11",
-      "excerpt": "I'm Adding Secret Mines To Steal An Egg #Roblox #StealanEgg | Roblox TikTok",
+      "excerpt": "I'm Adding Secret Mines To Steal An Egg #Roblox #StealanEgg | roblox TikTok",
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "969b3190b5ea6ac9df3b504c"
@@ -6782,10 +6830,10 @@
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
-      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Roblox - TikTok",
+      "title": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Ben - TikTok",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCQ2E0THpZOWJEZ1ZuR1FwU3FIMFpXTWo4dVNwcjl2WFU5SDYxWDBUaVpYOWlXb0FJR29NTFJ2UVdRQk4wcmo3UDhRUFN2U0QwcHhteXNGSk1LTG5keWZNMVlGU1pTZzNKZFJaMg?oc=5",
       "published": "2026-12-09",
-      "excerpt": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Roblox TikTok",
+      "excerpt": "2 New Christmas Pets Coming to Steal an Egg #Roblox #StealanEgg | Ben TikTok",
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "141ce1002f9ce9dcc3fee5ba"
@@ -11130,53 +11178,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/question-about-module-scriptsoop/5014417.rss",
       "id": "37be5bd1ff35cd9340247c5c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Players joining then leaving immediately kinda dont know what to change",
-      "url": "https://devforum.roblox.com/t/players-joining-then-leaving-immediately-kinda-dont-know-what-to-change/5012863",
-      "published": "2026-12-03",
-      "excerpt": "Players keep on joining my game Underwater Tycoon and then immediately leaving. I’ve been trying to change a lot in order to see what the main issue is, but I can’t seem to find it. Since this is my first proper game, I don’t really understand what I’m doing wrong exactly. I’m working on a ui change",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/players-joining-then-leaving-immediately-kinda-dont-know-what-to-change/5012863.rss",
-      "id": "30c3df237dc62b87659558e5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Avatar preview and profile banner/avatar fail to render on the Roblox website",
-      "url": "https://devforum.roblox.com/t/avatar-preview-and-profile-banneravatar-fail-to-render-on-the-roblox-website/5014154",
-      "published": "2026-12-03",
-      "excerpt": "Avatar preview and profile picture will not load on the website Expected behavior My avatar will not load on the Roblox website. Steps to see the bug: Go to the Avatar page (roblox.com/my/avatar). The avatar preview on the left just spins forever, even when I click Redraw. Go to my Profile page (rob",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/avatar-preview-and-profile-banneravatar-fail-to-render-on-the-roblox-website/5014154.rss",
-      "id": "2d4f67997ca9ff17b3997110"
-    },
-    {
-      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
-      "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
-      "category": "Roblox build / 3D examples",
-      "title": "I Made a Game Where You Have to Pop a Million Bubbles.",
-      "url": "https://www.youtube.com/watch?v=FO2K173Yu1Q",
-      "published": "2026-12-03",
-      "excerpt": "",
-      "creator": "RoBuilder https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ",
-      "id": "1adf1d1bfe5fb1cff4dc96b9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Unable to sell UGC limiteds with Plus Days trial",
-      "url": "https://devforum.roblox.com/t/unable-to-sell-ugc-limiteds-with-plus-days-trial/5014313",
-      "published": "2026-12-03",
-      "excerpt": "I claimed the plus days trial on my alt and I am unable to put UGC limiteds on sale despite the sell button showing up implying I should be able to do it. If I am supposed to be able to sell UGC limiteds, this should be fixed. If this is intended behaviour then this needs to be updated so the button",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/unable-to-sell-ugc-limiteds-with-plus-days-trial/5014313.rss",
-      "id": "16cb9bc569e80bca3d6216d5"
     }
   ]
 }

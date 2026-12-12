@@ -11,13 +11,13 @@ Records processed: 600; unique posts: 591; fully reviewed: 0.
 ## Saved source coverage
 
 - devforum: 518
-- index-only: 49
-- youtube: 24
+- index-only: 50
+- youtube: 23
 
 ## First-Session And Mobile
 
-- [Players joining then leaving immediately kinda dont know what to change](https://devforum.roblox.com/t/players-joining-then-leaving-immediately-kinda-dont-know-what-to-change/5012863) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
 - [\[FEEDBACK\] The players are leaving the game way too early](https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
+- [First game: Stack the Sleigh — looking for honest feedback (PC and mobile)](https://devforum.roblox.com/t/first-game-stack-the-sleigh-%E2%80%94-looking-for-honest-feedback-pc-and-mobile/5023422) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
 
 ## Board Game And Turn Flow
 
@@ -30,8 +30,8 @@ Records processed: 600; unique posts: 591; fully reviewed: 0.
 
 ## Economy And Income
 
-- [First game: Stack the Sleigh — looking for honest feedback (PC and mobile)](https://devforum.roblox.com/t/first-game-stack-the-sleigh-%E2%80%94-looking-for-honest-feedback-pc-and-mobile/5023422) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 - [Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?](https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Ui And Menus
 
@@ -41,7 +41,7 @@ Records processed: 600; unique posts: 591; fully reviewed: 0.
 ## Animation And Audio
 
 - [\[FOR HIRE\] WOAOW | Roblox 3D Artist for Characters, Maps, Props, UGC & Animation](https://devforum.roblox.com/t/for-hire-woaow-roblox-3d-artist-for-characters-maps-props-ugc-animation/5024445) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
-- [How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
+- [Tweens aren't working on client script](https://devforum.roblox.com/t/tweens-arent-working-on-client-script/5021153) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
 
 ## World And Visual Design
 
