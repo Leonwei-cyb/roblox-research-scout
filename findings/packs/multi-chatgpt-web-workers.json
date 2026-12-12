@@ -8,147 +8,147 @@
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=multi-agent+orchestration+claude+codex+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=multi-agent+orchestration+claude+codex+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=agent+task+queue+retry+dedup+llm+workers+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=agent+task+queue+retry+dedup+llm+workers+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=claude+code+subagents+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=claude+code+subagents+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=codex+cli+agent+tool+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=codex+cli+agent+tool+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=chatgpt+claude+bridge+automation+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=chatgpt+claude+bridge+automation+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=roblox+studio+mcp+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=roblox+studio+mcp+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=roblox+luau+testing+framework+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=roblox+luau+testing+framework+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=roblox+rojo+tooling+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=roblox+rojo+tooling+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=agent+monitor+dashboard+realtime+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=agent+monitor+dashboard+realtime+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=automated+code+review+linter+pull+request+comments+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=automated+code+review+linter+pull+request+comments+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=topic%3Amcp-server+github+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=topic%3Amcp-server+github+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=claude+skills+agent+skills+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=claude+skills+agent+skills+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=github+webhook+forward+localhost+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=github+webhook+forward+localhost+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=visual+regression+screenshot+testing+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=visual+regression+screenshot+testing+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=research+agent+github+monitor+releases+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-13+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
+        "what": "GET /search/repositories?q=research+agent+github+monitor+releases+in%3Aname%2Cdescription+stars%3A%3E%3D15+pushed%3A%3E%3D2026-08-14+archived%3Afalse&sort=updated&order=desc&per_page=20&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=ChatGPT+multi+conversation+orchestration+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=ChatGPT+multi+conversation+orchestration+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=ChatGPT+orchestration+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=ChatGPT+orchestration+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=persistent+ChatGPT+browser+sessions+workers+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=persistent+ChatGPT+browser+sessions+workers+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=ChatGPT+browser+sessions+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=ChatGPT+browser+sessions+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=parallel+LLM+web+agents+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=parallel+LLM+web+agents+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=LLM+web+agents+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=LLM+web+agents+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=multi-agent+coding+chat+workspace+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=multi-agent+coding+chat+workspace+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=multi-agent+workspace+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=multi-agent+workspace+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=agent+task+dispatch+browser+extension+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=agent+task+dispatch+browser+extension+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=agent+browser+extension+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=agent+browser+extension+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=authenticated+ChatGPT+web+conversation+queue+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=authenticated+ChatGPT+web+conversation+queue+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=ChatGPT+conversation+queue+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=ChatGPT+conversation+queue+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=durable+agent+session+manager+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=durable+agent+session+manager+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /search/repositories?q=agent+session+manager+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-11+archived%3Afalse&per_page=15&page=1"
+        "what": "GET /search/repositories?q=agent+session+manager+in%3Aname%2Cdescription%2Ctopics%2Creadme+pushed%3A%3E%3D2025-12-12+archived%3Afalse&per_page=15&page=1"
       },
       {
         "kind": "rest",
@@ -197,7 +197,7 @@
       },
       {
         "kind": "rest",
-        "outcome": "200",
+        "outcome": "304",
         "what": "GET /repos/Shubhamsaboo/awesome-llm-apps/git/trees/8d0e5935981dc6f65842d5c6c734ce42f6e47c75?recursive=1"
       },
       {
@@ -228,7 +228,7 @@
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /repos/ollama/ollama/git/trees/bc494be5029457f3dc44d502e07ba9ac5cc7b60e?recursive=1"
+        "what": "GET /repos/ollama/ollama/git/trees/1d3e7b7cc6b70af7816cf832f30f6901d66a06bb?recursive=1"
       },
       {
         "kind": "rest",
@@ -248,7 +248,7 @@
       {
         "kind": "rest",
         "outcome": "200",
-        "what": "GET /repos/router-for-me/CLIProxyAPI/git/trees/4dfba2f57e4cdb8202cce1efd33c94a75fd9cdf8?recursive=1"
+        "what": "GET /repos/router-for-me/CLIProxyAPI/git/trees/f54522960e1330dbc1f7431bc9c68d0f2ad31972?recursive=1"
       },
       {
         "kind": "graphql",
@@ -361,7 +361,7 @@
       "repo_id": 1201748219,
       "search_rank": 14,
       "sha": "ed7953d0d634caf148376e89a432222f32cc44b7",
-      "stars": 28,
+      "stars": 29,
       "suggested_owner": "Wheel",
       "tests_found": 55,
       "url": "https://github.com/TED-H-com/multi-ai-chat",
@@ -520,7 +520,7 @@
         "chrome tabs/scripting API",
         "authenticated web session wording"
       ],
-      "days_since_commit": 203,
+      "days_since_commit": 204,
       "evidence": [
         "https://github.com/keyonzeng/prompt_ark/tree/8d4c1b36fd11bc0cf653c3b95cbca276c9c95ccb",
         "https://github.com/keyonzeng/prompt_ark/blob/8d4c1b36fd11bc0cf653c3b95cbca276c9c95ccb/README.md",
@@ -601,7 +601,7 @@
       "repo_id": 1179124545,
       "search_rank": 2,
       "sha": "238df6cefd307745d1fe49d10b96797903bf25ac",
-      "stars": 4807,
+      "stars": 4808,
       "suggested_owner": "Wheel",
       "tests_found": 9,
       "url": "https://github.com/NateBJones-Projects/OB1",
@@ -657,7 +657,7 @@
       "repo_id": 793375104,
       "search_rank": 1,
       "sha": "8d0e5935981dc6f65842d5c6c734ce42f6e47c75",
-      "stars": 147650,
+      "stars": 147668,
       "suggested_owner": "Wheel",
       "tests_found": 165,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
@@ -669,11 +669,11 @@
       "browser_evidence": [],
       "days_since_commit": 0,
       "evidence": [
-        "https://github.com/ollama/ollama/tree/bc494be5029457f3dc44d502e07ba9ac5cc7b60e",
-        "https://github.com/ollama/ollama/blob/bc494be5029457f3dc44d502e07ba9ac5cc7b60e/README.md",
-        "https://github.com/ollama/ollama/blob/bc494be5029457f3dc44d502e07ba9ac5cc7b60e/app/store/database.go",
-        "https://github.com/ollama/ollama/blob/bc494be5029457f3dc44d502e07ba9ac5cc7b60e/app/store/database_test.go",
-        "https://github.com/ollama/ollama/blob/bc494be5029457f3dc44d502e07ba9ac5cc7b60e/go.mod"
+        "https://github.com/ollama/ollama/tree/1d3e7b7cc6b70af7816cf832f30f6901d66a06bb",
+        "https://github.com/ollama/ollama/blob/1d3e7b7cc6b70af7816cf832f30f6901d66a06bb/README.md",
+        "https://github.com/ollama/ollama/blob/1d3e7b7cc6b70af7816cf832f30f6901d66a06bb/app/store/database.go",
+        "https://github.com/ollama/ollama/blob/1d3e7b7cc6b70af7816cf832f30f6901d66a06bb/app/store/database_test.go",
+        "https://github.com/ollama/ollama/blob/1d3e7b7cc6b70af7816cf832f30f6901d66a06bb/go.mod"
       ],
       "files_inspected": [
         "README.md",
@@ -699,8 +699,8 @@
       "repo": "ollama/ollama",
       "repo_id": 658928958,
       "search_rank": 0,
-      "sha": "bc494be5029457f3dc44d502e07ba9ac5cc7b60e",
-      "stars": 189964,
+      "sha": "1d3e7b7cc6b70af7816cf832f30f6901d66a06bb",
+      "stars": 189919,
       "suggested_owner": null,
       "tests_found": 22,
       "url": "https://github.com/ollama/ollama",
@@ -714,11 +714,11 @@
       "browser_evidence": [],
       "days_since_commit": 0,
       "evidence": [
-        "https://github.com/router-for-me/CLIProxyAPI/tree/4dfba2f57e4cdb8202cce1efd33c94a75fd9cdf8",
-        "https://github.com/router-for-me/CLIProxyAPI/blob/4dfba2f57e4cdb8202cce1efd33c94a75fd9cdf8/README.md",
-        "https://github.com/router-for-me/CLIProxyAPI/blob/4dfba2f57e4cdb8202cce1efd33c94a75fd9cdf8/examples/realtime-openai-go/go.mod",
-        "https://github.com/router-for-me/CLIProxyAPI/blob/4dfba2f57e4cdb8202cce1efd33c94a75fd9cdf8/go.mod",
-        "https://github.com/router-for-me/CLIProxyAPI/blob/4dfba2f57e4cdb8202cce1efd33c94a75fd9cdf8/internal/api/redis_queue_protocol.go"
+        "https://github.com/router-for-me/CLIProxyAPI/tree/f54522960e1330dbc1f7431bc9c68d0f2ad31972",
+        "https://github.com/router-for-me/CLIProxyAPI/blob/f54522960e1330dbc1f7431bc9c68d0f2ad31972/README.md",
+        "https://github.com/router-for-me/CLIProxyAPI/blob/f54522960e1330dbc1f7431bc9c68d0f2ad31972/examples/realtime-openai-go/go.mod",
+        "https://github.com/router-for-me/CLIProxyAPI/blob/f54522960e1330dbc1f7431bc9c68d0f2ad31972/go.mod",
+        "https://github.com/router-for-me/CLIProxyAPI/blob/f54522960e1330dbc1f7431bc9c68d0f2ad31972/internal/api/redis_queue_protocol.go"
       ],
       "files_inspected": [
         "README.md",
@@ -745,12 +745,12 @@
       "repo": "router-for-me/CLIProxyAPI",
       "repo_id": 1012087571,
       "search_rank": 10,
-      "sha": "4dfba2f57e4cdb8202cce1efd33c94a75fd9cdf8",
-      "stars": 60495,
+      "sha": "f54522960e1330dbc1f7431bc9c68d0f2ad31972",
+      "stars": 60504,
       "suggested_owner": null,
       "tests_found": 15,
       "url": "https://github.com/router-for-me/CLIProxyAPI",
-      "version": "v8.1.21"
+      "version": "v8.1.22"
     },
     {
       "api_evidence": [],
@@ -779,7 +779,7 @@
       "repo_id": 661283123,
       "search_rank": 4,
       "sha": "0b1e8ba4b02026cab896a279304e241e547630ed",
-      "stars": 3046,
+      "stars": 3047,
       "suggested_owner": null,
       "tests_found": 0,
       "url": "https://github.com/kyrolabs/awesome-agents",
@@ -822,7 +822,7 @@
     }
   ],
   "coverage_note": "GitHub search relevance, one page per query; not full GitHub coverage.",
-  "distinct_repos_found": 273,
+  "distinct_repos_found": 274,
   "known_relevant": [
     {
       "found_by": [
@@ -919,105 +919,105 @@
       "words": "agent session manager"
     }
   ],
-  "run_at": "2026-12-11T22:11:41Z",
+  "run_at": "2026-12-12T04:32:19Z",
   "schema": 1,
   "searches": [
     {
       "id": "pack:multi-chatgpt-web-workers:a:strict",
       "items": 15,
       "kind": "search",
-      "query": "ChatGPT multi conversation orchestration in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "ChatGPT multi conversation orchestration in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:a:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "ChatGPT orchestration in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "ChatGPT orchestration in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:b:strict",
       "items": 15,
       "kind": "search",
-      "query": "persistent ChatGPT browser sessions workers in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "persistent ChatGPT browser sessions workers in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:b:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "ChatGPT browser sessions in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "ChatGPT browser sessions in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:c:strict",
       "items": 15,
       "kind": "search",
-      "query": "parallel LLM web agents in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "parallel LLM web agents in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:c:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "LLM web agents in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "LLM web agents in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:d:strict",
       "items": 15,
       "kind": "search",
-      "query": "multi-agent coding chat workspace in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "multi-agent coding chat workspace in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:d:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "multi-agent workspace in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "multi-agent workspace in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:e:strict",
       "items": 15,
       "kind": "search",
-      "query": "agent task dispatch browser extension in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "agent task dispatch browser extension in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:e:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "agent browser extension in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "agent browser extension in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:f:strict",
       "items": 15,
       "kind": "search",
-      "query": "authenticated ChatGPT web conversation queue in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "authenticated ChatGPT web conversation queue in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:f:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "ChatGPT conversation queue in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "ChatGPT conversation queue in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:g:strict",
       "items": 15,
       "kind": "search",
-      "query": "durable agent session manager in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "durable agent session manager in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:g:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "agent session manager in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "agent session manager in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {

@@ -2,9 +2,9 @@
 
 Problem-first GitHub search, one bounded run. Not full GitHub coverage: GitHub search returns at most 15 results per query here, ranked by GitHub's own relevance.
 
-- Run: 2026-12-11T22:11:41Z (local)
+- Run: 2026-12-12T04:32:19Z (local)
 - API calls: 51 total (graphql 7, rest 44)
-- Distinct repos found: 273; inspected: 12
+- Distinct repos found: 274; inspected: 12
 
 ## Rediscovery check (known repos were NOT used as search input)
 
@@ -24,8 +24,8 @@ Problem-first GitHub search, one bounded run. Not full GitHub coverage: GitHub s
 | 6 | [keyonzeng/prompt\_ark](https://github.com/keyonzeng/prompt_ark/tree/8d4c1b36fd11bc0cf653c3b95cbca276c9c95ccb) @ 8d4c1b3 | mixed | reject | 85 | no license: all rights reserved, ideas only, no code reuse. browser extension manifest targets chat sites \(manifest.json\); references chat web apps: chat.openai.com, chatgpt.com, claude.ai, gemini.google.com; content scr |
 | 7 | [NateBJones-Projects/OB1](https://github.com/NateBJones-Projects/OB1/tree/238df6cefd307745d1fe49d10b96797903bf25ac) @ 238df6c | browser-session | needs-test | 85 | browser-session orchestration evidence found; needs a pinned source-level reuse test. browser extension manifest targets chat sites \(integrations/chrome-capture-extension/manifest.json\); references chat web apps: chat.op |
 | 8 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/8d0e5935981dc6f65842d5c6c734ce42f6e47c75) @ 8d0e593 | mixed | needs-test | 85 | drives browser sessions but also calls model APIs; check which path Leon would reuse. browser automation dependency: playwright; authenticated web session wording |
-| 9 | [ollama/ollama](https://github.com/ollama/ollama/tree/bc494be5029457f3dc44d502e07ba9ac5cc7b60e) @ bc494be | unknown | reject | 50 | no evidence of browser-session orchestration in README, manifests or key source. no signals |
-| 10 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI/tree/4dfba2f57e4cdb8202cce1efd33c94a75fd9cdf8) @ 4dfba2f | api-only | reject | 45 | API-only multi-agent framework, not browser-session orchestration. needs a model API key |
+| 9 | [ollama/ollama](https://github.com/ollama/ollama/tree/1d3e7b7cc6b70af7816cf832f30f6901d66a06bb) @ 1d3e7b7 | unknown | reject | 50 | no evidence of browser-session orchestration in README, manifests or key source. no signals |
+| 10 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI/tree/f54522960e1330dbc1f7431bc9c68d0f2ad31972) @ f545229 | api-only | reject | 45 | API-only multi-agent framework, not browser-session orchestration. needs a model API key |
 | 11 | [kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agents/tree/0b1e8ba4b02026cab896a279304e241e547630ed) @ 0b1e8ba | unknown | reject | 40 | no license: all rights reserved, ideas only, no code reuse. no signals |
 | 12 | [taishi-i/awesome-ChatGPT-repositories](https://github.com/taishi-i/awesome-ChatGPT-repositories/tree/0c32776586e4f8c491181b2525dbba07a02af034) @ 0c32776 | api-only | reject | 40 | API-only multi-agent framework, not browser-session orchestration. needs a model API key |
 

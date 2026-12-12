@@ -3,9 +3,9 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-11T22:13:14Z (local, ok)
-- Repos tracked: 395; adopt 0, needs-test 233, reject 162
-- Actionable backlog: 217
+- Last run: 2026-12-12T04:33:50Z (local, ok)
+- Repos tracked: 394; adopt 0, needs-test 234, reject 160
+- Actionable backlog: 218
 - Feed health: ok 38
 - Coverage: polling snapshots every few hours, **not** continuous.
 
@@ -38,24 +38,23 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 
 ## Changes this run
 
+- Issue updated: open-mercato/cezar #2749 Prompt templates: a Save from a stale session overwrites templates another session saved
 - Issue updated: open-mercato/cezar #2765 test\(opencode\): flaky session tree teardown test in opencode-v2-runner.test.ts
+- Issue updated: alamops/agetor #332 Feature Request: Allow Editing Task Details in Backlog
 - Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- Issue updated: obra/superpowers #2789 systematic-debugging: hangs are mis-localised by the last log line, and one green run is taken as a
-- Issue updated: obra/superpowers #2750 using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked \(
+- Release: obra/superpowers v7.0.2 to v7.1.0
+- Issue updated: obra/superpowers #2793 Codex release packaging picks up stale skill metadata from a local directory
 - New candidate: steipete/pi-mono (reject)
+- Release: earendil-works/pi v1.9.1 to v1.10.0
+- Issue updated: earendil-works/pi #12547 /reload or resume reorders the system prompt's tool list when a tool registers late, so the next req
+- Issue updated: earendil-works/pi #10259 Public tool-presentation API or built-in one-line tool mode
+- Issue updated: earendil-works/pi #12510 codemode: parse errors report only 'codemode.js:line:col', so models retry blind on shell-heavy scri
 - Issue updated: earendil-works/pi #12965 google-ai-ultra \(google-interactions\): frequent 0% prompt cache misses \(\~46% overall hit rate\) on si
-- Issue updated: earendil-works/pi #12758 File tools drop the @​ of an existing @​types/ directory, so write puts @​types/env.d.ts in a new types
-- Issue updated: earendil-works/pi #10650 codemode: preserve nested Error messages in allSettled output and returned values
-- Issue updated: earendil-works/pi #12924 Support environment variables in baseUrl \(in models.json\)
-- Issue updated: earendil-works/pi #12770 Disposing a session that shares a ModelRuntime breaks virtual models it re-registered \("extension ct
-- Issue updated: ComposioHQ/awesome-claude-skills #2568 Add Mockatoo skill
-- Issue updated: ComposioHQ/awesome-claude-skills #2567 Add GreatPages Landing Page skill
-- Issue updated: ComposioHQ/awesome-claude-skills #2565 Add srezai-web-search skills \(search, read, fact-check, workflows\)
+- Issue updated: earendil-works/pi #12265 compaction.modelOverrides are ignored for the routed model when a virtual model is selected
 - New candidate: OpenHands/OpenHands (reject)
 - New candidate: modelcontextprotocol/servers (reject)
 - New candidate: anthropics/claude-code (reject)
 - New candidate: openai/codex (reject)
-- Issue updated: Shubhamsaboo/awesome-llm-apps #1548 Seven apps hardcode retired Gemini 2.0 model IDs and fail on first run
 - New candidate: creosB/AI-Side-Panel-Extension (reject)
 - New candidate: Robbings/chatgpt-graph-navigator (reject)
 - New candidate: keyonzeng/prompt\_ark (reject)
@@ -68,5 +67,6 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 - Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
 - Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
 - Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
+- Release: midasmatterhorn/artcraft-skills v1.0.6 to v3.1.2
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).

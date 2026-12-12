@@ -4,24 +4,24 @@
     "calls": {
       "graphql": 7,
       "rest": 44,
-      "rest_not_modified": 9
+      "rest_not_modified": 10
     },
     "rate": {
       "code_search": {
         "remaining": 7,
-        "reset_at": "2026-12-11T22:13:14Z"
+        "reset_at": "2026-12-12T04:33:50Z"
       },
       "core": {
-        "remaining": 4961,
-        "reset_at": "2026-12-11T23:10:30Z"
+        "remaining": 4962,
+        "reset_at": "2026-12-12T05:31:04Z"
       },
       "graphql": {
         "remaining": 4998,
-        "reset_at": "2026-12-11T23:12:20Z"
+        "reset_at": "2026-12-12T05:33:43Z"
       },
       "search": {
-        "remaining": 24,
-        "reset_at": "2026-12-11T22:13:07Z"
+        "remaining": 25,
+        "reset_at": "2026-12-12T04:33:44Z"
       }
     }
   },
@@ -112,16 +112,16 @@
     }
   ],
   "counts": {
-    "actionable_backlog": 217,
+    "actionable_backlog": 218,
     "adopt": 0,
-    "events_this_run": 71,
-    "needs_test": 233,
-    "new_candidates_this_run": 31,
-    "new_releases_this_run": 9,
+    "events_this_run": 74,
+    "needs_test": 234,
+    "new_candidates_this_run": 30,
+    "new_releases_this_run": 12,
     "records": 600,
-    "reject": 162,
-    "repos_tracked": 395,
-    "updated_issues_this_run": 31
+    "reject": 160,
+    "repos_tracked": 394,
+    "updated_issues_this_run": 32
   },
   "feed_health": {
     "ok": 38
@@ -221,98 +221,98 @@
       "id": "pack:multi-chatgpt-web-workers:a:strict",
       "items": 15,
       "kind": "search",
-      "query": "ChatGPT multi conversation orchestration in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "ChatGPT multi conversation orchestration in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:a:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "ChatGPT orchestration in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "ChatGPT orchestration in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:b:strict",
       "items": 15,
       "kind": "search",
-      "query": "persistent ChatGPT browser sessions workers in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "persistent ChatGPT browser sessions workers in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:b:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "ChatGPT browser sessions in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "ChatGPT browser sessions in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:c:strict",
       "items": 15,
       "kind": "search",
-      "query": "parallel LLM web agents in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "parallel LLM web agents in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:c:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "LLM web agents in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "LLM web agents in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:d:strict",
       "items": 15,
       "kind": "search",
-      "query": "multi-agent coding chat workspace in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "multi-agent coding chat workspace in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:d:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "multi-agent workspace in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "multi-agent workspace in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:e:strict",
       "items": 15,
       "kind": "search",
-      "query": "agent task dispatch browser extension in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "agent task dispatch browser extension in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:e:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "agent browser extension in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "agent browser extension in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:f:strict",
       "items": 15,
       "kind": "search",
-      "query": "authenticated ChatGPT web conversation queue in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "authenticated ChatGPT web conversation queue in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:f:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "ChatGPT conversation queue in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "ChatGPT conversation queue in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:g:strict",
       "items": 15,
       "kind": "search",
-      "query": "durable agent session manager in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "durable agent session manager in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
       "id": "pack:multi-chatgpt-web-workers:g:relaxed",
       "items": 15,
       "kind": "search",
-      "query": "agent session manager in:name,description,topics,readme pushed:>=2025-12-11 archived:false",
+      "query": "agent session manager in:name,description,topics,readme pushed:>=2025-12-12 archived:false",
       "status": "ok"
     },
     {
@@ -385,10 +385,10 @@
     "stale_after_hours": 13
   },
   "last_run": {
-    "finished_at": "2026-12-11T22:13:14Z",
+    "finished_at": "2026-12-12T04:33:50Z",
     "outcome": "ok",
     "run_url": "",
-    "started_at": "2026-12-11T22:11:41Z",
+    "started_at": "2026-12-12T04:32:19Z",
     "trigger": "local"
   },
   "schema": 1
