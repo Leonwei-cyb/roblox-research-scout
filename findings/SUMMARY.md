@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-12T04:33:50Z (local, ok)
+- Last run: 2026-12-12T09:56:01Z (schedule, partial)
 - Repos tracked: 394; adopt 0, needs-test 234, reject 160
 - Actionable backlog: 218
-- Feed health: ok 38
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​1470dab, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/e91f67d76079ae53f1348b6c4fef76b2183f1fea)
   - Pin IAPro-Community/Orquestrador-Maestro@​e91f67d, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: open-mercato/cezar #2749 Prompt templates: a Save from a stale session overwrites templates another session saved
-- Issue updated: open-mercato/cezar #2765 test\(opencode\): flaky session tree teardown test in opencode-v2-runner.test.ts
-- Issue updated: alamops/agetor #332 Feature Request: Allow Editing Task Details in Backlog
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- Release: obra/superpowers v7.0.2 to v7.1.0
-- Issue updated: obra/superpowers #2793 Codex release packaging picks up stale skill metadata from a local directory
-- New candidate: steipete/pi-mono (reject)
-- Release: earendil-works/pi v1.9.1 to v1.10.0
-- Issue updated: earendil-works/pi #12547 /reload or resume reorders the system prompt's tool list when a tool registers late, so the next req
-- Issue updated: earendil-works/pi #10259 Public tool-presentation API or built-in one-line tool mode
-- Issue updated: earendil-works/pi #12510 codemode: parse errors report only 'codemode.js:line:col', so models retry blind on shell-heavy scri
-- Issue updated: earendil-works/pi #12965 google-ai-ultra \(google-interactions\): frequent 0% prompt cache misses \(\~46% overall hit rate\) on si
-- Issue updated: earendil-works/pi #12265 compaction.modelOverrides are ignored for the routed model when a virtual model is selected
-- New candidate: OpenHands/OpenHands (reject)
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- New candidate: openai/codex (reject)
-- New candidate: creosB/AI-Side-Panel-Extension (reject)
-- New candidate: Robbings/chatgpt-graph-navigator (reject)
-- New candidate: keyonzeng/prompt\_ark (reject)
-- New candidate: ollama/ollama (reject)
-- New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
-- New candidate: router-for-me/CLIProxyAPI (reject)
-- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
-- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
-- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
-- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
-- Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
-- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
-- Release: midasmatterhorn/artcraft-skills v1.0.6 to v3.1.2
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
