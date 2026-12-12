@@ -3,7 +3,7 @@
 **Current stage: metadata triage only. No video watched, game tested, model inspected, or verified design finding.**
 This is a bounded reading queue, not an instruction to copy assets or automatically edit a Roblox game.
 
-Indexed entries: 591; direct candidates: 544;
+Indexed entries: 591; direct candidates: 545;
 Inspected videos: **0**; verified gameplay findings: **0**.
 
 On hold, NOT current work: Cat Magic. Their older report files are historical only.
@@ -16,12 +16,11 @@ On hold, NOT current work: Cat Magic. Their older report files are historical on
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?
 - **P1 · world and visual design:** [Does anyone know how Voxel Terrain's Terrain:Autowedge() worked?](https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574)
   - devforum · **UNVIEWED_METADATA** · Check: Does the board read as one restrained 2D Colonist-style board (tiles, numbers, ports, pieces), not an asset collage?
-- **P1 · animation and audio:** [\[Studio Beta\] AnimatedImage: Bring Your 2D Animations to Roblox](https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654)
-  - devforum · **UNVIEWED_METADATA** · Check: Do dice, resource gains and robber moves give short feedback tied to the real action, with no decorative motion?
 
 ## Research gaps
 
 - board game and turn flow: no qualifying original/source-linked candidate
+- animation and audio: no qualifying original/source-linked candidate
 
 ## Required before a verified improvement
 

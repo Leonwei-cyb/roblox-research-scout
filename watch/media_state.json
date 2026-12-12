@@ -1,8 +1,5 @@
 {
   "seen": [
-    "029318b65723f9954a4996c2",
-    "6cd876faad51088b03545cde",
-    "b46bdf197a652d6d57a416c9",
     "82462424343e4e02d8bce7e1",
     "8e92cb67426ba3fb158b9747",
     "3f029a98120ca76af8c6345f",
@@ -3999,7 +3996,10 @@
     "63f3c2b251420445dc5b9798",
     "f09bf1d4d943231f0fdf8643",
     "cf882f3d55a4fd7d370b01c4",
-    "d5fdc0c31b1effad8c84ac84"
+    "d5fdc0c31b1effad8c84ac84",
+    "fd0dc901e9a9dbf3e6923fc5",
+    "4f915660208f94f3d2aa64e9",
+    "4e175b30dce00b130c5157ce"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/pixel-arena-seeking-honestbrutal-feedback/5028255.rss",
       "id": "fde904d7e6c0cd09239470d9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Reducing friction in roblox studio",
+      "url": "https://devforum.roblox.com/t/reducing-friction-in-roblox-studio/5028491",
+      "published": "2026-12-12",
+      "excerpt": "When missclicking a Baseplate make it so you can cancel this prompt and make it so you don’t get this popup if nothing was edited, send straight back to game list 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/reducing-friction-in-roblox-studio/5028491.rss",
+      "id": "fd0dc901e9a9dbf3e6923fc5"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4157,6 +4169,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-anywhere-edit-and-publish-your-roblox-places-from-your-browser-no-roblox-cookie-needed-early-access/5028248.rss",
       "id": "63960d62b59af3c9e4bb6b80"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "DevEx Payment Delayed? Anyone Experiencing This Too?",
+      "url": "https://devforum.roblox.com/t/devex-payment-delayed-anyone-experiencing-this-too/5028482",
+      "published": "2026-12-12",
+      "excerpt": "Hey everyone! I submitted my DevEx request on December 1, and it’s already December 12, but I still haven’t received my payment. I’ve been doing DevEx since 2022, and this is honestly the first time I’ve experienced a delay like this. I’ve never had this issue before, so I’m starting to get worried.",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/devex-payment-delayed-anyone-experiencing-this-too/5028482.rss",
+      "id": "4f915660208f94f3d2aa64e9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox Studio window always opens non-maximized",
+      "url": "https://devforum.roblox.com/t/roblox-studio-window-always-opens-non-maximized/5028452",
+      "published": "2026-12-12",
+      "excerpt": "Summary Roblox Studio recently started opening in a normal, restored, non-maximized state, leaving a gap at the top. This happens upon opening the application after previously having the window maximized when closing it. This restored window is also likely forgetting the size of the previous window,",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-studio-window-always-opens-non-maximized/5028452.rss",
+      "id": "4e175b30dce00b130c5157ce"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11138,41 +11174,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/thief-game-devlog-looking-for-feedback/5012055.rss",
       "id": "902ca2d29ab29d755c113c16"
-    },
-    {
-      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
-      "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
-      "category": "Roblox build / 3D examples",
-      "title": "Playing My Motorcycle Game for 24 HOURS! 🔴",
-      "url": "https://www.youtube.com/watch?v=peg5AS8X45I",
-      "published": "2026-12-02",
-      "excerpt": "",
-      "creator": "RoBuilder https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ",
-      "id": "8b1f5f13b31ef15b65f940a8"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "[Studio Beta] AnimatedImage: Bring Your 2D Animations to Roblox",
-      "url": "https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654",
-      "published": "2026-12-02",
-      "excerpt": "Key Takeaways AnimatedImage lets you import sprite animations from Aseprite, GIFs, sprite sheets, and image series and play them on any ImageLabel via AnimationPlayer , so you can bring animated characters, effects, and UI to your 2D and 3D games. Enable it via Beta Features > AnimatedImage. Hi Crea",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654.rss",
-      "id": "78cd9eb25a263fa9bf9dc9e4"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "I Bought Everything in the Turkey Shop #robloxedits - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00WkFKLU8xakxwbmxrVEp3NXNYdVNxNTBaanFvQTB3cUNZLUJYYlJJV0x6bjRJVHp0T1l6d09KLTRuT25TR3Q2QjltakJfWVRLZUZpR0h3?oc=5",
-      "published": "2026-12-02",
-      "excerpt": "I Bought Everything in the Turkey Shop #robloxedits Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "6ce998fb310aed9e36851137"
     }
   ]
 }

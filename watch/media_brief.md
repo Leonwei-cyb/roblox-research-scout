@@ -5,15 +5,14 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[How To Connect Claude AI To Roblox Studio (EASY) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE83VThvYzdyaHBuNDJUUmFwU2cyN1NnVE9NY3hndVVyY1lMM2d4NkpEWi1vYjRwLVpQdDVzd3FDX2lqR3VlQS1pSTVNNi1ZeWRPS0dEZ29R?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-06
-  - Feed excerpt: How To Connect Claude AI To Roblox Studio (EASY) YouTube
-
 ## Roblox Updates
 
-- **[Footsteps & Footprints (Zair System) \[FREE\]](https://devforum.roblox.com/t/footsteps-footprints-zair-system-free/5028444)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: A fully customizable footstep sound and footprint system for R6 and R15. SETUP Plug & play. Drag MaterialFootsteps into StarterCharacterScripts and Footprints into ReplicatedStorage . Customize your footsteps and footprints through Config .
+- **[Reducing friction in roblox studio](https://devforum.roblox.com/t/reducing-friction-in-roblox-studio/5028491)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: When missclicking a Baseplate make it so you can cancel this prompt and make it so you don’t get this popup if nothing was edited, send straight back to game list 1 post - 1 participant Read full topic
+- **[Roblox Studio window always opens non-maximized](https://devforum.roblox.com/t/roblox-studio-window-always-opens-non-maximized/5028452)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Summary Roblox Studio recently started opening in a normal, restored, non-maximized state, leaving a gap at the top. This happens upon opening the application after previously having the window maximized when closing it. This restored windo
+- **[DevEx Payment Delayed? Anyone Experiencing This Too?](https://devforum.roblox.com/t/devex-payment-delayed-anyone-experiencing-this-too/5028482)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Hey everyone! I submitted my DevEx request on December 1, and it’s already December 12, but I still haven’t received my payment. I’ve been doing DevEx since 2022, and this is honestly the first time I’ve experienced a delay like this. I’ve 
 
 ---
 

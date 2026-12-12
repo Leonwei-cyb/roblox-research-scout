@@ -55,12 +55,12 @@ Account provenance: [https://socialblade.com/youtube/channel/UCl-BrQMfynC7mpPDsg
 **Account links** (public profile URLs, not guaranteed feed access):
 - [youtube](https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ) — channel ID in public channel stats; direct posts: YouTube RSS
 
-**Collected media leads:** 6 matched metadata records.
+**Collected media leads:** 5 matched metadata records.
 - [Roblox Is Removing DevEx...](https://www.youtube.com/watch?v=WDsx3uLP-j0) — verified channel upload · 2026-12-11
 - [You Are Making My Next Roblox Game. Seriously.](https://www.youtube.com/watch?v=Rz1VufZzKfU) — verified channel upload · 2026-12-08
 - [I Played Roblox Games Nobody Knows About](https://www.youtube.com/watch?v=VNZjRL-8Nu8) — verified channel upload · 2026-12-06
 - [I Made a Game Where You Have to Pop a Million Bubbles.](https://www.youtube.com/watch?v=FO2K173Yu1Q) — verified channel upload · 2026-12-03
-- [Playing My Motorcycle Game for 24 HOURS! 🔴](https://www.youtube.com/watch?v=peg5AS8X45I) — verified channel upload · 2026-12-02
+- [My Bike Life! (Dream Game) \| 24 Hour Stream INCOMING!](https://www.youtube.com/watch?v=-_74i7eA5Xw) — verified channel upload · 2026-12-02
 
 ## GnomeCode — Roblox game systems
 
