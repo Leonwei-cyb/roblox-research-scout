@@ -5,14 +5,19 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Steal An Egg
+
+- **[How to Unlock the Secret Mines in Steal an Egg #Roblox #StealanEgg - TikTok](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xMHhzS0drZDBPbHRYVnBZU1dGXzlYT2Z1TEl3VXhESGdYelRzUlEtT0F0UkdpX1pMQVFqazFqMTNoODVzTi1JdkRtRTRlS3FOQThoVExXdElUSzdESGttTm9zTGVRSlRIT2pIUw?oc=5)** · Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d · 2026-12-12
+  - Feed excerpt: How to Unlock the Secret Mines in Steal an Egg #Roblox #StealanEgg TikTok
+
 ## Roblox Updates
 
-- **[Team Create consistently OOMs on formerly working large place since Studio 0.749; public servers OOM at 0 players](https://devforum.roblox.com/t/team-create-consistently-ooms-on-formerly-working-large-place-since-studio-0749-public-servers-oom-at-0-players/5028999)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: Affected experience: Downmere & Asheford, Hampshire â€” group-owned, universe ID 8845012724, place ID 94469138342045. Experience . Issue: Team Create fails to open the original experience reliably, disconnecting or running out of hosted ser
-- **[UiBlur and 2d Particles have some relationship issues it looks like](https://devforum.roblox.com/t/uiblur-and-2d-particles-have-some-relationship-issues-it-looks-like/5029001)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: UiBlur 2DParticles sometimes when put together alongside the same frame hierarchy, the UiBlur will blur the particles. I’ll put demonstration videos in the private tab to keep some integrity. Expected behavior If i understand well UiBlur is
-- **[\[OPEN FOR WORK\] 3D Artist \[MODELS\] - \[MAPS\]](https://devforum.roblox.com/t/open-for-work-3d-artist-models-maps/5028971)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: About Me I’m a 3D modeler with over 6 years of experience, specializing in the Roblox ecosystem. I create UGC items for the marketplace, full environments, weapons, and — my favorite — characters and monsters, including rigging and textures
+- **['CharacterAdded' / 'PlayerLeaving' Connection not firing](https://devforum.roblox.com/t/characteradded-playerleaving-connection-not-firing/5029078)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: I have a function to keep track of attributes and their respective lengths for each character added to a table to prevent overlaps. Anyways, when a character is first added to the table, both CharacterAdded and PlayerLeaving connections are
+
+## Youtube
+
+- **[nothing got cleaned but at least everyone had fun… right?](https://www.youtube.com/shorts/NTlmZxFRkx8)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-12
 
 ---
 
