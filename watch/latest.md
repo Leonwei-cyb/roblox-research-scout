@@ -2,6 +2,7 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Unreviewed lead:** [soycodetrail/vibe-coding-gallery](https://github.com/soycodetrail/vibe-coding-gallery) (17 stars). Vibe Coding 作品展 · 精选全球爆火 AI 辅助开发作品（自动同步自主站 soycodetrail.top）
+- **Source updated:** [huginn/huginn](https://github.com/huginn/huginn) — Update github actions (#3874).
+- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat: edit or remove a step from its own page (#225).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

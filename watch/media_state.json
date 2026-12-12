@@ -1,8 +1,5 @@
 {
   "seen": [
-    "4439cf35d1c1698cf981b121",
-    "3a2a545b19adad5b515190fa",
-    "705df14ebffce13513f470b6",
     "97fa11877640e470a312afcb",
     "b06892a2313e6a9d4c152da7",
     "ec8b7cf0df5a6c028c87db9b",
@@ -3999,7 +3996,10 @@
     "3605816ad10b7d6f3006faac",
     "b96906181241edc5227d96a3",
     "68dbf9ac69eddc05687b8133",
-    "c0f07b8ac4be4867a1d326ed"
+    "c0f07b8ac4be4867a1d326ed",
+    "bdb776f40210449870a8588c",
+    "a7f528d490d63523292dddba",
+    "9463187d252b1af0dac68a33"
   ],
   "items": [
     {
@@ -4210,6 +4210,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "UiBlur and 2d Particles have some relationship issues it looks like",
+      "url": "https://devforum.roblox.com/t/uiblur-and-2d-particles-have-some-relationship-issues-it-looks-like/5029001",
+      "published": "2026-12-12",
+      "excerpt": "UiBlur 2DParticles sometimes when put together alongside the same frame hierarchy, the UiBlur will blur the particles. I’ll put demonstration videos in the private tab to keep some integrity. Expected behavior If i understand well UiBlur is supposed to blur out everything behind itself so that shoul",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/uiblur-and-2d-particles-have-some-relationship-issues-it-looks-like/5029001.rss",
+      "id": "bdb776f40210449870a8588c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "UICorner wrongly applies to ImageLabel",
       "url": "https://devforum.roblox.com/t/uicorner-wrongly-applies-to-imagelabel/5028761",
       "published": "2026-12-12",
@@ -4318,6 +4330,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Team Create consistently OOMs on formerly working large place since Studio 0.749; public servers OOM at 0 players",
+      "url": "https://devforum.roblox.com/t/team-create-consistently-ooms-on-formerly-working-large-place-since-studio-0749-public-servers-oom-at-0-players/5028999",
+      "published": "2026-12-12",
+      "excerpt": "Affected experience: Downmere & Asheford, Hampshire â€” group-owned, universe ID 8845012724, place ID 94469138342045. Experience . Issue: Team Create fails to open the original experience reliably, disconnecting or running out of hosted server memory. Reverting to an unchanged historical place versi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/team-create-consistently-ooms-on-formerly-working-large-place-since-studio-0749-public-servers-oom-at-0-players/5028999.rss",
+      "id": "a7f528d490d63523292dddba"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Studio autorecovery window automatically resizes itself to 0px tall making it impossible to close and therefore unusable",
       "url": "https://devforum.roblox.com/t/studio-autorecovery-window-automatically-resizes-itself-to-0px-tall-making-it-impossible-to-close-and-therefore-unusable/5028871",
       "published": "2026-12-12",
@@ -4325,6 +4349,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-autorecovery-window-automatically-resizes-itself-to-0px-tall-making-it-impossible-to-close-and-therefore-unusable/5028871.rss",
       "id": "97332ccfa668f058aaa4f2a1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[OPEN FOR WORK] 3D Artist [MODELS] - [MAPS]",
+      "url": "https://devforum.roblox.com/t/open-for-work-3d-artist-models-maps/5028971",
+      "published": "2026-12-12",
+      "excerpt": "About Me I’m a 3D modeler with over 6 years of experience, specializing in the Roblox ecosystem. I create UGC items for the marketplace, full environments, weapons, and — my favorite — characters and monsters, including rigging and textures. I work with both low-poly and mid-poly styles, always bala",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-for-work-3d-artist-models-maps/5028971.rss",
+      "id": "9463187d252b1af0dac68a33"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11142,42 +11178,6 @@
       "creator": "",
       "publisher": "https://about.roblox.com",
       "id": "429bbd7a2e6a8833c728a12a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Unable to purchase Roblox plus",
-      "url": "https://devforum.roblox.com/t/unable-to-purchase-roblox-plus/5014608",
-      "published": "2026-12-03",
-      "excerpt": "So as a developer I need to have Roblox plus, but unfortunately it won’t let me purchase it. I’ve tried on mobile and PC, and either way it won’t work. On mobile: The page just doesn’t open, I click subscribe and click the 5$ a month option and it just closes (not the app, but the purchase menu. On ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/unable-to-purchase-roblox-plus/5014608.rss",
-      "id": "3ec82af26c7ba635ab8a7d35"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Luau cannot assign \"game:GetService(\"...\")",
-      "url": "https://devforum.roblox.com/t/luau-cannot-assign-gamegetservice/5014565",
-      "published": "2026-12-03",
-      "excerpt": "I’ve got a problem on Luau scripting. The output says “…: TypeError: Unknown global ‘game’; consider assigning it first.” I cannot run this “ServerScriptStorage” or “Players” on Roblox Luau. 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/luau-cannot-assign-gamegetservice/5014565.rss",
-      "id": "3e77d59b1af5f6199fd6f847"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Question about module scripts/oop",
-      "url": "https://devforum.roblox.com/t/question-about-module-scriptsoop/5014417",
-      "published": "2026-12-03",
-      "excerpt": "I’ve struggled on learning how to properly use object-oriented programming and module scripts for a while and I think I semi-understand it now, but I’m wondering what It would be better to use module scripts for opposed to just using regular scripts. Also, if you have any tips on how to use these be",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/question-about-module-scriptsoop/5014417.rss",
-      "id": "37be5bd1ff35cd9340247c5c"
     }
   ]
 }

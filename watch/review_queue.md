@@ -15,7 +15,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## 3D / models / environments
 
-- **[Is it possible to import a honey texture in Roblox Studio using Blender?](https://devforum.roblox.com/t/is-it-possible-to-import-a-honey-texture-in-roblox-studio-using-blender/5027738)** — Public text/page, video not confirmed
+- **[\[OPEN FOR WORK\] 3D Artist \[MODELS\] - \[MAPS\]](https://devforum.roblox.com/t/open-for-work-3d-artist-models-maps/5028971)** — Public text/page, video not confirmed
 - **[Open Cloud Memory Stores: Hash Map Is Now Available](https://devforum.roblox.com/t/open-cloud-memory-stores-hash-map-is-now-available/5025268)** — Public text/page, video not confirmed
 
 ## Claude / automation / testing

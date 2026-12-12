@@ -5,19 +5,14 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[How to Make a Daily Reward System in Roblox Studio (7-Day Streak + Saving) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1od0p4QnYyMG1vT3hPLWp1QW9mMjBla1pha24zQWNTSDMxclRkeGRLVkFLem1sWlVndFMtd1lFTnBSeXFsQUNiMnY4djZYeVNPWGRhNmZB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-12
-  - Feed excerpt: How to Make a Daily Reward System in Roblox Studio (7-Day Streak + Saving) YouTube
-
 ## Roblox Updates
 
-- **[AddService - REVOLUTIONARY Invention for Roblox developers](https://devforum.roblox.com/t/addservice-revolutionary-invention-for-roblox-developers/5028947)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: We have designed for tens of hours. We have coded for days without break. We are happy to present AddService: A carefully crafted module, designed to save users time from writing code. Are you tired of typing this over and over? local x = 1
-- **[Experienced Builder \| Custom Maps, Lobbies & Assets (100 - 3,000 Robux)](https://devforum.roblox.com/t/experienced-builder-custom-maps-lobbies-assets-100-3000-robux/5028897)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: About Me Hi everyone! I’m enenbatu00 , a dedicated Roblox builder with experience working on many different games. I am very passionate about what I do and always put a lot of hard work and care into every project. Currently, I am actively 
-- **[Unable to verify my account ownership](https://devforum.roblox.com/t/unable-to-verify-my-account-ownership/5028894)** · Roblox Developer Forum latest · 2026-12-12
-  - Feed excerpt: hello. Recently, I contacted Roblox Support to request the removal of personal information (PII) from my account. However, Support told me that I need to verify account ownership before they can process my request. I have already verified t
+- **[Team Create consistently OOMs on formerly working large place since Studio 0.749; public servers OOM at 0 players](https://devforum.roblox.com/t/team-create-consistently-ooms-on-formerly-working-large-place-since-studio-0749-public-servers-oom-at-0-players/5028999)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: Affected experience: Downmere & Asheford, Hampshire â€” group-owned, universe ID 8845012724, place ID 94469138342045. Experience . Issue: Team Create fails to open the original experience reliably, disconnecting or running out of hosted ser
+- **[UiBlur and 2d Particles have some relationship issues it looks like](https://devforum.roblox.com/t/uiblur-and-2d-particles-have-some-relationship-issues-it-looks-like/5029001)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: UiBlur 2DParticles sometimes when put together alongside the same frame hierarchy, the UiBlur will blur the particles. I’ll put demonstration videos in the private tab to keep some integrity. Expected behavior If i understand well UiBlur is
+- **[\[OPEN FOR WORK\] 3D Artist \[MODELS\] - \[MAPS\]](https://devforum.roblox.com/t/open-for-work-3d-artist-models-maps/5028971)** · Roblox Developer Forum latest · 2026-12-12
+  - Feed excerpt: About Me I’m a 3D modeler with over 6 years of experience, specializing in the Roblox ecosystem. I create UGC items for the marketplace, full environments, weapons, and — my favorite — characters and monsters, including rigging and textures
 
 ---
 
