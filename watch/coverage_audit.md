@@ -5,8 +5,8 @@ Links and metadata collected; original social videos are NOT automatically playe
 | Observation | Count |
 |---|---:|
 | Saved source entries | 600 |
-| Original media URLs | 25 |
-| Indexed redirects, original unknown | 50 |
+| Original media URLs | 24 |
+| Indexed redirects, original unknown | 49 |
 | Failed feeds | 5 |
 
 ## Failures to resolve
