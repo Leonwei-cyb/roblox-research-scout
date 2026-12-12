@@ -1,14 +1,26 @@
 {
+  "brock-tiktok": {
+    "reason": "HTTP 429",
+    "streak": 1
+  },
   "reddit-robloxdev": {
     "reason": "HTTP 404",
-    "streak": 115
+    "streak": 116
   },
   "reddit-robloxstudio": {
     "reason": "HTTP 429",
     "streak": 155
   },
   "youtube-UC1g8RAPLVidtYUzZFFiX2GA": {
-    "reason": "HTTP 404",
-    "streak": 446
+    "reason": "HTTP 503",
+    "streak": 447
+  },
+  "youtube-UCjiPEaapiHbJMoAdi_L8fNA": {
+    "reason": "HTTP 503",
+    "streak": 1
+  },
+  "youtube-UCl-BrQMfynC7mpPDsg6MqlQ": {
+    "reason": "HTTP 503",
+    "streak": 1
   }
 }
