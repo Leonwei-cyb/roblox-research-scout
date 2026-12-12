@@ -1,7 +1,5 @@
 {
   "seen": [
-    "5f146ff1f53a8d477cd9f96f",
-    "4ad53a7e8c4c10298b955cf3",
     "029318b65723f9954a4996c2",
     "6cd876faad51088b03545cde",
     "b46bdf197a652d6d57a416c9",
@@ -3999,7 +3997,9 @@
     "c5f0a6126c4156e4d56bc27b",
     "abedb9e50330e641d2335002",
     "63f3c2b251420445dc5b9798",
-    "f09bf1d4d943231f0fdf8643"
+    "f09bf1d4d943231f0fdf8643",
+    "cf882f3d55a4fd7d370b01c4",
+    "d5fdc0c31b1effad8c84ac84"
   ],
   "items": [
     {
@@ -4037,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/game-taken-down-for-sexual-content-without-any-further-details-as-to-what-got-flagged-as-such/5028084.rss",
       "id": "d7b679fdbfa39d1f094c0fc8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Footsteps & Footprints (Zair System) [FREE]",
+      "url": "https://devforum.roblox.com/t/footsteps-footprints-zair-system-free/5028444",
+      "published": "2026-12-12",
+      "excerpt": "A fully customizable footstep sound and footprint system for R6 and R15. SETUP Plug & play. Drag MaterialFootsteps into StarterCharacterScripts and Footprints into ReplicatedStorage . Customize your footsteps and footprints through Config . A README is included in both English and Spanish, explainin",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/footsteps-footprints-zair-system-free/5028444.rss",
+      "id": "cf882f3d55a4fd7d370b01c4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4129,7 +4141,7 @@
       "title": "Investigation: Possible Attribution Errors in Roblox Moderation and Detection Systems",
       "url": "https://devforum.roblox.com/t/investigation-possible-attribution-errors-in-roblox-moderation-and-detection-systems/5028356",
       "published": "2026-12-12",
-      "excerpt": "EL ANTECEDENTE DE ENFORCEMENT: ASOCIACIONES INCORRECTAS ENTRE CUENTAS En Enforcement, Roblox puede terminar una cuenta por considerarla relacionada con otra que habría cometido una infracción. Sin embargo, algunos usuarios afectados afirmaron que no conocían las cuentas con las que Roblox los relaci",
+      "excerpt": "EL ANTECEDENTE DE ENFORCEMENT: ASOCIACIONES INCORRECTAS ENTRE CUENTAS - Repaso: Roblox puede terminar una cuenta por considerarla relacionada con otra que habría cometido una infracción (Ban por Enforcement). Sin embargo, algunos usuarios afectados afirmaron que no conocían las cuentas con las que R",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/investigation-possible-attribution-errors-in-roblox-moderation-and-detection-systems/5028356.rss",
       "id": "63f3c2b251420445dc5b9798"
@@ -8414,6 +8426,18 @@
       "id": "daed7046b79aee3aaa4e03bc"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How To Connect Claude AI To Roblox Studio (EASY) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83VThvYzdyaHBuNDJUUmFwU2cyN1NnVE9NY3hndVVyY1lMM2d4NkpEWi1vYjRwLVpQdDVzd3FDX2lqR3VlQS1pSTVNNi1ZeWRPS0dEZ29R?oc=5",
+      "published": "2026-12-06",
+      "excerpt": "How To Connect Claude AI To Roblox Studio (EASY) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "d5fdc0c31b1effad8c84ac84"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -11149,30 +11173,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "6ce998fb310aed9e36851137"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "An AnimationTrack paused with AdjustSpeed(0) still costs the Animator 60% of a playing track's frame time",
-      "url": "https://devforum.roblox.com/t/an-animationtrack-paused-with-adjustspeed0-still-costs-the-animator-60-of-a-playing-tracks-frame-time/5011760",
-      "published": "2026-12-02",
-      "excerpt": "A track at speed 0 holds one pose, and the engine already skips its skinning ( updateBones reads 0). But task() (Systems group) and stepAnimation (Physics group) still run for it every frame, at 58 to 62 % of the time a playing track adds over a stopped one. 100 rigs, each with an AnimationControlle",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/an-animationtrack-paused-with-adjustspeed0-still-costs-the-animator-60-of-a-playing-tracks-frame-time/5011760.rss",
-      "id": "66e851fc38b59593f43800f6"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "NEW SPEED 80QA STEAL AN EGG 🤫 #stealanegg #roblox #robloxgaming #robloxtips #robloxreels - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82bnZTRHFBeTd3a0xhT3M3TEZGWWxHREVHQnVzQ3BKWFlWTWdoMUF3cHpkYjMwaWhHTHppcU4zT09WaUk0SWNaWThSVEhfNV9wNXJBQ29n?oc=5",
-      "published": "2026-12-02",
-      "excerpt": "NEW SPEED 80QA STEAL AN EGG 🤫 #stealanegg #roblox #robloxgaming #robloxtips #robloxreels Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "63a2d8197e03afe21cea9d8f"
     }
   ]
 }
