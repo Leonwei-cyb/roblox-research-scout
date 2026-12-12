@@ -3,9 +3,9 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-12T15:51:12Z (local, ok)
-- Repos tracked: 394; adopt 0, needs-test 234, reject 160
-- Actionable backlog: 218
+- Last run: 2026-12-12T22:02:35Z (local, ok)
+- Repos tracked: 391; adopt 0, needs-test 235, reject 156
+- Actionable backlog: 219
 - Feed health: ok 38
 - Coverage: polling snapshots every few hours, **not** continuous.
 
@@ -25,8 +25,8 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin AmethystLuna/embedded-workbench@​bcd53e6, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Work/dashboard** · score 100 · [antropos17/Aegis](https://github.com/antropos17/Aegis/tree/37e6a6a9846aa04e03294bfc94d4e7e3e4cfc062)
   - Pin antropos17/Aegis@​37e6a6a, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Dashboard with live agent status \(Dashboard V2 on Claude-Code-Agent-Monitor\).
-- **Wheel** · score 100 · [anurmatov/phleet](https://github.com/anurmatov/phleet/tree/4847d061817a6ab82c9528bd8720832759c18c62)
-  - Pin anurmatov/phleet@​4847d06, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+- **Wheel** · score 100 · [anurmatov/phleet](https://github.com/anurmatov/phleet/tree/9b4c7fc5cf13fe7167f0eb26af271dc77d480dc1)
+  - Pin anurmatov/phleet@​9b4c7fc, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator/tree/141e35b75910a541c973100784ba7a747254025d)
   - Pin awslabs/cli-agent-orchestrator@​141e35b, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **hub** · score 100 · [Chrrxs/robloxstudio-mcp](https://github.com/Chrrxs/robloxstudio-mcp/tree/2a7be5d77d2e33fa313bac8f51ea2fccb2ad430b)
@@ -38,15 +38,12 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 
 ## Changes this run
 
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- Issue updated: obra/superpowers #2530 v7's brainstorm questions are rather annoying
-- Issue updated: obra/superpowers #2789 systematic-debugging: hangs are mis-localised by the last log line, and one green run is taken as a
 - New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #12466 openai: ChatGPT sign-in lists unsupported models and wrong context windows
-- Issue updated: earendil-works/pi #9255 TuiMainScreen: full-screen redraw storm when changed rows sit above the viewport top \(long transcrip
-- Issue updated: earendil-works/pi #12648 pi-env: silence watchdog fires before hello, so starts over 30 s fail
-- Issue updated: earendil-works/pi #3200 Support video/audio content in prompt command
-- Issue updated: earendil-works/pi #12414 pi-durable returns done for a truncated tool call with no text or tool result
+- Issue updated: earendil-works/pi #12026 durable: suspendable work, remaining work after the core landed
+- Issue updated: earendil-works/pi #9549 \[fullscreen\] Large transcripts re-render every frame; every resize re-emits the whole transcript \(1
+- Issue updated: earendil-works/pi #5886 AgentSession settlement/continuation and assistant-tail lifecycle bugs
+- Issue updated: earendil-works/pi #12965 google-ai-ultra \(google-interactions\): frequent 0% prompt cache misses \(\~46% overall hit rate\) on si
+- Issue updated: ComposioHQ/awesome-claude-skills #2569 App Uber
 - New candidate: OpenHands/OpenHands (reject)
 - New candidate: modelcontextprotocol/servers (reject)
 - New candidate: anthropics/claude-code (reject)
@@ -67,6 +64,9 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 - Release: oil-oil/oil-ui v0.33.4 to v0.35.4
 - Issue updated: oil-oil/oil-ui #43 python PySide6 设计界面支持
 - Issue updated: openartifactsai/open-artifacts #146 \[Feature\] 让 daemon 和 type server 可绑定到用户指定的可信地址（如 Tailscale），方便无界面服务器上本人远程访问
+- Issue updated: openartifactsai/open-artifacts #151 共享文件夹内的作品错误显示为「受限／无成员」，凭链接访问时主「复制链接」按钮复制出报 403 的普通地址（本地收起态误复制编辑权限链接）
 - Issue updated: openartifactsai/open-artifacts #152 多类编辑器权限与能力不一致：editorsCanAskAgent 在内置编辑器无效且在 page 残留假排队、viewersCanExport 限制不一致、评论权限边界与 motion 漏接版本历史
+- Issue updated: openartifactsai/open-artifacts #150 首页文件夹与打开后的作品页操作不一致：作品内无法查看或移动文件夹、云端无删除入口、关闭丢失目录且访客被跳去登录页
+- Issue updated: openartifactsai/open-artifacts #149 在首页给作品重命名后，云端下次保存会自动变回旧标题，docs 在本地和云端打开就会变回旧标题
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
