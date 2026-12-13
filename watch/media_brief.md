@@ -7,8 +7,10 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Request for Assistance Regarding an Unresolved Roblox Account Moderation](https://devforum.roblox.com/t/request-for-assistance-regarding-an-unresolved-roblox-account-moderation/5029830)** · Roblox Developer Forum latest · 2026-12-13
-  - Feed excerpt: On September 17, 2026, at 2:20 PM, both my main account and alternate account were permanently terminated for Terrorism/Extremism violations related to an item description. I will provide the item names and descriptions for review. After su
+- **[Can’t appeal: the appeals page keeps erroring out](https://devforum.roblox.com/t/can%E2%80%99t-appeal-the-appeals-page-keeps-erroring-out/5029882)** · Roblox Developer Forum latest · 2026-12-13
+  - Feed excerpt: my friend is trying to appeal a suspension but she can’t, the Violations & Appeals page just says “An unexpected error occurred. Please try again later.” Quick context: it’s for an “alternate account” that isn’t hers. This already happened 
+- **[Eternally stuck on "Connecting to server"](https://devforum.roblox.com/t/eternally-stuck-on-connecting-to-server/5029848)** · Roblox Developer Forum latest · 2026-12-13
+  - Feed excerpt: When I click on certain places, the loading window cycles through all the text before stopping at “Connecting to server” where it remains. Nothing happens beyond that and I am left stuck on this loading window. My studio is run with adminis
 
 ---
 

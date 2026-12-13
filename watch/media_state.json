@@ -1,7 +1,5 @@
 {
   "seen": [
-    "72bc68a0abfd970765c0d149",
-    "efbb41bb2cc45ad4d67554f8",
     "2f7fc9205b7465d3a42b0a27",
     "c2a67665b25772d9cb39ac58",
     "4c4f521a87dbc83d96408f38",
@@ -3999,7 +3997,9 @@
     "939fe5a37607c181f8b3c67d",
     "96cbf66ea1b9bad1524b6825",
     "f5ea8768c9f781b437754faf",
-    "275a7e2328e9dddc9e599342"
+    "275a7e2328e9dddc9e599342",
+    "4fa961a8de09611a9f72f3e2",
+    "3fa17d99f99931affd77df66"
   ],
   "items": [
     {
@@ -4037,6 +4037,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-long-does-it-actually-take-to-receive-creator-store-payouts/5029678.rss",
       "id": "6cfb2db2a37506152a7255cf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Can’t appeal: the appeals page keeps erroring out",
+      "url": "https://devforum.roblox.com/t/can%E2%80%99t-appeal-the-appeals-page-keeps-erroring-out/5029882",
+      "published": "2026-12-13",
+      "excerpt": "my friend is trying to appeal a suspension but she can’t, the Violations & Appeals page just says “An unexpected error occurred. Please try again later.” Quick context: it’s for an “alternate account” that isn’t hers. This already happened once with the same account, she appealed and it got fixed ri",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/can%E2%80%99t-appeal-the-appeals-page-keeps-erroring-out/5029882.rss",
+      "id": "4fa961a8de09611a9f72f3e2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Eternally stuck on \"Connecting to server\"",
+      "url": "https://devforum.roblox.com/t/eternally-stuck-on-connecting-to-server/5029848",
+      "published": "2026-12-13",
+      "excerpt": "When I click on certain places, the loading window cycles through all the text before stopping at “Connecting to server” where it remains. Nothing happens beyond that and I am left stuck on this loading window. My studio is run with administrator permissions, antivirus disabled, no firewall blocks, ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/eternally-stuck-on-connecting-to-server/5029848.rss",
+      "id": "3fa17d99f99931affd77df66"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11155,30 +11179,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sick-r3tr0-elevator-wait-no-its-a-moving-platform-omg-omg/5016744.rss",
       "id": "025f0a2a2dd6c5cec7fcf21e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Worked on this project for almost a week. It's also my second design in the Lobby-style, and I hope you all like it!",
-      "url": "https://devforum.roblox.com/t/worked-on-this-project-for-almost-a-week-its-also-my-second-design-in-the-lobby-style-and-i-hope-you-all-like-it/5015449",
-      "published": "2026-12-04",
-      "excerpt": "Potato Map Lobby 🗾 (click for more details) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/worked-on-this-project-for-almost-a-week-its-also-my-second-design-in-the-lobby-style-and-i-hope-you-all-like-it/5015449.rss",
-      "id": "017b6caeaffdaf1bceb39f5a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Dynamic Resolution Scaling forces blurry, low-resolution rendering on Graphics Quality Levels 1–9 (and Studio Levels 1–20)",
-      "url": "https://devforum.roblox.com/t/dynamic-resolution-scaling-forces-blurry-low-resolution-rendering-on-graphics-quality-levels-1%E2%80%939-and-studio-levels-1%E2%80%9320/5012972",
-      "published": "2026-12-03",
-      "excerpt": "Since the November 25th Update, Dynamic Resolution Scaling (DRS) is being forced on across Graphics Quality 1 - 9 in the Player and 1 - 20 In studio Leaving only the Max at Native Resolution Before this Update it Only applied 10 level 1 - 5 in Player. Leaving 6 - 9 to run smoothly at native resoluti",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/dynamic-resolution-scaling-forces-blurry-low-resolution-rendering-on-graphics-quality-levels-1%E2%80%939-and-studio-levels-1%E2%80%9320/5012972.rss",
-      "id": "ff028c047d524f10ac32ee0f"
     }
   ]
 }
