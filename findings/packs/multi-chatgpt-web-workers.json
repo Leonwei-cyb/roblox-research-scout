@@ -247,8 +247,8 @@
       },
       {
         "kind": "rest",
-        "outcome": "304",
-        "what": "GET /repos/router-for-me/CLIProxyAPI/git/trees/60c4f9a7395c20c140d244740a766158137efbae?recursive=1"
+        "outcome": "200",
+        "what": "GET /repos/totec448-spec/chat-on-steroids/git/trees/1023c247ace4e314c32f8d5ebcce0523e468e69d?recursive=1"
       },
       {
         "kind": "graphql",
@@ -601,7 +601,7 @@
       "repo_id": 1179124545,
       "search_rank": 2,
       "sha": "238df6cefd307745d1fe49d10b96797903bf25ac",
-      "stars": 4811,
+      "stars": 4812,
       "suggested_owner": "Wheel",
       "tests_found": 9,
       "url": "https://github.com/NateBJones-Projects/OB1",
@@ -657,11 +657,64 @@
       "repo_id": 793375104,
       "search_rank": 1,
       "sha": "8d0e5935981dc6f65842d5c6c734ce42f6e47c75",
-      "stars": 147899,
+      "stars": 147961,
       "suggested_owner": "Wheel",
       "tests_found": 165,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "version": "head"
+    },
+    {
+      "api_evidence": [
+        "needs a model API key"
+      ],
+      "audited_elsewhere": null,
+      "browser_evidence": [
+        "browser extension manifest targets chat sites (extension/manifest.json)",
+        "references chat web apps: chat.openai.com, chatgpt.com",
+        "content scripts on chat sites",
+        "extension host permissions",
+        "persistent browser profile",
+        "chrome tabs/scripting API",
+        "drives the chat page DOM"
+      ],
+      "days_since_commit": 0,
+      "evidence": [
+        "https://github.com/totec448-spec/chat-on-steroids/tree/1023c247ace4e314c32f8d5ebcce0523e468e69d",
+        "https://github.com/totec448-spec/chat-on-steroids/blob/1023c247ace4e314c32f8d5ebcce0523e468e69d/README.md",
+        "https://github.com/totec448-spec/chat-on-steroids/blob/1023c247ace4e314c32f8d5ebcce0523e468e69d/extension/active-tabs.js",
+        "https://github.com/totec448-spec/chat-on-steroids/blob/1023c247ace4e314c32f8d5ebcce0523e468e69d/extension/browser-control-page.js",
+        "https://github.com/totec448-spec/chat-on-steroids/blob/1023c247ace4e314c32f8d5ebcce0523e468e69d/extension/browser-control.js"
+      ],
+      "files_inspected": [
+        "README.md",
+        "extension/active-tabs.js",
+        "extension/browser-control-page.js",
+        "extension/browser-control.js",
+        "extension/manifest.json",
+        "package.json",
+        "scripts/verify-active-tabs.mjs",
+        "scripts/verify-agent-output.cjs",
+        "scripts/verify-background-process-dock.cjs"
+      ],
+      "found_by": [
+        "d",
+        "s2"
+      ],
+      "inspection_error": null,
+      "license": "MIT",
+      "mode": "mixed",
+      "pack_reason": "drives browser sessions but also calls model APIs; check which path Leon would reuse",
+      "pack_verdict": "needs-test",
+      "rank_score": 85,
+      "repo": "totec448-spec/chat-on-steroids",
+      "repo_id": 1342876750,
+      "search_rank": 13,
+      "sha": "1023c247ace4e314c32f8d5ebcce0523e468e69d",
+      "stars": 5951,
+      "suggested_owner": "Wheel",
+      "tests_found": 587,
+      "url": "https://github.com/totec448-spec/chat-on-steroids",
+      "version": "v2.1.59"
     },
     {
       "api_evidence": [],
@@ -700,63 +753,17 @@
       "repo_id": 658928958,
       "search_rank": 0,
       "sha": "0befa6ed6d8915a24ea23879090bb3cceb0ae1e8",
-      "stars": 190043,
+      "stars": 190088,
       "suggested_owner": null,
       "tests_found": 22,
       "url": "https://github.com/ollama/ollama",
       "version": "v0.40.22"
     },
     {
-      "api_evidence": [
-        "needs a model API key"
-      ],
-      "audited_elsewhere": null,
-      "browser_evidence": [],
-      "days_since_commit": 1,
-      "evidence": [
-        "https://github.com/router-for-me/CLIProxyAPI/tree/60c4f9a7395c20c140d244740a766158137efbae",
-        "https://github.com/router-for-me/CLIProxyAPI/blob/60c4f9a7395c20c140d244740a766158137efbae/README.md",
-        "https://github.com/router-for-me/CLIProxyAPI/blob/60c4f9a7395c20c140d244740a766158137efbae/examples/realtime-openai-go/go.mod",
-        "https://github.com/router-for-me/CLIProxyAPI/blob/60c4f9a7395c20c140d244740a766158137efbae/go.mod",
-        "https://github.com/router-for-me/CLIProxyAPI/blob/60c4f9a7395c20c140d244740a766158137efbae/internal/api/redis_queue_protocol.go"
-      ],
-      "files_inspected": [
-        "README.md",
-        "examples/realtime-openai-go/go.mod",
-        "go.mod",
-        "internal/api/redis_queue_protocol.go",
-        "internal/api/redis_queue_protocol_integration_test.go",
-        "internal/api/server_management_v8_session_affinity_test.go",
-        "internal/api/server_multi_agent_config_test.go",
-        "internal/browser/browser.go",
-        "internal/cache/antigravity_interactions_session.go"
-      ],
-      "found_by": [
-        "a",
-        "b",
-        "f"
-      ],
-      "inspection_error": null,
-      "license": "MIT",
-      "mode": "api-only",
-      "pack_reason": "API-only multi-agent framework, not browser-session orchestration",
-      "pack_verdict": "reject",
-      "rank_score": 45,
-      "repo": "router-for-me/CLIProxyAPI",
-      "repo_id": 1012087571,
-      "search_rank": 10,
-      "sha": "60c4f9a7395c20c140d244740a766158137efbae",
-      "stars": 60575,
-      "suggested_owner": null,
-      "tests_found": 15,
-      "url": "https://github.com/router-for-me/CLIProxyAPI",
-      "version": "v8.1.23"
-    },
-    {
       "api_evidence": [],
       "audited_elsewhere": null,
       "browser_evidence": [],
-      "days_since_commit": 3,
+      "days_since_commit": 4,
       "evidence": [
         "https://github.com/kyrolabs/awesome-agents/tree/0b1e8ba4b02026cab896a279304e241e547630ed",
         "https://github.com/kyrolabs/awesome-agents/blob/0b1e8ba4b02026cab896a279304e241e547630ed/README.md"
@@ -814,7 +821,7 @@
       "repo_id": 622569125,
       "search_rank": 7,
       "sha": "0c32776586e4f8c491181b2525dbba07a02af034",
-      "stars": 3425,
+      "stars": 3426,
       "suggested_owner": null,
       "tests_found": 0,
       "url": "https://github.com/taishi-i/awesome-ChatGPT-repositories",
@@ -822,7 +829,7 @@
     }
   ],
   "coverage_note": "GitHub search relevance, one page per query; not full GitHub coverage.",
-  "distinct_repos_found": 273,
+  "distinct_repos_found": 274,
   "known_relevant": [
     {
       "found_by": [
@@ -919,7 +926,7 @@
       "words": "agent session manager"
     }
   ],
-  "run_at": "2026-12-13T10:19:42Z",
+  "run_at": "2026-12-13T16:29:53Z",
   "schema": 1,
   "searches": [
     {

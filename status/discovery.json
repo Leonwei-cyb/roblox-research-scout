@@ -4,24 +4,24 @@
     "calls": {
       "graphql": 7,
       "rest": 44,
-      "rest_not_modified": 12
+      "rest_not_modified": 11
     },
     "rate": {
       "code_search": {
         "remaining": 7,
-        "reset_at": "2026-12-13T10:21:18Z"
+        "reset_at": "2026-12-13T16:31:28Z"
       },
       "core": {
-        "remaining": 4964,
-        "reset_at": "2026-12-13T11:18:13Z"
+        "remaining": 4963,
+        "reset_at": "2026-12-13T17:28:38Z"
       },
       "graphql": {
-        "remaining": 4996,
-        "reset_at": "2026-12-13T11:20:34Z"
+        "remaining": 4997,
+        "reset_at": "2026-12-13T17:30:35Z"
       },
       "search": {
-        "remaining": 12,
-        "reset_at": "2026-12-13T10:20:55Z"
+        "remaining": 22,
+        "reset_at": "2026-12-13T16:31:17Z"
       }
     }
   },
@@ -114,14 +114,14 @@
   "counts": {
     "actionable_backlog": 221,
     "adopt": 0,
-    "events_this_run": 58,
+    "events_this_run": 75,
     "needs_test": 237,
-    "new_candidates_this_run": 31,
-    "new_releases_this_run": 9,
+    "new_candidates_this_run": 30,
+    "new_releases_this_run": 13,
     "records": 600,
     "reject": 154,
     "repos_tracked": 391,
-    "updated_issues_this_run": 18
+    "updated_issues_this_run": 32
   },
   "feed_health": {
     "ok": 38
@@ -385,10 +385,10 @@
     "stale_after_hours": 13
   },
   "last_run": {
-    "finished_at": "2026-12-13T10:21:16Z",
+    "finished_at": "2026-12-13T16:31:24Z",
     "outcome": "ok",
     "run_url": "",
-    "started_at": "2026-12-13T10:19:42Z",
+    "started_at": "2026-12-13T16:29:53Z",
     "trigger": "local"
   },
   "schema": 1

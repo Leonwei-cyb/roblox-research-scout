@@ -3,7 +3,7 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-13T10:21:16Z (local, ok)
+- Last run: 2026-12-13T16:31:24Z (local, ok)
 - Repos tracked: 391; adopt 0, needs-test 237, reject 154
 - Actionable backlog: 221
 - Feed health: ok 38
@@ -38,35 +38,35 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 
 ## Changes this run
 
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
+- Issue updated: open-mercato/cezar #2807 Feature request: Merge completed task worktrees into the local base branch from the cockpit \(no remo
+- Issue updated: open-mercato/cezar #2805 Bug: Cursor model discovery returns an empty catalog after unified Grok Build CLI migration
+- Issue updated: open-mercato/cezar #2801 Fix: macOS Gatekeeper dialog loops repeatedly when a quarantined agent CLI \(e.g. codex\) is installed
+- Issue updated: open-mercato/cezar #2800 fix\(kimi\): ACP session initialization fails when additionalDirectories contains nonexistent paths
+- Issue updated: obra/superpowers #2406 task-brief: the last task of a section absorbs the following non-Task heading and its prose
+- Issue updated: obra/superpowers #2368 SDD: opt-in DAG/wave execution for independent plan tasks \(not Agent Teams\)
 - New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #4945 openai-codex Connection Reliability Issues
-- Issue updated: ComposioHQ/awesome-claude-skills #2571 Skill submission: gridboy/green-sql \(eco-design SQL/SGBD\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2570 \[Skill Submission\] ThsFund-Skill — Official Tonghuashun iFund Agent Skill \(Data & Analysis\)
+- Issue updated: earendil-works/pi #10162 Too many input images stop the agent task
+- Issue updated: earendil-works/pi #12147 RPC mode: extension dialogs during session\_start cannot be answered
+- Issue updated: earendil-works/pi #7772 Reduce Memory Usage
+- Issue updated: earendil-works/pi #12150 Invalid codemode call poisons session
 - New candidate: OpenHands/OpenHands (reject)
 - New candidate: modelcontextprotocol/servers (reject)
 - New candidate: anthropics/claude-code (reject)
 - New candidate: openai/codex (reject)
-- Issue updated: Shubhamsaboo/awesome-llm-apps #1448 Agent Skill & MCP App: Tivrin — Zero-Auth Live Career-Site Jobs & Stated-Salary Benchmarks
 - New candidate: creosB/AI-Side-Panel-Extension (reject)
 - New candidate: Robbings/chatgpt-graph-navigator (reject)
 - New candidate: keyonzeng/prompt\_ark (reject)
 - New candidate: ollama/ollama (reject)
 - New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
-- New candidate: router-for-me/CLIProxyAPI (reject)
+- Issue updated: totec448-spec/chat-on-steroids #2284 2.1.55: A turn whose page is gone can't be ended — queued messages never go out, recovery gives up,
+- Issue updated: totec448-spec/chat-on-steroids #2364 Automatic history Retry resumes when the Bridge's work status becomes stale or unavailable
+- Issue updated: totec448-spec/chat-on-steroids #2436 Turns written while no ChatGPT page is attached never reach the session record: adoption treats them
+- Issue updated: totec448-spec/chat-on-steroids #482 Roadmap: feature ideas in one place
+- Issue updated: totec448-spec/chat-on-steroids #2462 我在自動壓縮或者手動觸發壓縮都失敗不知道為甚麼
 - Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
 - Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
 - Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
 - Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
 - Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
-- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
-- Release: midasmatterhorn/artcraft-skills v1.0.6 to v3.2.0
-- Release: oil-oil/oil-ui v0.33.4 to v0.35.4
-- Issue updated: oil-oil/oil-ui #43 python PySide6 设计界面支持
-- Release: openartifactsai/open-artifacts v0.26.3 to v0.27.0
-- Release: phuryn/mini-harness v1.0.5 to v1.8.2
-- Issue updated: phuryn/mini-harness #3 Add OMP to the benchmark
-- Release: ohad6k/VibeRaven v1.20.2 to v1.21.0
-- Release: y5ez3g/facadecode framework/0.0.4 to framework/0.1.0
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
