@@ -2,6 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat: add and edit extract steps in the app (#226).
+- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

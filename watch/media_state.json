@@ -1,11 +1,5 @@
 {
   "seen": [
-    "4fcc7d3927882af49066f536",
-    "d8c4bc8c6f3aa76a1786b590",
-    "7c67f147131d78d7cef56e5a",
-    "90917ef561a79f4480645ce0",
-    "ec481cce394f4b70b41b3c97",
-    "3d6f1253eeee5f46bb4bb870",
     "e69ebaffdf516a4344b76c52",
     "5b7078463c87d494cddde161",
     "c178f7a09e74fa14182e88d1",
@@ -3999,7 +3993,13 @@
     "87fbbfad67ba6fdd606fb0f0",
     "11c42d81dbe4b25aabe2d674",
     "aacf37d41f71f332bdff6d5a",
-    "339d98942241bb3826a4acc2"
+    "339d98942241bb3826a4acc2",
+    "3a6280ac2232998df8a58ca4",
+    "683da28041149e54f88b7e69",
+    "b65d59c2e8a8d202765e07a2",
+    "9a33bef9b7e928be2f29db08",
+    "d165969944dd32ef511adc0c",
+    "884ecd3de0eee7bc031f0455"
   ],
   "items": [
     {
@@ -4174,6 +4174,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "BoxSignal v3.2 — Ultra-Low RAM, Zero-Alloc Signal for Luau New Type Solver",
+      "url": "https://devforum.roblox.com/t/boxsignal-v32-%E2%80%94-ultra-low-ram-zero-alloc-signal-for-luau-new-type-solver/5029454",
+      "published": "2026-12-12",
+      "excerpt": "BoxSignal v3.2 — Ultra-Low RAM, Zero-Alloc Signal with Luau New Type Solver BoxSignal is a lightweight, --!strict / --!native / --!optimize 2 Signal library for Roblox built specifically for the Luau New Type Solver . It focuses on minimal memory footprint, zero-allocation real-time firing, and stri",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/boxsignal-v32-%E2%80%94-ultra-low-ram-zero-alloc-signal-for-luau-new-type-solver/5029454.rss",
+      "id": "d165969944dd32ef511adc0c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Footsteps & Footprints (Zair System) [FREE]",
       "url": "https://devforum.roblox.com/t/footsteps-footprints-zair-system-free/5028444",
       "published": "2026-12-12",
@@ -4201,7 +4213,7 @@
       "title": "Cannot Jump in Studio Play test",
       "url": "https://devforum.roblox.com/t/cannot-jump-in-studio-play-test/5029465",
       "published": "2026-12-12",
-      "excerpt": "Before I report this as a bug, I just wanted to make sure that I didn’t click on any specific setting. I am unable to jump in studio. I’m not really sure what docs to be looking at as there isn’t much info. External Media 2 posts - 2 participants Read full topic",
+      "excerpt": "Before I report this as a bug, I just wanted to make sure that I didn’t click on any specific setting. I am unable to jump in studio. I’m not really sure what docs to be looking at as there isn’t much info. External Media 3 posts - 3 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cannot-jump-in-studio-play-test/5029465.rss",
       "id": "cdaccda5ec26cb9463f1739e"
@@ -4366,6 +4378,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Searching for nil values w/ query filter in Explorer errors and breaks it",
+      "url": "https://devforum.roblox.com/t/searching-for-nil-values-w-query-filter-in-explorer-errors-and-breaks-it/5029573",
+      "published": "2026-12-12",
+      "excerpt": "Attempting to search for properties with a value of nil using the query: filter in Explorer will result in an error: Error: [Roblox][sabuiltin_ExplorerPlugin.rbxm.ExplorerPlugin.Packages._Index.Explorer.Explorer.Guest.InstanceGuestRPCInterface.createGuestSearching] Property Value of type RefType is ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/searching-for-nil-values-w-query-filter-in-explorer-errors-and-breaks-it/5029573.rss",
+      "id": "b65d59c2e8a8d202765e07a2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Privacy settings specifically for my favorited games",
       "url": "https://devforum.roblox.com/t/privacy-settings-specifically-for-my-favorited-games/5028850",
       "published": "2026-12-12",
@@ -4433,6 +4457,18 @@
       "creator": "",
       "publisher": "https://www.youtube.com",
       "id": "a26c51678b4df38c92eb7239"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "New Flag Editor is forced on-top when alt tabbed out of Studio",
+      "url": "https://devforum.roblox.com/t/new-flag-editor-is-forced-on-top-when-alt-tabbed-out-of-studio/5029565",
+      "published": "2026-12-12",
+      "excerpt": "Description The new Flag Editor when you open it, if you alt tab out of Studio, the new Flag Editor’s window stays on screen. The old one didn’t do that. Re-production Steps Go on a Windows Operating System, I tried this on Windows Open the Flag Editor Alt tab out of Studio Expected Result When you ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/new-flag-editor-is-forced-on-top-when-alt-tabbed-out-of-studio/5029565.rss",
+      "id": "9a33bef9b7e928be2f29db08"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4545,6 +4581,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "[NEW] 2.0 Devoted Water System (Realistic/Stylized Water + more)",
+      "url": "https://devforum.roblox.com/t/new-20-devoted-water-system-realisticstylized-water-more/5029577",
+      "published": "2026-12-12",
+      "excerpt": "Devoted Water System 2.0 – Animated Lakes, Rivers & Endless Oceans in one click Make water that feels alive from a single Studio panel. Devoted Water System lets you build animated lakes, flowing rivers, and endless oceans with dynamic waves, shoreline and obstacle foam, swimming, floating objects, ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/new-20-devoted-water-system-realisticstylized-water-more/5029577.rss",
+      "id": "683da28041149e54f88b7e69"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Switching between keyboard and controller freezes the client for about 1 second while StyleEngine re-matches every styled instance",
       "url": "https://devforum.roblox.com/t/switching-between-keyboard-and-controller-freezes-the-client-for-about-1-second-while-styleengine-re-matches-every-styled-instance/5029278",
       "published": "2026-12-12",
@@ -4612,6 +4660,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-studio-window-always-opens-non-maximized/5028452.rss",
       "id": "4e175b30dce00b130c5157ce"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Looking for Feedback on 2D Pixel Art Game: Gloamwater",
+      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-2d-pixel-art-game-gloamwater/5029606",
+      "published": "2026-12-12",
+      "excerpt": "No real gameplay yet, inspired heavily by Dredge. A few features, but nothing much more than boat and water physics, and then leaving the map. ** Gloamwater Test Video ** Questions, comments, observations, anything that looks off, all welcome, or anything about how it was made. 2 posts - 2 participa",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-2d-pixel-art-game-gloamwater/5029606.rss",
+      "id": "3a6280ac2232998df8a58ca4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11118,66 +11178,6 @@
       "creator": "",
       "publisher": "https://x.com",
       "id": "dcc4f1e651e9230dd4aac0e3"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "New ImageCombineType Modes for EditableImage",
-      "url": "https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489",
-      "published": "2026-12-03",
-      "excerpt": "Key Takeaways EditableImage’s drawing API methods now support new blend modes with the addition of seven additional options to Enum.ImageCombineType. You can also pass in an `Enum.ImageAlphaType` option to these methods to choose whether the blend operation applies to the color channels, alpha chann",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489.rss",
-      "id": "d910736f7aa3c6d399cb5c4f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "My rebirth runs shrink from 48 minutes to 3, then climb back to 78. Should every run feel about the same length?",
-      "url": "https://devforum.roblox.com/t/my-rebirth-runs-shrink-from-48-minutes-to-3-then-climb-back-to-78-should-every-run-feel-about-the-same-length/5013958",
-      "published": "2026-12-03",
-      "excerpt": "I’m working on Wall Smashers, a prison-escape punching game: you punch through 100 walls, from the Cell Block to Freedom. Everyone smashes their own walls. Rebirth sends you back to wall 1 and resets coins and gloves. In return you get permanent bonus damage: +50% for the first rebirth, and each lat",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/my-rebirth-runs-shrink-from-48-minutes-to-3-then-climb-back-to-78-should-every-run-feel-about-the-same-length/5013958.rss",
-      "id": "d56ae699584955e81c0cc5db"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Looking for feedback on my code & advice on what to learn next",
-      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-code-advice-on-what-to-learn-next/5014304",
-      "published": "2026-12-03",
-      "excerpt": "Hey everyone, I’ve been learning Luau and Roblox Studio for about 3 months now. I feel like I have a decent grasp of the basics to start making actual games, though I haven’t touched OOP or frameworks yet (planned to get into those later). My main issue right now is keeping my code clean as it grows",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-my-code-advice-on-what-to-learn-next/5014304.rss",
-      "id": "c8ab87f8f30de0fbbd03112a"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Offer Private Servers Right Inside Your Game",
-      "url": "https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427",
-      "published": "2026-12-03",
-      "excerpt": "Key Takeaways MarketplaceService:PromptVIPServerPurchase() is now available. This lets you prompt players to set up and join a private server without leaving your game. Call it from a LocalScript or Script after turning on private servers in Creator Dashboard. Hi Creators, We’re launching Marketplac",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427.rss",
-      "id": "b732709ea443eefd859e8eee"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Verified Badge Visibility Inconsistency Across the Roblox Website",
-      "url": "https://devforum.roblox.com/t/verified-badge-visibility-inconsistency-across-the-roblox-website/5012995",
-      "published": "2026-12-03",
-      "excerpt": "The verified badge is inconsistently displayed next to my username across different pages on the site. On the avatar editor page, my verified badge is displayed correctly next to my username in both the side bar and the top bar, but in the home page the badge is not displayed on both bars. avatar ed",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/verified-badge-visibility-inconsistency-across-the-roblox-website/5012995.rss",
-      "id": "b30db9c54532e18833eb6409"
     }
   ]
 }

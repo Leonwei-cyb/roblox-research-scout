@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 592,
+  "unique_posts": 591,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -671,34 +671,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5013958:1",
-      "url": "https://devforum.roblox.com/t/my-rebirth-runs-shrink-from-48-minutes-to-3-then-climb-back-to-78-should-every-run-feel-about-the-same-length/5013958",
-      "title": "My rebirth runs shrink from 48 minutes to 3, then climb back to 78. Should every run feel about the same length?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-03",
-      "kind": "devforum",
-      "signals": [
-        "economy and income",
-        "genres and successful loops"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5014304:1",
-      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-code-advice-on-what-to-learn-next/5014304",
-      "title": "Looking for feedback on my code & advice on what to learn next",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-03",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5015355:1",
       "url": "https://devforum.roblox.com/t/memory-keeps-growing-while-a-looping-videoframe-plays-with-video2-enabled-much-worse-on-amd-gpus/5015355",
       "title": "Memory keeps growing while a looping VideoFrame plays with Video2 enabled, much worse on AMD GPUs",
@@ -1287,18 +1259,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5014427:1",
-      "url": "https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427",
-      "title": "Offer Private Servers Right Inside Your Game",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-03",
+      "key": "devforum:5029606:1",
+      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-2d-pixel-art-game-gloamwater/5029606",
+      "title": "Looking for Feedback on 2D Pixel Art Game: Gloamwater",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-12",
       "kind": "devforum",
       "signals": [
         "first-session and mobile",
-        "player feedback and marketing",
-        "tools and performance"
+        "player feedback and marketing"
       ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3044,6 +3015,34 @@
       "published": "2026-12-12",
       "kind": "devforum",
       "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5029565:1",
+      "url": "https://devforum.roblox.com/t/new-flag-editor-is-forced-on-top-when-alt-tabbed-out-of-studio/5029565",
+      "title": "New Flag Editor is forced on-top when alt tabbed out of Studio",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-12",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5029577:1",
+      "url": "https://devforum.roblox.com/t/new-20-devoted-water-system-realisticstylized-water-more/5029577",
+      "title": "[NEW] 2.0 Devoted Water System (Realistic/Stylized Water + more)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-12",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "animation and audio",
         "tools and performance"
       ],
       "score": 5,
@@ -4922,28 +4921,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5012995:1",
-      "url": "https://devforum.roblox.com/t/verified-badge-visibility-inconsistency-across-the-roblox-website/5012995",
-      "title": "Verified Badge Visibility Inconsistency Across the Roblox Website",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-03",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5014489:1",
-      "url": "https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489",
-      "title": "New ImageCombineType Modes for EditableImage",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-03",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5014534:1",
       "url": "https://devforum.roblox.com/t/playerexitreason-is-creatorkick-when-suspended-for-an-avatar/5014534",
       "title": "PlayerExitReason is \"CreatorKick\" when suspended for an avatar",
@@ -6784,6 +6761,17 @@
       "key": "devforum:5029343:1",
       "url": "https://devforum.roblox.com/t/what-are-bigger-games-doing-better-than-mine/5029343",
       "title": "What are bigger games doing better than mine?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-12",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5029573:1",
+      "url": "https://devforum.roblox.com/t/searching-for-nil-values-w-query-filter-in-explorer-errors-and-breaks-it/5029573",
+      "title": "Searching for nil values w/ query filter in Explorer errors and breaks it",
       "source": "roblox-devforum-latest",
       "published": "2026-12-12",
       "kind": "devforum",
