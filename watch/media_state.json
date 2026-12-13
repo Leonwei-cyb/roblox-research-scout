@@ -1,9 +1,5 @@
 {
   "seen": [
-    "6039c42e542fba7dff74de41",
-    "89a416b8cedd97832e08ca24",
-    "9d03d54734ebbb978d5591b5",
-    "48c3ce660f78bc6688f053d4",
     "c38c73ad13271bed5fe61c51",
     "0996e86aedbfff61dcaf2621",
     "d8dcd32e37f82dfab056181f",
@@ -3999,7 +3995,11 @@
     "d6c57ea72ef513b1dd30e450",
     "a55aca5bfe57b876573a373e",
     "cfd4dab58d68dfa200fd7115",
-    "51bbc68f7853b08c51b3b5a7"
+    "51bbc68f7853b08c51b3b5a7",
+    "078aa6dd2a0164de8294dfc3",
+    "e90e6445aae8e93a0e388f7c",
+    "d518618bdbdb6a0bd8d6de43",
+    "24258009b76d93a3e4b7a242"
   ],
   "items": [
     {
@@ -4018,6 +4018,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Game removed for excessive blood, we reduced it but can't get it back up",
+      "url": "https://devforum.roblox.com/t/game-removed-for-excessive-blood-we-reduced-it-but-cant-get-it-back-up/5030764",
+      "published": "2026-12-13",
+      "excerpt": "Our game C.H.I.M.P (Place ID 118268875817267) got removed for excessive blood. The amount of blood we had was about the same as other games in the same genre with the same Moderate rating, and those games are still up. After it got moderated we didn’t argue. We just reduced the blood. There’s way le",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/game-removed-for-excessive-blood-we-reduced-it-but-cant-get-it-back-up/5030764.rss",
+      "id": "e90e6445aae8e93a0e388f7c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Experience stuck on \"Final review in progress\" for over a week with no feedback",
       "url": "https://devforum.roblox.com/t/experience-stuck-on-final-review-in-progress-for-over-a-week-with-no-feedback/5030662",
       "published": "2026-12-13",
@@ -4025,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/experience-stuck-on-final-review-in-progress-for-over-a-week-with-no-feedback/5030662.rss",
       "id": "d6c57ea72ef513b1dd30e450"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "New money clicker simulator project",
+      "url": "https://devforum.roblox.com/t/new-money-clicker-simulator-project/5030726",
+      "published": "2026-12-13",
+      "excerpt": "Hello guys I just started a project that is essentially a money simulator. Any feedback appreciated: What is clearly GREAT about the game experience? What is clearly BAD/WRONG about the game experience? Any ideas Roblox Money Simulator 👆💰 Click to Earn Money and Hire Workers to expand your money mak",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/new-money-clicker-simulator-project/5030726.rss",
+      "id": "d518618bdbdb6a0bd8d6de43"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4069,7 +4093,7 @@
       "title": "Studio Chrashed when I tried opening ModuleScript in ReplicatedStorage (EditingMode)",
       "url": "https://devforum.roblox.com/t/studio-chrashed-when-i-tried-opening-modulescript-in-replicatedstorage-editingmode/5030634",
       "published": "2026-12-13",
-      "excerpt": "I was opening my ModuleScript located in ReplicatedStorage. It was 52 lines long. After I double-clicked it it didn’t open and Studio just crashed and closed itself. After reinstalling studio now it opens well. Expected behavior I expect it to open normally as it always should. 1 post - 1 participan",
+      "excerpt": "I was opening my ModuleScript located in ReplicatedStorage. It was 52 lines long. After I double-clicked it it didn’t open and Studio just crashed and closed itself. After reinstalling studio now it opens well. Expected behavior I expect it to open normally as it always should. 2 posts - 2 participa",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-chrashed-when-i-tried-opening-modulescript-in-replicatedstorage-editingmode/5030634.rss",
       "id": "a55aca5bfe57b876573a373e"
@@ -4342,6 +4366,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Opus uploaded an image and I can't delete it",
+      "url": "https://devforum.roblox.com/t/opus-uploaded-an-image-and-i-cant-delete-it/5030720",
+      "published": "2026-12-13",
+      "excerpt": "Hi y’all, I have a slight problem, I had opus work on some UI, and it needed to upload a bone model image, sadly that bone image, looks very Sus, and I can’t delete it, what should I do to protect my account from a ban. 8 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/opus-uploaded-an-image-and-i-cant-delete-it/5030720.rss",
+      "id": "24258009b76d93a3e4b7a242"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[ImprovedPhysicsReplication] NPC with no server Humanoid desyncs to world origin on unanchored platforms (live servers only)",
       "url": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011",
       "published": "2026-12-13",
@@ -4373,6 +4409,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/anyway-to-optimize-lot-of-parts/5030426.rss",
       "id": "0ad9634b3f73998d28515c20"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "ANTI-VIRUS model taken down because of \"Misusing Roblox Systems\"",
+      "url": "https://devforum.roblox.com/t/anti-virus-model-taken-down-because-of-misusing-roblox-systems/5030769",
+      "published": "2026-12-13",
+      "excerpt": "Hello, few days ago I published a model in BETA inspired by Adonis Admin, which served as anti-virus for developers who relied on free models. ( Contagion Detector - ANTI VIRUS ) Yesterday Roblox took it down for “Misusing Roblox Systems”, but what doesn’t make sense is that this only happened after",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/anti-virus-model-taken-down-because-of-misusing-roblox-systems/5030769.rss",
+      "id": "078aa6dd2a0164de8294dfc3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11131,54 +11179,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/first-go-on-io/5015070.rss",
       "id": "5e3789025783651376aa2f1b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Galaxy Sandbox game please",
-      "url": "https://devforum.roblox.com/t/galaxy-sandbox-game-please/5015366",
-      "published": "2026-12-04",
-      "excerpt": "Roblox Galaxy Sandbox Sandbox physics game in the solar system. I made this because I liked universe sandbox and I wanted to slander his work @Tavikron 3 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/galaxy-sandbox-game-please/5015366.rss",
-      "id": "59548ceaf1220488ee4cd513"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Multiple Roblox Experiences Incorrectly Showing as \"Currently Not Available\"",
-      "url": "https://devforum.roblox.com/t/multiple-roblox-experiences-incorrectly-showing-as-currently-not-available/5015088",
-      "published": "2026-12-04",
-      "excerpt": "Topic: Multiple Roblox Experiences Showing “This Experience Is Currently Not Available” 1. What do you want to achieve? I want to be able to access and join Roblox experiences normally through the Roblox website. 2. What is the issue? I’m experiencing an issue where multiple Roblox experiences displ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/multiple-roblox-experiences-incorrectly-showing-as-currently-not-available/5015088.rss",
-      "id": "5932151ce6cf6bb0dffd5b2e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Memory keeps growing while a looping VideoFrame plays with Video2 enabled, much worse on AMD GPUs",
-      "url": "https://devforum.roblox.com/t/memory-keeps-growing-while-a-looping-videoframe-plays-with-video2-enabled-much-worse-on-amd-gpus/5015355",
-      "published": "2026-12-04",
-      "excerpt": "Players reported that the client memory grows very fast until the game crashes. After testing I think it comes from video playback with the new Video2 backend when it uses hardware decoding. Short version: Two looping 720p VideoFrames are enough to cause it. No game scripts are needed. It only happe",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/memory-keeps-growing-while-a-looping-videoframe-plays-with-video2-enabled-much-worse-on-amd-gpus/5015355.rss",
-      "id": "54ff29877751e285d73f795a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Texture with ResampleMode.Pixelated distorts heavily over long distances on mobile",
-      "url": "https://devforum.roblox.com/t/texture-with-resamplemodepixelated-distorts-heavily-over-long-distances-on-mobile/5016002",
-      "published": "2026-12-04",
-      "excerpt": "rendering mobile When a Texture instance has ResampleMode set to Pixelated ( Enum.ResamplerMode.Pixelated ) and is placed on a very large or stretched-out BasePart , the texture becomes progressively more distorted and blocky the further the tiles repeat from the texture’s origin. This issue only oc",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/texture-with-resamplemodepixelated-distorts-heavily-over-long-distances-on-mobile/5016002.rss",
-      "id": "5392b8fa12d12aa20ce2b03d"
     }
   ]
 }

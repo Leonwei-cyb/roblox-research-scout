@@ -7,14 +7,14 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Concern Regarding Automated Responses in Roblox Account Hacked Support](https://devforum.roblox.com/t/concern-regarding-automated-responses-in-roblox-account-hacked-support/5030600)** · Roblox Developer Forum latest · 2026-12-13
-  - Feed excerpt: I’ve noticed a recurring issue among players who have had their Roblox accounts hacked, particularly when trying to recover ownership through Roblox Support. Based on my experience and the similar experiences shared by other players, I stro
-- **[Experience stuck on "Final review in progress" for over a week with no feedback](https://devforum.roblox.com/t/experience-stuck-on-final-review-in-progress-for-over-a-week-with-no-feedback/5030662)** · Roblox Developer Forum latest · 2026-12-13
-  - Feed excerpt: Hi there, I noticed on the 6th of December that my experience had passed the required threshold for “highly engaged players” in order to be reviewed to be available to players <16. Since then, I’ve heard nothing back and the game is still s
-- **[Studio Chrashed when I tried opening ModuleScript in ReplicatedStorage (EditingMode)](https://devforum.roblox.com/t/studio-chrashed-when-i-tried-opening-modulescript-in-replicatedstorage-editingmode/5030634)** · Roblox Developer Forum latest · 2026-12-13
-  - Feed excerpt: I was opening my ModuleScript located in ReplicatedStorage. It was 52 lines long. After I double-clicked it it didn’t open and Studio just crashed and closed itself. After reinstalling studio now it opens well. Expected behavior I expect it
-- **[\[FOR HIRE\] 2D Artist/Illustrator - professional!](https://devforum.roblox.com/t/for-hire-2d-artistillustrator-professional/5030614)** · Roblox Developer Forum latest · 2026-12-13
-  - Feed excerpt: Hi! Hit me up on Discord or X. Discord: @everythingkris X: Connie (@contrabannd_art) / X 1 post - 1 participant Read full topic
+- **[ANTI-VIRUS model taken down because of "Misusing Roblox Systems"](https://devforum.roblox.com/t/anti-virus-model-taken-down-because-of-misusing-roblox-systems/5030769)** · Roblox Developer Forum latest · 2026-12-13
+  - Feed excerpt: Hello, few days ago I published a model in BETA inspired by Adonis Admin, which served as anti-virus for developers who relied on free models. ( Contagion Detector - ANTI VIRUS ) Yesterday Roblox took it down for “Misusing Roblox Systems”, 
+- **[Game removed for excessive blood, we reduced it but can't get it back up](https://devforum.roblox.com/t/game-removed-for-excessive-blood-we-reduced-it-but-cant-get-it-back-up/5030764)** · Roblox Developer Forum latest · 2026-12-13
+  - Feed excerpt: Our game C.H.I.M.P (Place ID 118268875817267) got removed for excessive blood. The amount of blood we had was about the same as other games in the same genre with the same Moderate rating, and those games are still up. After it got moderate
+- **[New money clicker simulator project](https://devforum.roblox.com/t/new-money-clicker-simulator-project/5030726)** · Roblox Developer Forum latest · 2026-12-13
+  - Feed excerpt: Hello guys I just started a project that is essentially a money simulator. Any feedback appreciated: What is clearly GREAT about the game experience? What is clearly BAD/WRONG about the game experience? Any ideas Roblox Money Simulator 👆💰 C
+- **[Opus uploaded an image and I can't delete it](https://devforum.roblox.com/t/opus-uploaded-an-image-and-i-cant-delete-it/5030720)** · Roblox Developer Forum latest · 2026-12-13
+  - Feed excerpt: Hi y’all, I have a slight problem, I had opus work on some UI, and it needed to upload a bone model image, sadly that bone image, looks very Sus, and I can’t delete it, what should I do to protect my account from a ban. 8 posts - 2 particip
 
 ---
 

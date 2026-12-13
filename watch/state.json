@@ -105,8 +105,8 @@
       "url": "https://github.com/fagemx/gstack-game"
     },
     "huginn/huginn": {
-      "head": "2015158f89e765020f666844a70cce2c716c2dc9",
-      "head_subject": "Update github actions (#3874)",
+      "head": "074d864c39d853c15fa1f99bbea2bc464607cffa",
+      "head_subject": "Use ISO 8601 dates and times in documentation",
       "name": "huginn/huginn",
       "release_tag": "v2026.11.30",
       "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.11.30",
@@ -139,6 +139,7 @@
   },
   "seen": [
     "0neShot101/rbxdev-ls",
+    "0xBlxck/fs-cli",
     "1c7/chinese-independent-developer",
     "AI-Atlaas/AI-Atlaas",
     "AIshihzong/awesome-reverse-engineer-anything",
@@ -332,6 +333,7 @@
     "scenario-labs/skills",
     "sei-studio/sei",
     "shaftoe/awesome-pi-coding-agent",
+    "sickn33/agentic-awesome-skills",
     "soycodetrail/vibe-coding-gallery",
     "stefanofa/awesome",
     "taskade/awesome-vibe-coding",
