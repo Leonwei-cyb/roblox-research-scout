@@ -1,13 +1,5 @@
 {
   "seen": [
-    "c38c73ad13271bed5fe61c51",
-    "0996e86aedbfff61dcaf2621",
-    "d8dcd32e37f82dfab056181f",
-    "6f8a10107ab06fbca7c03afd",
-    "320c6c1c8b6d4b2c9de957b6",
-    "8a6f8b54989ad39213f7e3a9",
-    "355a83e577469afaed756464",
-    "ac6a3ad5cfe724559bd41976",
     "0e5cfdaf87de1d1fc70b488e",
     "ce1b74e7b984051ce02b9d92",
     "b1169c522a2c6e565b989db6",
@@ -3999,7 +3991,15 @@
     "078aa6dd2a0164de8294dfc3",
     "e90e6445aae8e93a0e388f7c",
     "d518618bdbdb6a0bd8d6de43",
-    "24258009b76d93a3e4b7a242"
+    "24258009b76d93a3e4b7a242",
+    "690b1d8fe9109ad7caf26842",
+    "b92136319e30f8914a10193a",
+    "6339e754e0c45e848cb64c1e",
+    "1ffbbf588b454e4ef3ad50dc",
+    "afa54947685cc38262acd445",
+    "1b0a31494ee5b42938e3a29a",
+    "6d57e584d0a422b118734fe5",
+    "be18f0cd637ab1be2d7b291c"
   ],
   "items": [
     {
@@ -4066,6 +4066,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Taps miss on notched phones",
+      "url": "https://devforum.roblox.com/t/taps-miss-on-notched-phones/5030868",
+      "published": "2026-12-13",
+      "excerpt": "When the Device Simulator is set to a phone with a notch, the built-in Studio MCP server’s user_mouse_input touches the wrong place. This happens with both x / y and instance_path , so a tap aimed at one button can press the one next to it. Steps to reproduce Open the attached place. It has rows of ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/taps-miss-on-notched-phones/5030868.rss",
+      "id": "b92136319e30f8914a10193a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "I turned a Frutiger Aero wallpaper into a playable Roblox experience using GPT-6.3 Astra",
       "url": "https://devforum.roblox.com/t/i-turned-a-frutiger-aero-wallpaper-into-a-playable-roblox-experience-using-gpt-63-astra/5030444",
       "published": "2026-12-13",
@@ -4085,6 +4097,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-to-structure-a-low-latency-zone-based-combatpunching-bag-system/5030263.rss",
       "id": "b234ac0c9d36b865cabfb675"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "I'll draw your avatar/OC for FREE! (Building my portfolio)",
+      "url": "https://devforum.roblox.com/t/ill-draw-your-avataroc-for-free-building-my-portfolio/5030804",
+      "published": "2026-12-13",
+      "excerpt": "I’m trying to build my portfolio up again. I’m a 2d illustrator and need some cool avatars to draw! No guarantee I’ll draw you, but I’ll try my best. Also, include a little tidbit about you so I can add a little character to my drawing of you - like, what kind of dev are you? What’re you doing right",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ill-draw-your-avataroc-for-free-building-my-portfolio/5030804.rss",
+      "id": "afa54947685cc38262acd445"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4205,6 +4229,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-long-does-it-actually-take-to-receive-creator-store-payouts/5029678.rss",
       "id": "6cfb2db2a37506152a7255cf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Gamepad buttons arrive as Keyboard input",
+      "url": "https://devforum.roblox.com/t/gamepad-buttons-arrive-as-keyboard-input/5030873",
+      "published": "2026-12-13",
+      "excerpt": "The built-in Studio MCP server’s user_keyboard_input accepts gamepad key codes such as ButtonX and returns “Success”. The input arrives with UserInputType.Keyboard instead of a gamepad type, so an InputBinding for that button doesn’t fire. Steps to reproduce Open the attached place. Its LocalScript ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/gamepad-buttons-arrive-as-keyboard-input/5030873.rss",
+      "id": "690b1d8fe9109ad7caf26842"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "New Flag Editor - Issue identified with FIX, FlagSearch using SearchInput is not using useBindable, causing search bar to lag when typing fast",
+      "url": "https://devforum.roblox.com/t/new-flag-editor-issue-identified-with-fix-flagsearch-using-searchinput-is-not-using-usebindable-causing-search-bar-to-lag-when-typing-fast/5030860",
+      "published": "2026-12-13",
+      "excerpt": "Description Better description than the previous one: https://devforum.roblox.com/t/new-flag-editor-and-more-react-components-suffer-from-this-search-bar-bug/5029658 Disclaimer: You can assume what I had to do, to debug this. And I wish I’d have to do less workarounds to debug this, but idk if anyon",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/new-flag-editor-issue-identified-with-fix-flagsearch-using-searchinput-is-not-using-usebindable-causing-search-bar-to-lag-when-typing-fast/5030860.rss",
+      "id": "6339e754e0c45e848cb64c1e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4378,6 +4426,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Kids & Select final review stuck past 48 hours, all requirements complete",
+      "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-past-48-hours-all-requirements-complete/5030844",
+      "published": "2026-12-13",
+      "excerpt": "My game Alien Ragdoll Playground has shown “Final review in progress. This can take up to 48 hours” for longer than 48 hours. Every requirement on Manage Audience is complete, with 278 highly engaged players as of Dec 13, but it’s still limited to 16+. Support only sent me information about the publ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/kids-select-final-review-stuck-past-48-hours-all-requirements-complete/5030844.rss",
+      "id": "1ffbbf588b454e4ef3ad50dc"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[ImprovedPhysicsReplication] NPC with no server Humanoid desyncs to world origin on unanchored platforms (live servers only)",
       "url": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011",
       "published": "2026-12-13",
@@ -4385,6 +4445,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011.rss",
       "id": "1d927b2f9c10e5fe581e4aae"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Water Terrain not Rendering",
+      "url": "https://devforum.roblox.com/t/water-terrain-not-rendering/5030802",
+      "published": "2026-12-13",
+      "excerpt": "How would I achieve an effect with a lot of water that goes really far away, I know it has some water on the far ends but they only render when I get clos enough 4 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/water-terrain-not-rendering/5030802.rss",
+      "id": "1b0a31494ee5b42938e3a29a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -10882,6 +10954,18 @@
       "id": "c1feb9e9d50a0b58295a3c17"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How to Make a Roblox Game with AI: I Built Mine in 5 Minutes (Full Tutorial) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsUldfUzRNMUlRMmlmQzZMcjJTQmVnOGZXSTgyX1R0RlVsY3JnWTJIVXYyOUg1WjhJQUJ4SlpCT0JGX3AwNHZKYk9HUW5kOWttNXRVVWRn?oc=5",
+      "published": "2026-12-04",
+      "excerpt": "How to Make a Roblox Game with AI: I Built Mine in 5 Minutes (Full Tutorial) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "be18f0cd637ab1be2d7b291c"
+    },
+    {
       "source": "brock-ig-reels",
       "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
       "category": "Roblox creator / Steal An Egg",
@@ -11095,90 +11179,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/server-authority-crashes-when-playtesting-with-an-utf-8-character-in-the-user-sessions-name/5015369.rss",
       "id": "6eeebd60c8d7ed5e085a218b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Two issues with Upvoting / Downvoting experiences",
-      "url": "https://devforum.roblox.com/t/two-issues-with-upvoting-downvoting-experiences/5014792",
-      "published": "2026-12-04",
-      "excerpt": "Issue 1 Occassionally, when upvoting or downvoting an experience, the “Help the creator improve this experience” feedback popup does not appear. This occurs on the Roblox application. This issue means I must revoke the vote and recast it, however this is made more difficult by Issue 2. Issue 2 When ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/two-issues-with-upvoting-downvoting-experiences/5014792.rss",
-      "id": "6b97412c3f60fab676754d6d"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "I BOUGHT 3 DIFFERENT TYPES OF EGGS FROM THE NEW BIOME EVENT! 😱 - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TXzhzN2RKcld2R3JDa2I5UXpVT1VsM0xGRzVVUS1HdzNaVDNITDA4NFc0bjhEcHNXc1VFNWVLM2twNi1qMDlsb2k5djhfT1Jkenl0dU9n?oc=5",
-      "published": "2026-12-04",
-      "excerpt": "I BOUGHT 3 DIFFERENT TYPES OF EGGS FROM THE NEW BIOME EVENT! 😱 Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "68d5a01363b29166d23fe147"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "The group project cannot be accessed. Error code 500 occurred",
-      "url": "https://devforum.roblox.com/t/the-group-project-cannot-be-accessed-error-code-500-occurred/5015139",
-      "published": "2026-12-04",
-      "excerpt": "universeld 9927193463, Just enter the project and the process, and within two or three seconds, an error message will pop up. I tried logging out of my account and logging in again, but it didn’t work either Page URL: <No member of each group can access this scene 131510716259075.> 1 post - 1 partic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/the-group-project-cannot-be-accessed-error-code-500-occurred/5015139.rss",
-      "id": "64636679ac1a95489f8c7dfe"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "I made a Christmas farming game where an bear steals your growing gifts (feedback welcome)",
-      "url": "https://devforum.roblox.com/t/i-made-a-christmas-farming-game-where-an-bear-steals-your-growing-gifts-feedback-welcome/5016792",
-      "published": "2026-12-04",
-      "excerpt": "Hello everyone I’ve just released my first Roblox game, Gift Garden: Winter Wake-Up I would love to hear your thoughts on it What is the game about It’s a winter-themed farming game that supports up to 4 players each player has their own farm with 10 plots but instead of crops, you grow gifts! They ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/i-made-a-christmas-farming-game-where-an-bear-steals-your-growing-gifts-feedback-welcome/5016792.rss",
-      "id": "62c6ef0aee0e5f66c0d5dc06"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How to Make a VIRAL Roblox Game From Scratch With Claude AI (Step by Step) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BZjI1M0FETTVDZWJEaTdrMjNXZ0pDOGNKLXBZeFA3R1BGN2RhamUwSmVaX2l0c0MzSjllbEZ2SmhnSG5ubm5abGZkaWxka0YzRnFUalNR?oc=5",
-      "published": "2026-12-04",
-      "excerpt": "How to Make a VIRAL Roblox Game From Scratch With Claude AI (Step by Step) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "61f120616177d3a6d55799b0"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "UI is very stretched on VR + many other issues",
-      "url": "https://devforum.roblox.com/t/ui-is-very-stretched-on-vr-many-other-issues/5015163",
-      "published": "2026-12-04",
-      "excerpt": "I currently have the updated VR CoreGui, and it looks nice but there are quite a few bugs which make it hard to use. Chat being off to the right was a good design change and no longer clutters the main view. However, the Roblox menu being to the left feels weird and unexpected , especially when on a",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ui-is-very-stretched-on-vr-many-other-issues/5015163.rss",
-      "id": "6041e57baea175afb0305bd1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "First go on .io",
-      "url": "https://devforum.roblox.com/t/first-go-on-io/5015070",
-      "published": "2026-12-04",
-      "excerpt": "Got what i needed… thanks. i told the kiddo. lol 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/first-go-on-io/5015070.rss",
-      "id": "5e3789025783651376aa2f1b"
     }
   ]
 }
