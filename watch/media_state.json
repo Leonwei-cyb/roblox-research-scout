@@ -1,9 +1,5 @@
 {
   "seen": [
-    "0e5cfdaf87de1d1fc70b488e",
-    "ce1b74e7b984051ce02b9d92",
-    "b1169c522a2c6e565b989db6",
-    "2fd350da0073479df2be303c",
     "540d43d82a464443c304d400",
     "b6cda16d962c6e1fe660aad4",
     "02c93095a0c3e68630127da7",
@@ -3999,7 +3995,11 @@
     "afa54947685cc38262acd445",
     "1b0a31494ee5b42938e3a29a",
     "6d57e584d0a422b118734fe5",
-    "be18f0cd637ab1be2d7b291c"
+    "be18f0cd637ab1be2d7b291c",
+    "85d0c3336c0b00b598b0aaf1",
+    "06b7ebfc70322a77c40bad0f",
+    "d0c5c31088a7011f3a2b2e6c",
+    "47b719197f9656415ae4f26f"
   ],
   "items": [
     {
@@ -4049,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/new-money-clicker-simulator-project/5030726.rss",
       "id": "d518618bdbdb6a0bd8d6de43"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "PayPal debit card doesn't work as a payment method for ads",
+      "url": "https://devforum.roblox.com/t/paypal-debit-card-doesnt-work-as-a-payment-method-for-ads/5030935",
+      "published": "2026-12-13",
+      "excerpt": "I’m not able to add my paypal debit card as a payment method. Page URL: https://create.roblox.com/advertise/billing/addpaymentmethod 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/paypal-debit-card-doesnt-work-as-a-payment-method-for-ads/5030935.rss",
+      "id": "d0c5c31088a7011f3a2b2e6c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4181,6 +4193,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/publishing-tier-at-risk-blocks-publishing-after-kids-select-final-review-completed-fee-already-paid/5030431.rss",
       "id": "8953cd910c9b6e3e417f7d15"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback on \"Player\"",
+      "url": "https://devforum.roblox.com/t/feedback-on-player/5030959",
+      "published": "2026-12-13",
+      "excerpt": "IsVerified method has outdated example code. New example was published here: [Full Release] IsVerified API Now Supports Verification Levels Affected URL: Player | Documentation - Roblox Creator Hub 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-player/5030959.rss",
+      "id": "85d0c3336c0b00b598b0aaf1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4325,6 +4349,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/manage-audience-stuck-on-final-review-in-progress-for-5-days-after-textchatservice-review-approved-game-locked-to-16/5030488.rss",
       "id": "497de9b827de9ccf74acfab0"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback On My Farming And Island-Building Game. (“Farmer Islands”)",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-farming-and-island-building-game-%E2%80%9Cfarmer-islands%E2%80%9D/5030917",
+      "published": "2026-12-13",
+      "excerpt": "A few videos and files for my so-called relaxing farming and island-building game, Farmer Islands . I took inspiration from Minecraft, specifically the Hypixel server. Roblox Farmer Island's Check out Farmer Island's. It’s one of the millions of unique, user-generated 3D experiences created on Roblo",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-my-farming-and-island-building-game-%E2%80%9Cfarmer-islands%E2%80%9D/5030917.rss",
+      "id": "47b719197f9656415ae4f26f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4493,6 +4529,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/anti-virus-model-taken-down-because-of-misusing-roblox-systems/5030769.rss",
       "id": "078aa6dd2a0164de8294dfc3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback on \"VerifiedLevel\"",
+      "url": "https://devforum.roblox.com/t/feedback-on-verifiedlevel/5030957",
+      "published": "2026-12-13",
+      "excerpt": "If I were to implement this, I would have no idea what to tell the player as to why they cannot use a certain feature in my game. The page is missing what the verification levels mean, being vague with “low” and “high”. Affected URL: VerifiedLevel | Documentation - Roblox Creator Hub 1 post - 1 part",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-verifiedlevel/5030957.rss",
+      "id": "06b7ebfc70322a77c40bad0f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11132,53 +11180,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/inputaction-vs-userinput-mousedelta/5015906.rss",
       "id": "79bc123bab57789c4b2b3a98"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "The group project cannot be accessed. Error code 500 occurred",
-      "url": "https://devforum.roblox.com/t/the-group-project-cannot-be-accessed-error-code-500-occurred/5015133",
-      "published": "2026-12-04",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/the-group-project-cannot-be-accessed-error-code-500-occurred/5015133.rss",
-      "id": "78fd68ef5172a657a1c94205"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Account Standing",
-      "url": "https://devforum.roblox.com/t/account-standing/5014918",
-      "published": "2026-12-04",
-      "excerpt": "from ugc ive gotten what im pretty sure are a bunch of false bans and im now not in full good standing and i would like to be in full good standing, does anyone know if this goes back to full good standing over time or no as im concerned about getting any further warnings for trying to make funny gi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/account-standing/5014918.rss",
-      "id": "7035ebab2764bf07fee60839"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "by popular demand, cyan shaggy is back. you have 24 hours to get it.",
-      "url": "https://www.youtube.com/shorts/eDDu9IPI56g",
-      "published": "2026-12-04",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "7007e80bb03b07b7355a2680"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Server authority crashes when playtesting with an utf-8 character in the user session's name",
-      "url": "https://devforum.roblox.com/t/server-authority-crashes-when-playtesting-with-an-utf-8-character-in-the-user-sessions-name/5015369",
-      "published": "2026-12-04",
-      "excerpt": "Roblox Studio closes when play-testing a game with an utf-8 character in the session name (as in the folder name). It looks as if the local server crashes specifically when the client loads. Sometimes, Studio doesn’t crash, but the character doesn’t load. This can be circumvented on Windows with the",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/server-authority-crashes-when-playtesting-with-an-utf-8-character-in-the-user-sessions-name/5015369.rss",
-      "id": "6eeebd60c8d7ed5e085a218b"
     }
   ]
 }
