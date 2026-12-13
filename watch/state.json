@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "2a4b06a58eb2c6da9171c8076d38cb1cd6b3a130",
-      "head_subject": "Search only on full tag names (#9777)",
+      "head": "5f4c35f1eb5f13f4ea3eecb36398cf3788281cb1",
+      "head_subject": "Fix language fallback when the stored language is unavailable (#9767)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "52bf24f4830d384077e4affefa761829ce394a53",
-      "head_subject": "Security - The add-watch preview answered a refused URL as HTML with the URL in it, its refusals are plain text now (GHSA-pggv-vxjf-c8rh) (#4953)",
+      "head": "daaacc4b6937697b475b41c57494e61207ab599c",
+      "head_subject": "Watch list - The page and the API's list of watches took seconds with 100,000 watches, a page is now sorted and rendered on its own and what is the same for every watch is worked o",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.3",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3",
