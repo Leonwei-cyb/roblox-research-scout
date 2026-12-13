@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2c5b38419fbf94caf528bd96",
     "c3f11ec5e002a4513615ecb1",
     "fd82e6d722451809192473c9",
     "4eb6de4d98d446d5dfbb616f",
@@ -3999,7 +3998,8 @@
     "3fa17d99f99931affd77df66",
     "e9a8cfbd7260aab19e515a5d",
     "624eb162f767df70cceabead",
-    "1c9f0a91e22d2710c00dd021"
+    "1c9f0a91e22d2710c00dd021",
+    "1d927b2f9c10e5fe581e4aae"
   ],
   "items": [
     {
@@ -4009,7 +4009,7 @@
       "title": "How do people handle hitboxes in games?",
       "url": "https://devforum.roblox.com/t/how-do-people-handle-hitboxes-in-games/5029960",
       "published": "2026-12-13",
-      "excerpt": "Something I’ve been stuck on for a while is that I don’t know how to handle hitboxes. Do I use .Touched, :GetPartsInBox/Radius, or a completely different method I don’t know about? Hitboxes have been difficult for me because I don’t know which one to choose. Can anyone help? 1 post - 1 participant R",
+      "excerpt": "Something I’ve been stuck on for a while is that I don’t know how to handle hitboxes. Do I use .Touched, :GetPartsInBox/Radius, or a completely different method I don’t know about? Hitboxes have been difficult for me because I don’t know which one to choose. Can anyone help? 5 posts - 3 participants",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-do-people-handle-hitboxes-in-games/5029960.rss",
       "id": "e9a8cfbd7260aab19e515a5d"
@@ -4109,6 +4109,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/request-for-guidance-regarding-remaining-account-and-group-moderation-actions/5029680.rss",
       "id": "25a0969770a379deb450fc79"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[ImprovedPhysicsReplication] NPC with no server Humanoid desyncs to world origin on unanchored platforms (live servers only)",
+      "url": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011",
+      "published": "2026-12-13",
+      "excerpt": "With ImprovedPhysicsReplication on (Enabled or Default), a player-owned NPC whose model has no Humanoid on the server replicates the wrong position while it stands on an unanchored assembly. The owning client has a Humanoid in the model (created locally). The server receives the NPC’s position relat",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011.rss",
+      "id": "1d927b2f9c10e5fe581e4aae"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11167,18 +11179,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-beta-particleemitter-secondary-detail-texture-warp-and-alpha-erosion-effects/5016333.rss",
       "id": "0799f2d4aef9ca94ff60dd5f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Allow Experience Owners in Chat Restricted Regions to View Read Only Chat in Their Own Games",
-      "url": "https://devforum.roblox.com/t/allow-experience-owners-in-chat-restricted-regions-to-view-read-only-chat-in-their-own-games/5016625",
-      "published": "2026-12-04",
-      "excerpt": "Currently, if an experience owner lives in a region where Roblox chat is disabled, they cannot view in game chat even inside their own published experiences. As a solo developer, this creates a major safety and moderation problem. Players from unrestricted regions can freely break Roblox ToS, harass",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/allow-experience-owners-in-chat-restricted-regions-to-view-read-only-chat-in-their-own-games/5016625.rss",
-      "id": "06cefea31953675a51166213"
     }
   ]
 }
