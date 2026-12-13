@@ -7,12 +7,10 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Feedback On My Game. (“Farmer Island's”)](https://devforum.roblox.com/t/feedback-on-my-game-%E2%80%9Cfarmer-islands%E2%80%9D/5030123)** · Roblox Developer Forum latest · 2026-12-13
-  - Feed excerpt: Hi everyone! I am working on a Roblox Studio game mode similar to Hypixel’s SkyBlock - featuring a floating island, resource gathering, crafting, and gradual progression. I want to make it even better, but I can’t do it without your help. I
-- **[Atmosphere object causes sun texture from Sky to be blown out](https://devforum.roblox.com/t/atmosphere-object-causes-sun-texture-from-sky-to-be-blown-out/5030139)** · Roblox Developer Forum latest · 2026-12-13
-  - Feed excerpt: When I add an Atmosphere object to Lighting, the sun texture for the Sky object ends up being blown out. Below you can find a video demonstrating the issue: I have checked and BloomEffect is irrelevant to this behavior. This blown out behav
-- **[Issue with Child Safety Termination and Lack of Evidence to Defend My Account](https://devforum.roblox.com/t/issue-with-child-safety-termination-and-lack-of-evidence-to-defend-my-account/5030104)** · Roblox Developer Forum latest · 2026-12-13
-  - Feed excerpt: Hello, I’m @kinderss_uws , and I need help recovering my Roblox account. Username: 31qxtn User ID: 2918276540 My account was permanently terminated. The reason initially appeared as “Other” and was later changed to “Child Safety”. I’ve trie
+- **["Publishing tier at risk" blocks publishing after Kids & Select final review completed (fee already paid)](https://devforum.roblox.com/t/publishing-tier-at-risk-blocks-publishing-after-kids-select-final-review-completed-fee-already-paid/5030278)** · Roblox Developer Forum latest · 2026-12-13
+  - Feed excerpt: My experience 卒業式 ( Universe ID: 5755952720, Place ID: 16748423195 ) was restricted for a TextChatService issue. The suspension was lifted, and on December 13 (JST) the Kids & Select final review finally completed, so the experience is avai
+- **[How to structure a low-latency zone-based combat/punching bag system?](https://devforum.roblox.com/t/how-to-structure-a-low-latency-zone-based-combatpunching-bag-system/5030263)** · Roblox Developer Forum latest · 2026-12-13
+  - Feed excerpt: Hey guys, I’m trying to build a system similar to the attached video where a player hits a punching bag either manually (M1) or via an auto-farm toggle. Each target has local HP - once destroyed, it disappears and respawns after a few secon
 
 ---
 

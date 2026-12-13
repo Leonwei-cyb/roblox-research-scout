@@ -1,7 +1,5 @@
 {
   "seen": [
-    "6a09b4ab8c38c2555da20869",
-    "86cc622e789273d49e2307a9",
     "d6b4fed00cc416fe82ebbac8",
     "de206a91dddce4242cfee41a",
     "a11dc2b5c54a401045b93be1",
@@ -3999,7 +3997,9 @@
     "1d927b2f9c10e5fe581e4aae",
     "5270703a3dc9116b6ab12b93",
     "81757b23582b9cf7fbb3f792",
-    "95eb09e6102066360f0650f0"
+    "95eb09e6102066360f0650f0",
+    "406073e08a68fd889e4d4565",
+    "b234ac0c9d36b865cabfb675"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-do-people-handle-hitboxes-in-games/5029960.rss",
       "id": "e9a8cfbd7260aab19e515a5d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to structure a low-latency zone-based combat/punching bag system?",
+      "url": "https://devforum.roblox.com/t/how-to-structure-a-low-latency-zone-based-combatpunching-bag-system/5030263",
+      "published": "2026-12-13",
+      "excerpt": "Hey guys, I’m trying to build a system similar to the attached video where a player hits a punching bag either manually (M1) or via an auto-farm toggle. Each target has local HP - once destroyed, it disappears and respawns after a few seconds (I already know how to handle the local destruction/respa",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-structure-a-low-latency-zone-based-combatpunching-bag-system/5030263.rss",
+      "id": "b234ac0c9d36b865cabfb675"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4109,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/can%E2%80%99t-appeal-the-appeals-page-keeps-erroring-out/5029882.rss",
       "id": "4fa961a8de09611a9f72f3e2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "\"Publishing tier at risk\" blocks publishing after Kids & Select final review completed (fee already paid)",
+      "url": "https://devforum.roblox.com/t/publishing-tier-at-risk-blocks-publishing-after-kids-select-final-review-completed-fee-already-paid/5030278",
+      "published": "2026-12-13",
+      "excerpt": "My experience 卒業式 ( Universe ID: 5755952720, Place ID: 16748423195 ) was restricted for a TextChatService issue. The suspension was lifted, and on December 13 (JST) the Kids & Select final review finally completed, so the experience is available to players under 16 again. Appeals lifted the suspensi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/publishing-tier-at-risk-blocks-publishing-after-kids-select-final-review-completed-fee-already-paid/5030278.rss",
+      "id": "406073e08a68fd889e4d4565"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11155,30 +11179,6 @@
       "creator": "",
       "publisher": "https://www.youtube.com",
       "id": "16a00c2294bbf973cb2a2164"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Buying 1 month of Roblox Plus with Roblox Credit",
-      "url": "https://devforum.roblox.com/t/buying-1-month-of-roblox-plus-with-roblox-credit/5015676",
-      "published": "2026-12-04",
-      "excerpt": "Currently, it’s not possible to buy 1 month of Roblox Plus with Roblox Credit. For whatever reason, the shortest length you can buy with Roblox Credit is 3 months. This was not the case with Builders Club and Roblox Premium, so I’m not sure why Roblox Plus is being excluded here. If you only want to",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/buying-1-month-of-roblox-plus-with-roblox-credit/5015676.rss",
-      "id": "1362561f4e0b2c0f698140d8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feedback on \"The Mystery of Duvall Drive\"",
-      "url": "https://devforum.roblox.com/t/feedback-on-the-mystery-of-duvall-drive/5016601",
-      "published": "2026-12-04",
-      "excerpt": "Using this as a blueprint for my projects! This has been so helpful thank you. Affected URL: The Mystery of Duvall Drive | Documentation - Roblox Creator Hub 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-on-the-mystery-of-duvall-drive/5016601.rss",
-      "id": "11d4d1457d0a80da06069b0e"
     }
   ]
 }
