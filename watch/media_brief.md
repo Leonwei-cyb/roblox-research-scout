@@ -5,10 +5,10 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
+## Roblox Updates
 
-- **[Claude AI Complete Course Hindi \| सभी Tools कैसे Use करें? - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QeFlsOTFsclNyZ1pER3FYNDFySF9zdVhvWlhZWmwtQ2FodzZ1TGMzYXNvZDgtcEdMem9BcmFNLUJQUGdBVjF5aEFoMzdlNzdEQ1U5R3pR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-05
-  - Feed excerpt: Claude AI Complete Course Hindi \| सभी Tools कैसे Use करें? YouTube
+- **[Request for Assistance Regarding an Unresolved Roblox Account Moderation](https://devforum.roblox.com/t/request-for-assistance-regarding-an-unresolved-roblox-account-moderation/5029830)** · Roblox Developer Forum latest · 2026-12-13
+  - Feed excerpt: On September 17, 2026, at 2:20 PM, both my main account and alternate account were permanently terminated for Terrorism/Extremism violations related to an item description. I will provide the item names and descriptions for review. After su
 
 ---
 

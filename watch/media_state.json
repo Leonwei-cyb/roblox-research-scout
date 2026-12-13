@@ -1,6 +1,5 @@
 {
   "seen": [
-    "a7a03cddcca7c8a534d1721e",
     "72bc68a0abfd970765c0d149",
     "efbb41bb2cc45ad4d67554f8",
     "2f7fc9205b7465d3a42b0a27",
@@ -3999,7 +3998,8 @@
     "6cfb2db2a37506152a7255cf",
     "939fe5a37607c181f8b3c67d",
     "96cbf66ea1b9bad1524b6825",
-    "f5ea8768c9f781b437754faf"
+    "f5ea8768c9f781b437754faf",
+    "275a7e2328e9dddc9e599342"
   ],
   "items": [
     {
@@ -4037,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-long-does-it-actually-take-to-receive-creator-store-payouts/5029678.rss",
       "id": "6cfb2db2a37506152a7255cf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Request for Assistance Regarding an Unresolved Roblox Account Moderation",
+      "url": "https://devforum.roblox.com/t/request-for-assistance-regarding-an-unresolved-roblox-account-moderation/5029830",
+      "published": "2026-12-13",
+      "excerpt": "On September 17, 2026, at 2:20 PM, both my main account and alternate account were permanently terminated for Terrorism/Extremism violations related to an item description. I will provide the item names and descriptions for review. After submitting evidence and providing the information Roblox reque",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/request-for-assistance-regarding-an-unresolved-roblox-account-moderation/5029830.rss",
+      "id": "275a7e2328e9dddc9e599342"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4716,7 +4728,7 @@
       "title": "Looking for Feedback on 2D Pixel Art Game: Gloamwater",
       "url": "https://devforum.roblox.com/t/looking-for-feedback-on-2d-pixel-art-game-gloamwater/5029606",
       "published": "2026-12-12",
-      "excerpt": "No real gameplay yet, inspired heavily by Dredge. A few features, but nothing much more than boat and water physics, and then leaving the map. ** Gloamwater Test Video ** Questions, comments, observations, anything that looks off, all welcome, or anything about how it was made. 2 posts - 2 participa",
+      "excerpt": "No real gameplay yet, inspired heavily by Dredge. A few features, but nothing much more than boat and water physics, and then leaving the map. ** Gloamwater Test Video ** Questions, comments, observations, anything that looks off, all welcome, or anything about how it was made. 3 posts - 3 participa",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-2d-pixel-art-game-gloamwater/5029606.rss",
       "id": "3a6280ac2232998df8a58ca4"
@@ -11167,18 +11179,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/dynamic-resolution-scaling-forces-blurry-low-resolution-rendering-on-graphics-quality-levels-1%E2%80%939-and-studio-levels-1%E2%80%9320/5012972.rss",
       "id": "ff028c047d524f10ac32ee0f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "PlayerExitReason is \"CreatorKick\" when suspended for an avatar",
-      "url": "https://devforum.roblox.com/t/playerexitreason-is-creatorkick-when-suspended-for-an-avatar/5014534",
-      "published": "2026-12-03",
-      "excerpt": "When Roblox suspends a user because their avatar breaks the rules, their PlayerExitReason is incorrectly set to CreatorKick (or a new one made specifically for this scenario, since it’s not possible to detect this right now) instead of PlatformKick Expected behavior PlayerExitReason should be Platfo",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/playerexitreason-is-creatorkick-when-suspended-for-an-avatar/5014534.rss",
-      "id": "fe7c100ccb8680585c80decc"
     }
   ]
 }
