@@ -16,8 +16,8 @@ Records processed: 600; unique posts: 591; fully reviewed: 0.
 
 ## First-Session And Mobile
 
+- [Pre-Roll Ads: A New Way to Earn on Roblox](https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
 - [\[FEEDBACK\] The players are leaving the game way too early](https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
-- [First game: Stack the Sleigh — looking for honest feedback (PC and mobile)](https://devforum.roblox.com/t/first-game-stack-the-sleigh-%E2%80%94-looking-for-honest-feedback-pc-and-mobile/5023422) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
 
 ## Board Game And Turn Flow
 
@@ -31,7 +31,7 @@ Records processed: 600; unique posts: 591; fully reviewed: 0.
 ## Economy And Income
 
 - [High minimized/idle CPU usage in Studio v750 - Built-in Lua UI windows re-render EVERY FRAME and React mutates 31 ImageRectOffsets/frame](https://devforum.roblox.com/t/high-minimizedidle-cpu-usage-in-studio-v750-built-in-lua-ui-windows-re-render-every-frame-and-react-mutates-31-imagerectoffsetsframe/5031104) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?](https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [First game: Stack the Sleigh — looking for honest feedback (PC and mobile)](https://devforum.roblox.com/t/first-game-stack-the-sleigh-%E2%80%94-looking-for-honest-feedback-pc-and-mobile/5023422) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Ui And Menus
 
@@ -51,7 +51,7 @@ Records processed: 600; unique posts: 591; fully reviewed: 0.
 ## Genres And Successful Loops
 
 - [My co-op clicker gets +50% HP every round, but the rewards never grow. Should they scale with the round? Feedback wanted](https://devforum.roblox.com/t/my-co-op-clicker-gets-50-hp-every-round-but-the-rewards-never-grow-should-they-scale-with-the-round-feedback-wanted/5020468) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [\[Feedback\] +1 Pogo Jump Every Second - a solo-made simulator](https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?](https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Player Feedback And Marketing
 
