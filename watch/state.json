@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "49c304e6be2147c017e0e392277e0128dec47355",
-      "head_subject": "llama.cpp: version bump b13269 (#20489)",
+      "head": "44d73022700baa29e84d41d2e73b28972cbe95e2",
+      "head_subject": "mlxrunner: fix checkpoint test timing flake (#20385)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.22",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",

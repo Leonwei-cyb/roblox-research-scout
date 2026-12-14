@@ -322,6 +322,36 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5032541:1",
+      "url": "https://devforum.roblox.com/t/ui-doesnt-work-on-player-emulator-for-pre-roll-ads-update/5032541",
+      "title": "UI doesn't work on Player Emulator for Pre-Roll Ads Update",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "economy and income",
+        "UI and menus",
+        "player feedback and marketing"
+      ],
+      "score": 9,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5032575:1",
+      "url": "https://devforum.roblox.com/t/pre-roll-ad-documentation-incorrectly-marked-as-corescript-only-roblox-security-feature/5032575",
+      "title": "Pre-Roll Ad Documentation incorrectly marked as CoreScript Only / Roblox Security Feature",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "economy and income",
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 9,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5020194:1",
       "url": "https://devforum.roblox.com/t/a-way-to-fill-terrain-with-custom-material-from-script/5020194",
       "title": "A way to fill terrain with custom material from script?",
@@ -618,6 +648,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5032491:1",
+      "url": "https://devforum.roblox.com/t/sci-fi-interactivity-suite-%E2%80%94-6-modular-scripted-assets-with-custom-meshes-and-audio/5032491",
+      "title": "Sci-Fi Interactivity Suite — 6 Modular Scripted Assets with custom meshes and audio",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "world and visual design",
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5025072:1",
       "url": "https://devforum.roblox.com/t/studio-beta-uiblur/5025072",
       "title": "[Studio Beta] UIBlur",
@@ -717,6 +763,21 @@
       "signals": [
         "first-session and mobile",
         "UI and menus",
+        "tools and performance"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5032467:1",
+      "url": "https://devforum.roblox.com/t/animation-graph-is-choppy-any-solution/5032467",
+      "title": "Animation graph is choppy, any solution?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "player feedback and marketing",
         "tools and performance"
       ],
       "score": 7,
@@ -1333,19 +1394,6 @@
         "genres and successful loops"
       ],
       "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5017277:1",
-      "url": "https://devforum.roblox.com/t/are-pressed-and-released-events-still-innacurate-with-server-authority/5017277",
-      "title": "Are .Pressed and .Released events still innacurate with server authority?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3650,6 +3698,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5032444:1",
+      "url": "https://devforum.roblox.com/t/cannot-bulk-publish-many-changed-packages/5032444",
+      "title": "Cannot bulk publish many changed packages",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:2jgSiLYoYvE",
       "url": "https://www.youtube.com/watch?v=2jgSiLYoYvE",
       "title": "Space Shooters Clip 1",
@@ -3845,32 +3907,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5017300:1",
-      "url": "https://devforum.roblox.com/t/large-in-world-surfaceguis-drop-fps-from-75-to-14-when-many-spotlightssurfacelights-are-on-gpu-bound-shadows-irrelevant/5017300",
-      "title": "Large in-world SurfaceGuis drop FPS from ~75 to ~14 when many SpotLights/SurfaceLights are on (GPU-bound, shadows irrelevant)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5017544:1",
-      "url": "https://devforum.roblox.com/t/find-assetsstore-items-i-have-paid-for/5017544",
-      "title": "Find Assets/Store items I have paid for?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5130,17 +5166,6 @@
       "key": "devforum:5017953:1",
       "url": "https://devforum.roblox.com/t/android-notification-link-through-to-app-almost-never-works/5017953",
       "title": "Android notification link-through to app almost never works",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5018711:1",
-      "url": "https://devforum.roblox.com/t/disabling-team-change-messages/5018711",
-      "title": "Disabling team change messages",
       "source": "roblox-devforum-latest",
       "published": "2026-12-05",
       "kind": "devforum",
@@ -7202,19 +7227,6 @@
       "kind": "index-only",
       "signals": [
         "first-session and mobile",
-        "tools and performance"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9kREFseC1jSTVDdFVzdTNGaDdYOXBMbFJVVjdKemhheE1tNmg1OXU2bzJFOVRFUGFEYS02Zm8zbFFVMVNIWTl5Z3J0VzVMeFR5SksybE53",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kREFseC1jSTVDdFVzdTNGaDdYOXBMbFJVVjdKemhheE1tNmg1OXU2bzJFOVRFUGFEYS02Zm8zbFFVMVNIWTl5Z3J0VzVMeFR5SksybE53?oc=5",
-      "title": "How to Make a Roblox Game with AI (Roblox Studio New Plugin) - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-12-05",
-      "kind": "index-only",
-      "signals": [
         "tools and performance"
       ],
       "score": 0,

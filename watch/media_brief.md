@@ -7,22 +7,16 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[100–117 ms client frame spikes during flight near streamed models, with ReadFileMesh activity in SlimLoaderImpl::workerStep](https://devforum.roblox.com/t/100%E2%80%93117-ms-client-frame-spikes-during-flight-near-streamed-models-with-readfilemesh-activity-in-slimloaderimplworkerstep/5032420)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: I am developing a superhero training simulator that heavily relies on high-speed movement and flight across multiple islands. During playtesting, I discovered significant intermittent client-side stuttering when travelling through certain r
-- **[Add custom death effects and sounds](https://devforum.roblox.com/t/add-custom-death-effects-and-sounds/5032362)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: Following the recent introduction of spawn effects, I think it’s appropriate for the team to also consider adding custom death effects and sounds*. As a Roblox user, I’m unable to change these properties for my character. Currently, a playe
-- **[Disable Water Physics](https://devforum.roblox.com/t/disable-water-physics/5032406)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: Hello, We would like to know if we could obtain an option relating to disabling certain water physics as needed (for players/characters). The reasons for this being: We did tried this first as suggested in other forum: Humanoid:SetStateEnab
-- **[Is emulating Super Mario inside Roblox against the rules?](https://devforum.roblox.com/t/is-emulating-super-mario-inside-roblox-against-the-rules/5032359)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: If Emulating Super Mario Violates Roblox’s Rules, I Will Permanently Delete the Experience. Hello everyone! I have a question about Roblox’s rules and policies. Is it against Roblox’s Terms of Service or Community Standards to create an emu
-- **[Reimport dialog should use "last imported" by default](https://devforum.roblox.com/t/reimport-dialog-should-use-last-imported-by-default/5032426)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: Why does this fill in studio default instead of last imported for import preset. Now I need to change this box every time it opens. I have to do literally hundreds of these kitbash pieces as I iterate. 1 post - 1 participant Read full topic
-- **[Roblox Support Devex Problem](https://devforum.roblox.com/t/roblox-support-devex-problem/5032374)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: I’ve tried relentlessly and yet Roblox support has been rejecting my support tickets or taking way too much time to reply. I’ve started around five (or more) months ago and yet they still can’t reset my details (I put the wrong ones by acci
-- **[Shop button does not turn white during play testing](https://devforum.roblox.com/t/shop-button-does-not-turn-white-during-play-testing/5032394)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: Visual Aids: 1 post - 1 participant Read full topic
-- **[Would love some feedback on my game JUMP JUMP JUMP](https://devforum.roblox.com/t/would-love-some-feedback-on-my-game-jump-jump-jump/5032397)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: Hey guys, Been working on this game for a while now and was wondering if anyone here would like to give it a try. Basically you train to jump higher and higher, eventually going way past our solar system I’m mostly curious how the game feel
+- **[Pre-Roll Ad Documentation incorrectly marked as CoreScript Only / Roblox Security Feature](https://devforum.roblox.com/t/pre-roll-ad-documentation-incorrectly-marked-as-corescript-only-roblox-security-feature/5032575)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: Describe the issue Pre-Roll Ad update gives documentation and scripting methods that only CoreScripts can use according to the documentation. Pre-Roll Ads: A New Way to Earn on Roblox Playtest in Studio Today Pre-roll ad playtesting is live
+- **[Animation graph is choppy, any solution?](https://devforum.roblox.com/t/animation-graph-is-choppy-any-solution/5032467)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: so I used to used to use a remote event to replicate where the player is facing (up down left right) and sending it to every client. But I just discovered the graph editor and realized I can make the player just play animations to replicate
+- **[UI doesn't work on Player Emulator for Pre-Roll Ads Update](https://devforum.roblox.com/t/ui-doesnt-work-on-player-emulator-for-pre-roll-ads-update/5032541)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: Describe the Issue UI doesn’t scale properly and doesn’t have proper insets for its options. Language does not localize. Pre-Roll Ads: A New Way to Earn on Roblox Announcements Key Takeaways Short pre-roll video ads, skippable after 5 secon
+- **[Cannot bulk publish many changed packages](https://devforum.roblox.com/t/cannot-bulk-publish-many-changed-packages/5032444)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: I have to publish 225 updated packages, manually. That means one at a time. Is there OpenCloud API for this? Studio API for this? Why has this been a problem since the year 2021 ? Hello??? Is the phone on? Crashing out as we speak. Is there
+- **[Sci-Fi Interactivity Suite — 6 Modular Scripted Assets with custom meshes and audio](https://devforum.roblox.com/t/sci-fi-interactivity-suite-%E2%80%94-6-modular-scripted-assets-with-custom-meshes-and-audio/5032491)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: Premium Sci-Fi Asset Pack I’ve made a modular Sci-Fi asset pack for developers to use plug and play in any experience that’s controlled through a configuration folder. Custom sound effects are included in each model (which can be seen in th
 
 ---
 

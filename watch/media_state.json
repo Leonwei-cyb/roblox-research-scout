@@ -1,10 +1,5 @@
 {
   "seen": [
-    "c5e50c83f33014ff9f4ec95c",
-    "8231146f0a01e487357ab6e1",
-    "b91bd8eb20b65cdfcdd48123",
-    "f1a27f5cd2e9b456ea59b042",
-    "d6b6a3ac078ffa929b721860",
     "214c7a47ee4ee6ce45cc6b79",
     "d011608604117db335e6b648",
     "bd1f7d08af5c23299a7c5eaa",
@@ -3999,7 +3994,12 @@
     "227985e54e9c6737b84aaf41",
     "8a8bd57f01bf409026c62455",
     "96828c7e025ce66ed50e5be3",
-    "c8d7e3229c25248b8abe7946"
+    "c8d7e3229c25248b8abe7946",
+    "c3add95a11497a3961ced2ba",
+    "64082d124352288c38d463ac",
+    "9be7651e5b044956c3a8e7ce",
+    "774bfac2eeb6509030aa7e64",
+    "df65ea355a88314de4b6d883"
   ],
   "items": [
     {
@@ -4090,6 +4090,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Cannot bulk publish many changed packages",
+      "url": "https://devforum.roblox.com/t/cannot-bulk-publish-many-changed-packages/5032444",
+      "published": "2026-12-14",
+      "excerpt": "I have to publish 225 updated packages, manually. That means one at a time. Is there OpenCloud API for this? Studio API for this? Why has this been a problem since the year 2021 ? Hello??? Is the phone on? Crashing out as we speak. Is there genuinely no way to do this? Decrepit ignored other threads",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/cannot-bulk-publish-many-changed-packages/5032444.rss",
+      "id": "df65ea355a88314de4b6d883"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Private Alpha Testing | Looking for Playtesters URGENTLY",
       "url": "https://devforum.roblox.com/t/private-alpha-testing-looking-for-playtesters-urgently/5031274",
       "published": "2026-12-14",
@@ -4114,6 +4126,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Pre-Roll Ad Documentation incorrectly marked as CoreScript Only / Roblox Security Feature",
+      "url": "https://devforum.roblox.com/t/pre-roll-ad-documentation-incorrectly-marked-as-corescript-only-roblox-security-feature/5032575",
+      "published": "2026-12-14",
+      "excerpt": "Describe the issue Pre-Roll Ad update gives documentation and scripting methods that only CoreScripts can use according to the documentation. Pre-Roll Ads: A New Way to Earn on Roblox Playtest in Studio Today Pre-roll ad playtesting is live in Roblox Studio now via PlayerEmulator. It’s off by defaul",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/pre-roll-ad-documentation-incorrectly-marked-as-corescript-only-roblox-security-feature/5032575.rss",
+      "id": "c3add95a11497a3961ced2ba"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Locked experience shows \"No issues found\" in Issues & appeals – Support appeals get an instant form reply, no review",
       "url": "https://devforum.roblox.com/t/locked-experience-shows-no-issues-found-in-issues-appeals-%E2%80%93-support-appeals-get-an-instant-form-reply-no-review/5031675",
       "published": "2026-12-14",
@@ -4133,6 +4157,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/would-love-some-feedback-on-my-game-jump-jump-jump/5032397.rss",
       "id": "a646f4b81df43d222438e7ac"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Sci-Fi Interactivity Suite — 6 Modular Scripted Assets with custom meshes and audio",
+      "url": "https://devforum.roblox.com/t/sci-fi-interactivity-suite-%E2%80%94-6-modular-scripted-assets-with-custom-meshes-and-audio/5032491",
+      "published": "2026-12-14",
+      "excerpt": "Premium Sci-Fi Asset Pack I’ve made a modular Sci-Fi asset pack for developers to use plug and play in any experience that’s controlled through a configuration folder. Custom sound effects are included in each model (which can be seen in the video). I’m looking for feedback on what to add in v1.1 (D",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/sci-fi-interactivity-suite-%E2%80%94-6-modular-scripted-assets-with-custom-meshes-and-audio/5032491.rss",
+      "id": "9be7651e5b044956c3a8e7ce"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4210,6 +4246,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Animation graph is choppy, any solution?",
+      "url": "https://devforum.roblox.com/t/animation-graph-is-choppy-any-solution/5032467",
+      "published": "2026-12-14",
+      "excerpt": "so I used to used to use a remote event to replicate where the player is facing (up down left right) and sending it to every client. But I just discovered the graph editor and realized I can make the player just play animations to replicate it instead saving me a ton of server power. When I finally ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/animation-graph-is-choppy-any-solution/5032467.rss",
+      "id": "774bfac2eeb6509030aa7e64"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "AnimationRig: R6 part 'Left Arm' looks like LeftShoulder but its parent is 'Middle' (expected 'Torso'); skipping label",
       "url": "https://devforum.roblox.com/t/animationrig-r6-part-left-arm-looks-like-leftshoulder-but-its-parent-is-middle-expected-torso-skipping-label/5031415",
       "published": "2026-12-14",
@@ -4277,6 +4325,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sdf-terrain-emissive-materials-only-glow-at-the-blend-edges-with-other-materials/5031432.rss",
       "id": "655e1162ebaedda72a281139"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "UI doesn't work on Player Emulator for Pre-Roll Ads Update",
+      "url": "https://devforum.roblox.com/t/ui-doesnt-work-on-player-emulator-for-pre-roll-ads-update/5032541",
+      "published": "2026-12-14",
+      "excerpt": "Describe the Issue UI doesn’t scale properly and doesn’t have proper insets for its options. Language does not localize. Pre-Roll Ads: A New Way to Earn on Roblox Announcements Key Takeaways Short pre-roll video ads, skippable after 5 seconds, begin rolling out on December 15 to a small percentage o",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ui-doesnt-work-on-player-emulator-for-pre-roll-ads-update/5032541.rss",
+      "id": "64082d124352288c38d463ac"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11120,66 +11180,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/custom-namesaliases-disappeared-roblox-vers-27491425/5017336.rss",
       "id": "8fd3b9bd80cec2fb8b5b9572"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How to Make a Roblox Game with AI (Roblox Studio New Plugin) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kREFseC1jSTVDdFVzdTNGaDdYOXBMbFJVVjdKemhheE1tNmg1OXU2bzJFOVRFUGFEYS02Zm8zbFFVMVNIWTl5Z3J0VzVMeFR5SksybE53?oc=5",
-      "published": "2026-12-05",
-      "excerpt": "How to Make a Roblox Game with AI (Roblox Studio New Plugin) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "88dd38c4ed0411ee0ee6cc60"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Disabling team change messages",
-      "url": "https://devforum.roblox.com/t/disabling-team-change-messages/5018711",
-      "published": "2026-12-05",
-      "excerpt": "trying to disable the “You are now on ___ Team” or whatever messages, & i can’t figure out how i’ve tried disabling CreateDefaultTextChannels which “works” but removes the ability to chat at all, and most other options i’ve seen to fix it have been outdated anyone know? 1 post - 1 participant Read f",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/disabling-team-change-messages/5018711.rss",
-      "id": "86ec1d81c0a1e24bdadf11a8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Are .Pressed and .Released events still innacurate with server authority?",
-      "url": "https://devforum.roblox.com/t/are-pressed-and-released-events-still-innacurate-with-server-authority/5017277",
-      "published": "2026-12-05",
-      "excerpt": "I remember last year first trying server authority and reading that .pressed events could be innacurate during rollback which required tracking input states in bindtosimulation since that would be rolled back properly and making an input polling system with it has this issue been addressed? is it vi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/are-pressed-and-released-events-still-innacurate-with-server-authority/5017277.rss",
-      "id": "86b17a4ca9011fcaebd52ed9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Find Assets/Store items I have paid for?",
-      "url": "https://devforum.roblox.com/t/find-assetsstore-items-i-have-paid-for/5017544",
-      "published": "2026-12-05",
-      "excerpt": "I bought some Animal model packs some months ago and now I can’t find the packs I bought? Currently it seems to only way I can find it is to go hunting in my infinitely long list of models I’ve uploaded since buying them? This seems very tedious and I’d be surprised(but not really) if this was the o",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/find-assetsstore-items-i-have-paid-for/5017544.rss",
-      "id": "7e79b68fb148baaa2ed9273f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Large in-world SurfaceGuis drop FPS from ~75 to ~14 when many SpotLights/SurfaceLights are on (GPU-bound, shadows irrelevant)",
-      "url": "https://devforum.roblox.com/t/large-in-world-surfaceguis-drop-fps-from-75-to-14-when-many-spotlightssurfacelights-are-on-gpu-bound-shadows-irrelevant/5017300",
-      "published": "2026-12-05",
-      "excerpt": "My concert place has a wall of 51 SurfaceGuis (SizingMode PixelsPerStud at ~85, LightInfluence 0, one shared animated spritesheet canvas). The stage has 250 lights (169 SpotLights, 81 SurfaceLights). Either one alone is fine. With the lights on and the screens enabled together, FPS falls by about 80",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/large-in-world-surfaceguis-drop-fps-from-75-to-14-when-many-spotlightssurfacelights-are-on-gpu-bound-shadows-irrelevant/5017300.rss",
-      "id": "73b985ab9ae60487bb055fb1"
     }
   ]
 }
