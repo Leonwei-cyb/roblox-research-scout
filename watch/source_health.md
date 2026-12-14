@@ -32,4 +32,4 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 ## Failures (not silently skipped)
 
 - reddit-robloxstudio: HTTP 404
-- youtube-UC1g8RAPLVidtYUzZFFiX2GA: HTTP 503
+- youtube-UC1g8RAPLVidtYUzZFFiX2GA: HTTP 404

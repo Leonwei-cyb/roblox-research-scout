@@ -5,15 +5,15 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Ai Development
+
+- **[How to Connect Claude AI to Roblox Studio to do AI Roblox Games - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zb0E1c3FmQzFEOGJIQ2x4ckgtVHhSU0hYWmJ6TDZTdmRlLW5rMDY3OWZ0Ukd1aGN5cE9sSFF1RkJST20tMWpEWk9aNU1tOVZFVkR2U0Zn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-07
+  - Feed excerpt: How to Connect Claude AI to Roblox Studio to do AI Roblox Games YouTube
+
 ## Roblox Updates
 
-- **[Six-way lighting for ParticleEmitter flipbooks](https://devforum.roblox.com/t/six-way-lighting-for-particleemitter-flipbooks/5031488)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: Rewritten with Markdown As a Roblox developer, it is currently too hard to make smoke particles that react to the scene’s lighting. The problem Flipbook smoke has its lighting baked into the texture. A puff rendered with light from the uppe
-
-## Workflows
-
-- **[Epic Games Officially Releases Unreal Engine 5.9 - Inven Global](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmlxemJxY0p3c2YtZkIyWndmMkFRXzRNd2o0QllyXzhKaENSYTlGOTcyYko5U21Gb19CQlRHZWlqUHo4alR6MFZiZE1KUTczY3pDS3lXNWVWTVMwQWxMRF8xQ09MSFMxRms4QnVCQkRDS2ZRX2wwOE9WaG9lWDFERjg3bXZxTHhJUEdkdE1WWW82UWJW?oc=5)** · Google News indexed: Claude Code Roblox automation workflow game agent when:7d · 2026-12-14
-  - Feed excerpt: Epic Games Officially Releases Unreal Engine 5.9 Inven Global
+- **[\[FOR HIRE\] Arseni \| Roblox Game Designer, Scripter & AI-Assisted Prototyper \| Design · QA · LiveOps](https://devforum.roblox.com/t/for-hire-arseni-roblox-game-designer-scripter-ai-assisted-prototyper-design-%C2%B7-qa-%C2%B7-liveops/5031526)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: About me Hi! I’m Arseni, a game designer and rapid prototyper from Belarus (UTC+3). I design Roblox games, script in Luau, and build playable prototypes fast with AI coding agents (Claude Code, Codex): I write the spec, split it into tasks,
 
 ---
 
