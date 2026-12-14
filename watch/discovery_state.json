@@ -1,5 +1,4 @@
 {
-  "deferred_until": "2026-12-13T22:19:18Z",
   "etags": {
     "https://api.github.com/repos/NateBJones-Projects/OB1/git/trees/238df6cefd307745d1fe49d10b96797903bf25ac?recursive=1": {
       "data": {
@@ -221,7 +220,7 @@
       },
       "etag": "\"2dc150cc74c53961ae37ee0af40247cc803a75cf7bb0aecbfa2be7f70e2f9781\""
     },
-    "https://api.github.com/repos/ollama/ollama/git/trees/0befa6ed6d8915a24ea23879090bb3cceb0ae1e8?recursive=1": {
+    "https://api.github.com/repos/ollama/ollama/git/trees/6c4c2f5299689ae20fda5a140368c459159185e8?recursive=1": {
       "data": {
         "manifests": [
           "go.mod"
@@ -247,7 +246,7 @@
         ],
         "truncated": false
       },
-      "etag": "\"94a7b54dd1c8af69eeb23e1031db391d42b36c006c962682dd5d42bf07b55465\""
+      "etag": "\"41720ad3e934feb0874f4429f118949843e72b92cc6909d81c71d41e2f912c83\""
     },
     "https://api.github.com/repos/taishi-i/awesome-ChatGPT-repositories/git/trees/0c32776586e4f8c491181b2525dbba07a02af034?recursive=1": {
       "data": {
@@ -262,7 +261,7 @@
       },
       "etag": "\"8cbb064a48c20ecbf49e08939f88529599bb5e287065e41be27cf923206a67bf\""
     },
-    "https://api.github.com/repos/totec448-spec/chat-on-steroids/git/trees/1023c247ace4e314c32f8d5ebcce0523e468e69d?recursive=1": {
+    "https://api.github.com/repos/totec448-spec/chat-on-steroids/git/trees/8d58398a7b22f331ae877bad844918198f7598b5?recursive=1": {
       "data": {
         "manifests": [
           "package.json",
@@ -279,7 +278,7 @@
           "scripts/verify-agent-output.cjs",
           "scripts/verify-background-process-dock.cjs"
         ],
-        "tests": 587,
+        "tests": 591,
         "tests_sample": [
           "docs/superpowers/specs/2026-10-11-app-id-attribution-design.md",
           "docs/superpowers/specs/2026-10-11-tab-group-placement-design.md",
@@ -289,8 +288,8 @@
         ],
         "truncated": false
       },
-      "etag": "\"f9211f3b258e1a2260480e1124a1a3c75abc16cf3935f1a3fa43fedf06d87e08\""
+      "etag": "\"ff5950179d2fa10d33f91a1cce68e27384a672147e8d8ff2c30a114b339ffaf5\""
     }
   },
-  "last_run": "2026-12-13T22:18:18Z"
+  "last_run": "2026-12-14T05:05:58Z"
 }
