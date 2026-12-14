@@ -1319,6 +1319,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5031415:1",
+      "url": "https://devforum.roblox.com/t/animationrig-r6-part-left-arm-looks-like-leftshoulder-but-its-parent-is-middle-expected-torso-skipping-label/5031415",
+      "title": "AnimationRig: R6 part 'Left Arm' looks like LeftShoulder but its parent is 'Middle' (expected 'Torso'); skipping label",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5015402:1",
       "url": "https://devforum.roblox.com/t/bug-report-unable-to-upload-images-and-videos-on-the-mobile-version-of-roblox-devforum/5015402",
       "title": "Bug Report: Unable to Upload Images and Videos on the Mobile Version of Roblox DevForum",
@@ -1352,21 +1366,6 @@
       "published": "2026-12-04",
       "kind": "devforum",
       "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5016804:1",
-      "url": "https://devforum.roblox.com/t/weekly-recap-november-30-december-4-2026/5016804",
-      "title": "Weekly Recap: November 30 - December 4, 2026",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-04",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio",
-        "world and visual design",
         "tools and performance"
       ],
       "score": 5,
@@ -3196,6 +3195,19 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5031432:1",
+      "url": "https://devforum.roblox.com/t/sdf-terrain-emissive-materials-only-glow-at-the-blend-edges-with-other-materials/5031432",
+      "title": "SDF Terrain: Emissive materials only glow at the blend edges with other materials",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -5061,17 +5073,6 @@
       "key": "devforum:5015777:1",
       "url": "https://devforum.roblox.com/t/gfx-leaning-next-to-a-motorcycle-showcase/5015777",
       "title": "Gfx Leaning next to a motorcycle (Showcase)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-04",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5016726:1",
-      "url": "https://devforum.roblox.com/t/add-a-way-to-selectively-disable-gravity-on-parts/5016726",
-      "title": "Add a way to selectively disable gravity on parts",
       "source": "roblox-devforum-latest",
       "published": "2026-12-04",
       "kind": "devforum",

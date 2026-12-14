@@ -1,7 +1,5 @@
 {
   "seen": [
-    "580a4035a58f0c415d9a65f9",
-    "ea9eca9f7a33d691529582dd",
     "6e77e695fa47118b1e39e1fa",
     "ec59c4fa8d335b6ba0110d14",
     "bcdebceb5a2aa84e16680843",
@@ -3999,7 +3997,9 @@
     "5d1115c72a29b48ea0865e26",
     "22ffe8e68e083372863f2e35",
     "940d419d0e616717c823dce4",
-    "63168834f976e14ff1e49315"
+    "63168834f976e14ff1e49315",
+    "655e1162ebaedda72a281139",
+    "745b308730a31abeba3a0ed4"
   ],
   "items": [
     {
@@ -4049,6 +4049,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/optimising-extreme-amounts-of-textures-40000/5031285.rss",
       "id": "8c06287a12f1755c866e5a35"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "AnimationRig: R6 part 'Left Arm' looks like LeftShoulder but its parent is 'Middle' (expected 'Torso'); skipping label",
+      "url": "https://devforum.roblox.com/t/animationrig-r6-part-left-arm-looks-like-leftshoulder-but-its-parent-is-middle-expected-torso-skipping-label/5031415",
+      "published": "2026-12-14",
+      "excerpt": "Summary: The AnimationRig “skipping label” warning for custom R6 rigs has returned in the latest Studio version ( 0.750.0.7502041 ). This appears to be a regression of a previously resolved bug ( Original Thread ). Exact Output Warnings: text AnimationRig: part 'Left Arm' looks like LeftShoulder but",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/animationrig-r6-part-left-arm-looks-like-leftshoulder-but-its-parent-is-middle-expected-torso-skipping-label/5031415.rss",
+      "id": "745b308730a31abeba3a0ed4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "SDF Terrain: Emissive materials only glow at the blend edges with other materials",
+      "url": "https://devforum.roblox.com/t/sdf-terrain-emissive-materials-only-glow-at-the-blend-edges-with-other-materials/5031432",
+      "published": "2026-12-14",
+      "excerpt": "Hello. I’ve started playing around with the new terrain system and was trying to see if you could make emissive terrain details using the new system, but it seems to be a little broken. No emissive effect appears on the majority of the terrain detail, but it does appear on the very edges, where it b",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/sdf-terrain-emissive-materials-only-glow-at-the-blend-edges-with-other-materials/5031432.rss",
+      "id": "655e1162ebaedda72a281139"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11156,30 +11180,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/%E2%80%A2-creator-rewards-audience-expansion-earnings-wiping-to-0-both-recent-and-8-month-old-payouts/5015991.rss",
       "id": "cdd9f0f051cb5b753b80d7d2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Add a way to selectively disable gravity on parts",
-      "url": "https://devforum.roblox.com/t/add-a-way-to-selectively-disable-gravity-on-parts/5016726",
-      "published": "2026-12-04",
-      "excerpt": "As a Roblox developer, it is currently too hard to make specific parts float while the rest fall as expected. Now you might say, just apply a VectorForce that counteracts it, I would do this except for the fact that due to rounding errors, the part will always be slightly rising or falling, without ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/add-a-way-to-selectively-disable-gravity-on-parts/5016726.rss",
-      "id": "c2a5d673da57840dbddb5fa9"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Weekly Recap: November 30 - December 4, 2026",
-      "url": "https://devforum.roblox.com/t/weekly-recap-november-30-december-4-2026/5016804",
-      "published": "2026-12-04",
-      "excerpt": "Key Takeaways This week, Web Play Public Beta began rolling out globally, while new Studio betas for Fitting Maps, AnimatedImage, the Next Generation Physics Solver, and particle effects expanded creator testing. Terrain Early Access added Signed Distance Fields, Virtual Texturing, and Projected Dec",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/weekly-recap-november-30-december-4-2026/5016804.rss",
-      "id": "c1feb9e9d50a0b58295a3c17"
     }
   ]
 }
