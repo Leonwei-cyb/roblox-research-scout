@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-14T11:16:08Z (local, ok)
+- Last run: 2026-12-14T14:55:30Z (schedule, partial)
 - Repos tracked: 390; adopt 0, needs-test 240, reject 150
 - Actionable backlog: 224
-- Feed health: ok 38
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​1470dab, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/840fce2ae72d5d78083e5ca30dfe90cf2037fbe9)
   - Pin IAPro-Community/Orquestrador-Maestro@​840fce2, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: open-mercato/cezar #2821 Implement: GitLab automation events \(MR merged/closed, issue and MR labeled\) — follow-up to \#1226
-- Issue updated: open-mercato/cezar #1109 MCP server so agents outside cezar can drive it: 'cezar mcp' over stdio, then an opt-in /api/v1/mcp
-- Issue updated: open-mercato/cezar #1487 Feat: queue a message to a running workflow while a check step runs, instead of 409 session closed
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- Issue updated: obra/superpowers #2797 \[Skill Proposal\]: architecture-simplifier — first-principles architecture review & de-complexing ski
-- New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #13122 Changing link or notice settings can hide a streaming reply or live tool output
-- New candidate: OpenHands/OpenHands (reject)
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- New candidate: openai/codex (reject)
-- New candidate: creosB/AI-Side-Panel-Extension (reject)
-- New candidate: Robbings/chatgpt-graph-navigator (reject)
-- New candidate: keyonzeng/prompt\_ark (reject)
-- New candidate: ollama/ollama (reject)
-- New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
-- Release: totec448-spec/chat-on-steroids v2.1.59 to v2.1.60
-- Issue updated: totec448-spec/chat-on-steroids #2303 \[2.1.55\]\[Windows\] Renderer consumes over 9 GB of private memory after \~20 hours
-- Issue updated: totec448-spec/chat-on-steroids #2514 \[2.1.59\]\[Windows\] Repeated request attribution warnings and 20-second identity-resolution delays
-- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
-- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
-- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
-- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
-- Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
-- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
-- Release: midasmatterhorn/artcraft-skills v1.0.6 to v3.2.1
-- Release: oil-oil/oil-ui v0.33.4 to v0.36.0
-- Issue updated: oil-oil/oil-ui #43 python PySide6 设计界面支持
-- Issue updated: openartifactsai/open-artifacts #157 \[Bug\] 6-tab HTTP/1.1 stall on plain-HTTP LAN origins \(EventSource sharing bypassed without navigator
-- Issue updated: openartifactsai/open-artifacts #155 Agent 无法把已有的 artifact 放进站点的资料库文件夹
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
