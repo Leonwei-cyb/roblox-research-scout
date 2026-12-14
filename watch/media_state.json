@@ -1,8 +1,5 @@
 {
   "seen": [
-    "0b0917925d0e03963b032843",
-    "9e6c4e062a6eb0d17bf36bcf",
-    "08a534a5e0f5fa05fb1e908b",
     "9b008f64a76787b209c6a825",
     "5303427b59bb3dc01f1c23f1",
     "65b6c14bfb11954f45807e7e",
@@ -3999,7 +3996,10 @@
     "1c3ae8cac190c86219b816eb",
     "af13a584cb8353fd15182095",
     "724a3ae4e7736350f7555399",
-    "262be1cb2ba70327232e26d2"
+    "262be1cb2ba70327232e26d2",
+    "0981578995b8715ec8e5a365",
+    "eaf23e1c6ac34bdcd47491d6",
+    "f50699470e08378ade834faa"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/friends-endpoints-url/5031261.rss",
       "id": "fcf348a98ee8b6bb53cb223f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Locked account stuck at liveness verification retry limit, Continue does nothing (also blocks publishing for the group it owns)",
+      "url": "https://devforum.roblox.com/t/locked-account-stuck-at-liveness-verification-retry-limit-continue-does-nothing-also-blocks-publishing-for-the-group-it-owns/5031570",
+      "published": "2026-12-14",
+      "excerpt": "My account tommy238 was locked on December 8, 2026 for “suspicious activity.” The lock screen asked me to complete a liveness (face) verification . It failed once, and now the lock screen says I reached the retry limit . Pressing Continue does nothing, so there is no way to unlock the account. It ha",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/locked-account-stuck-at-liveness-verification-retry-limit-continue-does-nothing-also-blocks-publishing-for-the-group-it-owns/5031570.rss",
+      "id": "eaf23e1c6ac34bdcd47491d6"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4169,6 +4181,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/for-hire-arseni-roblox-game-designer-scripter-ai-assisted-prototyper-design-%C2%B7-qa-%C2%B7-liveops/5031526.rss",
       "id": "1c3ae8cac190c86219b816eb"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Looking for a feedback on my first starter game in Roblox: Tiny-Planet-Survival",
+      "url": "https://devforum.roblox.com/t/looking-for-a-feedback-on-my-first-starter-game-in-roblox-tiny-planet-survival/5031593",
+      "published": "2026-12-14",
+      "excerpt": "**Hi! ** First, let me introduce myself… I have been a professional developer for many, many years, but this is my first jump into Roblox. Maybe, I’m the oldest here, but I like to be in a game sometimes. I would like you to take a look at my game and offer some recommendations for improvement or po",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/looking-for-a-feedback-on-my-first-starter-game-in-roblox-tiny-planet-survival/5031593.rss",
+      "id": "0981578995b8715ec8e5a365"
     },
     {
       "source": "roblox-devforum-latest",
@@ -5667,6 +5691,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5027256.rss",
       "id": "f60b70de5b10d82452a08e92"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "All today with admins in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lS1h5azJHWHE4VHREOHlHaUtfb3BPVVBpcTRpXzB5VFdmT1U5Y3VXc0ttX1JOZXRSQkVnZjRfVWpCbDNGczJyb2l6MWN4ZkZaYWxDOGFR?oc=5",
+      "published": "2026-12-11",
+      "excerpt": "All today with admins in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "f50699470e08378ade834faa"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11144,42 +11180,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/create-new-experience-button-doesnt-work/5015108.rss",
       "id": "f9abfb414c0ce6661ad51718"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Every update to my Creator Store plugin gets moderated and taken off sale until I appeal",
-      "url": "https://devforum.roblox.com/t/every-update-to-my-creator-store-plugin-gets-moderated-and-taken-off-sale-until-i-appeal/5016746",
-      "published": "2026-12-04",
-      "excerpt": "My plugin, Code, is a script editor for Studio, published on the Creator Store. Since late November, every time I publish an update, automatic moderation removes the plugin and takes it off sale. The only way to get it back is to send an appeal, and every appeal so far has been accepted. So the same",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/every-update-to-my-creator-store-plugin-gets-moderated-and-taken-off-sale-until-i-appeal/5016746.rss",
-      "id": "e539615afc782439495abcc7"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Today with admins in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KS1dZX0ZIeUVtendWMm9zT19mRUpnQTNneTBBWW5TcXNWWU5iTTAtQkhJMmZmaVhCZjZ5eU9qODhCMmNoUG41M2ExSk1HZlFWbjRYNG1R?oc=5",
-      "published": "2026-12-04",
-      "excerpt": "Today with admins in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "de0fc23cc34d254c8b49c0a9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Bug Report: Unable to Upload Images and Videos on the Mobile Version of Roblox DevForum",
-      "url": "https://devforum.roblox.com/t/bug-report-unable-to-upload-images-and-videos-on-the-mobile-version-of-roblox-devforum/5015402",
-      "published": "2026-12-04",
-      "excerpt": "Description: When using the mobile version of the Roblox DevForum website, I am unable to upload files, images, or videos. This issue occurs in both situations: When replying to or commenting on other users’ posts. When creating a new topic or discussion. The upload functionality does not work as ex",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/bug-report-unable-to-upload-images-and-videos-on-the-mobile-version-of-roblox-devforum/5015402.rss",
-      "id": "dc7228317f5ccbdae888c49f"
     }
   ]
 }
