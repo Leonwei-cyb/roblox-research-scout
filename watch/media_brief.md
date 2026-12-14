@@ -5,18 +5,21 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Steal An Egg
+
+- **[For our players with ben in my game Steal an Egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82YXhHb01La3dWX3IxdlAySlRJMERMbktHUUxTVzQxcTFiWGFadnpCZlh5MUNDamMwMk5oUWVDRzhKR2MtaDQtZk5VbEk1TFdIV3E1RndR?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-12
+  - Feed excerpt: For our players with ben in my game Steal an Egg #roblox #robloxfyp #stealanegg Instagram
+- **[I added New Divine into Steal An egg #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fZHdWbUhyRGlEd2NwcWtjb2JfcXFSQ0Zia3M1WmtNZ0JJQWZfT01XSGNSUHBlY0EwVlh2SU9haFNsTDdvWjFMbGIwbEUwa1N6V2JLYU1B?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-14
+  - Feed excerpt: I added New Divine into Steal An egg #roblox #stealanegg Instagram
+
 ## Roblox Updates
 
-- **[How can I improve player retention and the overall experience of my downhill racing game?](https://devforum.roblox.com/t/how-can-i-improve-player-retention-and-the-overall-experience-of-my-downhill-racing-game/5032256)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: Hello everyone! I’ve been developing a game called Downhill Rush , a fast-paced downhill cart racing game where players compete against other players and AI racers, navigate procedurally generated environments, use weapons, avoid obstacles 
-- **[Pre-Roll Ads: A New Way to Earn on Roblox](https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: Key Takeaways Short pre-roll video ads, skippable after 5 seconds, begin rolling out on December 15 to a small percentage of mobile users in free-to-play games — excluding Paid Access games and Roblox Plus subscribers. You earn a 70% revenu
-- **[Pre-Roll Ads: A New Way to Earn on Roblox](https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249)** · Roblox updates category (availability may vary) · 2026-12-14
-  - Feed excerpt: Key Takeaways Short pre-roll video ads, skippable after 5 seconds, begin rolling out on December 15 to a small percentage of mobile users in free-to-play games — excluding Paid Access games and Roblox Plus subscribers. You earn a 70% revenu
-- **[Farm Charm - Please Try My Game and Share Your Feedback!](https://devforum.roblox.com/t/farm-charm-please-try-my-game-and-share-your-feedback/5032176)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: Hi, I want to ask you to play my game Farm Charm . Tell me your impressions of the game, suggest your ideas for improvements - what to remove, what to add. I’ll read everything and implement a good idea. I’ll be glad to receive any criticis
-- **[Need Help with Game Design for Disaster Game](https://devforum.roblox.com/t/need-help-with-game-design-for-disaster-game/5032271)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: I’ve been working on this one game for a long while, titled Too Many Pancakes: Back For Seconds The whole point of the game is to survive disasters and get wins. Nothing too competitive, and it’s to be played for fun (Mostly on purpose). It
+- **[I think i made the worst game ever](https://devforum.roblox.com/t/i-think-i-made-the-worst-game-ever/5032336)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: pls help from 400 visits i already have 100 dislikes how can i improve Roblox HUG Troll Stairs 🌈 Climb the endless rainbow stairs... if nobody throws you off first! 🌋 Hug other players, carry them around and THROW them into the lava! Reach 
+- **[Roblox shows more robux earned on Safety-Anti-Cheat-Robux Earned tab then what I actually earned](https://devforum.roblox.com/t/roblox-shows-more-robux-earned-on-safety-anti-cheat-robux-earned-tab-then-what-i-actually-earned/5032291)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: I was looking at the stats of my game and when I check the Safety-Anti-Cheat-Robux Earned tab I saw that it said that the game makes around 58k avg robux in the past 28 days but when I checked my mono I only saw around 33k (in game purchase
+- **[\[macOS\] Previous Roblox instance doesn't close when launching another experience from the website](https://devforum.roblox.com/t/macos-previous-roblox-instance-doesnt-close-when-launching-another-experience-from-the-website/5032283)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: When Roblox is already running on my Mac and I launch a different experience from roblox.com , a second Roblox client opens and the previous one stays running. Both Roblox icons show as running in the Dock. Steps to reproduce Join an experi
 
 ---
 
