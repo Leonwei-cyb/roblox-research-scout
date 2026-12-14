@@ -1,6 +1,5 @@
 {
   "seen": [
-    "9293983c2b347a12887bc528",
     "ef27b70b18cdcf236c203be3",
     "88e068e65ca5c9c6d46691dd",
     "91a7c9f8d95c8e32d9562897",
@@ -3999,7 +3998,8 @@
     "6b3979f69906b8ba7703c359",
     "65ff7f899f779d06bbed4c7e",
     "ad3cb5c9d0e20de51a7aeda8",
-    "47a2e2260aad81af504b806f"
+    "47a2e2260aad81af504b806f",
+    "6b8c008cd1813661fdecb9f9"
   ],
   "items": [
     {
@@ -4097,6 +4097,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/limited-items-voided-after-completing-a-trade/5031560.rss",
       "id": "724a3ae4e7736350f7555399"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Textures with \"Pixelated\" ResamplingMode Invisible on Phone",
+      "url": "https://devforum.roblox.com/t/textures-with-pixelated-resamplingmode-invisible-on-phone/5031786",
+      "published": "2026-12-14",
+      "excerpt": "Our game uses 16x16 pixel art textures. We use the Texture instance with ResamplingMode set to Pixelated. On PC it renders with no issue. When playtesting on two separate iOS phones, we discovered that the textures simply do not render. I am unable to verify whether it affects non iOS or console at ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/textures-with-pixelated-resamplingmode-invisible-on-phone/5031786.rss",
+      "id": "6b8c008cd1813661fdecb9f9"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11168,18 +11180,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/terrain-holes-show-up-in-random-places/5016978.rss",
       "id": "0caef915f25bc90bdb640a90"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Studio - Publish Experience window can't be resized and doesn't fit all content",
-      "url": "https://devforum.roblox.com/t/studio-publish-experience-window-cant-be-resized-and-doesnt-fit-all-content/5018465",
-      "published": "2026-12-05",
-      "excerpt": "Description The Publish Experience Window is too small and can not be resized. The contents don’t fit. If there’s a lot of subplaces, you can’t even find them all on the list. Re-production Steps Go to Studio and at the top left go to “Publish As” This will open the Publish Experience Window Expecte",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-publish-experience-window-cant-be-resized-and-doesnt-fit-all-content/5018465.rss",
-      "id": "07292b67dd43bdbf39547d25"
     }
   ]
 }

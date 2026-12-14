@@ -7,8 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Weird padding as once you're scrolling through continue playing and favourite (Android)](https://devforum.roblox.com/t/weird-padding-as-once-youre-scrolling-through-continue-playing-and-favourite-android/5031730)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: As you notice in this video ,the title and the UI buttons overlaps with the mobile status bar as once I’m starting to scrolling 1 post - 1 participant Read full topic
+- **[Textures with "Pixelated" ResamplingMode Invisible on Phone](https://devforum.roblox.com/t/textures-with-pixelated-resamplingmode-invisible-on-phone/5031786)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: Our game uses 16x16 pixel art textures. We use the Texture instance with ResamplingMode set to Pixelated. On PC it renders with no issue. When playtesting on two separate iOS phones, we discovered that the textures simply do not render. I a
 
 ---
 
