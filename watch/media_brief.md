@@ -7,10 +7,13 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[AnimationRig: R6 part 'Left Arm' looks like LeftShoulder but its parent is 'Middle' (expected 'Torso'); skipping label](https://devforum.roblox.com/t/animationrig-r6-part-left-arm-looks-like-leftshoulder-but-its-parent-is-middle-expected-torso-skipping-label/5031415)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: Summary: The AnimationRig “skipping label” warning for custom R6 rigs has returned in the latest Studio version ( 0.750.0.7502041 ). This appears to be a regression of a previously resolved bug ( Original Thread ). Exact Output Warnings: te
-- **[SDF Terrain: Emissive materials only glow at the blend edges with other materials](https://devforum.roblox.com/t/sdf-terrain-emissive-materials-only-glow-at-the-blend-edges-with-other-materials/5031432)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: Hello. I’ve started playing around with the new terrain system and was trying to see if you could make emissive terrain details using the new system, but it seems to be a little broken. No emissive effect appears on the majority of the terr
+- **[Six-way lighting for ParticleEmitter flipbooks](https://devforum.roblox.com/t/six-way-lighting-for-particleemitter-flipbooks/5031488)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: Rewritten with Markdown As a Roblox developer, it is currently too hard to make smoke particles that react to the scene’s lighting. The problem Flipbook smoke has its lighting baked into the texture. A puff rendered with light from the uppe
+
+## Workflows
+
+- **[Epic Games Officially Releases Unreal Engine 5.9 - Inven Global](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmlxemJxY0p3c2YtZkIyWndmMkFRXzRNd2o0QllyXzhKaENSYTlGOTcyYko5U21Gb19CQlRHZWlqUHo4alR6MFZiZE1KUTczY3pDS3lXNWVWTVMwQWxMRF8xQ09MSFMxRms4QnVCQkRDS2ZRX2wwOE9WaG9lWDFERjg3bXZxTHhJUEdkdE1WWW82UWJW?oc=5)** · Google News indexed: Claude Code Roblox automation workflow game agent when:7d · 2026-12-14
+  - Feed excerpt: Epic Games Officially Releases Unreal Engine 5.9 Inven Global
 
 ---
 

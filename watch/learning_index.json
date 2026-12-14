@@ -717,20 +717,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5015409:1",
-      "url": "https://devforum.roblox.com/t/feedback-survive-until-dawn-a-12-minute-auto-battler-is-the-first-60-seconds-clear/5015409",
-      "title": "[Feedback] Survive Until Dawn - a 12-minute auto-battler. Is the first 60 seconds clear?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-04",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5015629:1",
       "url": "https://devforum.roblox.com/t/open-neobytes-building-modeling-commission/5015629",
       "title": "[OPEN] NeoByte's Building & Modeling Commission",
@@ -1341,19 +1327,6 @@
       "kind": "devforum",
       "signals": [
         "first-session and mobile"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5015991:1",
-      "url": "https://devforum.roblox.com/t/%E2%80%A2-creator-rewards-audience-expansion-earnings-wiping-to-0-both-recent-and-8-month-old-payouts/5015991",
-      "title": "• Creator Rewards Audience Expansion earnings wiping to 0 (both recent and 8-month-old payouts)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-04",
-      "kind": "devforum",
-      "signals": [
-        "economy and income"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3203,6 +3176,19 @@
       "key": "devforum:5031432:1",
       "url": "https://devforum.roblox.com/t/sdf-terrain-emissive-materials-only-glow-at-the-blend-edges-with-other-materials/5031432",
       "title": "SDF Terrain: Emissive materials only glow at the blend edges with other materials",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5031488:1",
+      "url": "https://devforum.roblox.com/t/six-way-lighting-for-particleemitter-flipbooks/5031488",
+      "title": "Six-way lighting for ParticleEmitter flipbooks",
       "source": "roblox-devforum-latest",
       "published": "2026-12-14",
       "kind": "devforum",
@@ -7451,6 +7437,17 @@
       "signals": [
         "building and purchases"
       ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMilAFBVV95cUxNVmlxemJxY0p3c2YtZkIyWndmMkFRXzRNd2o0QllyXzhKaENSYTlGOTcyYko5U21Gb19CQlRHZWlqUHo4alR6MFZiZE1KUTczY3pDS3lXNWVWTVMwQWxMRF8xQ09MSFMxRms4QnVCQkRDS2ZRX2wwOE9WaG9lWDFERjg3bXZxTHhJUEdkdE1WWW82UWJW",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmlxemJxY0p3c2YtZkIyWndmMkFRXzRNd2o0QllyXzhKaENSYTlGOTcyYko5U21Gb19CQlRHZWlqUHo4alR6MFZiZE1KUTczY3pDS3lXNWVWTVMwQWxMRF8xQ09MSFMxRms4QnVCQkRDS2ZRX2wwOE9WaG9lWDFERjg3bXZxTHhJUEdkdE1WWW82UWJW?oc=5",
+      "title": "Epic Games Officially Releases Unreal Engine 5.9 - Inven Global",
+      "source": "automation",
+      "published": "2026-12-14",
+      "kind": "index-only",
+      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     }

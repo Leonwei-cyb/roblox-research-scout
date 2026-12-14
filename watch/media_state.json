@@ -1,7 +1,5 @@
 {
   "seen": [
-    "6e77e695fa47118b1e39e1fa",
-    "ec59c4fa8d335b6ba0110d14",
     "bcdebceb5a2aa84e16680843",
     "60fcd80189cc53cf6d6311db",
     "bd264933e5dde339ccfe2460",
@@ -3999,7 +3997,9 @@
     "940d419d0e616717c823dce4",
     "63168834f976e14ff1e49315",
     "655e1162ebaedda72a281139",
-    "745b308730a31abeba3a0ed4"
+    "745b308730a31abeba3a0ed4",
+    "53c8e2a48cfab1065c40f579",
+    "2c96d00a6d8def3cf801387b"
   ],
   "items": [
     {
@@ -4097,6 +4097,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/are-these-game-stats-saveable/5031206.rss",
       "id": "562271edcfe4ede0155efc7f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Six-way lighting for ParticleEmitter flipbooks",
+      "url": "https://devforum.roblox.com/t/six-way-lighting-for-particleemitter-flipbooks/5031488",
+      "published": "2026-12-14",
+      "excerpt": "Rewritten with Markdown As a Roblox developer, it is currently too hard to make smoke particles that react to the scene’s lighting. The problem Flipbook smoke has its lighting baked into the texture. A puff rendered with light from the upper left stays lit from the upper left wherever the sun is and",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/six-way-lighting-for-particleemitter-flipbooks/5031488.rss",
+      "id": "53c8e2a48cfab1065c40f579"
+    },
+    {
+      "source": "automation",
+      "label": "Google News indexed: Claude Code Roblox automation workflow game agent when:7d",
+      "category": "workflows",
+      "title": "Epic Games Officially Releases Unreal Engine 5.9 - Inven Global",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmlxemJxY0p3c2YtZkIyWndmMkFRXzRNd2o0QllyXzhKaENSYTlGOTcyYko5U21Gb19CQlRHZWlqUHo4alR6MFZiZE1KUTczY3pDS3lXNWVWTVMwQWxMRF8xQ09MSFMxRms4QnVCQkRDS2ZRX2wwOE9WaG9lWDFERjg3bXZxTHhJUEdkdE1WWW82UWJW?oc=5",
+      "published": "2026-12-14",
+      "excerpt": "Epic Games Officially Releases Unreal Engine 5.9 Inven Global",
+      "creator": "",
+      "publisher": "https://www.invenglobal.com",
+      "id": "2c96d00a6d8def3cf801387b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11156,30 +11180,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/open-neobytes-building-modeling-commission/5015629.rss",
       "id": "d827c43621bfce48a890d6e2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Feedback] Survive Until Dawn - a 12-minute auto-battler. Is the first 60 seconds clear?",
-      "url": "https://devforum.roblox.com/t/feedback-survive-until-dawn-a-12-minute-auto-battler-is-the-first-60-seconds-clear/5015409",
-      "published": "2026-12-04",
-      "excerpt": "Hi! I’ve been working on a small survival / auto-battler experience and I’d really like some outside eyes on it, especially on the first minute. Survive Until Dawn - Survive Until Dawn | Play on Roblox What it is: Night falls and you have 12 minutes until dawn. Your hero attacks on its own - you onl",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-survive-until-dawn-a-12-minute-auto-battler-is-the-first-60-seconds-clear/5015409.rss",
-      "id": "d62db64cd19a27467ca84537"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "• Creator Rewards Audience Expansion earnings wiping to 0 (both recent and 8-month-old payouts)",
-      "url": "https://devforum.roblox.com/t/%E2%80%A2-creator-rewards-audience-expansion-earnings-wiping-to-0-both-recent-and-8-month-old-payouts/5015991",
-      "published": "2026-12-04",
-      "excerpt": "My Creator Rewards Audience Expansion earnings are repeatedly wiping down to 0 or disappearing completely on my Creator Hub dashboard. This is happening to both brand-new daily entries and older payouts from 8 months ago (which are well past the 60-day validation period). Examples / Dates: Recent Dr",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/%E2%80%A2-creator-rewards-audience-expansion-earnings-wiping-to-0-both-recent-and-8-month-old-payouts/5015991.rss",
-      "id": "cdd9f0f051cb5b753b80d7d2"
     }
   ]
 }
