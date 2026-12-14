@@ -5,15 +5,12 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[How to Connect Claude AI to Roblox Studio to do AI Roblox Games - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zb0E1c3FmQzFEOGJIQ2x4ckgtVHhSU0hYWmJ6TDZTdmRlLW5rMDY3OWZ0Ukd1aGN5cE9sSFF1RkJST20tMWpEWk9aNU1tOVZFVkR2U0Zn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-07
-  - Feed excerpt: How to Connect Claude AI to Roblox Studio to do AI Roblox Games YouTube
-
 ## Roblox Updates
 
-- **[\[FOR HIRE\] Arseni \| Roblox Game Designer, Scripter & AI-Assisted Prototyper \| Design · QA · LiveOps](https://devforum.roblox.com/t/for-hire-arseni-roblox-game-designer-scripter-ai-assisted-prototyper-design-%C2%B7-qa-%C2%B7-liveops/5031526)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: About me Hi! I’m Arseni, a game designer and rapid prototyper from Belarus (UTC+3). I design Roblox games, script in Luau, and build playable prototypes fast with AI coding agents (Claude Code, Codex): I write the spec, split it into tasks,
+- **[Limited Items Voided After Completing a Trade](https://devforum.roblox.com/t/limited-items-voided-after-completing-a-trade/5031560)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: Hi, today I received a trade from another user. After accepting it, several items that weren’t included in the trade were forcefully hidden from my inventory and could no longer be traded with other players. Their item pages would still sho
+- **[Right arm on character twists and snaps abnormally when IKControl is active on it](https://devforum.roblox.com/t/right-arm-on-character-twists-and-snaps-abnormally-when-ikcontrol-is-active-on-it/5031554)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: I can’t really find the exact issue here, the title only describes my observations to the right arm in more details what i observed is that when my ik control is active on my character’s right arm, it twists and snaps them abnormally, even 
 
 ---
 
