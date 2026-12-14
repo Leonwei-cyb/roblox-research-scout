@@ -1,9 +1,5 @@
 {
   "seen": [
-    "7aeebda782d230d8c402947c",
-    "a0c1cba770bc19c853b53951",
-    "49f649e92240e8520c30a02a",
-    "7de4a09f8d5308b980bbe8d2",
     "580a4035a58f0c415d9a65f9",
     "ea9eca9f7a33d691529582dd",
     "6e77e695fa47118b1e39e1fa",
@@ -3999,7 +3995,11 @@
     "587d257a7650f19a131dc888",
     "ba815529a013aae9ebdaa538",
     "7a1a9b39a378e86776a2c0f0",
-    "a74b3016c5ca25fc4b23cb74"
+    "a74b3016c5ca25fc4b23cb74",
+    "5d1115c72a29b48ea0865e26",
+    "22ffe8e68e083372863f2e35",
+    "940d419d0e616717c823dce4",
+    "63168834f976e14ff1e49315"
   ],
   "items": [
     {
@@ -4054,6 +4054,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Users who previously disabled trades while subscribed to Roblox Plus are currently unable to turn them back on after subscription expires",
+      "url": "https://devforum.roblox.com/t/users-who-previously-disabled-trades-while-subscribed-to-roblox-plus-are-currently-unable-to-turn-them-back-on-after-subscription-expires/5031354",
+      "published": "2026-12-14",
+      "excerpt": "I noticed on my other account (VAC0) that users who previously had Roblox Premium or Roblox Plus, and set their trade privacy to “Nobody” are unable to change it back after their subscription expires. This means they cannot take advantage of the 2 free trades per month promotion, as the setting to a",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/users-who-previously-disabled-trades-while-subscribed-to-roblox-plus-are-currently-unable-to-turn-them-back-on-after-subscription-expires/5031354.rss",
+      "id": "5d1115c72a29b48ea0865e26"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Are these game stats saveable?",
       "url": "https://devforum.roblox.com/t/are-these-game-stats-saveable/5031206",
       "published": "2026-12-14",
@@ -4061,6 +4073,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/are-these-game-stats-saveable/5031206.rss",
       "id": "562271edcfe4ede0155efc7f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Huge CCU drop after Thumbnail Changes",
+      "url": "https://devforum.roblox.com/t/huge-ccu-drop-after-thumbnail-changes/5031352",
+      "published": "2026-12-14",
+      "excerpt": "Hi everyone, My game got picked up by Home recommendations around Dec 10–12 and was stable at 300–500 CCU (lowest point around 200). On Dec 13, during that wave, I added 3 new thumbnails next to my best one. Within about 30 minutes my CCU dropped by roughly 50% (300 → 155). The next day it climbed b",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/huge-ccu-drop-after-thumbnail-changes/5031352.rss",
+      "id": "22ffe8e68e083372863f2e35"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4397,6 +4421,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/new-flag-editor-issue-identified-with-fix-flagsearch-using-searchinput-is-not-using-usebindable-causing-search-bar-to-lag-when-typing-fast/5030860.rss",
       "id": "6339e754e0c45e848cb64c1e"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How to Make Roblox Game Thumbnails With AI (Free Skill) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKd0dvOW5lREh1TmRXYnV5QlRDVmV5a1ZGRktZa25ya0YxUHJOVlc4MHVUUW8yR204X3FiNFBNSzdhTkNZQzR5RUxYQk9mZzRrRnpOUnd3?oc=5",
+      "published": "2026-12-13",
+      "excerpt": "How to Make Roblox Game Thumbnails With AI (Free Skill) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "63168834f976e14ff1e49315"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11144,42 +11180,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/weekly-recap-november-30-december-4-2026/5016804.rss",
       "id": "c1feb9e9d50a0b58295a3c17"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How to Make a Roblox Game with AI: I Built Mine in 5 Minutes (Full Tutorial) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsUldfUzRNMUlRMmlmQzZMcjJTQmVnOGZXSTgyX1R0RlVsY3JnWTJIVXYyOUg1WjhJQUJ4SlpCT0JGX3AwNHZKYk9HUW5kOWttNXRVVWRn?oc=5",
-      "published": "2026-12-04",
-      "excerpt": "How to Make a Roblox Game with AI: I Built Mine in 5 Minutes (Full Tutorial) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "be18f0cd637ab1be2d7b291c"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "The best admins in Roblox of Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpMGQ5TW1NZDU3U0U0UGQzbHV2Yzc4U21oYUw5bi14NGJJR3hBQXJFeThETkRFVS1QS3dHYXpJZjAtTnVBRnpyS3BtYVZCLU5MUDVQSHZB?oc=5",
-      "published": "2026-12-04",
-      "excerpt": "The best admins in Roblox of Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "bc5ec6db3935421678c695e2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[CLOSED] Sezei | Scripter/UI Designer",
-      "url": "https://devforum.roblox.com/t/closed-sezei-scripterui-designer/5016596",
-      "published": "2026-12-04",
-      "excerpt": "This is a direct rewrite of the Talent Hub profiles I had set up for both my main account ( @Sezei ) as well as the alternative account I used in the past for separating my development work ( @BunNamedKat )! Bio Hi! I’m Sezei, I’m 24 and I script/do UIs. I have a personal preference for ROFNF games,",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/closed-sezei-scripterui-designer/5016596.rss",
-      "id": "bab7d9f815de22915d6d3a24"
     }
   ]
 }
