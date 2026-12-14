@@ -4,24 +4,24 @@
     "calls": {
       "graphql": 7,
       "rest": 44,
-      "rest_not_modified": 10
+      "rest_not_modified": 11
     },
     "rate": {
       "code_search": {
         "remaining": 7,
-        "reset_at": "2026-12-14T05:06:03Z"
+        "reset_at": "2026-12-14T11:16:08Z"
       },
       "core": {
         "remaining": 4962,
-        "reset_at": "2026-12-14T06:03:17Z"
+        "reset_at": "2026-12-14T12:13:06Z"
       },
       "graphql": {
-        "remaining": 4993,
-        "reset_at": "2026-12-14T06:05:09Z"
+        "remaining": 4985,
+        "reset_at": "2026-12-14T12:03:24Z"
       },
       "search": {
-        "remaining": 23,
-        "reset_at": "2026-12-14T05:05:54Z"
+        "remaining": 17,
+        "reset_at": "2026-12-14T11:15:48Z"
       }
     }
   },
@@ -106,21 +106,21 @@
     {
       "repo": "IAPro-Community/Orquestrador-Maestro",
       "score": 100,
-      "sha": "e91f67d76079ae53f1348b6c4fef76b2183f1fea",
+      "sha": "840fce2ae72d5d78083e5ca30dfe90cf2037fbe9",
       "suggested_owner": "Wheel",
-      "task": "Pin IAPro-Community/Orquestrador-Maestro@e91f67d, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir (no installs on the Mac), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs (Hub PR #74 Bridge, #75 Wheel)."
+      "task": "Pin IAPro-Community/Orquestrador-Maestro@840fce2, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir (no installs on the Mac), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs (Hub PR #74 Bridge, #75 Wheel)."
     }
   ],
   "counts": {
-    "actionable_backlog": 223,
+    "actionable_backlog": 224,
     "adopt": 0,
-    "events_this_run": 73,
-    "needs_test": 239,
+    "events_this_run": 75,
+    "needs_test": 240,
     "new_candidates_this_run": 30,
-    "new_releases_this_run": 10,
+    "new_releases_this_run": 12,
     "records": 600,
-    "reject": 152,
-    "repos_tracked": 391,
+    "reject": 150,
+    "repos_tracked": 390,
     "updated_issues_this_run": 33
   },
   "feed_health": {
@@ -385,10 +385,10 @@
     "stale_after_hours": 13
   },
   "last_run": {
-    "finished_at": "2026-12-14T05:05:58Z",
+    "finished_at": "2026-12-14T11:16:08Z",
     "outcome": "ok",
     "run_url": "",
-    "started_at": "2026-12-14T05:04:29Z",
+    "started_at": "2026-12-14T11:14:31Z",
     "trigger": "local"
   },
   "schema": 1
