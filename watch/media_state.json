@@ -1,6 +1,5 @@
 {
   "seen": [
-    "0d2a0ec0d33b88d5e9e12f5f",
     "3094b40e9c7da64be8853b54",
     "101e5b4277a2db383720ea73",
     "5061ea65d7f5fb1a7586a2c4",
@@ -3999,7 +3998,8 @@
     "6b8c008cd1813661fdecb9f9",
     "2d1590067fcaa875ab899d41",
     "42d39a32674624e31f7d5306",
-    "5aa5ad539248e071e7b7694e"
+    "5aa5ad539248e071e7b7694e",
+    "52ddd82c757c5fba29fe38b3"
   ],
   "items": [
     {
@@ -4181,6 +4181,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/six-way-lighting-for-particleemitter-flipbooks/5031488.rss",
       "id": "53c8e2a48cfab1065c40f579"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Reduce excessive whitespace on the studio start page",
+      "url": "https://devforum.roblox.com/t/reduce-excessive-whitespace-on-the-studio-start-page/5031928",
+      "published": "2026-12-14",
+      "excerpt": "As a Roblox developer, I feel like Roblox Studio UI has way too much artificial whitespace, which leaves less room for the content I actually need. Let me explain with an example from this 4 panels (there used to be 5 when File Plugins and Help were separated from the window title). Panel #3 is desi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/reduce-excessive-whitespace-on-the-studio-start-page/5031928.rss",
+      "id": "52ddd82c757c5fba29fe38b3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11168,18 +11180,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/allow-forum-all-forum-members-to-post-in-collaborations-tab/5018022.rss",
       "id": "1b15ac0265b993ad0e50a4db"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Next best realistic tycoon game?",
-      "url": "https://devforum.roblox.com/t/next-best-realistic-tycoon-game/5017266",
-      "published": "2026-12-05",
-      "excerpt": "Ski Resort Tycoon - The next best tycoon game. Welcome to Ski Resort Tycoon’s first devlog! Over the next 3 weeks Im hoping to turn this game into one of the highest quality tycoon games on Roblox. Development So Far Currently the devs and I are working on building the UI aspects for the main gamepl",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/next-best-realistic-tycoon-game/5017266.rss",
-      "id": "17c918eb51d1191d8a73bc92"
     }
   ]
 }
