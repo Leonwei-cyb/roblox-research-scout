@@ -2,6 +2,7 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — mlxrunner: QSA fused Metal kernels for Qwen4 and 3.8 flash next sparse attention (#20342).
+- **Release:** [anthropics/claude-code](https://github.com/anthropics/claude-code) v2.1.346 → v2.1.347.
+- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — llama.cpp: version bump b13269 (#20489).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

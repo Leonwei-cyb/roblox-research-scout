@@ -322,20 +322,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5019053:1",
-      "url": "https://devforum.roblox.com/t/player-appearing-at-random-locations-on-the-server-but-normal-to-clients/5019053",
-      "title": "Player appearing at random locations on the server, but normal to clients",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5020194:1",
       "url": "https://devforum.roblox.com/t/a-way-to-fill-terrain-with-custom-material-from-script/5020194",
       "title": "A way to fill terrain with custom material from script?",
@@ -629,21 +615,6 @@
         "player feedback and marketing"
       ],
       "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5017485:1",
-      "url": "https://devforum.roblox.com/t/ui-transform-instance/5017485",
-      "title": "UI Transform instance",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "UI and menus",
-        "animation and audio"
-      ],
-      "score": 7,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1337,6 +1308,34 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5032362:1",
+      "url": "https://devforum.roblox.com/t/add-custom-death-effects-and-sounds/5032362",
+      "title": "Add custom death effects and sounds",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "player feedback and marketing"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5032420:1",
+      "url": "https://devforum.roblox.com/t/100%E2%80%93117-ms-client-frame-spikes-during-flight-near-streamed-models-with-readfilemesh-activity-in-slimloaderimplworkerstep/5032420",
+      "title": "100–117 ms client frame spikes during flight near streamed models, with ReadFileMesh activity in SlimLoaderImpl::workerStep",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "genres and successful loops"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5017277:1",
       "url": "https://devforum.roblox.com/t/are-pressed-and-released-events-still-innacurate-with-server-authority/5017277",
       "title": "Are .Pressed and .Released events still innacurate with server authority?",
@@ -1363,19 +1362,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5018001:1",
-      "url": "https://devforum.roblox.com/t/getting-marker-data-of-animations-in-a-simpler-way/5018001",
-      "title": "Getting marker data of animations in a simpler way",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5018631:1",
       "url": "https://devforum.roblox.com/t/styleeditor-better-than-studios-built-in-editor/5018631",
       "title": "StyleEditor+ | Better than Studio's Built-In Editor",
@@ -1384,19 +1370,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5018780:1",
-      "url": "https://devforum.roblox.com/t/stuck-on-maturity-review-for-6-days/5018780",
-      "title": "Stuck on Maturity Review for 6 days",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3245,17 +3218,29 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5016910:1",
-      "url": "https://devforum.roblox.com/t/please-read-this-roblox-has-left-me-sick-broke-and-ignored-5-threads-300-likes-zero-staff-replies/5016910",
-      "title": "[PLEASE READ THIS!] Roblox Has Left Me Sick, Broke and Ignored | 5 Threads, 300+ Likes, ZERO Staff Replies",
+      "key": "devforum:5032394:1",
+      "url": "https://devforum.roblox.com/t/shop-button-does-not-turn-white-during-play-testing/5032394",
+      "title": "Shop button does not turn white during play testing",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
+      "published": "2026-12-14",
       "kind": "devforum",
       "signals": [
-        "genres and successful loops",
+        "UI and menus"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5032397:1",
+      "url": "https://devforum.roblox.com/t/would-love-some-feedback-on-my-game-jump-jump-jump/5032397",
+      "title": "Would love some feedback on my game JUMP JUMP JUMP",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
         "player feedback and marketing"
       ],
-      "score": 4,
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5059,20 +5044,48 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5016985:1",
-      "url": "https://devforum.roblox.com/t/creating-a-1-to-1-recreation-of-the-team-create-ball/5016985",
-      "title": "Creating a 1-to-1 recreation of the team create ball",
+      "key": "devforum:5032359:1",
+      "url": "https://devforum.roblox.com/t/is-emulating-super-mario-inside-roblox-against-the-rules/5032359",
+      "title": "Is emulating Super Mario inside Roblox against the rules?",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
+      "published": "2026-12-14",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5017149:1",
-      "url": "https://devforum.roblox.com/t/assetservicecreatesurfaceappearanceasync-does-not-work-with-any-non-editableimage-content/5017149",
-      "title": "AssetService:CreateSurfaceAppearanceAsync does not work with any non-EditableImage content",
+      "key": "devforum:5032406:1",
+      "url": "https://devforum.roblox.com/t/disable-water-physics/5032406",
+      "title": "Disable Water Physics",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5032426:1",
+      "url": "https://devforum.roblox.com/t/reimport-dialog-should-use-last-imported-by-default/5032426",
+      "title": "Reimport dialog should use \"last imported\" by default",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5016985:1",
+      "url": "https://devforum.roblox.com/t/creating-a-1-to-1-recreation-of-the-team-create-ball/5016985",
+      "title": "Creating a 1-to-1 recreation of the team create ball",
       "source": "roblox-devforum-latest",
       "published": "2026-12-05",
       "kind": "devforum",
@@ -6830,6 +6843,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5032374:1",
+      "url": "https://devforum.roblox.com/t/roblox-support-devex-problem/5032374",
+      "title": "Roblox Support Devex Problem",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -7170,19 +7194,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9VbWxGeXZ5b010cHJ1UkVOUThhUjVRUjFZeXk4YnRfQ0I4aWgxRmp5VEZqaUNaZE1kQjZ4bGZ3a05LbnU2bEFWcE1JT0ZJOEdVQW9QT3dR",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VbWxGeXZ5b010cHJ1UkVOUThhUjVRUjFZeXk4YnRfQ0I4aWgxRmp5VEZqaUNaZE1kQjZ4bGZ3a05LbnU2bEFWcE1JT0ZJOEdVQW9QT3dR?oc=5",
-      "title": "Gunner Bounty really gave me the biggest egg size just for it to be pure trash 💀🥚 Biggest W or biggest L in Steal an Egg?! Drop it below 👇 #stealanegg #roblox #robloxreels #stealaneggupdate #robloxmem",
-      "source": "brock-ig-reels",
-      "published": "2026-12-05",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSjRGNTZjNU03aG5Vd1BaM0VPM242S1lnYWQ3YlIyYUlnR05FMHVfZGFPMmMtZDJfUVdZcmlFeFNfcndaNVU0LWJPS2xKQUZ2SUNQSVJR",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSjRGNTZjNU03aG5Vd1BaM0VPM242S1lnYWQ3YlIyYUlnR05FMHVfZGFPMmMtZDJfUVdZcmlFeFNfcndaNVU0LWJPS2xKQUZ2SUNQSVJR?oc=5",
       "title": "How to Use Claude AI with Roblox Studio (Full Setup Tutorial) - YouTube",
@@ -7366,19 +7377,6 @@
       "published": "2026-12-06",
       "kind": "index-only",
       "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMibEFVX3lxTE1MeEhQa0c4YVp0aFJFZXNNTVN3UVFtQ1NlcENiSm42c0ZvWV9aSEZrS0ExWXdDbzJGRmhpdWE5dHJuX01ZdEkwMTVmN21mRUVOYnpfdEJhd1ZsZjhmd0JRZ1RFRnJMdTBrU3E4YQ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MeEhQa0c4YVp0aFJFZXNNTVN3UVFtQ1NlcENiSm42c0ZvWV9aSEZrS0ExWXdDbzJGRmhpdWE5dHJuX01ZdEkwMTVmN21mRUVOYnpfdEJhd1ZsZjhmd0JRZ1RFRnJMdTBrU3E4YQ?oc=5",
-      "title": "How to use the Admin Keycard in Steal an Egg #Roblox #StealanEgg | admin keycard in steel an egg - TikTok",
-      "source": "brock-tiktok",
-      "published": "2026-12-05",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

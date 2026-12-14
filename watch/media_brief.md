@@ -5,21 +5,24 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Steal An Egg
-
-- **[For our players with ben in my game Steal an Egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82YXhHb01La3dWX3IxdlAySlRJMERMbktHUUxTVzQxcTFiWGFadnpCZlh5MUNDamMwMk5oUWVDRzhKR2MtaDQtZk5VbEk1TFdIV3E1RndR?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-12
-  - Feed excerpt: For our players with ben in my game Steal an Egg #roblox #robloxfyp #stealanegg Instagram
-- **[I added New Divine into Steal An egg #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fZHdWbUhyRGlEd2NwcWtjb2JfcXFSQ0Zia3M1WmtNZ0JJQWZfT01XSGNSUHBlY0EwVlh2SU9haFNsTDdvWjFMbGIwbEUwa1N6V2JLYU1B?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-14
-  - Feed excerpt: I added New Divine into Steal An egg #roblox #stealanegg Instagram
-
 ## Roblox Updates
 
-- **[I think i made the worst game ever](https://devforum.roblox.com/t/i-think-i-made-the-worst-game-ever/5032336)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: pls help from 400 visits i already have 100 dislikes how can i improve Roblox HUG Troll Stairs 🌈 Climb the endless rainbow stairs... if nobody throws you off first! 🌋 Hug other players, carry them around and THROW them into the lava! Reach 
-- **[Roblox shows more robux earned on Safety-Anti-Cheat-Robux Earned tab then what I actually earned](https://devforum.roblox.com/t/roblox-shows-more-robux-earned-on-safety-anti-cheat-robux-earned-tab-then-what-i-actually-earned/5032291)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: I was looking at the stats of my game and when I check the Safety-Anti-Cheat-Robux Earned tab I saw that it said that the game makes around 58k avg robux in the past 28 days but when I checked my mono I only saw around 33k (in game purchase
-- **[\[macOS\] Previous Roblox instance doesn't close when launching another experience from the website](https://devforum.roblox.com/t/macos-previous-roblox-instance-doesnt-close-when-launching-another-experience-from-the-website/5032283)** · Roblox Developer Forum latest · 2026-12-14
-  - Feed excerpt: When Roblox is already running on my Mac and I launch a different experience from roblox.com , a second Roblox client opens and the previous one stays running. Both Roblox icons show as running in the Dock. Steps to reproduce Join an experi
+- **[100–117 ms client frame spikes during flight near streamed models, with ReadFileMesh activity in SlimLoaderImpl::workerStep](https://devforum.roblox.com/t/100%E2%80%93117-ms-client-frame-spikes-during-flight-near-streamed-models-with-readfilemesh-activity-in-slimloaderimplworkerstep/5032420)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: I am developing a superhero training simulator that heavily relies on high-speed movement and flight across multiple islands. During playtesting, I discovered significant intermittent client-side stuttering when travelling through certain r
+- **[Add custom death effects and sounds](https://devforum.roblox.com/t/add-custom-death-effects-and-sounds/5032362)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: Following the recent introduction of spawn effects, I think it’s appropriate for the team to also consider adding custom death effects and sounds*. As a Roblox user, I’m unable to change these properties for my character. Currently, a playe
+- **[Disable Water Physics](https://devforum.roblox.com/t/disable-water-physics/5032406)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: Hello, We would like to know if we could obtain an option relating to disabling certain water physics as needed (for players/characters). The reasons for this being: We did tried this first as suggested in other forum: Humanoid:SetStateEnab
+- **[Is emulating Super Mario inside Roblox against the rules?](https://devforum.roblox.com/t/is-emulating-super-mario-inside-roblox-against-the-rules/5032359)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: If Emulating Super Mario Violates Roblox’s Rules, I Will Permanently Delete the Experience. Hello everyone! I have a question about Roblox’s rules and policies. Is it against Roblox’s Terms of Service or Community Standards to create an emu
+- **[Reimport dialog should use "last imported" by default](https://devforum.roblox.com/t/reimport-dialog-should-use-last-imported-by-default/5032426)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: Why does this fill in studio default instead of last imported for import preset. Now I need to change this box every time it opens. I have to do literally hundreds of these kitbash pieces as I iterate. 1 post - 1 participant Read full topic
+- **[Roblox Support Devex Problem](https://devforum.roblox.com/t/roblox-support-devex-problem/5032374)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: I’ve tried relentlessly and yet Roblox support has been rejecting my support tickets or taking way too much time to reply. I’ve started around five (or more) months ago and yet they still can’t reset my details (I put the wrong ones by acci
+- **[Shop button does not turn white during play testing](https://devforum.roblox.com/t/shop-button-does-not-turn-white-during-play-testing/5032394)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: Visual Aids: 1 post - 1 participant Read full topic
+- **[Would love some feedback on my game JUMP JUMP JUMP](https://devforum.roblox.com/t/would-love-some-feedback-on-my-game-jump-jump-jump/5032397)** · Roblox Developer Forum latest · 2026-12-14
+  - Feed excerpt: Hey guys, Been working on this game for a while now and was wondering if anyone here would like to give it a try. Basically you train to jump higher and higher, eventually going way past our solar system I’m mostly curious how the game feel
 
 ---
 

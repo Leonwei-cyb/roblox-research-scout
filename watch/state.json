@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "be16a12e08db4bac78a9c5674a142dcdc5fc652c",
-      "head_subject": "chore: Update mods/",
+      "head": "cc4456619c7e1019f5005a626481190c1b72a85d",
+      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.346",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "release_tag": "v2.1.347",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "b02e68f02fdd82ac8ec696137a16f712d5a73454",
-      "head_subject": "mlxrunner: QSA fused Metal kernels for Qwen4 and 3.8 flash next sparse attention (#20342)",
+      "head": "49c304e6be2147c017e0e392277e0128dec47355",
+      "head_subject": "llama.cpp: version bump b13269 (#20489)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.22",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
