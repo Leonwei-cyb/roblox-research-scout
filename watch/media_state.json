@@ -1,6 +1,5 @@
 {
   "seen": [
-    "9b008f64a76787b209c6a825",
     "5303427b59bb3dc01f1c23f1",
     "65b6c14bfb11954f45807e7e",
     "faa68a88038b08d63ca2df60",
@@ -3999,7 +3998,8 @@
     "262be1cb2ba70327232e26d2",
     "0981578995b8715ec8e5a365",
     "eaf23e1c6ac34bdcd47491d6",
-    "f50699470e08378ade834faa"
+    "f50699470e08378ade834faa",
+    "391829a3995c992e208888b7"
   ],
   "items": [
     {
@@ -4133,6 +4133,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/six-way-lighting-for-particleemitter-flipbooks/5031488.rss",
       "id": "53c8e2a48cfab1065c40f579"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Significant decline in experience discoverability and potential recommendation eligibility issue",
+      "url": "https://devforum.roblox.com/t/significant-decline-in-experience-discoverability-and-potential-recommendation-eligibility-issue/5031627",
+      "published": "2026-12-14",
+      "excerpt": "I am the owner and developer of Military Warfare Tycoon, an established experience with over 100 million visits that has maintained relatively stable performance since its release in 2017. The experience has suffered a significant decline in player activity and discoverability despite continuous dev",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/significant-decline-in-experience-discoverability-and-potential-recommendation-eligibility-issue/5031627.rss",
+      "id": "391829a3995c992e208888b7"
     },
     {
       "source": "automation",
@@ -11168,18 +11180,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/gfx-leaning-next-to-a-motorcycle-showcase/5015777.rss",
       "id": "f9b42315c9d17ab28e95aaec"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Create New Experience button doesn't work",
-      "url": "https://devforum.roblox.com/t/create-new-experience-button-doesnt-work/5015108",
-      "published": "2026-12-04",
-      "excerpt": "Publishing as and clicking “Create new experience” does not work sometimes, and scrolling down to press it just selects the game under the button. I can fix it myself by pressing it like 8 times and moving it to my second monitor AMD Ryzen 9900x 64GB RTX 5070 Expected behavior The button should prom",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/create-new-experience-button-doesnt-work/5015108.rss",
-      "id": "f9abfb414c0ce6661ad51718"
     }
   ]
 }
