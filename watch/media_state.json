@@ -1,18 +1,5 @@
 {
   "seen": [
-    "214c7a47ee4ee6ce45cc6b79",
-    "d011608604117db335e6b648",
-    "bd1f7d08af5c23299a7c5eaa",
-    "89225e9e933885171642acf4",
-    "7b3a158edfc4b07bea44b987",
-    "e3449aa2e8da565b5672c52d",
-    "c958010408e5db2d094a86ef",
-    "4d87a2f72248cda73dca60c1",
-    "bdc911904548b56199fb24c0",
-    "2ac828b58c8e7f69e9f99b50",
-    "295afa04c6d01364f427e14d",
-    "6e7983c54e7925c9b2ad6a47",
-    "d98296705aadb873bcd23098",
     "53f5e7831a469a852f1c4acf",
     "4a5bbf46db62d9ee358be9c0",
     "b1fb74992113b8288d5e1b38",
@@ -3999,9 +3986,93 @@
     "64082d124352288c38d463ac",
     "9be7651e5b044956c3a8e7ce",
     "774bfac2eeb6509030aa7e64",
-    "df65ea355a88314de4b6d883"
+    "df65ea355a88314de4b6d883",
+    "9e92b0697f1c88e786798d6b",
+    "caba13f6e6f9cc451f7f2668",
+    "2337db5bfffaeb3f54d72140",
+    "6ee2e9e4ed3e174977ce4f6e",
+    "d5582db48889433150021842",
+    "7288dca0a37d270003ea664a",
+    "0810f4c899258938349f952e",
+    "275ee89bd7f95553036e8051",
+    "954cbf7056f4602dee41f065",
+    "c8e96fd4dead4ab1aa9fa62d",
+    "39a7b9c456b3fd4f00de5ca5",
+    "3521beeeee2bfef87bf2591c",
+    "a4ad3075c2bf9f12bedf10de"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Luau Cloud Execution uses the API Key User's beta program channel instead of LIVE (or allowing it to be specified)",
+      "url": "https://devforum.roblox.com/t/luau-cloud-execution-uses-the-api-key-users-beta-program-channel-instead-of-live-or-allowing-it-to-be-specified/5032757",
+      "published": "2026-12-15",
+      "excerpt": "I recently got access to the new Terrain Early Access feature and enabled it on my account. Shortly afterward, I noticed my C# library automatically updated to reflect the API of the zterrainearlyaccess channel: github.com/MaximumADHD/Roblox-File-Format 0.751.423.7510977 committed 05:33AM - 11 Dec 2",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/luau-cloud-execution-uses-the-api-key-users-beta-program-channel-instead-of-live-or-allowing-it-to-be-specified/5032757.rss",
+      "id": "d5582db48889433150021842"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Cannot make games public?",
+      "url": "https://devforum.roblox.com/t/cannot-make-games-public/5032840",
+      "published": "2026-12-15",
+      "excerpt": "I am attempting to make a game public. I cannot not, I check console and it says its 403 Forbidden. This has happened with another game. Expected behavior Game goes public with no problems Page URL: https://create.roblox.com/dashboard/creations/experiences/1---------5/manage-audience A private messa",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/cannot-make-games-public/5032840.rss",
+      "id": "caba13f6e6f9cc451f7f2668"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "Team up fast with Quick Words!",
+      "url": "https://www.youtube.com/watch?v=g6Ldh7QTSOI",
+      "published": "2026-12-15",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "a4ad3075c2bf9f12bedf10de"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Free] Operation SCP — Humanoidless 2D/3D Clothing Rig + First-Person Viewmodel",
+      "url": "https://devforum.roblox.com/t/free-operation-scp-%E2%80%94-humanoidless-2d3d-clothing-rig-first-person-viewmodel/5032865",
+      "published": "2026-12-15",
+      "excerpt": "[Free] Operation SCP — Humanoidless 2D/3D Clothing Rig + First-Person Viewmodel I originally just wanted better characters for my SCP game. I love the recognizable Roblox look, but the usual blocky bodies weren’t what I wanted for Operation SCP. For the kind of first-person game I was building, stif",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/free-operation-scp-%E2%80%94-humanoidless-2d3d-clothing-rig-first-person-viewmodel/5032865.rss",
+      "id": "9e92b0697f1c88e786798d6b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Sudden burst of DataStoreService AccessForbidden errors on live game servers (~69k requests in 1 hour, Dec 14 23:00-00:00 UTC)",
+      "url": "https://devforum.roblox.com/t/sudden-burst-of-datastoreservice-accessforbidden-errors-on-live-game-servers-69k-requests-in-1-hour-dec-14-2300-utc/5032773",
+      "published": "2026-12-15",
+      "excerpt": "For about one hour, our live game servers suddenly started getting AccessForbidden on almost every DataStore API, with no change on our side. It stopped on its own around 00:00 UTC. Timeline (from the Data Stores dashboard, Request count by status): Normal level before: between 3 and 250 AccessForbi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/sudden-burst-of-datastoreservice-accessforbidden-errors-on-live-game-servers-69k-requests-in-1-hour-dec-14-2300-utc/5032773.rss",
+      "id": "6ee2e9e4ed3e174977ce4f6e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio Crashes By Attempting to Change any Instance Property while in VR Cursor Lock Mode",
+      "url": "https://devforum.roblox.com/t/studio-crashes-by-attempting-to-change-any-instance-property-while-in-vr-cursor-lock-mode/5032812",
+      "published": "2026-12-15",
+      "excerpt": "To replicate the bug, playtest with the VR device emulator and enable the controller emulator. Pressing Alt + 1 enters cursor lock mode to move around the camera. I was trying to multitask so I pressed the Win key to keep the cursor lock on while changing the Camera CameraSubject. (however this work",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-crashes-by-attempting-to-change-any-instance-property-while-in-vr-cursor-lock-mode/5032812.rss",
+      "id": "2337db5bfffaeb3f54d72140"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4114,6 +4185,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Sudden increase in (Private?) Server crashes on startup",
+      "url": "https://devforum.roblox.com/t/sudden-increase-in-private-server-crashes-on-startup/5032681",
+      "published": "2026-12-14",
+      "excerpt": "I first received a report from a player on 1 December that they were completely unable to join their private server in my game. Other players started reporting this same issue soon after that. I also experienced this issue after trying to join my own private server to see what could be going on, and",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/sudden-increase-in-private-server-crashes-on-startup/5032681.rss",
+      "id": "c8e96fd4dead4ab1aa9fa62d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Is emulating Super Mario inside Roblox against the rules?",
       "url": "https://devforum.roblox.com/t/is-emulating-super-mario-inside-roblox-against-the-rules/5032359",
       "published": "2026-12-14",
@@ -4189,7 +4272,7 @@
       "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
       "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249",
       "published": "2026-12-14",
-      "excerpt": "Key Takeaways Short pre-roll video ads, skippable after 5 seconds, begin rolling out on December 15 to a small percentage of mobile users in free-to-play games — excluding Paid Access games and Roblox Plus subscribers. You earn a 70% revenue share in earned Robux. Playtest in Studio today and use ou",
+      "excerpt": "Key Takeaways Short pre-roll video ads, skippable after 5 seconds, begin rolling out on December 15 to a small percentage of mobile users in free-to-play games — excluding Paid Access games and Roblox Plus subscribers. You earn a 70% revenue share in earned Robux. Start playtesting in Studio today. ",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249.rss",
       "id": "9a0c87522ca1d20500d70cb0"
@@ -4205,6 +4288,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/add-custom-death-effects-and-sounds/5032362.rss",
       "id": "96828c7e025ce66ed50e5be3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[FOR HIRE] Roblox Scripter | Luau | Realistic Vehicle Physics",
+      "url": "https://devforum.roblox.com/t/for-hire-roblox-scripter-luau-realistic-vehicle-physics/5032700",
+      "published": "2026-12-14",
+      "excerpt": "Hello! I’m looking for work as a Roblox Scripter for Roblox projects. I have experience with Roblox Studio and Luau scripting, creating gameplay systems, interactive features and realistic vehicle physics. My skills: Lua / Luau Scripting Player Interaction Systems Teleportation Systems Random Player",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/for-hire-roblox-scripter-luau-realistic-vehicle-physics/5032700.rss",
+      "id": "954cbf7056f4602dee41f065"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4265,6 +4360,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/animationrig-r6-part-left-arm-looks-like-leftshoulder-but-its-parent-is-middle-expected-torso-skipping-label/5031415.rss",
       "id": "745b308730a31abeba3a0ed4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Luau - WaitForChild's second argument can break the type on Old and New Solver",
+      "url": "https://devforum.roblox.com/t/luau-waitforchilds-second-argument-can-break-the-type-on-old-and-new-solver/5032741",
+      "published": "2026-12-14",
+      "excerpt": "Description If you use the second argument :WaitForChild(\"Something\", 999) it can break types for some reason. This happens in the New Solver and the Old Solver, depends on the case. Re-production Steps Case 1: Open a Baseplate Copy paste this code in any script Case 1 (click for more details) Try A",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/luau-waitforchilds-second-argument-can-break-the-type-on-old-and-new-solver/5032741.rss",
+      "id": "7288dca0a37d270003ea664a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4402,6 +4509,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Asset Manager lags/crashes studio when an image is imported",
+      "url": "https://devforum.roblox.com/t/asset-manager-lagscrashes-studio-when-an-image-is-imported/5032589",
+      "published": "2026-12-14",
+      "excerpt": "It appears that on some games, the asset manager lags/crashes the studio instance. Even accepting the prompt to stop the asset manager “plugin” does not stop it. During the most recent crash, I got a script execution cap error. Hopefully this can help narrow the issue. Steps to replicate: Open place",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/asset-manager-lagscrashes-studio-when-an-image-is-imported/5032589.rss",
+      "id": "39a7b9c456b3fd4f00de5ca5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Significant decline in experience discoverability and potential recommendation eligibility issue",
       "url": "https://devforum.roblox.com/t/significant-decline-in-experience-discoverability-and-potential-recommendation-eligibility-issue/5031627",
       "published": "2026-12-14",
@@ -4457,6 +4576,18 @@
       "creator": "",
       "publisher": "https://www.invenglobal.com",
       "id": "2c96d00a6d8def3cf801387b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Copy As JSON doesn't paste Size and Position properly",
+      "url": "https://devforum.roblox.com/t/copy-as-json-doesnt-paste-size-and-position-properly/5032716",
+      "published": "2026-12-14",
+      "excerpt": "Description I copied this { \"Size\": \"{0, 100}, {0, 100}\", \"ClassName\": \"Frame\", \"BackgroundColor3\": \"1, 1, 1\", \"BorderColor3\": \"0, 0, 0\", \"BorderSizePixel\": \"0\" } to change the ClassName But then I paste it and it doesn’t work. Re-production Steps Copy the above Go into Roblox Studio and CTRL + V it",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/copy-as-json-doesnt-paste-size-and-position-properly/5032716.rss",
+      "id": "275ee89bd7f95553036e8051"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4541,6 +4672,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-a-feedback-on-my-first-starter-game-in-roblox-tiny-planet-survival/5031593.rss",
       "id": "0981578995b8715ec8e5a365"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio UI - UI renders past its bounds while Device Simulator shows the bounds for the ScreenInsets but also renders past them",
+      "url": "https://devforum.roblox.com/t/studio-ui-ui-renders-past-its-bounds-while-device-simulator-shows-the-bounds-for-the-screeninsets-but-also-renders-past-them/5032723",
+      "published": "2026-12-14",
+      "excerpt": "Description Most games actually don’t use ScreenInsets . I figured out that it is also a bit tricky to test, without having to go on the actual Client on a physical device. ScreenInsets: CoreUISafeInsets ScreenInsets: None Re-production Steps Create a ScreenGui Create a Frame Set the Frame’s Size to",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-ui-ui-renders-past-its-bounds-while-device-simulator-shows-the-bounds-for-the-screeninsets-but-also-renders-past-them/5032723.rss",
+      "id": "0810f4c899258938349f952e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11036,150 +11179,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-feedback-for-my-new-t-hunt-tactical-fps/5017346.rss",
       "id": "b0420490869826424f98399b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "StyleEditor+ | Better than Studio's Built-In Editor",
-      "url": "https://devforum.roblox.com/t/styleeditor-better-than-studios-built-in-editor/5018631",
-      "published": "2026-12-05",
-      "excerpt": "Hi! I built a new style editor using Claude because the current one has too many issues. Feel free to try it out! StyleEditor+.rbxmx (137.3 KB) :​) 2 posts - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/styleeditor-better-than-studios-built-in-editor/5018631.rss",
-      "id": "b02b683857e6ab68cfc5319e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Oakland Psychiatric Facility (2,000 CCU) taken down for TextChatService with no detail on what caused it; looking for advice & support",
-      "url": "https://devforum.roblox.com/t/oakland-psychiatric-facility-2000-ccu-taken-down-for-textchatservice-with-no-detail-on-what-caused-it-looking-for-advice-support/5018974",
-      "published": "2026-12-05",
-      "excerpt": "Our game, Oakland Psychiatric Facility (universe 10774115938, https://www.roblox.com/games/116290597432314/Oakland-Psychiatric-Facility ; 2,000+ CCU), was taken down on Dec 5, 2026 at 22:09 UTC, for: “Your experience has failed to properly implement Roblox’s TextChatService API.” No information was ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/oakland-psychiatric-facility-2000-ccu-taken-down-for-textchatservice-with-no-detail-on-what-caused-it-looking-for-advice-support/5018974.rss",
-      "id": "ac5c60a9b966592b4e9d839b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Creating a 1-to-1 recreation of the team create ball",
-      "url": "https://devforum.roblox.com/t/creating-a-1-to-1-recreation-of-the-team-create-ball/5016985",
-      "published": "2026-12-05",
-      "excerpt": "I have been extremely curious on how I could achieve a 1-to-1 recreation of the character you see when someone is on team create with you. Currently, all the re-creations ive found dont have a similar look and I haven’t really found any instances i could use (such as SphereHandleAdornmant or handles",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/creating-a-1-to-1-recreation-of-the-team-create-ball/5016985.rss",
-      "id": "ac10667275f3bcfc9270b6cf"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Blob. Canvas: a UI editor plugin for Roblox Studio (v2.5)",
-      "url": "https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553",
-      "published": "2026-12-05",
-      "excerpt": "Hey, I’m one of the two people behind Blob (I build it with Zac1kio). We used to have a smaller UI importing plugin, and this is the bigger thing we’ve been working on since then: Blob. Canvas . It’s a Roblox Studio plugin for designing and cleaning up UI actually inside Studio. You can buy it, try ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553.rss",
-      "id": "a9afbc33e95985fc76f00a58"
-    },
-    {
-      "source": "brock-tiktok",
-      "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "How to Unlock the Underground Bunker in Steal an Egg (Roblox) - TikTok",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50eDBBSDhCX1o3NHNNODQ0MlRYUVN1cFNnTUlXdzRvakJ5SFUwNUl4czhjMHo5T01CVkZCdEdOUm5XT2pEMlQ5SDNjMERaUHhSNDZVaGtZaTlTOVFpaUU0cTg0LWhlMC1YLURRbw?oc=5",
-      "published": "2026-12-05",
-      "excerpt": "How to Unlock the Underground Bunker in Steal an Egg (Roblox) TikTok",
-      "creator": "",
-      "publisher": "https://www.tiktok.com",
-      "id": "a571378fd1b94dd38b7b8482"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Account compromised and terminated, then Appeals gave two conflicting decisions (itsknxll)",
-      "url": "https://devforum.roblox.com/t/account-compromised-and-terminated-then-appeals-gave-two-conflicting-decisions-itsknxll/5018949",
-      "published": "2026-12-05",
-      "excerpt": "I’m posting this as the Lead Developer of the studio on behalf of Knoll (itsknxll), with his knowledge and permission. I wanted to add my perspective and explain how this situation has affected our studio and development work. As the Lead Developer of the studio alongside Knoll, I also want to speak",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/account-compromised-and-terminated-then-appeals-gave-two-conflicting-decisions-itsknxll/5018949.rss",
-      "id": "a544d2f314c08291550df353"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Give us the ability to toggle AI music or Distrokid music",
-      "url": "https://devforum.roblox.com/t/give-us-the-ability-to-toggle-ai-music-or-distrokid-music/5019085",
-      "published": "2026-12-05",
-      "excerpt": "as a Roblox developer it is currently to hard to find authentic human made music. I tried finding city music and 90% of the options are ai generated. The ability to toggle these options would be amazing! like generally it is so hard to find music that isn’t Distrokid 7 posts - 4 participants Read fu",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/give-us-the-ability-to-toggle-ai-music-or-distrokid-music/5019085.rss",
-      "id": "a382b28cd2ccdc8eb71fbec5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Looking for Feedback on Warlords 1918 — A Geopolitical Strategy Game",
-      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-warlords-1918-%E2%80%94-a-geopolitical-strategy-game/5018961",
-      "published": "2026-12-05",
-      "excerpt": "Hello everyone! Warlords 1918 is a recently released geopolitical strategy game, best described as Diplomacy meets Chess on a massive territorial board , rather than HOI4 or a conventional RTS. Troops operate automatically, while players focus on strategy and diplomacy. My advertising campaign initi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-warlords-1918-%E2%80%94-a-geopolitical-strategy-game/5018961.rss",
-      "id": "9e51fdc8eddb0af99b810f74"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Home recommendations stopped at 19:00 UTC on Dec 1, minutes after an update; no reduced exposure banner (Universe ID: 10773990628)",
-      "url": "https://devforum.roblox.com/t/home-recommendations-stopped-at-1900-utc-on-dec-1-minutes-after-an-update-no-reduced-exposure-banner-universe-id-10773990628/5018779",
-      "published": "2026-12-05",
-      "excerpt": "Home stopped recommending our experience at 19:00 UTC on Dec 1, 2026 and has not resumed. Timeline, Dec 1, UTC: 16:52 and 18:37 - updates published, servers restarted. Home traffic unchanged (about 1,650 joins an hour). 18:56 - third update published, servers restarted. 19:00 - our experience event ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/home-recommendations-stopped-at-1900-utc-on-dec-1-minutes-after-an-update-no-reduced-exposure-banner-universe-id-10773990628/5018779.rss",
-      "id": "9da726b316bc1d374f01effb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Parrying Morphing: would it increase the skill ceiling or encourage turtling?",
-      "url": "https://devforum.roblox.com/t/parrying-morphing-would-it-increase-the-skill-ceiling-or-encourage-turtling/5019057",
-      "published": "2026-12-05",
-      "excerpt": "I’ve recently added attack morphing to a directional combat system for a new project but I’ve had criticisms that parrying should have the same option i.e. if an attacker is swinging from the left but in windup they switched to the right but you’ve already committed to parrying on the left then you ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/parrying-morphing-would-it-increase-the-skill-ceiling-or-encourage-turtling/5019057.rss",
-      "id": "987e25ac1a8131584f1a38cc"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Portfolio] Architectural Builder & Lighting Designer | Modern Night Showcase",
-      "url": "https://devforum.roblox.com/t/portfolio-architectural-builder-lighting-designer-modern-night-showcase/5018799",
-      "published": "2026-12-05",
-      "excerpt": "About Me Hi, my name is Luquinhas. I work as a builder and graphic designer. I’ve been creating and developing in Roblox Studio since 2018, designing modern interiors, concepts, lighting, and layouts. This is my first post showcasing my project. Portfolio You can check out my first recent project, M",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/portfolio-architectural-builder-lighting-designer-modern-night-showcase/5018799.rss",
-      "id": "9538231e8476ad948b0b00d2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Custom names/aliases disappeared Roblox vers. 2.749.1425",
-      "url": "https://devforum.roblox.com/t/custom-namesaliases-disappeared-roblox-vers-27491425/5017336",
-      "published": "2026-12-05",
-      "excerpt": "Since the latest client update custom names are just gone and if I try to add them back the page just refreshes and doesn’t add it Expected behavior All custom names would be back and updating them would save as intended 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/custom-namesaliases-disappeared-roblox-vers-27491425/5017336.rss",
-      "id": "8fd3b9bd80cec2fb8b5b9572"
     }
   ]
 }

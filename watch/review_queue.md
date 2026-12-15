@@ -6,7 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[\[FREE\] Simulator UI Kit LITE for Roblox Studio: glossy buttons, panels, stat bars, rarity tags + icons (PNG/SVG, 9-slice values)](https://devforum.roblox.com/t/free-simulator-ui-kit-lite-for-roblox-studio-glossy-buttons-panels-stat-bars-rarity-tags-icons-pngsvg-9-slice-values/5031140)** — Public text/page, video not confirmed
+- **[Studio UI - UI renders past its bounds while Device Simulator shows the bounds for the ScreenInsets but also renders past them](https://devforum.roblox.com/t/studio-ui-ui-renders-past-its-bounds-while-device-simulator-shows-the-bounds-for-the-screeninsets-but-also-renders-past-them/5032723)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 
@@ -20,5 +20,5 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Claude / automation / testing
 
-- **[Private Alpha Testing \| Looking for Playtesters URGENTLY](https://devforum.roblox.com/t/private-alpha-testing-looking-for-playtesters-urgently/5031274)** — Public text/page, video not confirmed
+- **[Luau Cloud Execution uses the API Key User's beta program channel instead of LIVE (or allowing it to be specified)](https://devforum.roblox.com/t/luau-cloud-execution-uses-the-api-key-users-beta-program-channel-instead-of-live-or-allowing-it-to-be-specified/5032757)** — Public text/page, video not confirmed
 - **[New Visual Audio Debugging Tools in Studio](https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755)** — Public text/page, video not confirmed

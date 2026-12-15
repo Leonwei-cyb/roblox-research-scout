@@ -73,8 +73,8 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "cc4456619c7e1019f5005a626481190c1b72a85d",
-      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
+      "head": "f3986e5382a9d84473ed4cff4126afee5ee0de7c",
+      "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.347",
       "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "44d73022700baa29e84d41d2e73b28972cbe95e2",
-      "head_subject": "mlxrunner: fix checkpoint test timing flake (#20385)",
+      "head": "d39d880cf1b3223993fb83033cff4f31885e9bb9",
+      "head_subject": "qwen4: keep sorted expert batches on MLX's per-expert kernel (#20494)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.22",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",

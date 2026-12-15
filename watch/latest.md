@@ -2,6 +2,7 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — mlxrunner: fix checkpoint test timing flake (#20385).
+- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
+- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — qwen4: keep sorted expert batches on MLX's per-expert kernel (#20494).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

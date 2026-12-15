@@ -65,6 +65,21 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5032723:1",
+      "url": "https://devforum.roblox.com/t/studio-ui-ui-renders-past-its-bounds-while-device-simulator-shows-the-bounds-for-the-screeninsets-but-also-renders-past-them/5032723",
+      "title": "Studio UI - UI renders past its bounds while Device Simulator shows the bounds for the ScreenInsets but also renders past them",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "genres and successful loops",
+        "tools and performance"
+      ],
+      "score": 11,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5030917:1",
       "url": "https://devforum.roblox.com/t/feedback-on-my-farming-and-island-building-game-%E2%80%9Cfarmer-islands%E2%80%9D/5030917",
       "title": "Feedback On My Farming And Island-Building Game. (“Farmer Islands”)",
@@ -107,36 +122,6 @@
         "first-session and mobile",
         "building and purchases",
         "player feedback and marketing"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5017553:1",
-      "url": "https://devforum.roblox.com/t/blob-canvas-a-ui-editor-plugin-for-roblox-studio-v25/5017553",
-      "title": "Blob. Canvas: a UI editor plugin for Roblox Studio (v2.5)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "UI and menus",
-        "tools and performance"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5018799:1",
-      "url": "https://devforum.roblox.com/t/portfolio-architectural-builder-lighting-designer-modern-night-showcase/5018799",
-      "title": "[Portfolio] Architectural Builder & Lighting Designer | Modern Night Showcase",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "world and visual design",
-        "tools and performance"
       ],
       "score": 9,
       "evidence": "UNVIEWED_METADATA"
@@ -1397,35 +1382,65 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5032681:1",
+      "url": "https://devforum.roblox.com/t/sudden-increase-in-private-server-crashes-on-startup/5032681",
+      "title": "Sudden increase in (Private?) Server crashes on startup",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5032700:1",
+      "url": "https://devforum.roblox.com/t/for-hire-roblox-scripter-luau-realistic-vehicle-physics/5032700",
+      "title": "[FOR HIRE] Roblox Scripter | Luau | Realistic Vehicle Physics",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5032757:1",
+      "url": "https://devforum.roblox.com/t/luau-cloud-execution-uses-the-api-key-users-beta-program-channel-instead-of-live-or-allowing-it-to-be-specified/5032757",
+      "title": "Luau Cloud Execution uses the API Key User's beta program channel instead of LIVE (or allowing it to be specified)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5032865:1",
+      "url": "https://devforum.roblox.com/t/free-operation-scp-%E2%80%94-humanoidless-2d3d-clothing-rig-first-person-viewmodel/5032865",
+      "title": "[Free] Operation SCP — Humanoidless 2D/3D Clothing Rig + First-Person Viewmodel",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "world and visual design"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5017346:1",
       "url": "https://devforum.roblox.com/t/looking-for-feedback-for-my-new-t-hunt-tactical-fps/5017346",
       "title": "Looking for Feedback for my new T-Hunt / Tactical FPS!",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5018631:1",
-      "url": "https://devforum.roblox.com/t/styleeditor-better-than-studios-built-in-editor/5018631",
-      "title": "StyleEditor+ | Better than Studio's Built-In Editor",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5018961:1",
-      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-warlords-1918-%E2%80%94-a-geopolitical-strategy-game/5018961",
-      "title": "Looking for Feedback on Warlords 1918 — A Geopolitical Strategy Game",
       "source": "roblox-devforum-latest",
       "published": "2026-12-05",
       "kind": "devforum",
@@ -3292,6 +3307,45 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5032589:1",
+      "url": "https://devforum.roblox.com/t/asset-manager-lagscrashes-studio-when-an-image-is-imported/5032589",
+      "title": "Asset Manager lags/crashes studio when an image is imported",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5032741:1",
+      "url": "https://devforum.roblox.com/t/luau-waitforchilds-second-argument-can-break-the-type-on-old-and-new-solver/5032741",
+      "title": "Luau - WaitForChild's second argument can break the type on Old and New Solver",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-14",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5032812:1",
+      "url": "https://devforum.roblox.com/t/studio-crashes-by-attempting-to-change-any-instance-property-while-in-vr-cursor-lock-mode/5032812",
+      "title": "Studio Crashes By Attempting to Change any Instance Property while in VR Cursor Lock Mode",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5020151:1",
       "url": "https://devforum.roblox.com/t/generationservice-generatemodelasync-returns-invisible-meshes-despite-successful-generation/5020151",
       "title": "GenerationService GenerateModelAsync() returns invisible meshes despite successful generation",
@@ -3877,6 +3931,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "youtube:g6Ldh7QTSOI",
+      "url": "https://www.youtube.com/watch?v=g6Ldh7QTSOI",
+      "title": "Team up fast with Quick Words!",
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "published": "2026-12-15",
+      "kind": "youtube",
+      "signals": [],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:h3nHlFNItCI",
       "url": "https://www.youtube.com/watch?v=h3nHlFNItCI",
       "title": "Kickflip City Clip 1",
@@ -3913,19 +3978,6 @@
       "key": "devforum:5017963:1",
       "url": "https://devforum.roblox.com/t/open-roblox-ugc-for-sale/5017963",
       "title": "[OPEN] Roblox UGC for sale",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5018949:1",
-      "url": "https://devforum.roblox.com/t/account-compromised-and-terminated-then-appeals-gave-two-conflicting-decisions-itsknxll/5018949",
-      "title": "Account compromised and terminated, then Appeals gave two conflicting decisions (itsknxll)",
       "source": "roblox-devforum-latest",
       "published": "2026-12-05",
       "kind": "devforum",
@@ -5119,25 +5171,16 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5016985:1",
-      "url": "https://devforum.roblox.com/t/creating-a-1-to-1-recreation-of-the-team-create-ball/5016985",
-      "title": "Creating a 1-to-1 recreation of the team create ball",
+      "key": "devforum:5032716:1",
+      "url": "https://devforum.roblox.com/t/copy-as-json-doesnt-paste-size-and-position-properly/5032716",
+      "title": "Copy As JSON doesn't paste Size and Position properly",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
+      "published": "2026-12-14",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5017336:1",
-      "url": "https://devforum.roblox.com/t/custom-namesaliases-disappeared-roblox-vers-27491425/5017336",
-      "title": "Custom names/aliases disappeared Roblox vers. 2.749.1425",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5174,53 +5217,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5018779:1",
-      "url": "https://devforum.roblox.com/t/home-recommendations-stopped-at-1900-utc-on-dec-1-minutes-after-an-update-no-reduced-exposure-banner-universe-id-10773990628/5018779",
-      "title": "Home recommendations stopped at 19:00 UTC on Dec 1, minutes after an update; no reduced exposure banner (Universe ID: 10773990628)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5018966:1",
       "url": "https://devforum.roblox.com/t/verified-badge-inconsistency-on-website/5018966",
       "title": "Verified badge inconsistency on website",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5018974:1",
-      "url": "https://devforum.roblox.com/t/oakland-psychiatric-facility-2000-ccu-taken-down-for-textchatservice-with-no-detail-on-what-caused-it-looking-for-advice-support/5018974",
-      "title": "Oakland Psychiatric Facility (2,000 CCU) taken down for TextChatService with no detail on what caused it; looking for advice & support",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5019057:1",
-      "url": "https://devforum.roblox.com/t/parrying-morphing-would-it-increase-the-skill-ceiling-or-encourage-turtling/5019057",
-      "title": "Parrying Morphing: would it increase the skill ceiling or encourage turtling?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5019085:1",
-      "url": "https://devforum.roblox.com/t/give-us-the-ability-to-toggle-ai-music-or-distrokid-music/5019085",
-      "title": "Give us the ability to toggle AI music or Distrokid music",
       "source": "roblox-devforum-latest",
       "published": "2026-12-05",
       "kind": "devforum",
@@ -6879,6 +6878,28 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5032773:1",
+      "url": "https://devforum.roblox.com/t/sudden-burst-of-datastoreservice-accessforbidden-errors-on-live-game-servers-69k-requests-in-1-hour-dec-14-2300-utc/5032773",
+      "title": "Sudden burst of DataStoreService AccessForbidden errors on live game servers (~69k requests in 1 hour, Dec 14 23:00-00:00 UTC)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5032840:1",
+      "url": "https://devforum.roblox.com/t/cannot-make-games-public/5032840",
+      "title": "Cannot make games public?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -7411,19 +7432,6 @@
       "title": "Christmas is coming to Steal an Egg 🎄 #Roblox #StealanEgg - TikTok",
       "source": "brock-tiktok",
       "published": "2026-12-07",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMibEFVX3lxTE50eDBBSDhCX1o3NHNNODQ0MlRYUVN1cFNnTUlXdzRvakJ5SFUwNUl4czhjMHo5T01CVkZCdEdOUm5XT2pEMlQ5SDNjMERaUHhSNDZVaGtZaTlTOVFpaUU0cTg0LWhlMC1YLURRbw",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50eDBBSDhCX1o3NHNNODQ0MlRYUVN1cFNnTUlXdzRvakJ5SFUwNUl4czhjMHo5T01CVkZCdEdOUm5XT2pEMlQ5SDNjMERaUHhSNDZVaGtZaTlTOVFpaUU0cTg0LWhlMC1YLURRbw?oc=5",
-      "title": "How to Unlock the Underground Bunker in Steal an Egg (Roblox) - TikTok",
-      "source": "brock-tiktok",
-      "published": "2026-12-05",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
