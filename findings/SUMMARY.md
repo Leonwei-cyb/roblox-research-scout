@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-15T05:43:04Z (local, ok)
+- Last run: 2026-12-15T14:27:17Z (schedule, partial)
 - Repos tracked: 389; adopt 0, needs-test 243, reject 146
 - Actionable backlog: 226
-- Feed health: ok 38
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​1470dab, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/840fce2ae72d5d78083e5ca30dfe90cf2037fbe9)
   - Pin IAPro-Community/Orquestrador-Maestro@​840fce2, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: open-mercato/cezar #2835 Fix: resolve patched tar in the mobile toolchain
-- Issue updated: open-mercato/cezar #2836 Fix: update the desktop ZIP dependencies to a patched version
-- Issue updated: open-mercato/cezar #1308 Fix: a user-declared create-and-wait records a note but sends the waiter no notice
-- Issue updated: open-mercato/cezar #2183 Agent step after a check node never settles: turn-end arrives without step-end and the run stalls \(0
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- Issue updated: obra/superpowers #2372 Codex Desktop: brainstorming approval gates skipped after skill read \(6.4.1\)
-- New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #8810 Extension-registered providers: fresh sessions intermittently ignore defaultProvider/defaultModel an
-- Issue updated: earendil-works/pi #10928 coding-agent: final-settlement hook receives no cancellation signal
-- Issue updated: ComposioHQ/awesome-claude-skills #2575 Live WebMCP search & agent-ready companion for awesome-claude-skills
-- New candidate: OpenHands/OpenHands (reject)
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- New candidate: openai/codex (reject)
-- New candidate: creosB/AI-Side-Panel-Extension (reject)
-- New candidate: Robbings/chatgpt-graph-navigator (reject)
-- New candidate: keyonzeng/prompt\_ark (reject)
-- New candidate: ollama/ollama (reject)
-- Issue updated: NateBJones-Projects/OB1 #470 'thought\_stats' reports a corpus-wide total but aggregates only the first Supabase page
-- Issue updated: NateBJones-Projects/OB1 #458 'fetch' on a deleted/nonexistent id returns a raw PostgREST coercion error instead of a clean not-fo
-- Issue updated: NateBJones-Projects/OB1 #457 'search\_thoughts' and 'list\_thoughts' omit thought UUIDs, so IDs are only obtainable via the ChatGPT
-- Issue updated: NateBJones-Projects/OB1 #456 'capture\_thought' should return the new thought's UUID \(already available from 'upsert\_thought'\)
-- Issue updated: NateBJones-Projects/OB1 #526 ChatGPT Plus: Custom MCP connector creation unavailable \(November 2026\)
-- New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
-- Issue updated: totec448-spec/chat-on-steroids #482 Roadmap: feature ideas in one place
-- Issue updated: totec448-spec/chat-on-steroids #2514 \[2.1.59\]\[Windows\] Repeated request attribution warnings and 20-second identity-resolution delays
-- Issue updated: totec448-spec/chat-on-steroids #2561 Maintainer digest: week of 2026-12-15
-- Issue updated: totec448-spec/chat-on-steroids #2541 \[2.1.60\]\[Linux\] update\_plan fails despite Allow unattributed calls being enabled
-- Issue updated: totec448-spec/chat-on-steroids #2284 2.1.55: A turn whose page is gone can't be ended — queued messages never go out, recovery gives up,
-- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
