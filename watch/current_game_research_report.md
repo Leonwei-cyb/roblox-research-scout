@@ -14,7 +14,7 @@ On hold, NOT current work: Cat Magic. Their older report files are historical on
   - youtube · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
 - **P1 · UI and menus:** [\[FREE\] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace](https://devforum.roblox.com/t/free-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684)
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?
-- **P1 · world and visual design:** [Does anyone know how Voxel Terrain's Terrain:Autowedge() worked?](https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574)
+- **P1 · world and visual design:** [Voxel terrain in old places is not auto-converted to smooth terrain and fails to load when terrain data uses ClusterGrid or Cluste](https://devforum.roblox.com/t/voxel-terrain-in-old-places-is-not-auto-converted-to-smooth-terrain-and-fails-to-load-when-terrain-data-uses-clustergrid-or-clustergridv2/5033043)
   - devforum · **UNVIEWED_METADATA** · Check: Does the board read as one restrained 2D Colonist-style board (tiles, numbers, ports, pieces), not an asset collage?
 
 ## Research gaps

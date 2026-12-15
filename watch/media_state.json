@@ -1,13 +1,5 @@
 {
   "seen": [
-    "b1fb74992113b8288d5e1b38",
-    "2e5cda96b63313b4a79f8e43",
-    "a8f64d27eb96b511b639f9be",
-    "b6b51a7fd4c77f580cae9f06",
-    "20842f41f6639d9a522c079b",
-    "42a4994646238f3559cc989c",
-    "b7a5fee3e5a59d3e08038cb2",
-    "9a8b76c40e8e59c26b887012",
     "623c04a9c5d492af9b77c577",
     "a192dc605eb1e8cc3abaf8de",
     "66c23a0f846b11d2c4c91891",
@@ -3999,9 +3991,29 @@
     "3521beeeee2bfef87bf2591c",
     "a4ad3075c2bf9f12bedf10de",
     "48c83ff7c267c74c58b8361d",
-    "9b32390619b70061e6dc7d7b"
+    "9b32390619b70061e6dc7d7b",
+    "7d56a257857130bbc9c4e96b",
+    "3e9cc8ef5b78a7859fd17c52",
+    "2f6ca46ed3040f7c88fec32f",
+    "0b704d41426e513032ced841",
+    "f94b657784b6b2862027acbf",
+    "19a2a5f84047672856794380",
+    "a4e1961d0a0ffef798f05a23",
+    "93683651fb533d594049ce52"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback on my game \"Hussburger\"",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-game-hussburger/5033029",
+      "published": "2026-12-15",
+      "excerpt": "Here’s a quick demo of the “most fun” gameplay: You use WASD or swipe on mobile to do the folds. I’m going for a piano tiles/guitar hero style game that someone can get super good and fast at. You can unlock different items to make for customers. In the video you see all 3 in the game (burger, milks",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-my-game-hussburger/5033029.rss",
+      "id": "f94b657784b6b2862027acbf"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4025,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cannot-make-games-public/5032840.rss",
       "id": "caba13f6e6f9cc451f7f2668"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Are \"play games, earn Robux\" sites (like Earnaldo) allowed to promote my game?",
+      "url": "https://devforum.roblox.com/t/are-play-games-earn-robux-sites-like-earnaldo-allowed-to-promote-my-game/5032999",
+      "published": "2026-12-15",
+      "excerpt": "Hey everyone, I’ve been looking into sites like Earnaldo, where you pay for a campaign and their users get Robux for playing your game for a while. It sounds like an easy way to get some early players, but I’m not sure it’s allowed, so I wanted to ask before spending anything. A couple of things wor",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/are-play-games-earn-robux-sites-like-earnaldo-allowed-to-promote-my-game/5032999.rss",
+      "id": "a4e1961d0a0ffef798f05a23"
     },
     {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
@@ -4065,6 +4089,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Controller Emulator for VR has lots of GUI bugs",
+      "url": "https://devforum.roblox.com/t/controller-emulator-for-vr-has-lots-of-gui-bugs/5033079",
+      "published": "2026-12-15",
+      "excerpt": "Here is a screenshot: In this image: Movement/general hotkeys frame covers the controller mappings key Toggle buttons for headset, left controller, right controller are layed out weirdly Translation sensitivity slider is sized so that it is roughly the height of the viewport, effectively doubling th",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/controller-emulator-for-vr-has-lots-of-gui-bugs/5033079.rss",
+      "id": "7d56a257857130bbc9c4e96b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Sudden burst of DataStoreService AccessForbidden errors on live game servers (~69k requests in 1 hour, Dec 14 23:00-00:00 UTC)",
       "url": "https://devforum.roblox.com/t/sudden-burst-of-datastoreservice-accessforbidden-errors-on-live-game-servers-69k-requests-in-1-hour-dec-14-2300-utc/5032773",
       "published": "2026-12-15",
@@ -4089,6 +4125,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Instance:QueryDescendants is not safe to call in parallel, unlike Instance:GetDescendants",
+      "url": "https://devforum.roblox.com/t/instancequerydescendants-is-not-safe-to-call-in-parallel-unlike-instancegetdescendants/5033044",
+      "published": "2026-12-15",
+      "excerpt": "Calling Instance:QueryDescendants() after task.desynchronize() throws a parallel thread-safety error (Function Instance.QueryDescendants is not safe to call in parallel), meanwhile Instance:GetDescendants() succeeds in the exact same parallel context. Because QueryDescendants is a read-only DataMode",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/instancequerydescendants-is-not-safe-to-call-in-parallel-unlike-instancegetdescendants/5033044.rss",
+      "id": "3e9cc8ef5b78a7859fd17c52"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Voxel terrain in old places is not auto-converted to smooth terrain and fails to load when terrain data uses ClusterGrid or ClusterGridV2",
+      "url": "https://devforum.roblox.com/t/voxel-terrain-in-old-places-is-not-auto-converted-to-smooth-terrain-and-fails-to-load-when-terrain-data-uses-clustergrid-or-clustergridv2/5033043",
+      "published": "2026-12-15",
+      "excerpt": "When opening an old place (or joining an old place) that uses the ClusterGrid or ClusterGridV2 property to store old voxel terrain (for example the Starter Place from 2012), the voxel terrain seems to be gone and is not automatically converted to smooth terrain. When saving the place, the original d",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/voxel-terrain-in-old-places-is-not-auto-converted-to-smooth-terrain-and-fails-to-load-when-terrain-data-uses-clustergrid-or-clustergridv2/5033043.rss",
+      "id": "2f6ca46ed3040f7c88fec32f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Studio Crashes By Attempting to Change any Instance Property while in VR Cursor Lock Mode",
       "url": "https://devforum.roblox.com/t/studio-crashes-by-attempting-to-change-any-instance-property-while-in-vr-cursor-lock-mode/5032812",
       "published": "2026-12-15",
@@ -4096,6 +4156,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-crashes-by-attempting-to-change-any-instance-property-while-in-vr-cursor-lock-mode/5032812.rss",
       "id": "2337db5bfffaeb3f54d72140"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "My little character won't stop falling despite me forbidding him",
+      "url": "https://devforum.roblox.com/t/my-little-character-wont-stop-falling-despite-me-forbidding-him/5033001",
+      "published": "2026-12-15",
+      "excerpt": "Hey Folks, It’s currently around 5:AM so I’ll try my best to correctly explain this. Basically, I’m working on a combat game, and something I’d like to avoid would be character flinging in any scenarios. However I’m running into issues and I’m not a “humanoid-expert”. Get up fatty! (I want my charac",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/my-little-character-wont-stop-falling-despite-me-forbidding-him/5033001.rss",
+      "id": "19a2a5f84047672856794380"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Remove the \"i trust this code\" prompt from the command bar",
+      "url": "https://devforum.roblox.com/t/remove-the-i-trust-this-code-prompt-from-the-command-bar/5033041",
+      "published": "2026-12-15",
+      "excerpt": "I am not a child, I do not need a permission prompt saying “oh the code your running might be dangerous”. Code thats already dangerous is checked before I run it anyway, this prompt is just random pointless friction. At least give me a way to turn it off, i know what im doing . 1 post - 1 participan",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/remove-the-i-trust-this-code-prompt-from-the-command-bar/5033041.rss",
+      "id": "0b704d41426e513032ced841"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11096,89 +11180,6 @@
       "creator": "",
       "publisher": "https://www.youtube.com",
       "id": "f5ea8768c9f781b437754faf"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "plus days, drop 3 of 5: lol elf. available in marketplace for the next 24 hours. rblx.co/lolelf",
-      "url": "https://www.youtube.com/shorts/zYUacgqr2OI",
-      "published": "2026-12-05",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "ef24a9149b62e5d5c2a20180"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "AnimatedImage Importer fails when importing more than 23 PNG frames",
-      "url": "https://devforum.roblox.com/t/animatedimage-importer-fails-when-importing-more-than-23-png-frames/5018587",
-      "published": "2026-12-05",
-      "excerpt": "Hello! I’m experimenting with the new AnimatedImage feature in Roblox Studio Beta and encountered a reproducible issue when importing PNG image sequences. My setup: PNG image sequence 850 × 850 resolution 32-bit color with transparency Approximately 400 KB total original image size The issue: I test",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/animatedimage-importer-fails-when-importing-more-than-23-png-frames/5018587.rss",
-      "id": "e0478dd9f6d8fd47d417bd65"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Android notification link-through to app almost never works",
-      "url": "https://devforum.roblox.com/t/android-notification-link-through-to-app-almost-never-works/5017953",
-      "published": "2026-12-05",
-      "excerpt": "Pixel 9 Pro, notifications to group forum replies, or avatar notifications, or other Roblox notifications rarely ever work to link through to the right place in the app. Usually the app opens to the home screen and never goes where it should. Sometimes it opens halfway into where it should go, openi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/android-notification-link-through-to-app-almost-never-works/5017953.rss",
-      "id": "d4f8e5c3ee9623b0f40b181a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[OPEN] Roblox UGC for sale",
-      "url": "https://devforum.roblox.com/t/open-roblox-ugc-for-sale/5017963",
-      "published": "2026-12-05",
-      "excerpt": "Hey everyone! I’m selling Pulse Headphones , a pair of over-ear headphones I made for Roblox avatars. You’re free to publish it under your own name. You don’t need to credit me. If you apply, you’ll receive the files through Google Drive . You can import the .fbx file directly into Roblox Studio wit",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/open-roblox-ugc-for-sale/5017963.rss",
-      "id": "cd837191a0b674208090253d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Unable to Remediate TextChatService API takedown without edit access",
-      "url": "https://devforum.roblox.com/t/unable-to-remediate-textchatservice-api-takedown-without-edit-access/5017767",
-      "published": "2026-12-05",
-      "excerpt": "Our game Passport Plz was recently moderated for “failing to properly implement Roblox’s TextChatService API.” However, while we have the option to appeal, we do not have any way to remediate the issue, or for that matter know what item in our game violated the policy. Since the takedown, none of th",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/unable-to-remediate-textchatservice-api-takedown-without-edit-access/5017767.rss",
-      "id": "cb06ae49dccf870d05de2e2e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Verified badge inconsistency on website",
-      "url": "https://devforum.roblox.com/t/verified-badge-inconsistency-on-website/5018966",
-      "published": "2026-12-05",
-      "excerpt": "Normally, the verified badge isn’t shown on the profile card, as shown here: Unless you go to the messages page, inwhich case it is: I don’t have any webpage modification extensions active, I do have the ‘classic’ roblox browser theme enabled, but I tested with it off, and it still has the same issu",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/verified-badge-inconsistency-on-website/5018966.rss",
-      "id": "c7f2f4db48c1fc6a2d03269b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FEEDBACK] The players are leaving the game way too early",
-      "url": "https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476",
-      "published": "2026-12-05",
-      "excerpt": "Hello fellow developers, I recently released my new game, Tower Defense Arena , and I’m looking for some honest, constructive feedback on the player experience. Looking at my analytics, I’ve noticed a significant early drop-off most new players are leaving within the first 10 seconds to 3 minutes . ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476.rss",
-      "id": "c0e8c65708ac8cb253c381cf"
     }
   ]
 }

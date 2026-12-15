@@ -112,21 +112,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5017476:1",
-      "url": "https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476",
-      "title": "[FEEDBACK] The players are leaving the game way too early",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "building and purchases",
-        "player feedback and marketing"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5020468:1",
       "url": "https://devforum.roblox.com/t/my-co-op-clicker-gets-50-hp-every-round-but-the-rewards-never-grow-should-they-scale-with-the-round-feedback-wanted/5020468",
       "title": "My co-op clicker gets +50% HP every round, but the rewards never grow. Should they scale with the round? Feedback wanted",
@@ -769,6 +754,21 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5032999:1",
+      "url": "https://devforum.roblox.com/t/are-play-games-earn-robux-sites-like-earnaldo-allowed-to-promote-my-game/5032999",
+      "title": "Are \"play games, earn Robux\" sites (like Earnaldo) allowed to promote my game?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "economy and income",
+        "animation and audio",
+        "player feedback and marketing"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:VECEsp73-p8",
       "url": "https://www.youtube.com/watch?v=VECEsp73-p8",
       "title": "Introducing Roblox Build",
@@ -805,20 +805,6 @@
         "building and purchases"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5018587:1",
-      "url": "https://devforum.roblox.com/t/animatedimage-importer-fails-when-importing-more-than-23-png-frames/5018587",
-      "title": "AnimatedImage Importer fails when importing more than 23 PNG frames",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio",
-        "tools and performance"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1433,6 +1419,20 @@
       "signals": [
         "building and purchases",
         "world and visual design"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033029:1",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-game-hussburger/5033029",
+      "title": "Feedback on my game \"Hussburger\"",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "player feedback and marketing"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -3359,6 +3359,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5033043:1",
+      "url": "https://devforum.roblox.com/t/voxel-terrain-in-old-places-is-not-auto-converted-to-smooth-terrain-and-fails-to-load-when-terrain-data-uses-clustergrid-or-clustergridv2/5033043",
+      "title": "Voxel terrain in old places is not auto-converted to smooth terrain and fails to load when terrain data uses ClusterGrid or ClusterGridV2",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5020151:1",
       "url": "https://devforum.roblox.com/t/generationservice-generatemodelasync-returns-invisible-meshes-despite-successful-generation/5020151",
       "title": "GenerationService GenerateModelAsync() returns invisible meshes despite successful generation",
@@ -3974,30 +3987,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "youtube:zYUacgqr2OI",
-      "url": "https://www.youtube.com/shorts/zYUacgqr2OI",
-      "title": "plus days, drop 3 of 5: lol elf. available in marketplace for the next 24 hours. rblx.co/lolelf",
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "published": "2026-12-05",
-      "kind": "youtube",
-      "signals": [],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5017963:1",
-      "url": "https://devforum.roblox.com/t/open-roblox-ugc-for-sale/5017963",
-      "title": "[OPEN] Roblox UGC for sale",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5194,39 +5183,6 @@
         "tools and performance"
       ],
       "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5017767:1",
-      "url": "https://devforum.roblox.com/t/unable-to-remediate-textchatservice-api-takedown-without-edit-access/5017767",
-      "title": "Unable to Remediate TextChatService API takedown without edit access",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5017953:1",
-      "url": "https://devforum.roblox.com/t/android-notification-link-through-to-app-almost-never-works/5017953",
-      "title": "Android notification link-through to app almost never works",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5018966:1",
-      "url": "https://devforum.roblox.com/t/verified-badge-inconsistency-on-website/5018966",
-      "title": "Verified badge inconsistency on website",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-05",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -6894,6 +6850,50 @@
       "key": "devforum:5032840:1",
       "url": "https://devforum.roblox.com/t/cannot-make-games-public/5032840",
       "title": "Cannot make games public?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033001:1",
+      "url": "https://devforum.roblox.com/t/my-little-character-wont-stop-falling-despite-me-forbidding-him/5033001",
+      "title": "My little character won't stop falling despite me forbidding him",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033041:1",
+      "url": "https://devforum.roblox.com/t/remove-the-i-trust-this-code-prompt-from-the-command-bar/5033041",
+      "title": "Remove the \"i trust this code\" prompt from the command bar",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033044:1",
+      "url": "https://devforum.roblox.com/t/instancequerydescendants-is-not-safe-to-call-in-parallel-unlike-instancegetdescendants/5033044",
+      "title": "Instance:QueryDescendants is not safe to call in parallel, unlike Instance:GetDescendants",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033079:1",
+      "url": "https://devforum.roblox.com/t/controller-emulator-for-vr-has-lots-of-gui-bugs/5033079",
+      "title": "Controller Emulator for VR has lots of GUI bugs",
       "source": "roblox-devforum-latest",
       "published": "2026-12-15",
       "kind": "devforum",
