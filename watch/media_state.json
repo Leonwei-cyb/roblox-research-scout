@@ -1,14 +1,5 @@
 {
   "seen": [
-    "2990d98f029eb682c4bbdbb1",
-    "0f6cc7adf4738ec9b755b91b",
-    "4ac2010d51237159ca14f49f",
-    "d452b49b0148cb208458ffe1",
-    "c068538ae43ea7f13559f20d",
-    "d31f515b1a3670e97e118d0d",
-    "0efddfb4ccd2eae1161eab8e",
-    "507774cf43f4b14b68403348",
-    "9ffe95954eb505b72f6f9a0a",
     "bdf2341c7ad19249dc3756be",
     "1bbc848dbd6d3c954f224a54",
     "6bfda6f5aabbb91a39d0e078",
@@ -3999,9 +3990,30 @@
     "93683651fb533d594049ce52",
     "69afc63192421239835a7fd6",
     "943974a36826db70267d34be",
-    "3c913fecbba5aaaafbbdb54b"
+    "3c913fecbba5aaaafbbdb54b",
+    "3a322f38cb04154215732b7a",
+    "1303282dfd3c25c4d632fd18",
+    "6755d56f56de46a865c79c2a",
+    "fe52308752e01f7a2463c19e",
+    "2e2f372f463dae2df7ec490a",
+    "d6429ce8c5aeb02c0e6a02fc",
+    "58188b7767f88594caca145b",
+    "23892afadaf20c30cfd445e3",
+    "8b7278f4ed53f1d7b6e3178e"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback on this cart racing game it has 250k visits",
+      "url": "https://devforum.roblox.com/t/feedback-on-this-cart-racing-game-it-has-250k-visits/5033505",
+      "published": "2026-12-15",
+      "excerpt": "Downhill Rush | Play on Roblox What is worth improving? 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-this-cart-racing-game-it-has-250k-visits/5033505.rss",
+      "id": "fe52308752e01f7a2463c19e"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4013,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-on-my-game-hussburger/5033029.rss",
       "id": "f94b657784b6b2862027acbf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "WIP: Moderation Panel",
+      "url": "https://devforum.roblox.com/t/wip-moderation-panel/5033276",
+      "published": "2026-12-15",
+      "excerpt": "Attached is footage of me showing off the new UI im working on that uses Roblox’s new UI Shadows and UI Blurs. Currently the UI is incomplete so please disregard the icons, choppy animations and lack of content on the pages. Please give me some suggestions on what I could change, add or remove. 3 po",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/wip-moderation-panel/5033276.rss",
+      "id": "d6429ce8c5aeb02c0e6a02fc"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4092,7 +4116,7 @@
       "title": "Feedback on My Office Chairs & Table Build (With Custom Seat Rotation)",
       "url": "https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178",
       "published": "2026-12-15",
-      "excerpt": "Hey guys, I recently built this set of 4 swivel office chairs and a metal table, along with a SeatManager module script that tilts the character’s Neck C0 orientation by 10° using CFrame. Im pretty happy with how it turned out, and Id love some feedback on what I can improve :⁠-⁠D 1 post - 1 partici",
+      "excerpt": "Hey everyone! I recently built a set of 4 swivel office chairs and a metal table, paired with a custom SeatManager module script that tilts the player’s Neck.C0 orientation by 10° when seated. What I’d Love Feedback On: • The 3D Models: How do the proportions, shading, and overall look of the chairs",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178.rss",
       "id": "943974a36826db70267d34be"
@@ -4137,6 +4161,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Video trailer never meet the \"Video Quality Guidelines.\"",
+      "url": "https://devforum.roblox.com/t/video-trailer-never-meet-the-video-quality-guidelines/5033548",
+      "published": "2026-12-15",
+      "excerpt": "Problem As a Roblox developer, it is currently too hard to understand why uploaded video thumbnails are rejected under the Video Quality Guidelines. When a video is rejected, the Creator Dashboard only displays a generic message stating that the video does not meet the Video Quality Guidelines. Howe",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/video-trailer-never-meet-the-video-quality-guidelines/5033548.rss",
+      "id": "6755d56f56de46a865c79c2a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experience transferred to group missing from group Creations and Ads Manager",
+      "url": "https://devforum.roblox.com/t/experience-transferred-to-group-missing-from-group-creations-and-ads-manager/5033223",
+      "published": "2026-12-15",
+      "excerpt": "After transferring my experience from my account to my group, it doesn’t show up anywhere on the group side: not in the group’s Creations in Creator Hub, not in Ads Manager, and not on the group page. The experience is public and playable, the game page lists the group as creator, and Robux from pur",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-transferred-to-group-missing-from-group-creations-and-ads-manager/5033223.rss",
+      "id": "58188b7767f88594caca145b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Looking for feedback on my game",
       "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5032981",
       "published": "2026-12-15",
@@ -4161,6 +4209,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Creator Hub Reuquest",
+      "url": "https://devforum.roblox.com/t/creator-hub-reuquest/5033627",
+      "published": "2026-12-15",
+      "excerpt": "Please make the group search box also be able to search experience names within the groups and display possible group matches 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/creator-hub-reuquest/5033627.rss",
+      "id": "3a322f38cb04154215732b7a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Voxel terrain in old places is not auto-converted to smooth terrain and fails to load when terrain data uses ClusterGrid or ClusterGridV2",
       "url": "https://devforum.roblox.com/t/voxel-terrain-in-old-places-is-not-auto-converted-to-smooth-terrain-and-fails-to-load-when-terrain-data-uses-clustergrid-or-clustergridv2/5033043",
       "published": "2026-12-15",
@@ -4168,6 +4228,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/voxel-terrain-in-old-places-is-not-auto-converted-to-smooth-terrain-and-fails-to-load-when-terrain-data-uses-clustergrid-or-clustergridv2/5033043.rss",
       "id": "2f6ca46ed3040f7c88fec32f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio 0.750 extremely laggy even on empty Baseplate",
+      "url": "https://devforum.roblox.com/t/studio-0750-extremely-laggy-even-on-empty-baseplate/5033386",
+      "published": "2026-12-15",
+      "excerpt": "Since updating to Studio 0.750.0.7502041 (Dec 15), Studio is extremely laggy: mouse movement, camera and all UI (including the Start Page) stutter heavily. Roblox Player runs smoothly on the same machine. Already tried (no change): Disabled all plugins and all Beta Features Graphics Mode Direct3D11 ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-0750-extremely-laggy-even-on-empty-baseplate/5033386.rss",
+      "id": "2e2f372f463dae2df7ec490a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experience transferred to group doesn't show in group Creations or Ads Manager",
+      "url": "https://devforum.roblox.com/t/experience-transferred-to-group-doesnt-show-in-group-creations-or-ads-manager/5033218",
+      "published": "2026-12-15",
+      "excerpt": "After transferring my experience to my group, it no longer shows up anywhere on the group side. Universe ID: 10772022099 (start place 86519624982492) Group ID: 190128735 Transferred from my account to the group around Oct 2026 Robux from in-game purchases do go to the group, so ownership itself seem",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-transferred-to-group-doesnt-show-in-group-creations-or-ads-manager/5033218.rss",
+      "id": "23892afadaf20c30cfd445e3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4192,6 +4276,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/my-little-character-wont-stop-falling-despite-me-forbidding-him/5033001.rss",
       "id": "19a2a5f84047672856794380"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Is Roblox Plus Required for Uploading UGC to a Group-Owned Account?",
+      "url": "https://devforum.roblox.com/t/is-roblox-plus-required-for-uploading-ugc-to-a-group-owned-account/5033590",
+      "published": "2026-12-15",
+      "excerpt": "Hello! Sorry if there are any awkward expressions. English isn’t my first language, so I used AI to help translate this post. Thank you for your understanding! I’m trying to upload a UGC item under a group-owned account, but I’m not the owner of the group. When I attempt to upload the item, Roblox p",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/is-roblox-plus-required-for-uploading-ugc-to-a-group-owned-account/5033590.rss",
+      "id": "1303282dfd3c25c4d632fd18"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11085,101 +11181,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/intermittent-39%E2%80%9343-ms-physics-solver-stalls-on-live-servers/5021077.rss",
       "id": "13df23dbc13cc2e19a129973"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Plut - a tool that finds where your Roblox server trusts the client",
-      "url": "https://devforum.roblox.com/t/plut-a-tool-that-finds-where-your-roblox-server-trusts-the-client/5020158",
-      "published": "2026-12-06",
-      "excerpt": "I’m working on my second Roblox game and ran into code quality issues I kept putting off. The first game had the same problems, but back then I was in a hurry to ship, so it has plenty of rushed code. When I built Plut and ran it on the first game, it found spots I’d completely missed. So: Plut read",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/plut-a-tool-that-finds-where-your-roblox-server-trusts-the-client/5020158.rss",
-      "id": "116e20e98f8a98026f2f387a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Kids & Select final review stuck for 5 months with all requirements met (2 games)",
-      "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-5-months-with-all-requirements-met-2-games/5019202",
-      "published": "2026-12-06",
-      "excerpt": "Both of our games have been stuck on “Final review in progress. This can take up to 48 hours” on the Manage Audience page. The review has been pending since July. Character Talk Simulator, universe 9482469690 AI Characters: Futurism, universe 9897459557 External Image Creator Hub Creator Dashboard M",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-5-months-with-all-requirements-met-2-games/5019202.rss",
-      "id": "0d2c5cb4233ffa65467ee850"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Sword attack animation problem",
-      "url": "https://devforum.roblox.com/t/sword-attack-animation-problem/5019293",
-      "published": "2026-12-06",
-      "excerpt": "1- I want my character to be able to play the sword animation and walk at the same time 2- Videos What i want to achieve: What currently happens: What solutions have you tried so far? Both animations have Action priority, and theyre all pretty much the same. Both of them move every part of the chara",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/sword-attack-animation-problem/5019293.rss",
-      "id": "0d1089c00c6ad0a1a46ad910"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "tix nostalgia is a powerful thing. tix wings just dropped. 24 hours only. https://rblx.co/tixwings",
-      "url": "https://www.youtube.com/shorts/YwcWQMlblRw",
-      "published": "2026-12-06",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "0a1a3eab78e63d30d47259a1"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "🎁 FREE KING PRISMTUSK?! SECRET CODE FROM BEN & BROCKODILE! 🎄 (ONE USE ONLY!) | Steal an EGG - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wMTJVcFV1YmxRcS1VWkljRWtJbnlWNGdqYUhhZjVsS3p4NG1XRmZ4ZzJNbjlKbHh3TTJJQ2dkZFpuWUNvbGdBUnc4bmFsb0Rtam15OW93?oc=5",
-      "published": "2026-12-06",
-      "excerpt": "🎁 FREE KING PRISMTUSK?! SECRET CODE FROM BEN & BROCKODILE! 🎄 (ONE USE ONLY!) | Steal an EGG Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "05509682874192071771182a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Bug] Corrupted %& strings and mixed Chinese/Spanish text in game UI",
-      "url": "https://devforum.roblox.com/t/bug-corrupted-strings-and-mixed-chinesespanish-text-in-game-ui/5020259",
-      "published": "2026-12-06",
-      "excerpt": "This text look weird when you read it Expected behavior All UI text should not display spainish or raw formating symbols 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/bug-corrupted-strings-and-mixed-chinesespanish-text-in-game-ui/5020259.rss",
-      "id": "052d7b7d9362bfe1a00cf12e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Bug] Chinese language Corrupted %& strings and mixed Spanish text in game UI",
-      "url": "https://devforum.roblox.com/t/bug-chinese-language-corrupted-strings-and-mixed-spanish-text-in-game-ui/5020259",
-      "published": "2026-12-06",
-      "excerpt": "This text look weird when you read it Expected behavior All UI text should not display spainish or raw formating symbols 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/bug-chinese-language-corrupted-strings-and-mixed-spanish-text-in-game-ui/5020259.rss",
-      "id": "04c36c264e5cdad60df289cf"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "\"Loading place\" pop-up stuck on screen in a white state",
-      "url": "https://devforum.roblox.com/t/loading-place-pop-up-stuck-on-screen-in-a-white-state/5019851",
-      "published": "2026-12-06",
-      "excerpt": "As shown in the 2 images (which are almost identical but are 2 different occurences!), the previously shown “Loading place” pop-up is now white and stuck on top of the screen. It happens most of the time but not always. You cannot close it with Alt+F4, resize it or anything. To remove it, closing a ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/loading-place-pop-up-stuck-on-screen-in-a-white-state/5019851.rss",
-      "id": "038a7c77fc5b8da16822f6ef"
     }
   ]
 }

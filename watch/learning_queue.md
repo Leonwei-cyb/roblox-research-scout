@@ -6,13 +6,13 @@ Active game: **Colonists**.
 Every captured public lead was triaged and deduplicated; this is NOT every post
 on X, Instagram, TikTok or the wider internet. Inaccessible sources stay UNKNOWN.
 
-Records processed: 600; unique posts: 591; fully reviewed: 0.
+Records processed: 600; unique posts: 592; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 524
-- index-only: 46
-- youtube: 21
+- devforum: 527
+- index-only: 45
+- youtube: 20
 
 ## First-Session And Mobile
 
@@ -45,8 +45,8 @@ Records processed: 600; unique posts: 591; fully reviewed: 0.
 
 ## World And Visual Design
 
+- [Feedback on My Office Chairs & Table Build (With Custom Seat Rotation)](https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
 - [A way to fill terrain with custom material from script?](https://devforum.roblox.com/t/a-way-to-fill-terrain-with-custom-material-from-script/5020194) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
-- [\[FREE Plugin\] Winter Snow & Holiday Lighting Studio — 1-Click Winter Presets & Snow Canopy](https://devforum.roblox.com/t/free-plugin-winter-snow-holiday-lighting-studio-%E2%80%94-1-click-winter-presets-snow-canopy/5024354) — devforum; **unviewed metadata**. Proposed test: Does the board stay one restrained 2D Colonist-style composition?
 
 ## Genres And Successful Loops
 

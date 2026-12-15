@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 591,
+  "unique_posts": 592,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -105,6 +105,22 @@
       "signals": [
         "first-session and mobile",
         "economy and income",
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 10,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033178:1",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178",
+      "title": "Feedback on My Office Chairs & Table Build (With Custom Seat Rotation)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "world and visual design",
         "player feedback and marketing",
         "tools and performance"
       ],
@@ -315,21 +331,6 @@
       "kind": "devforum",
       "signals": [
         "economy and income",
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5033178:1",
-      "url": "https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178",
-      "title": "Feedback on My Office Chairs & Table Build (With Custom Seat Rotation)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
         "player feedback and marketing",
         "tools and performance"
       ],
@@ -784,6 +785,21 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5033386:1",
+      "url": "https://devforum.roblox.com/t/studio-0750-extremely-laggy-even-on-empty-baseplate/5033386",
+      "title": "Studio 0.750 extremely laggy even on empty Baseplate",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:VECEsp73-p8",
       "url": "https://www.youtube.com/watch?v=VECEsp73-p8",
       "title": "Introducing Roblox Build",
@@ -820,20 +836,6 @@
         "building and purchases"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5019202:1",
-      "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-5-months-with-all-requirements-met-2-games/5019202",
-      "title": "Kids & Select final review stuck for 5 months with all requirements met (2 games)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "genres and successful loops",
-        "player feedback and marketing"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1453,16 +1455,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5019293:1",
-      "url": "https://devforum.roblox.com/t/sword-attack-animation-problem/5019293",
-      "title": "Sword attack animation problem",
+      "key": "devforum:5033218:1",
+      "url": "https://devforum.roblox.com/t/experience-transferred-to-group-doesnt-show-in-group-creations-or-ads-manager/5033218",
+      "title": "Experience transferred to group doesn't show in group Creations or Ads Manager",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
+      "published": "2026-12-15",
       "kind": "devforum",
       "signals": [
-        "animation and audio"
+        "building and purchases",
+        "player feedback and marketing"
       ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1557,19 +1560,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5020158:1",
-      "url": "https://devforum.roblox.com/t/plut-a-tool-that-finds-where-your-roblox-server-trusts-the-client/5020158",
-      "title": "Plut - a tool that finds where your Roblox server trusts the client",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5020179:1",
       "url": "https://devforum.roblox.com/t/memory-issues-for-windows-users/5020179",
       "title": "Memory issues for Windows users",
@@ -1578,19 +1568,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5020259:1",
-      "url": "https://devforum.roblox.com/t/bug-corrupted-strings-and-mixed-chinesespanish-text-in-game-ui/5020259",
-      "title": "[Bug] Corrupted %& strings and mixed Chinese/Spanish text in game UI",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3374,6 +3351,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5033223:1",
+      "url": "https://devforum.roblox.com/t/experience-transferred-to-group-missing-from-group-creations-and-ads-manager/5033223",
+      "title": "Experience transferred to group missing from group Creations and Ads Manager",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033505:1",
+      "url": "https://devforum.roblox.com/t/feedback-on-this-cart-racing-game-it-has-250k-visits/5033505",
+      "title": "Feedback on this cart racing game it has 250k visits",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5020151:1",
       "url": "https://devforum.roblox.com/t/generationservice-generatemodelasync-returns-invisible-meshes-despite-successful-generation/5020151",
       "title": "GenerationService GenerateModelAsync() returns invisible meshes despite successful generation",
@@ -3794,6 +3797,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5033276:1",
+      "url": "https://devforum.roblox.com/t/wip-moderation-panel/5033276",
+      "title": "WIP: Moderation Panel",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "animation and audio"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:2jgSiLYoYvE",
       "url": "https://www.youtube.com/watch?v=2jgSiLYoYvE",
       "title": "Space Shooters Clip 1",
@@ -3920,17 +3937,6 @@
       "title": "surprise! one final drop to close out plus days. you have 24 hours.",
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "published": "2026-12-09",
-      "kind": "youtube",
-      "signals": [],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "youtube:YwcWQMlblRw",
-      "url": "https://www.youtube.com/shorts/YwcWQMlblRw",
-      "title": "tix nostalgia is a powerful thing. tix wings just dropped. 24 hours only. https://rblx.co/tixwings",
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "published": "2026-12-06",
       "kind": "youtube",
       "signals": [],
       "score": 4,
@@ -5224,17 +5230,6 @@
       "key": "devforum:5019780:1",
       "url": "https://devforum.roblox.com/t/drs-easypos-products-have-a-hidden-blacklist-that-breaks-roblox-tos/5019780",
       "title": "DRS & EasyPOS Products have a hidden blacklist that breaks Roblox TOS",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5019851:1",
-      "url": "https://devforum.roblox.com/t/loading-place-pop-up-stuck-on-screen-in-a-white-state/5019851",
-      "title": "\"Loading place\" pop-up stuck on screen in a white state",
       "source": "roblox-devforum-latest",
       "published": "2026-12-06",
       "kind": "devforum",
@@ -6915,6 +6910,39 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5033548:1",
+      "url": "https://devforum.roblox.com/t/video-trailer-never-meet-the-video-quality-guidelines/5033548",
+      "title": "Video trailer never meet the \"Video Quality Guidelines.\"",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033590:1",
+      "url": "https://devforum.roblox.com/t/is-roblox-plus-required-for-uploading-ugc-to-a-group-owned-account/5033590",
+      "title": "Is Roblox Plus Required for Uploading UGC to a Group-Owned Account?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033627:1",
+      "url": "https://devforum.roblox.com/t/creator-hub-reuquest/5033627",
+      "title": "Creator Hub Reuquest",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -7288,19 +7316,6 @@
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9qOG91X293b3lyZldZZjRURUpkUTRlZTRfaGZKMW92SlNkaUdnd0FEbjlJRUIzY1RtUDluZDlaN0ltcDRCZFIyVUdINDlWNG9jb0UtMDBR",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qOG91X293b3lyZldZZjRURUpkUTRlZTRfaGZKMW92SlNkaUdnd0FEbjlJRUIzY1RtUDluZDlaN0ltcDRCZFIyVUdINDlWNG9jb0UtMDBR?oc=5",
       "title": "OMG!😱Highest speed in Steal an egg #stealanegg #stealaneggfyp #stealaneggspeed #robloxmemes #viral - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-06",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9wMTJVcFV1YmxRcS1VWkljRWtJbnlWNGdqYUhhZjVsS3p4NG1XRmZ4ZzJNbjlKbHh3TTJJQ2dkZFpuWUNvbGdBUnc4bmFsb0Rtam15OW93",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wMTJVcFV1YmxRcS1VWkljRWtJbnlWNGdqYUhhZjVsS3p4NG1XRmZ4ZzJNbjlKbHh3TTJJQ2dkZFpuWUNvbGdBUnc4bmFsb0Rtam15OW93?oc=5",
-      "title": "🎁 FREE KING PRISMTUSK?! SECRET CODE FROM BEN & BROCKODILE! 🎄 (ONE USE ONLY!) | Steal an EGG - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-12-06",
       "kind": "index-only",
