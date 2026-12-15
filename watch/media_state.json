@@ -1,8 +1,5 @@
 {
   "seen": [
-    "623c04a9c5d492af9b77c577",
-    "a192dc605eb1e8cc3abaf8de",
-    "66c23a0f846b11d2c4c91891",
     "2990d98f029eb682c4bbdbb1",
     "0f6cc7adf4738ec9b755b91b",
     "4ac2010d51237159ca14f49f",
@@ -3999,7 +3996,10 @@
     "f94b657784b6b2862027acbf",
     "19a2a5f84047672856794380",
     "a4e1961d0a0ffef798f05a23",
-    "93683651fb533d594049ce52"
+    "93683651fb533d594049ce52",
+    "69afc63192421239835a7fd6",
+    "943974a36826db70267d34be",
+    "3c913fecbba5aaaafbbdb54b"
   ],
   "items": [
     {
@@ -4089,6 +4089,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Feedback on My Office Chairs & Table Build (With Custom Seat Rotation)",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178",
+      "published": "2026-12-15",
+      "excerpt": "Hey guys, I recently built this set of 4 swivel office chairs and a metal table, along with a SeatManager module script that tilts the character’s Neck C0 orientation by 10° using CFrame. Im pretty happy with how it turned out, and Id love some feedback on what I can improve :⁠-⁠D 1 post - 1 partici",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178.rss",
+      "id": "943974a36826db70267d34be"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Controller Emulator for VR has lots of GUI bugs",
       "url": "https://devforum.roblox.com/t/controller-emulator-for-vr-has-lots-of-gui-bugs/5033079",
       "published": "2026-12-15",
@@ -4108,6 +4120,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sudden-burst-of-datastoreservice-accessforbidden-errors-on-live-game-servers-69k-requests-in-1-hour-dec-14-2300-utc/5032773.rss",
       "id": "6ee2e9e4ed3e174977ce4f6e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Give Roblox Blue Checkmark Users More Benefits and Features",
+      "url": "https://devforum.roblox.com/t/give-roblox-blue-checkmark-users-more-benefits-and-features/5033186",
+      "published": "2026-12-15",
+      "excerpt": "I think Roblox should consider introducing more benefits and useful features for users with the Blue Checkmark. Currently, the Blue Checkmark mainly serves as a way to identify authentic and notable accounts. However, I believe Roblox could make it much more valuable by providing additional benefits",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/give-roblox-blue-checkmark-users-more-benefits-and-features/5033186.rss",
+      "id": "69afc63192421239835a7fd6"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11156,30 +11180,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/loading-place-pop-up-stuck-on-screen-in-a-white-state/5019851.rss",
       "id": "038a7c77fc5b8da16822f6ef"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Zer0Games Seeking Experienced Builder for 3 Small Low Poly Maps!",
-      "url": "https://devforum.roblox.com/t/zer0games-seeking-experienced-builder-for-3-small-low-poly-maps/5021015",
-      "published": "2026-12-06",
-      "excerpt": "About Us I’m Zer0Cactus, owner of the Zer0Games group and games such as The Vents, SLIPPERY SLOPES, and many more! About The Job I am seeking an experienced builder who can create 3 small low-poly maps for my upcoming game! The game is cartoony and fun with the likes of Mario Party, so keep that in ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/zer0games-seeking-experienced-builder-for-3-small-low-poly-maps/5021015.rss",
-      "id": "018efdb233e8093eec4ec49a"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "Claude AI Complete Course Hindi | सभी Tools कैसे Use करें? - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QeFlsOTFsclNyZ1pER3FYNDFySF9zdVhvWlhZWmwtQ2FodzZ1TGMzYXNvZDgtcEdMem9BcmFNLUJQUGdBVjF5aEFoMzdlNzdEQ1U5R3pR?oc=5",
-      "published": "2026-12-05",
-      "excerpt": "Claude AI Complete Course Hindi | सभी Tools कैसे Use करें? YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "f5ea8768c9f781b437754faf"
     }
   ]
 }

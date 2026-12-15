@@ -1,14 +1,22 @@
 {
   "reddit-robloxdev": {
     "reason": "HTTP 404",
-    "streak": 150
+    "streak": 151
   },
   "reddit-robloxstudio": {
     "reason": "HTTP 429",
     "streak": 181
   },
   "youtube-UC1g8RAPLVidtYUzZFFiX2GA": {
-    "reason": "HTTP 404",
-    "streak": 501
+    "reason": "HTTP 503",
+    "streak": 502
+  },
+  "youtube-UCjiPEaapiHbJMoAdi_L8fNA": {
+    "reason": "HTTP 503",
+    "streak": 1
+  },
+  "youtube-UCl-BrQMfynC7mpPDsg6MqlQ": {
+    "reason": "HTTP 503",
+    "streak": 1
   }
 }
