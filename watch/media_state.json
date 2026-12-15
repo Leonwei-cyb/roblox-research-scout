@@ -1,11 +1,5 @@
 {
   "seen": [
-    "4b49d9d8ecee5ee8962f1362",
-    "f15077b835eeee9c3f6efc42",
-    "98fabf336529caef8a3a3a5b",
-    "76bae12820cbf186f0d8c962",
-    "14518d2b2459a6096cb09d99",
-    "f51f553134786a4aadd206f4",
     "d942c326364e1bf37e9a62dd",
     "d412c530cbb9aa1426cb8e1d",
     "4f99ad582a353e87b0f11054",
@@ -3999,7 +3993,13 @@
     "8b7278f4ed53f1d7b6e3178e",
     "167deb2d807e494c2c377716",
     "9d355140c6664ed09a6554c2",
-    "8bbe2e7131b955e78d530d9f"
+    "8bbe2e7131b955e78d530d9f",
+    "cf6824bd1212a7e2c4af7dcc",
+    "48712d2dc0f7f0c786428968",
+    "a748a4c48f08d01924e2fd5b",
+    "5d81a861fbf95980a11a25f3",
+    "0179de3d30f43ea5e1d89440",
+    "d79d76e8bce6a87eb8fe4e4c"
   ],
   "items": [
     {
@@ -4025,6 +4025,17 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-on-my-game-hussburger/5033029.rss",
       "id": "f94b657784b6b2862027acbf"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "bring an umbrella. or don't. Giftsplosion starts Dec 17.",
+      "url": "https://www.youtube.com/shorts/2eNtHHo7Lmg",
+      "published": "2026-12-15",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "d79d76e8bce6a87eb8fe4e4c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4054,6 +4065,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Profile cannot be found when searching",
+      "url": "https://devforum.roblox.com/t/profile-cannot-be-found-when-searching/5033780",
+      "published": "2026-12-15",
+      "excerpt": "recently i noticed that for some reason i cannot find my profile by searching my username and also it happened to some of my friends 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/profile-cannot-be-found-when-searching/5033780.rss",
+      "id": "cf6824bd1212a7e2c4af7dcc"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Cannot make games public?",
       "url": "https://devforum.roblox.com/t/cannot-make-games-public/5032840",
       "published": "2026-12-15",
@@ -4061,6 +4084,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cannot-make-games-public/5032840.rss",
       "id": "caba13f6e6f9cc451f7f2668"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Issues with MeshContentProvider - could not fetch",
+      "url": "https://devforum.roblox.com/t/issues-with-meshcontentprovider-could-not-fetch/5033769",
+      "published": "2026-12-15",
+      "excerpt": "We’ve been seeing elevated occurances of the MeshContentProvider - ‘could not fetch’ issue, but rather than affecting a large range of meshes, we see it occur repeatedly with a handful. What’s odd is that these meshes show fine for some players - but then others see them invisible. It appears to be ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/issues-with-meshcontentprovider-could-not-fetch/5033769.rss",
+      "id": "a748a4c48f08d01924e2fd5b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4197,6 +4232,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Analog-Inspired Piano Interfaces",
+      "url": "https://devforum.roblox.com/t/analog-inspired-piano-interfaces/5033767",
+      "published": "2026-12-15",
+      "excerpt": "Some of the skins I made for my piano system interface!! 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/analog-inspired-piano-interfaces/5033767.rss",
+      "id": "5d81a861fbf95980a11a25f3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Experience transferred to group missing from group Creations and Ads Manager",
       "url": "https://devforum.roblox.com/t/experience-transferred-to-group-missing-from-group-creations-and-ads-manager/5033223",
       "published": "2026-12-15",
@@ -4216,6 +4263,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5032981.rss",
       "id": "48c83ff7c267c74c58b8361d"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "[Studio Beta] Export Large Scenes to OBJ With the Revamped Exporter",
+      "url": "https://devforum.roblox.com/t/studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter/5033771",
+      "published": "2026-12-15",
+      "excerpt": "Key Takeaways The revamped OBJ Exporter is now an opt-out Studio Beta. It’s more stable on large scenes, lets you track and cancel exports, and fixes material and texture bugs. Manage it in File > Beta Features in Studio. Hi Creators, We’re launching a revamped OBJ Exporter as an opt-out Studio Beta",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter/5033771.rss",
+      "id": "48712d2dc0f7f0c786428968"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4336,6 +4395,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/remove-the-i-trust-this-code-prompt-from-the-command-bar/5033041.rss",
       "id": "0b704d41426e513032ced841"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "Game Notifications: Scheduled Sends and New Analytics",
+      "url": "https://devforum.roblox.com/t/game-notifications-scheduled-sends-and-new-analytics/5033731",
+      "published": "2026-12-15",
+      "excerpt": "Key Takeaways You can now schedule notifications for a future time with a new optional scheduleTime field, and cancel them before they’re delivered. In Creator Hub > Notifications , you can see your full send funnel and what players do after they click. Hi Creators, Based on your feedback, we’re lau",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/game-notifications-scheduled-sends-and-new-analytics/5033731.rss",
+      "id": "0179de3d30f43ea5e1d89440"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11109,78 +11180,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "4280661ea5cd55719e6a8c95"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How common is IsContentSharingAllowed == false, and are there workarounds for saving screenshots?",
-      "url": "https://devforum.roblox.com/t/how-common-is-iscontentsharingallowed-false-and-are-there-workarounds-for-saving-screenshots/5020410",
-      "published": "2026-12-06",
-      "excerpt": "What do you want to achieve? Keep it simple and clear! Players save an in-game screenshot to progress which is saved and loaded when you rejoin the game. I want every player to be able to progress, including ones restricted by IsContentSharingAllowed . What is the issue? Include screenshots / videos",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-common-is-iscontentsharingallowed-false-and-are-there-workarounds-for-saving-screenshots/5020410.rss",
-      "id": "3b98f2d306bc28ca854505cd"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "AI Product Development Course | Build AI-Powered Websites from Scratch to Deployment - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BVDdCUmIxSlJ4R2JwR05ycUZMRlpBR3hYYmJWZ093YUVjaGZ1ZE9XSFU3d1RDaTZQY0xrRUFnby1nMVI4Skd4Z0NBb1BDZ0dYWmdjTzB3?oc=5",
-      "published": "2026-12-06",
-      "excerpt": "AI Product Development Course | Build AI-Powered Websites from Scratch to Deployment YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "36def59b0a55e0e66b363ff4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "DRS & EasyPOS Products have a hidden blacklist that breaks Roblox TOS",
-      "url": "https://devforum.roblox.com/t/drs-easypos-products-have-a-hidden-blacklist-that-breaks-roblox-tos/5019780",
-      "published": "2026-12-06",
-      "excerpt": "Hello, I am reporting a serious issue regarding two groups, which being DRS and EasyPOS, regarding their licensing. While I am unaware if DRS features a hidden module that blacklists, EasyPOS was already exposed for such in this post . I got DMed by the owner of DRS himself, Chris, who confirmed to ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/drs-easypos-products-have-a-hidden-blacklist-that-breaks-roblox-tos/5019780.rss",
-      "id": "328856f8f33bceae9931f220"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Decal/Texture projection for lights",
-      "url": "https://devforum.roblox.com/t/decaltexture-projection-for-lights/5020439",
-      "published": "2026-12-06",
-      "excerpt": "As a Roblox developer, it is currently too hard to fully utilize lighting for our games. Currently, lights are missing a very useful feature, which is texture projection(also known as GOBO lighting). Lights could get new properties(such as: TextureID, UVScale, UVOffset) which we could use to customi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/decaltexture-projection-for-lights/5020439.rss",
-      "id": "3116537b6dd3a096f3f0cb90"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Crash when showing server and client view in VR",
-      "url": "https://devforum.roblox.com/t/crash-when-showing-server-and-client-view-in-vr/5021086",
-      "published": "2026-12-06",
-      "excerpt": "To reproduce: Start Studio with VR mode enabled Open a new place Start a test session Undock (drag) the Server tab (press Escape first to unlock your mouse) Observe crash You can also start a Server & Clients session for the same crash. Crash reason: RBXCRASH: Roblox OpenXr: getSession no session! m",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/crash-when-showing-server-and-client-view-in-vr/5021086.rss",
-      "id": "30849da1934d91820fe0688c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Particles dont appear when using Orthographic Camera",
-      "url": "https://devforum.roblox.com/t/particles-dont-appear-when-using-orthographic-camera/5021045",
-      "published": "2026-12-06",
-      "excerpt": "Whenever the Orthographic Camera Type is used, particles that are emitted from Particle Emitters do not appear in studio. Non Orthographic: Orthographic: Expected behavior I Expect to be able to see my particles in the Orthographic Camera. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/particles-dont-appear-when-using-orthographic-camera/5021045.rss",
-      "id": "267a31a4bd84e4b647d0dd51"
     }
   ]
 }

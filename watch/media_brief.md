@@ -7,12 +7,24 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[NEED PLAYTESTERS!](https://devforum.roblox.com/t/need-playtesters/5033638)** · Roblox Developer Forum latest · 2026-12-15
-  - Feed excerpt: About The Game Last Seen is a multiplayer Roblox horror-survival game where 10 players are divided into two roles: one Hunter and nine Hiders. The Hunter’s objective is to hunt down and eliminate the Hiders before they can escape, while the
-- **[Post-Removal Notifications Contain Unfilled Template Placeholder Text](https://devforum.roblox.com/t/post-removal-notifications-contain-unfilled-template-placeholder-text/5033692)** · Roblox Developer Forum latest · 2026-12-15
-  - Feed excerpt: Visual Aids: Description: Instead of saying the reason, moderators are saying “\[insert reason here\]”. I even replied to one and asked what it was, got no response. Expected behavior I expecft the reason to be displayed or a response saying 
-- **[Roblox Support emails never arrive at Proton Mail addresses](https://devforum.roblox.com/t/roblox-support-emails-never-arrive-at-proton-mail-addresses/5033701)** · Roblox Developer Forum latest · 2026-12-15
-  - Feed excerpt: When I submit a ticket on Roblox Support using my Proton Mail address ( @proton.me ), I receive nothing afterwards. That includes the ticket confirmation email and any replies from Support. Spam and All Mail are empty too. For me, this has 
+- **[Game Notifications: Scheduled Sends and New Analytics](https://devforum.roblox.com/t/game-notifications-scheduled-sends-and-new-analytics/5033731)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: Key Takeaways You can now schedule notifications for a future time with a new optional scheduleTime field, and cancel them before they’re delivered. In Creator Hub > Notifications , you can see your full send funnel and what players do afte
+- **[Game Notifications: Scheduled Sends and New Analytics](https://devforum.roblox.com/t/game-notifications-scheduled-sends-and-new-analytics/5033731)** · Roblox updates category (availability may vary) · 2026-12-15
+  - Feed excerpt: Key Takeaways You can now schedule notifications for a future time with a new optional scheduleTime field, and cancel them before they’re delivered. In Creator Hub > Notifications , you can see your full send funnel and what players do afte
+- **[Analog-Inspired Piano Interfaces](https://devforum.roblox.com/t/analog-inspired-piano-interfaces/5033767)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: Some of the skins I made for my piano system interface!! 1 post - 1 participant Read full topic
+- **[Issues with MeshContentProvider - could not fetch](https://devforum.roblox.com/t/issues-with-meshcontentprovider-could-not-fetch/5033769)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: We’ve been seeing elevated occurances of the MeshContentProvider - ‘could not fetch’ issue, but rather than affecting a large range of meshes, we see it occur repeatedly with a handful. What’s odd is that these meshes show fine for some pla
+- **[Profile cannot be found when searching](https://devforum.roblox.com/t/profile-cannot-be-found-when-searching/5033780)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: recently i noticed that for some reason i cannot find my profile by searching my username and also it happened to some of my friends 1 post - 1 participant Read full topic
+- **[\[Studio Beta\] Export Large Scenes to OBJ With the Revamped Exporter](https://devforum.roblox.com/t/studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter/5033771)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: Key Takeaways The revamped OBJ Exporter is now an opt-out Studio Beta. It’s more stable on large scenes, lets you track and cancel exports, and fixes material and texture bugs. Manage it in File > Beta Features in Studio. Hi Creators, We’re
+- **[\[Studio Beta\] Export Large Scenes to OBJ With the Revamped Exporter](https://devforum.roblox.com/t/studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter/5033771)** · Roblox updates category (availability may vary) · 2026-12-15
+  - Feed excerpt: Key Takeaways The revamped OBJ Exporter is now an opt-out Studio Beta. It’s more stable on large scenes, lets you track and cancel exports, and fixes material and texture bugs. Manage it in File > Beta Features in Studio. Hi Creators, We’re
+
+## Youtube
+
+- **[bring an umbrella. or don't. Giftsplosion starts Dec 17.](https://www.youtube.com/shorts/2eNtHHo7Lmg)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-15
 
 ---
 

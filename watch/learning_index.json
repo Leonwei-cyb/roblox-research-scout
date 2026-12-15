@@ -1624,19 +1624,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5021086:1",
-      "url": "https://devforum.roblox.com/t/crash-when-showing-server-and-client-view-in-vr/5021086",
-      "title": "Crash when showing server and client view in VR",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5021210:1",
       "url": "https://devforum.roblox.com/t/facialanimationstreaming-freezes-the-client-for-several-seconds-on-every-spawnrespawn-when-a-camera-is-connected/5021210",
       "title": "FacialAnimationStreaming freezes the client for several seconds on every spawn/respawn when a camera is connected",
@@ -3363,6 +3350,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5033771:1",
+      "url": "https://devforum.roblox.com/t/studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter/5033771",
+      "title": "[Studio Beta] Export Large Scenes to OBJ With the Revamped Exporter",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5020151:1",
       "url": "https://devforum.roblox.com/t/generationservice-generatemodelasync-returns-invisible-meshes-despite-successful-generation/5020151",
       "title": "GenerationService GenerateModelAsync() returns invisible meshes despite successful generation",
@@ -3783,6 +3783,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "youtube:2eNtHHo7Lmg",
+      "url": "https://www.youtube.com/shorts/2eNtHHo7Lmg",
+      "title": "bring an umbrella. or don't. Giftsplosion starts Dec 17.",
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "published": "2026-12-15",
+      "kind": "youtube",
+      "signals": [],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:2jgSiLYoYvE",
       "url": "https://www.youtube.com/watch?v=2jgSiLYoYvE",
       "title": "Space Shooters Clip 1",
@@ -4022,32 +4033,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5020410:1",
-      "url": "https://devforum.roblox.com/t/how-common-is-iscontentsharingallowed-false-and-are-there-workarounds-for-saving-screenshots/5020410",
-      "title": "How common is IsContentSharingAllowed == false, and are there workarounds for saving screenshots?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5020439:1",
-      "url": "https://devforum.roblox.com/t/decaltexture-projection-for-lights/5020439",
-      "title": "Decal/Texture projection for lights",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5020560:1",
       "url": "https://devforum.roblox.com/t/open-roblox-programmer-and-liveops-dev-100m-visits/5020560",
       "title": "[OPEN] Roblox Programmer and Liveops Dev | 100M + Visits,",
@@ -4069,19 +4054,6 @@
       "kind": "devforum",
       "signals": [
         "first-session and mobile"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5021045:1",
-      "url": "https://devforum.roblox.com/t/particles-dont-appear-when-using-orthographic-camera/5021045",
-      "title": "Particles dont appear when using Orthographic Camera",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -5166,6 +5138,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5033731:1",
+      "url": "https://devforum.roblox.com/t/game-notifications-scheduled-sends-and-new-analytics/5033731",
+      "title": "Game Notifications: Scheduled Sends and New Analytics",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033769:1",
+      "url": "https://devforum.roblox.com/t/issues-with-meshcontentprovider-could-not-fetch/5033769",
+      "title": "Issues with MeshContentProvider - could not fetch",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5019210:1",
       "url": "https://devforum.roblox.com/t/is-full-body-layered-clothing-allowed-on-the-marketplace/5019210",
       "title": "Is full-body layered clothing allowed on the Marketplace?",
@@ -5191,17 +5189,6 @@
       "key": "devforum:5019507:1",
       "url": "https://devforum.roblox.com/t/camera-behaving-weird-and-snapping-in-different-directions/5019507",
       "title": "Camera Behaving Weird And Snapping In Different Directions",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5019780:1",
-      "url": "https://devforum.roblox.com/t/drs-easypos-products-have-a-hidden-blacklist-that-breaks-roblox-tos/5019780",
-      "title": "DRS & EasyPOS Products have a hidden blacklist that breaks Roblox TOS",
       "source": "roblox-devforum-latest",
       "published": "2026-12-06",
       "kind": "devforum",
@@ -6937,6 +6924,28 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5033767:1",
+      "url": "https://devforum.roblox.com/t/analog-inspired-piano-interfaces/5033767",
+      "title": "Analog-Inspired Piano Interfaces",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033780:1",
+      "url": "https://devforum.roblox.com/t/profile-cannot-be-found-when-searching/5033780",
+      "title": "Profile cannot be found when searching",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -7221,19 +7230,6 @@
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9BVDdCUmIxSlJ4R2JwR05ycUZMRlpBR3hYYmJWZ093YUVjaGZ1ZE9XSFU3d1RDaTZQY0xrRUFnby1nMVI4Skd4Z0NBb1BDZ0dYWmdjTzB3",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BVDdCUmIxSlJ4R2JwR05ycUZMRlpBR3hYYmJWZ093YUVjaGZ1ZE9XSFU3d1RDaTZQY0xrRUFnby1nMVI4Skd4Z0NBb1BDZ0dYWmdjTzB3?oc=5",
-      "title": "AI Product Development Course | Build AI-Powered Websites from Scratch to Deployment - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-12-06",
-      "kind": "index-only",
-      "signals": [
-        "building and purchases"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"

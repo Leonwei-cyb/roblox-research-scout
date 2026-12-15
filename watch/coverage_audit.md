@@ -5,14 +5,14 @@ Links and metadata collected; original social videos are NOT automatically playe
 | Observation | Count |
 |---|---:|
 | Saved source entries | 600 |
-| Original media URLs | 20 |
-| Indexed redirects, original unknown | 45 |
+| Original media URLs | 21 |
+| Indexed redirects, original unknown | 44 |
 | Failed feeds | 3 |
 
 ## Failures to resolve
 
-- reddit-robloxstudio: HTTP 429
 - reddit-robloxdev: HTTP 404
+- reddit-robloxstudio: HTTP 429
 - youtube-UC1g8RAPLVidtYUzZFFiX2GA: HTTP 404
 
 ## Actions
