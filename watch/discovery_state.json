@@ -220,7 +220,7 @@
       },
       "etag": "\"2dc150cc74c53961ae37ee0af40247cc803a75cf7bb0aecbfa2be7f70e2f9781\""
     },
-    "https://api.github.com/repos/ollama/ollama/git/trees/44d73022700baa29e84d41d2e73b28972cbe95e2?recursive=1": {
+    "https://api.github.com/repos/ollama/ollama/git/trees/d39d880cf1b3223993fb83033cff4f31885e9bb9?recursive=1": {
       "data": {
         "manifests": [
           "go.mod"
@@ -246,7 +246,7 @@
         ],
         "truncated": false
       },
-      "etag": "\"0e62f635cd2f5e861b3b40012f49065059925de3cb7b0e105cca7552f7afce92\""
+      "etag": "\"747d61a28413c83ddcaf334a9c3d0d99b5d8b9f27a338c4c173a7748a2de38d5\""
     },
     "https://api.github.com/repos/taishi-i/awesome-ChatGPT-repositories/git/trees/6b4cbe11c71bc5135590a63aa9ee7c27df0a7d9c?recursive=1": {
       "data": {
@@ -261,7 +261,7 @@
       },
       "etag": "\"82fa3000a5f717439bd6ab73dfefdd22414d0734be425f904844ced794664a46\""
     },
-    "https://api.github.com/repos/totec448-spec/chat-on-steroids/git/trees/585729543e6f5efe936bc7ccebd8040108507369?recursive=1": {
+    "https://api.github.com/repos/totec448-spec/chat-on-steroids/git/trees/473a84df54a163003044e981aef1bcbab8e9f251?recursive=1": {
       "data": {
         "manifests": [
           "package.json",
@@ -278,7 +278,7 @@
           "scripts/verify-agent-output.cjs",
           "scripts/verify-background-process-dock.cjs"
         ],
-        "tests": 591,
+        "tests": 595,
         "tests_sample": [
           "docs/superpowers/specs/2026-10-11-app-id-attribution-design.md",
           "docs/superpowers/specs/2026-10-11-tab-group-placement-design.md",
@@ -288,8 +288,8 @@
         ],
         "truncated": false
       },
-      "etag": "\"3aa253d9353b82650f3c16d017f2cd52061048bba399586460ca767f25d45a58\""
+      "etag": "\"47f59a33f2b76dc15f6fb6f4a3765d3753d1bd1d80aebc2cd26c7ef43116680a\""
     }
   },
-  "last_run": "2026-12-14T22:19:53Z"
+  "last_run": "2026-12-15T05:43:04Z"
 }

@@ -3,9 +3,9 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-14T22:19:53Z (local, ok)
-- Repos tracked: 390; adopt 0, needs-test 240, reject 150
-- Actionable backlog: 224
+- Last run: 2026-12-15T05:43:04Z (local, ok)
+- Repos tracked: 389; adopt 0, needs-test 243, reject 146
+- Actionable backlog: 226
 - Feed health: ok 38
 - Coverage: polling snapshots every few hours, **not** continuous.
 
@@ -38,18 +38,16 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 
 ## Changes this run
 
-- Issue updated: open-mercato/cezar #2824 Fix: Show file paths and action labels for Antigravity tool calls
-- Issue updated: obra/superpowers #2377 Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models
-- Issue updated: obra/superpowers #2725 superpowers: visual companion drops brainstorm.choice\(\) events and loses its screen directory after
+- Issue updated: open-mercato/cezar #2835 Fix: resolve patched tar in the mobile toolchain
+- Issue updated: open-mercato/cezar #2836 Fix: update the desktop ZIP dependencies to a patched version
+- Issue updated: open-mercato/cezar #1308 Fix: a user-declared create-and-wait records a note but sends the waiter no notice
+- Issue updated: open-mercato/cezar #2183 Agent step after a check node never settles: turn-end arrives without step-end and the run stalls \(0
+- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
+- Issue updated: obra/superpowers #2372 Codex Desktop: brainstorming approval gates skipped after skill read \(6.4.1\)
 - New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #10162 Too many input images stop the agent task
-- Issue updated: earendil-works/pi #10781 Compaction summaries ignore the transport setting \(always WebSocket-first on openai-codex\)
-- Issue updated: earendil-works/pi #10846 pi-env: accept an injected daemon process so the client runs in Workers
-- Issue updated: earendil-works/pi #10317 Emit 'queue\_update' to extensions so an injected input's discard is observable
-- Issue updated: earendil-works/pi #8643 Bedrock: OpenAI models reject images nested in toolResult.content
-- Issue updated: ComposioHQ/awesome-claude-skills #2574 Skill submission: codalio-blueprint \(Development & Code Tools\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2573 Suggest adding oncall-skills \(PE/on-call skills with executable checks\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2572 Add IndieCRM Pipeline Review skill
+- Issue updated: earendil-works/pi #8810 Extension-registered providers: fresh sessions intermittently ignore defaultProvider/defaultModel an
+- Issue updated: earendil-works/pi #10928 coding-agent: final-settlement hook receives no cancellation signal
+- Issue updated: ComposioHQ/awesome-claude-skills #2575 Live WebMCP search & agent-ready companion for awesome-claude-skills
 - New candidate: OpenHands/OpenHands (reject)
 - New candidate: modelcontextprotocol/servers (reject)
 - New candidate: anthropics/claude-code (reject)
@@ -58,15 +56,17 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
 - New candidate: Robbings/chatgpt-graph-navigator (reject)
 - New candidate: keyonzeng/prompt\_ark (reject)
 - New candidate: ollama/ollama (reject)
+- Issue updated: NateBJones-Projects/OB1 #470 'thought\_stats' reports a corpus-wide total but aggregates only the first Supabase page
+- Issue updated: NateBJones-Projects/OB1 #458 'fetch' on a deleted/nonexistent id returns a raw PostgREST coercion error instead of a clean not-fo
+- Issue updated: NateBJones-Projects/OB1 #457 'search\_thoughts' and 'list\_thoughts' omit thought UUIDs, so IDs are only obtainable via the ChatGPT
+- Issue updated: NateBJones-Projects/OB1 #456 'capture\_thought' should return the new thought's UUID \(already available from 'upsert\_thought'\)
+- Issue updated: NateBJones-Projects/OB1 #526 ChatGPT Plus: Custom MCP connector creation unavailable \(November 2026\)
 - New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
-- Issue updated: totec448-spec/chat-on-steroids #2439 \[2.1.59\] The app never becomes usable after an in-place update: its log stops at "window loaded" and
 - Issue updated: totec448-spec/chat-on-steroids #482 Roadmap: feature ideas in one place
-- Issue updated: totec448-spec/chat-on-steroids #2537 \[2.1.60\]\[Windows/iPad\] Tool call from another ChatGPT client has no live turn association
+- Issue updated: totec448-spec/chat-on-steroids #2514 \[2.1.59\]\[Windows\] Repeated request attribution warnings and 20-second identity-resolution delays
+- Issue updated: totec448-spec/chat-on-steroids #2561 Maintainer digest: week of 2026-12-15
 - Issue updated: totec448-spec/chat-on-steroids #2541 \[2.1.60\]\[Linux\] update\_plan fails despite Allow unattributed calls being enabled
-- Issue updated: totec448-spec/chat-on-steroids #2539 Compact & Resume abandoned — the browser could not start the chat — ChatGPT could not open the sourc
+- Issue updated: totec448-spec/chat-on-steroids #2284 2.1.55: A turn whose page is gone can't be ended — queued messages never go out, recovery gives up,
 - Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
-- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
-- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
-- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).

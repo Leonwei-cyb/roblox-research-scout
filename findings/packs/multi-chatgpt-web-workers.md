@@ -2,7 +2,7 @@
 
 Problem-first GitHub search, one bounded run. Not full GitHub coverage: GitHub search returns at most 15 results per query here, ranked by GitHub's own relevance.
 
-- Run: 2026-12-14T22:17:54Z (local)
+- Run: 2026-12-15T05:41:25Z (local)
 - API calls: 51 total (graphql 7, rest 44)
 - Distinct repos found: 274; inspected: 12
 
@@ -24,8 +24,8 @@ Problem-first GitHub search, one bounded run. Not full GitHub coverage: GitHub s
 | 6 | [Robbings/chatgpt-graph-navigator](https://github.com/Robbings/chatgpt-graph-navigator/tree/a616cefd3fb6764ad25f0d50417fbebe14156660) @ a616cef | browser-session | reject | 90 | no license: all rights reserved, ideas only, no code reuse. browser extension manifest targets chat sites \(manifest.json\); references chat web apps: chat.openai.com, chatgpt.com; content scripts on chat sites |
 | 7 | [keyonzeng/prompt\_ark](https://github.com/keyonzeng/prompt_ark/tree/8d4c1b36fd11bc0cf653c3b95cbca276c9c95ccb) @ 8d4c1b3 | mixed | reject | 85 | no license: all rights reserved, ideas only, no code reuse. browser extension manifest targets chat sites \(manifest.json\); references chat web apps: chat.openai.com, chatgpt.com, claude.ai, gemini.google.com; content scr |
 | 8 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/8d0e5935981dc6f65842d5c6c734ce42f6e47c75) @ 8d0e593 | mixed | needs-test | 85 | drives browser sessions but also calls model APIs; check which path Leon would reuse. browser automation dependency: playwright; authenticated web session wording |
-| 9 | [totec448-spec/chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids/tree/585729543e6f5efe936bc7ccebd8040108507369) @ 5857295 | mixed | needs-test | 85 | drives browser sessions but also calls model APIs; check which path Leon would reuse. browser extension manifest targets chat sites \(extension/manifest.json\); references chat web apps: chat.openai.com, chatgpt.com; conte |
-| 10 | [ollama/ollama](https://github.com/ollama/ollama/tree/44d73022700baa29e84d41d2e73b28972cbe95e2) @ 44d7302 | unknown | reject | 50 | no evidence of browser-session orchestration in README, manifests or key source. no signals |
+| 9 | [totec448-spec/chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids/tree/473a84df54a163003044e981aef1bcbab8e9f251) @ 473a84d | mixed | needs-test | 85 | drives browser sessions but also calls model APIs; check which path Leon would reuse. browser extension manifest targets chat sites \(extension/manifest.json\); references chat web apps: chat.openai.com, chatgpt.com; conte |
+| 10 | [ollama/ollama](https://github.com/ollama/ollama/tree/d39d880cf1b3223993fb83033cff4f31885e9bb9) @ d39d880 | unknown | reject | 50 | no evidence of browser-session orchestration in README, manifests or key source. no signals |
 | 11 | [kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agents/tree/0b1e8ba4b02026cab896a279304e241e547630ed) @ 0b1e8ba | unknown | reject | 40 | no license: all rights reserved, ideas only, no code reuse. no signals |
 | 12 | [taishi-i/awesome-ChatGPT-repositories](https://github.com/taishi-i/awesome-ChatGPT-repositories/tree/6b4cbe11c71bc5135590a63aa9ee7c27df0a7d9c) @ 6b4cbe1 | api-only | reject | 40 | API-only multi-agent framework, not browser-session orchestration. needs a model API key |
 
