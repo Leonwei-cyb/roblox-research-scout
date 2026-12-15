@@ -1,8 +1,5 @@
 {
   "seen": [
-    "bdf2341c7ad19249dc3756be",
-    "1bbc848dbd6d3c954f224a54",
-    "6bfda6f5aabbb91a39d0e078",
     "4b49d9d8ecee5ee8962f1362",
     "f15077b835eeee9c3f6efc42",
     "98fabf336529caef8a3a3a5b",
@@ -3999,7 +3996,10 @@
     "d6429ce8c5aeb02c0e6a02fc",
     "58188b7767f88594caca145b",
     "23892afadaf20c30cfd445e3",
-    "8b7278f4ed53f1d7b6e3178e"
+    "8b7278f4ed53f1d7b6e3178e",
+    "167deb2d807e494c2c377716",
+    "9d355140c6664ed09a6554c2",
+    "8bbe2e7131b955e78d530d9f"
   ],
   "items": [
     {
@@ -4101,6 +4101,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Post-Removal Notifications Contain Unfilled Template Placeholder Text",
+      "url": "https://devforum.roblox.com/t/post-removal-notifications-contain-unfilled-template-placeholder-text/5033692",
+      "published": "2026-12-15",
+      "excerpt": "Visual Aids: Description: Instead of saying the reason, moderators are saying “[insert reason here]”. I even replied to one and asked what it was, got no response. Expected behavior I expecft the reason to be displayed or a response saying the reason if this was sent in error with the format thing t",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/post-removal-notifications-contain-unfilled-template-placeholder-text/5033692.rss",
+      "id": "9d355140c6664ed09a6554c2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Tweening Transparency of a large amount of Characters at Once",
       "url": "https://devforum.roblox.com/t/tweening-transparency-of-a-large-amount-of-characters-at-once/5032924",
       "published": "2026-12-15",
@@ -4120,6 +4132,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178.rss",
       "id": "943974a36826db70267d34be"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "NEED PLAYTESTERS!",
+      "url": "https://devforum.roblox.com/t/need-playtesters/5033638",
+      "published": "2026-12-15",
+      "excerpt": "About The Game Last Seen is a multiplayer Roblox horror-survival game where 10 players are divided into two roles: one Hunter and nine Hiders. The Hunter’s objective is to hunt down and eliminate the Hiders before they can escape, while the Hiders must work together to complete five objectives scatt",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/need-playtesters/5033638.rss",
+      "id": "8bbe2e7131b955e78d530d9f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4276,6 +4300,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/my-little-character-wont-stop-falling-despite-me-forbidding-him/5033001.rss",
       "id": "19a2a5f84047672856794380"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox Support emails never arrive at Proton Mail addresses",
+      "url": "https://devforum.roblox.com/t/roblox-support-emails-never-arrive-at-proton-mail-addresses/5033701",
+      "published": "2026-12-15",
+      "excerpt": "When I submit a ticket on Roblox Support using my Proton Mail address ( @proton.me ), I receive nothing afterwards. That includes the ticket confirmation email and any replies from Support. Spam and All Mail are empty too. For me, this has been happening sincer December 10 So I can’t tell if my tick",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-support-emails-never-arrive-at-proton-mail-addresses/5033701.rss",
+      "id": "167deb2d807e494c2c377716"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11145,42 +11181,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/particles-dont-appear-when-using-orthographic-camera/5021045.rss",
       "id": "267a31a4bd84e4b647d0dd51"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "tuff.CameraShake - An advanced camera shake module from layered noise",
-      "url": "https://devforum.roblox.com/t/tuffcamerashake-an-advanced-camera-shake-module-from-layered-noise/5020461",
-      "published": "2026-12-06",
-      "excerpt": "tuff.CameraShake A Client-side camera shake module from layered noise, with presets and proximity shakes. What does it do? The shakes never drift the camera, meaning players keep walking where they’re facing while the screen shakes. The shake is taken back off the camera before anything reads it on ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/tuffcamerashake-an-advanced-camera-shake-module-from-layered-noise/5020461.rss",
-      "id": "1e91189b485d031130140b54"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Free Roblox UI Icon Pack - 100+ Essential Vector Icons (Simulator, Cartoon, Outlined)",
-      "url": "https://devforum.roblox.com/t/free-roblox-ui-icon-pack-100-essential-vector-icons-simulator-cartoon-outlined/5020883",
-      "published": "2026-12-06",
-      "excerpt": "Free Roblox UI Icon Pack - 100+ Essential Vector Icons Hey everyone! I’m releasing a free pack of UI icons that I’ve been developing personally that I think every Roblox game and every Roblox dev would find useful. Feel free to use them for any game regardless of monetization What is uiByte uiByte i",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-roblox-ui-icon-pack-100-essential-vector-icons-simulator-cartoon-outlined/5020883.rss",
-      "id": "15b495eb93c39e917bc463fb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Intermittent 39–43 ms physics solver stalls on live servers",
-      "url": "https://devforum.roblox.com/t/intermittent-39%E2%80%9343-ms-physics-solver-stalls-on-live-servers/5021077",
-      "published": "2026-12-06",
-      "excerpt": "On our game Dead Serious, players experience recurring lag on live servers. During one affected interval, our server recorder averaged 16.84 FPS with 13 players and 205 awake zombies. We found a recurring pattern across four live Linux server instances. Some physics solver batches take tens of milli",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/intermittent-39%E2%80%9343-ms-physics-solver-stalls-on-live-servers/5021077.rss",
-      "id": "13df23dbc13cc2e19a129973"
     }
   ]
 }
