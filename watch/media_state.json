@@ -1,12 +1,5 @@
 {
   "seen": [
-    "d942c326364e1bf37e9a62dd",
-    "d412c530cbb9aa1426cb8e1d",
-    "4f99ad582a353e87b0f11054",
-    "3ce8507a2399bfdc74ce8ada",
-    "6a65536400771ab1a4c73c52",
-    "82ce8136a80eb3ff3e74b78d",
-    "b6fb08ba66ebb867a180590a",
     "9472ea1e1335882115c40cb7",
     "af98f90357ffb479a43af462",
     "facd52b4bf28cf745cc6a8cd",
@@ -3999,7 +3992,14 @@
     "a748a4c48f08d01924e2fd5b",
     "5d81a861fbf95980a11a25f3",
     "0179de3d30f43ea5e1d89440",
-    "d79d76e8bce6a87eb8fe4e4c"
+    "d79d76e8bce6a87eb8fe4e4c",
+    "83fee38507a85e4f57162d72",
+    "420d18ecc105a03f7359415c",
+    "0cc41bf3fc6894e52e25fb29",
+    "41d1f1079c5d14d330a69c03",
+    "38f6ea998b1d5aa07707816c",
+    "837312afd8508ab062469888",
+    "c713f2b55ded11feec1f4693"
   ],
   "items": [
     {
@@ -4068,7 +4068,7 @@
       "title": "Profile cannot be found when searching",
       "url": "https://devforum.roblox.com/t/profile-cannot-be-found-when-searching/5033780",
       "published": "2026-12-15",
-      "excerpt": "recently i noticed that for some reason i cannot find my profile by searching my username and also it happened to some of my friends 1 post - 1 participant Read full topic",
+      "excerpt": "recently i noticed that for some reason i cannot find my profile by searching my username and also it happened to some of my friends 2 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/profile-cannot-be-found-when-searching/5033780.rss",
       "id": "cf6824bd1212a7e2c4af7dcc"
@@ -4184,6 +4184,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "CaptchaService for in-experience human verification",
+      "url": "https://devforum.roblox.com/t/captchaservice-for-in-experience-human-verification/5033952",
+      "published": "2026-12-15",
+      "excerpt": "given roblox already has the infrastructure in place for prompting users to complete captchas, it’d be nice if developers could leverage that same infrastructure within experiences. yknow rather than having developers reinvent the wheel and implement their own captcha systems, roblox would be respon",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/captchaservice-for-in-experience-human-verification/5033952.rss",
+      "id": "83fee38507a85e4f57162d72"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Video Moderation State Out of Sync with Creator Dashboard",
+      "url": "https://devforum.roblox.com/t/video-moderation-state-out-of-sync-with-creator-dashboard/5033794",
+      "published": "2026-12-15",
+      "excerpt": "Experience video moderation status on the Creator Dashboard is failing to sync with the backend after an appeal approval. Even after Appeals restored/approved the video asset, it remained invisible to users and the upload quota did not reset. After Support advised me to re-upload, the new upload was",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/video-moderation-state-out-of-sync-with-creator-dashboard/5033794.rss",
+      "id": "837312afd8508ab062469888"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Controller Emulator for VR has lots of GUI bugs",
       "url": "https://devforum.roblox.com/t/controller-emulator-for-vr-has-lots-of-gui-bugs/5033079",
       "published": "2026-12-15",
@@ -4235,7 +4259,7 @@
       "title": "Analog-Inspired Piano Interfaces",
       "url": "https://devforum.roblox.com/t/analog-inspired-piano-interfaces/5033767",
       "published": "2026-12-15",
-      "excerpt": "Some of the skins I made for my piano system interface!! 1 post - 1 participant Read full topic",
+      "excerpt": "Some of the skins I made for my piano system interface!! 5 posts - 4 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/analog-inspired-piano-interfaces/5033767.rss",
       "id": "5d81a861fbf95980a11a25f3"
@@ -4280,6 +4304,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Each player join leaks about 270 server instances",
+      "url": "https://devforum.roblox.com/t/each-player-join-leaks-about-270-server-instances/5033922",
+      "published": "2026-12-15",
+      "excerpt": "Every player join adds about 270 instances on the server that are not in the DataModel and are never freed after the player leaves. It happens on an empty baseplate. Expected behavior Instances should be collected once the relevant player leaves. A private message is associated with this bug report ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/each-player-join-leaks-about-270-server-instances/5033922.rss",
+      "id": "420d18ecc105a03f7359415c"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "Experiments: Break Down Results by Player Segments",
+      "url": "https://devforum.roblox.com/t/experiments-break-down-results-by-player-segments/5033807",
+      "published": "2026-12-15",
+      "excerpt": "Key Takeaways You can now break down experiment results by player segments: age bracket, gender, new vs returning and more. Each segment shows its own lift and statistical significance, so you can see the impact of your change. Go to Creator Hub > Configure > Experiments, open an experiment, and sel",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experiments-break-down-results-by-player-segments/5033807.rss",
+      "id": "41d1f1079c5d14d330a69c03"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Instance:QueryDescendants is not safe to call in parallel, unlike Instance:GetDescendants",
       "url": "https://devforum.roblox.com/t/instancequerydescendants-is-not-safe-to-call-in-parallel-unlike-instancegetdescendants/5033044",
       "published": "2026-12-15",
@@ -4299,6 +4347,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/creator-hub-reuquest/5033627.rss",
       "id": "3a322f38cb04154215732b7a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Video trailer don't meet the Video Quality guidelines, no clear feedback",
+      "url": "https://devforum.roblox.com/t/video-trailer-dont-meet-the-video-quality-guidelines-no-clear-feedback/5033803",
+      "published": "2026-12-15",
+      "excerpt": "I am experiencing two issues related to video moderation and the Roblox Support system. I have been trying to upload a cinematic trailer for my experience, AFTER EXILE, but every submission gets rejected with the following message: “Your video does not meet the Video Quality Guidelines.” The video c",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/video-trailer-dont-meet-the-video-quality-guidelines-no-clear-feedback/5033803.rss",
+      "id": "38f6ea998b1d5aa07707816c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4383,6 +4443,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/is-roblox-plus-required-for-uploading-ugc-to-a-group-owned-account/5033590.rss",
       "id": "1303282dfd3c25c4d632fd18"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Crown of Winter's Frost and Blue Back-Strapped Snowboard went Limited but are not tradable",
+      "url": "https://devforum.roblox.com/t/crown-of-winters-frost-and-blue-back-strapped-snowboard-went-limited-but-are-not-tradable/5033851",
+      "published": "2026-12-15",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/crown-of-winters-frost-and-blue-back-strapped-snowboard-went-limited-but-are-not-tradable/5033851.rss",
+      "id": "0cc41bf3fc6894e52e25fb29"
     },
     {
       "source": "roblox-devforum-latest",
@@ -5883,6 +5955,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/expand-the-group-system-to-all-categories/5029265.rss",
       "id": "cba3227619cbfe295635eb86"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "Best admins in event in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NQ2R4aF9RUV9JQXBRTmM5T1pHR2luU0dtSV9KN2xnbUNacXJ2alR4QlYtMEVGYzVxQWZCRVB6Nk83d1lLVndRZFZQcFRLMFliWDZocXNR?oc=5",
+      "published": "2026-12-12",
+      "excerpt": "Best admins in event in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "c713f2b55ded11feec1f4693"
     },
     {
       "source": "brock-tiktok",
@@ -11097,89 +11181,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/a-way-to-fill-terrain-with-custom-material-from-script/5020194.rss",
       "id": "6669a15f71d2a96021a9450f"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "Roblox Ai Helper Download Advanced Guide - Free Download & Best Helper Tool | Roblox Ai Helper Download - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UVDJqZl8zcmNWQ2ttUDhWY19HSFRtaFI4eTRrb2Y4M3hVaG9RRm8ybFVOdV9iVVJIOUQ5Y2Z0ZkFfZUR4V2R2d2N4TVRQc21UdlJfQlVjMFY0YVRrcC05bA?oc=5",
-      "published": "2026-12-06",
-      "excerpt": "Roblox Ai Helper Download Advanced Guide - Free Download & Best Helper Tool | Roblox Ai Helper Download YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "6454138c591391160ee5d843"
-    },
-    {
-      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
-      "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
-      "category": "Roblox build / 3D examples",
-      "title": "I Played Roblox Games Nobody Knows About",
-      "url": "https://www.youtube.com/watch?v=VNZjRL-8Nu8",
-      "published": "2026-12-06",
-      "excerpt": "",
-      "creator": "RoBuilder https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ",
-      "id": "638fab08ed169c4a0c3d19d8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How to Actually Script Games?",
-      "url": "https://devforum.roblox.com/t/how-to-actually-script-games/5020095",
-      "published": "2026-12-06",
-      "excerpt": "Hi, I have been learning to script on Roblox for a bit now and I have a question about scripting games. How do you actually script games? I dont mean this by how to script, I mean it by how do I decide which type of script to use and where to put them. Ive been learning scripting in a way that i mak",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-actually-script-games/5020095.rss",
-      "id": "5c21525d84622aa4adb92a5b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "AI mesh generation's auto-uploaded hint image gets moderated as a violation on the creator's account, and appeals are auto-rejected",
-      "url": "https://devforum.roblox.com/t/ai-mesh-generations-auto-uploaded-hint-image-gets-moderated-as-a-violation-on-the-creators-account-and-appeals-are-auto-rejected/5020291",
-      "published": "2026-12-06",
-      "excerpt": "TL;DR: Roblox Studio’s AI mesh generator automatically uploads its own “hint image” to the creator’s account. If moderation flags that image, the creator gets the Community Standards violation , and appeals are rejected automatically within about a minute . This just happened to my account. The bug ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ai-mesh-generations-auto-uploaded-hint-image-gets-moderated-as-a-violation-on-the-creators-account-and-appeals-are-auto-rejected/5020291.rss",
-      "id": "5a30fe874c67b54a276d69db"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "— VectorForce and AssemblyLinearVelocity have no effect (character physics still works)",
-      "url": "https://devforum.roblox.com/t/%E2%80%94-vectorforce-and-assemblylinearvelocity-have-no-effect-character-physics-still-works/5020816",
-      "published": "2026-12-06",
-      "excerpt": "Description: While playtesting in Roblox Studio, physics on regular parts is completely frozen, even though the simulation loop is running and character physics still works. This happens across MULTIPLE different places/games, not just one project, which suggests it is an issue with the Studio build",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/%E2%80%94-vectorforce-and-assemblylinearvelocity-have-no-effect-character-physics-still-works/5020816.rss",
-      "id": "57da2216f274607539ccc840"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Is full-body layered clothing allowed on the Marketplace?",
-      "url": "https://devforum.roblox.com/t/is-full-body-layered-clothing-allowed-on-the-marketplace/5019210",
-      "published": "2026-12-06",
-      "excerpt": "Hi everyone, I’ve seen layered clothing items on the Marketplace that cover the entire avatar and make it look like a complete character. I’d like to create an original item in this format and understand what’s allowed before uploading it. Here’s a listing that shows the type of item I mean: Roblox ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/is-full-body-layered-clothing-allowed-on-the-marketplace/5019210.rss",
-      "id": "42a075287e8fd086802764bb"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "OMG!😱Highest speed in Steal an egg #stealanegg #stealaneggfyp #stealaneggspeed #robloxmemes #viral - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qOG91X293b3lyZldZZjRURUpkUTRlZTRfaGZKMW92SlNkaUdnd0FEbjlJRUIzY1RtUDluZDlaN0ltcDRCZFIyVUdINDlWNG9jb0UtMDBR?oc=5",
-      "published": "2026-12-06",
-      "excerpt": "OMG!😱Highest speed in Steal an egg #stealanegg #stealaneggfyp #stealaneggspeed #robloxmemes #viral Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "4280661ea5cd55719e6a8c95"
     }
   ]
 }

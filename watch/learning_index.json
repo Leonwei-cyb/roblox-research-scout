@@ -338,6 +338,21 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5033922:1",
+      "url": "https://devforum.roblox.com/t/each-player-join-leaks-about-270-server-instances/5033922",
+      "title": "Each player join leaks about 270 server instances",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 9,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5020194:1",
       "url": "https://devforum.roblox.com/t/a-way-to-fill-terrain-with-custom-material-from-script/5020194",
       "title": "A way to fill terrain with custom material from script?",
@@ -1528,19 +1543,6 @@
       "kind": "devforum",
       "signals": [
         "UI and menus"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5020095:1",
-      "url": "https://devforum.roblox.com/t/how-to-actually-script-games/5020095",
-      "title": "How to Actually Script Games?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3363,6 +3365,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5033803:1",
+      "url": "https://devforum.roblox.com/t/video-trailer-dont-meet-the-video-quality-guidelines-no-clear-feedback/5033803",
+      "title": "Video trailer don't meet the Video Quality guidelines, no clear feedback",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033807:1",
+      "url": "https://devforum.roblox.com/t/experiments-break-down-results-by-player-segments/5033807",
+      "title": "Experiments: Break Down Results by Player Segments",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5020151:1",
       "url": "https://devforum.roblox.com/t/generationservice-generatemodelasync-returns-invisible-meshes-despite-successful-generation/5020151",
       "title": "GenerationService GenerateModelAsync() returns invisible meshes despite successful generation",
@@ -3380,20 +3408,6 @@
       "key": "devforum:5020541:1",
       "url": "https://devforum.roblox.com/t/fallen-mask-%E2%80%94-25d-multiplayer-arena-game-development-portfolio/5020541",
       "title": "Fallen Mask — 2.5D Multiplayer Arena | Game Development Portfolio",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "tools and performance"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5020816:1",
-      "url": "https://devforum.roblox.com/t/%E2%80%94-vectorforce-and-assemblylinearvelocity-have-no-effect-character-physics-still-works/5020816",
-      "title": "— VectorForce and AssemblyLinearVelocity have no effect (character physics still works)",
       "source": "roblox-devforum-latest",
       "published": "2026-12-06",
       "kind": "devforum",
@@ -3893,17 +3907,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "youtube:VNZjRL-8Nu8",
-      "url": "https://www.youtube.com/watch?v=VNZjRL-8Nu8",
-      "title": "I Played Roblox Games Nobody Knows About",
-      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
-      "published": "2026-12-06",
-      "kind": "youtube",
-      "signals": [],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "youtube:WDsx3uLP-j0",
       "url": "https://www.youtube.com/watch?v=WDsx3uLP-j0",
       "title": "Roblox Is Removing DevEx...",
@@ -4015,19 +4018,6 @@
       "kind": "devforum",
       "signals": [
         "world and visual design"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5020291:1",
-      "url": "https://devforum.roblox.com/t/ai-mesh-generations-auto-uploaded-hint-image-gets-moderated-as-a-violation-on-the-creators-account-and-appeals-are-auto-rejected/5020291",
-      "title": "AI mesh generation's auto-uploaded hint image gets moderated as a violation on the creator's account, and appeals are auto-rejected",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -5161,17 +5151,6 @@
         "player feedback and marketing"
       ],
       "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5019210:1",
-      "url": "https://devforum.roblox.com/t/is-full-body-layered-clothing-allowed-on-the-marketplace/5019210",
-      "title": "Is full-body layered clothing allowed on the Marketplace?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -6946,6 +6925,39 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5033794:1",
+      "url": "https://devforum.roblox.com/t/video-moderation-state-out-of-sync-with-creator-dashboard/5033794",
+      "title": "Video Moderation State Out of Sync with Creator Dashboard",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033851:1",
+      "url": "https://devforum.roblox.com/t/crown-of-winters-frost-and-blue-back-strapped-snowboard-went-limited-but-are-not-tradable/5033851",
+      "title": "Crown of Winter's Frost and Blue Back-Strapped Snowboard went Limited but are not tradable",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5033952:1",
+      "url": "https://devforum.roblox.com/t/captchaservice-for-in-experience-human-verification/5033952",
+      "title": "CaptchaService for in-experience human verification",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -7262,6 +7274,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9NQ2R4aF9RUV9JQXBRTmM5T1pHR2luU0dtSV9KN2xnbUNacXJ2alR4QlYtMEVGYzVxQWZCRVB6Nk83d1lLVndRZFZQcFRLMFliWDZocXNR",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NQ2R4aF9RUV9JQXBRTmM5T1pHR2luU0dtSV9KN2xnbUNacXJ2alR4QlYtMEVGYzVxQWZCRVB6Nk83d1lLVndRZFZQcFRLMFliWDZocXNR?oc=5",
+      "title": "Best admins in event in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-12",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSjRGNTZjNU03aG5Vd1BaM0VPM242S1lnYWQ3YlIyYUlnR05FMHVfZGFPMmMtZDJfUVdZcmlFeFNfcndaNVU0LWJPS2xKQUZ2SUNQSVJR",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSjRGNTZjNU03aG5Vd1BaM0VPM242S1lnYWQ3YlIyYUlnR05FMHVfZGFPMmMtZDJfUVdZcmlFeFNfcndaNVU0LWJPS2xKQUZ2SUNQSVJR?oc=5",
       "title": "How to Use Claude AI with Roblox Studio (Full Setup Tutorial) - YouTube",
@@ -7298,19 +7323,6 @@
       "signals": [
         "first-session and mobile",
         "building and purchases"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9qOG91X293b3lyZldZZjRURUpkUTRlZTRfaGZKMW92SlNkaUdnd0FEbjlJRUIzY1RtUDluZDlaN0ltcDRCZFIyVUdINDlWNG9jb0UtMDBR",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qOG91X293b3lyZldZZjRURUpkUTRlZTRfaGZKMW92SlNkaUdnd0FEbjlJRUIzY1RtUDluZDlaN0ltcDRCZFIyVUdINDlWNG9jb0UtMDBR?oc=5",
-      "title": "OMG!😱Highest speed in Steal an egg #stealanegg #stealaneggfyp #stealaneggspeed #robloxmemes #viral - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-06",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
@@ -7408,17 +7420,6 @@
       "signals": [
         "genres and successful loops"
       ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiYEFVX3lxTE5UVDJqZl8zcmNWQ2ttUDhWY19HSFRtaFI4eTRrb2Y4M3hVaG9RRm8ybFVOdV9iVVJIOUQ5Y2Z0ZkFfZUR4V2R2d2N4TVRQc21UdlJfQlVjMFY0YVRrcC05bA",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UVDJqZl8zcmNWQ2ttUDhWY19HSFRtaFI4eTRrb2Y4M3hVaG9RRm8ybFVOdV9iVVJIOUQ5Y2Z0ZkFfZUR4V2R2d2N4TVRQc21UdlJfQlVjMFY0YVRrcC05bA?oc=5",
-      "title": "Roblox Ai Helper Download Advanced Guide - Free Download & Best Helper Tool | Roblox Ai Helper Download - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-12-06",
-      "kind": "index-only",
-      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

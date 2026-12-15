@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "96a9541930e01e761476080bd71e554b58f59bab",
-      "head_subject": "Require internal host allowlist for local update hosts (#9797)",
+      "head": "5b3ec8f5a021375c90f2fc8171c7d671067c5355",
+      "head_subject": "Handle failures of the final feed refresh commit (#9794)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "9b36b893a0965dc6d12792e4e18c7f21454b337b",
-      "head_subject": "Translations - Russian (and four French strings) called a watch a clock or wristwatch, it is now a \"monitor\" (#4975)",
+      "head": "88e1c86abe4569594360c803a2e1e8aa7eb601dd",
+      "head_subject": "Extra browsers - A ws:// or wss:// browser connects with Playwright when the system browser is Selenium (#4924)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.3",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3",
