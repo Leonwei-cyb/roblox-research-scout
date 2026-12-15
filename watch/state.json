@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "5b3ec8f5a021375c90f2fc8171c7d671067c5355",
-      "head_subject": "Handle failures of the final feed refresh commit (#9794)",
+      "head": "2bc8a990bde34742b0038e87546c44054bbf9cc0",
+      "head_subject": "Update OIDC docs to cover adding to existing installation (#9800)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "7302287551f93f22cc394d029e6f01dbdff4a713",
+      "head": "423b0af50385d0ad9dbe50a1bed290556f005a77",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.347",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "release_tag": "v2.1.348",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "55bb53c439fa10688cacb955d873df2a5e6143cd",
-      "head_subject": "feat: add and edit extract steps in the app (#226)",
+      "head": "f7bb692034dc842711bdec345f0ada3c18e96429",
+      "head_subject": "feat: steps take other steps' outputs, so deliveries send what Extract found (#228)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "d39d880cf1b3223993fb83033cff4f31885e9bb9",
-      "head_subject": "qwen4: keep sorted expert batches on MLX's per-expert kernel (#20494)",
+      "head": "e8dafdb558951755838c6de4e396a15052e2ce84",
+      "head_subject": "openai: honor max_completion_tokens (#20513)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.22",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",

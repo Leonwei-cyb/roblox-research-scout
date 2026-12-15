@@ -353,20 +353,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5020194:1",
-      "url": "https://devforum.roblox.com/t/a-way-to-fill-terrain-with-custom-material-from-script/5020194",
-      "title": "A way to fill terrain with custom material from script?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design",
-        "tools and performance"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5021153:1",
       "url": "https://devforum.roblox.com/t/tweens-arent-working-on-client-script/5021153",
       "title": "Tweens aren't working on client script",
@@ -790,6 +776,21 @@
       "url": "https://devforum.roblox.com/t/studio-0750-extremely-laggy-even-on-empty-baseplate/5033386",
       "title": "Studio 0.750 extremely laggy even on empty Baseplate",
       "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034023:1",
+      "url": "https://devforum.roblox.com/t/inventory-privacy-update-for-marketplaceservice-bundle-ownership-checks/5034023",
+      "title": "Inventory Privacy Update for Marketplaceservice Bundle Ownership Checks",
+      "source": "roblox-devforum-updates",
       "published": "2026-12-15",
       "kind": "devforum",
       "signals": [
@@ -1509,48 +1510,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5019783:1",
-      "url": "https://devforum.roblox.com/t/how-do-i-transfer-models-and-developer-items-to-another-group/5019783",
-      "title": "How do I transfer models and developer items to another group?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5019841:1",
       "url": "https://devforum.roblox.com/t/skyfall-engine-%E2%80%94-a-godot-based-engine-with-luau-and-a-familiar-studio-workflow/5019841",
       "title": "SkyFall Engine — A Godot-Based Engine with Luau and a Familiar Studio Workflow",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5019967:1",
-      "url": "https://devforum.roblox.com/t/how-do-we-know-weve-been-accepted-into-the-rewarded-video-hud-beta/5019967",
-      "title": "How do we know we've been accepted into the Rewarded Video HUD beta?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5020179:1",
-      "url": "https://devforum.roblox.com/t/memory-issues-for-windows-users/5020179",
-      "title": "Memory issues for Windows users",
       "source": "roblox-devforum-latest",
       "published": "2026-12-06",
       "kind": "devforum",
@@ -3391,6 +3353,45 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5034019:1",
+      "url": "https://devforum.roblox.com/t/developers-must-be-allowed-to-opt-out-the-ads-in-their-games/5034019",
+      "title": "Developers MUST be allowed to Opt out the Ads in their games",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034095:1",
+      "url": "https://devforum.roblox.com/t/studio-keeps-crashing-during-playtest/5034095",
+      "title": "Studio keeps crashing during playtest",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034111:1",
+      "url": "https://devforum.roblox.com/t/studio-update-completely-broke-log-in/5034111",
+      "title": "Studio update completely broke log-in",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5020151:1",
       "url": "https://devforum.roblox.com/t/generationservice-generatemodelasync-returns-invisible-meshes-despite-successful-generation/5020151",
       "title": "GenerationService GenerateModelAsync() returns invisible meshes despite successful generation",
@@ -4031,19 +4032,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5020722:1",
-      "url": "https://devforum.roblox.com/t/roblox-plus-days-tab-completely-hidden-for-main-account-macos/5020722",
-      "title": "Roblox \"Plus Days\" Tab Completely Hidden For Main Account (MacOS)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -5165,31 +5153,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5019507:1",
-      "url": "https://devforum.roblox.com/t/camera-behaving-weird-and-snapping-in-different-directions/5019507",
-      "title": "Camera Behaving Weird And Snapping In Different Directions",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5019943:1",
       "url": "https://devforum.roblox.com/t/strange-bathtub-war-500-ccu-game-taken-down-over-tsc-api/5019943",
       "title": "Strange Bathtub War (500 CCU) Game taken down over TSC API",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5020844:1",
-      "url": "https://devforum.roblox.com/t/the-ugc-analysis-is-currently-delayed-by-4-days/5020844",
-      "title": "The UGC analysis is currently delayed by 4 days",
       "source": "roblox-devforum-latest",
       "published": "2026-12-06",
       "kind": "devforum",
@@ -6950,6 +6916,39 @@
       "key": "devforum:5033952:1",
       "url": "https://devforum.roblox.com/t/captchaservice-for-in-experience-human-verification/5033952",
       "title": "CaptchaService for in-experience human verification",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034113:1",
+      "url": "https://devforum.roblox.com/t/there-are-2-creator-programs-pages-on-creator-hub/5034113",
+      "title": "There are 2 Creator Programs pages on Creator Hub",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034127:1",
+      "url": "https://devforum.roblox.com/t/ios-client-crash-rate-increased-sharply-in-clip-it-after-december-2-release/5034127",
+      "title": "iOS client crash rate increased sharply in Clip It after December 2 release",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034139:1",
+      "url": "https://devforum.roblox.com/t/large-open-worlds-cannot-show-distant-land-marks-past-100k-studs/5034139",
+      "title": "Large open worlds cannot show distant land marks past 100k studs",
       "source": "roblox-devforum-latest",
       "published": "2026-12-15",
       "kind": "devforum",

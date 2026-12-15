@@ -5,27 +5,24 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Steal An Egg
-
-- **[Best admins in event in Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NQ2R4aF9RUV9JQXBRTmM5T1pHR2luU0dtSV9KN2xnbUNacXJ2alR4QlYtMEVGYzVxQWZCRVB6Nk83d1lLVndRZFZQcFRLMFliWDZocXNR?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-12
-  - Feed excerpt: Best admins in event in Steal an egg #roblox #robloxfyp #stealanegg Instagram
-
 ## Roblox Updates
 
-- **[Experiments: Break Down Results by Player Segments](https://devforum.roblox.com/t/experiments-break-down-results-by-player-segments/5033807)** · Roblox Developer Forum latest · 2026-12-15
-  - Feed excerpt: Key Takeaways You can now break down experiment results by player segments: age bracket, gender, new vs returning and more. Each segment shows its own lift and statistical significance, so you can see the impact of your change. Go to Creato
-- **[Experiments: Break Down Results by Player Segments](https://devforum.roblox.com/t/experiments-break-down-results-by-player-segments/5033807)** · Roblox updates category (availability may vary) · 2026-12-15
-  - Feed excerpt: Key Takeaways You can now break down experiment results by player segments: age bracket, gender, new vs returning and more. Each segment shows its own lift and statistical significance, so you can see the impact of your change. Go to Creato
-- **[CaptchaService for in-experience human verification](https://devforum.roblox.com/t/captchaservice-for-in-experience-human-verification/5033952)** · Roblox Developer Forum latest · 2026-12-15
-  - Feed excerpt: given roblox already has the infrastructure in place for prompting users to complete captchas, it’d be nice if developers could leverage that same infrastructure within experiences. yknow rather than having developers reinvent the wheel and
-- **[Crown of Winter's Frost and Blue Back-Strapped Snowboard went Limited but are not tradable](https://devforum.roblox.com/t/crown-of-winters-frost-and-blue-back-strapped-snowboard-went-limited-but-are-not-tradable/5033851)** · Roblox Developer Forum latest · 2026-12-15
-  - Feed excerpt: (topic deleted by author) 1 post - 1 participant Read full topic
-- **[Each player join leaks about 270 server instances](https://devforum.roblox.com/t/each-player-join-leaks-about-270-server-instances/5033922)** · Roblox Developer Forum latest · 2026-12-15
-  - Feed excerpt: Every player join adds about 270 instances on the server that are not in the DataModel and are never freed after the player leaves. It happens on an empty baseplate. Expected behavior Instances should be collected once the relevant player l
-- **[Video Moderation State Out of Sync with Creator Dashboard](https://devforum.roblox.com/t/video-moderation-state-out-of-sync-with-creator-dashboard/5033794)** · Roblox Developer Forum latest · 2026-12-15
-  - Feed excerpt: Experience video moderation status on the Creator Dashboard is failing to sync with the backend after an appeal approval. Even after Appeals restored/approved the video asset, it remained invisible to users and the upload quota did not rese
-- **[Video trailer don't meet the Video Quality guidelines, no clear feedback](https://devforum.roblox.com/t/video-trailer-dont-meet-the-video-quality-guidelines-no-clear-feedback/5033803)** · Roblox Developer Forum latest · 2026-12-15
-  - Feed excerpt: I am experiencing two issues related to video moderation and the Roblox Support system. I have been trying to upload a cinematic trailer for my experience, AFTER EXILE, but every submission gets rejected with the following message: “Your vi
+- **[Inventory Privacy Update for Marketplaceservice Bundle Ownership Checks](https://devforum.roblox.com/t/inventory-privacy-update-for-marketplaceservice-bundle-ownership-checks/5034023)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: Key Takeaways PlayerOwnsBundleAsync() will enforce inventory privacy for client-side cross-player checks on January 15, 2027. Move these checks to a server Script and wrap calls in pcall() to avoid HTTP 403 errors. Check the Creator Docs fo
+- **[Inventory Privacy Update for Marketplaceservice Bundle Ownership Checks](https://devforum.roblox.com/t/inventory-privacy-update-for-marketplaceservice-bundle-ownership-checks/5034023)** · Roblox updates category (availability may vary) · 2026-12-15
+  - Feed excerpt: Key Takeaways PlayerOwnsBundleAsync() will enforce inventory privacy for client-side cross-player checks on January 15, 2027. Move these checks to a server Script and wrap calls in pcall() to avoid HTTP 403 errors. Check the Creator Docs fo
+- **[Studio keeps crashing during playtest](https://devforum.roblox.com/t/studio-keeps-crashing-during-playtest/5034095)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: So i was working on my game Operation: SCP but studio keeps constantly crashing during playtest I attached logs A private message is associated with this bug report 2 posts - 1 participant Read full topic
+- **[Studio update completely broke log-in](https://devforum.roblox.com/t/studio-update-completely-broke-log-in/5034111)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: After a recent Studio update (one that changes the log-in screen), I was logged out and cannot log back into Studio. I have attempted to log in both via the app and from website, and neither get past the log-in screen. This is a critical is
+- **[There are 2 Creator Programs pages on Creator Hub](https://devforum.roblox.com/t/there-are-2-creator-programs-pages-on-creator-hub/5034113)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: Roblox added a new webpage called Creator Programs to the Creator Hub and it’s sidebar. However, it appears that they have completely forgotten that there already is a page called Creator Programs in the Creator Documentation! 1st Creator P
+- **[iOS client crash rate increased sharply in Clip It after December 2 release](https://devforum.roblox.com/t/ios-client-crash-rate-increased-sharply-in-clip-it-after-december-2-release/5034127)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: Clip It has seen a sharp increase in iOS client crashes around December 5–6, 2026. Comparing approximate daily averages for November 23–29 and December 7–13, the iOS crash rate rose from 2.93% to 3.97% (+35.7%). Android went from 2.36% to 2
+- **[Developers MUST be allowed to Opt out the Ads in their games](https://devforum.roblox.com/t/developers-must-be-allowed-to-opt-out-the-ads-in-their-games/5034019)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: As a Roblox developer, being unable to disable ADS in our games is a bad decision. Developers deserve a choice. I personally don’t like how I’m forced to put Ads in my games and monetize through them. I can’t know what type of Ads my game w
+- **[Large open worlds cannot show distant land marks past 100k studs](https://devforum.roblox.com/t/large-open-worlds-cannot-show-distant-land-marks-past-100k-studs/5034139)** · Roblox Developer Forum latest · 2026-12-15
+  - Feed excerpt: As a Roblox developer it currently is hard and costly to display distant landmarks in extremely large open worlds. Nothing past about 100k studs from the camera is drawn, so mountain ranges, far cities, or any far structures at all will not
 
 ---
 
