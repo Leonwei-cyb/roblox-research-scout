@@ -1,34 +1,5 @@
 {
-  "deferred_until": "2026-12-16T08:51:26Z",
   "etags": {
-    "https://api.github.com/repos/ChatGPTBox-dev/chatGPTBox/git/trees/a5747f6d00cbc5dd77854e43bc47510f4ab16c94?recursive=1": {
-      "data": {
-        "manifests": [
-          "package.json",
-          "src/manifest.json"
-        ],
-        "readme": [
-          "README.md"
-        ],
-        "sources": [
-          "src/services/init-session.mjs",
-          "src/services/local-session.mjs",
-          "src/utils/get-conversation-pairs.mjs",
-          "src/utils/get-core-content-text.mjs",
-          "src/components/ConversationCard/session.mjs"
-        ],
-        "tests": 84,
-        "tests_sample": [
-          "tests/setup/bing-web-lifecycle-loader-hooks.mjs",
-          "tests/setup/browser-shim.mjs",
-          "tests/setup/content-script-selection-toolbar-loader-hooks.mjs",
-          "tests/setup/conversation-card-lifecycle-loader-hooks.mjs",
-          "tests/setup/floating-toolbar-subscriptions-loader-hooks.mjs"
-        ],
-        "truncated": false
-      },
-      "etag": "\"fc9c87aea56535ec5d0f1ed9326c957ca33c97dadd3677ac264dc2606240eab3\""
-    },
     "https://api.github.com/repos/NateBJones-Projects/OB1/git/trees/1dd6f718e217c65c47e5795dda29a0421369b08d?recursive=1": {
       "data": {
         "manifests": [
@@ -249,7 +220,7 @@
       },
       "etag": "\"2dc150cc74c53961ae37ee0af40247cc803a75cf7bb0aecbfa2be7f70e2f9781\""
     },
-    "https://api.github.com/repos/ollama/ollama/git/trees/ba6ee8f4932fb2a3c7da9587cccf5c11a963742b?recursive=1": {
+    "https://api.github.com/repos/ollama/ollama/git/trees/b0741f3afda6eb4416849462805206a3937a5589?recursive=1": {
       "data": {
         "manifests": [
           "go.mod"
@@ -275,35 +246,7 @@
         ],
         "truncated": false
       },
-      "etag": "\"b798ecbcc61a75092d4fb7b640428db26b026c837a4d1fbec80e394bbf72bf93\""
-    },
-    "https://api.github.com/repos/ollama/ollama/git/trees/d39d880cf1b3223993fb83033cff4f31885e9bb9?recursive=1": {
-      "data": {
-        "manifests": [
-          "go.mod"
-        ],
-        "readme": [
-          "README.md"
-        ],
-        "sources": [
-          "integration/max_queue_test.go",
-          "middleware/responses_input_content_test.go",
-          "mlxrunner/grounding_dispatch_test.go",
-          "openai/responses_input_content_test.go",
-          "app/store/database.go",
-          "app/store/database_test.go"
-        ],
-        "tests": 22,
-        "tests_sample": [
-          "app/ui/app/src/api.test.ts",
-          "app/ui/app/src/components/ClaudeDesktopModelsSettings.interaction.test.tsx",
-          "app/ui/app/src/components/ClaudeDesktopModelsSettings.test.tsx",
-          "app/ui/app/src/components/CodexConnectedIntro.test.tsx",
-          "app/ui/app/src/components/CodexDesktopModelsSettings.test.tsx"
-        ],
-        "truncated": false
-      },
-      "etag": "\"747d61a28413c83ddcaf334a9c3d0d99b5d8b9f27a338c4c173a7748a2de38d5\""
+      "etag": "\"c0deaab7bcd60cd455a3d22bcfe82a4b2b07c9c20921535dd0880e6ac169427c\""
     },
     "https://api.github.com/repos/taishi-i/awesome-ChatGPT-repositories/git/trees/6b4cbe11c71bc5135590a63aa9ee7c27df0a7d9c?recursive=1": {
       "data": {
@@ -318,7 +261,7 @@
       },
       "etag": "\"82fa3000a5f717439bd6ab73dfefdd22414d0734be425f904844ced794664a46\""
     },
-    "https://api.github.com/repos/totec448-spec/chat-on-steroids/git/trees/395f5b082e449539fdbb6641b1c9a3fabda9bfbb?recursive=1": {
+    "https://api.github.com/repos/totec448-spec/chat-on-steroids/git/trees/00a943a6186196ed479b36bab7f6315cd8a41ed1?recursive=1": {
       "data": {
         "manifests": [
           "package.json",
@@ -335,7 +278,7 @@
           "scripts/verify-agent-output.cjs",
           "scripts/verify-background-process-dock.cjs"
         ],
-        "tests": 598,
+        "tests": 604,
         "tests_sample": [
           "docs/superpowers/specs/2026-10-11-app-id-attribution-design.md",
           "docs/superpowers/specs/2026-10-11-tab-group-placement-design.md",
@@ -345,37 +288,8 @@
         ],
         "truncated": false
       },
-      "etag": "\"6b75ff32b42d96ef8e259b7bb97a10db2ee080ad721b8b3bf93a405849f17202\""
-    },
-    "https://api.github.com/repos/totec448-spec/chat-on-steroids/git/trees/473a84df54a163003044e981aef1bcbab8e9f251?recursive=1": {
-      "data": {
-        "manifests": [
-          "package.json",
-          "extension/manifest.json"
-        ],
-        "readme": [
-          "README.md"
-        ],
-        "sources": [
-          "extension/active-tabs.js",
-          "extension/browser-control-page.js",
-          "extension/browser-control.js",
-          "scripts/verify-active-tabs.mjs",
-          "scripts/verify-agent-output.cjs",
-          "scripts/verify-background-process-dock.cjs"
-        ],
-        "tests": 595,
-        "tests_sample": [
-          "docs/superpowers/specs/2026-10-11-app-id-attribution-design.md",
-          "docs/superpowers/specs/2026-10-11-tab-group-placement-design.md",
-          "test/active-tabs.test.ts",
-          "test/age.test.ts",
-          "test/agent-activity.test.ts"
-        ],
-        "truncated": false
-      },
-      "etag": "\"47f59a33f2b76dc15f6fb6f4a3765d3753d1bd1d80aebc2cd26c7ef43116680a\""
+      "etag": "\"1049e2434b46c452cdd76503e24d61724b9b7805f49a07e9df23b4c7ff00dad4\""
     }
   },
-  "last_run": "2026-12-16T08:50:26Z"
+  "last_run": "2026-12-16T16:12:25Z"
 }
