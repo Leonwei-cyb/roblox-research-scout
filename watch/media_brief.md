@@ -5,21 +5,26 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Steal An Egg
-
-- **[What’s hiding behind the secret door in Steal an Egg🥶❄️#stealanegg #roblox #reel #robloxfyp #entertainment - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qQVFUOUlaQldveGMtNXpfd29waGZ1eDk0NTA5SHl6X3pFbEpCd0FJWnpMMXV6dXVUVm1xSEV1Wlp3bGI0TWRjOGx6QlI1aU1CdDQyUkV3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-11-27
-  - Feed excerpt: What’s hiding behind the secret door in Steal an Egg🥶❄️#stealanegg #roblox #reel #robloxfyp #entertainment Instagram
-
 ## Roblox Updates
 
-- **[Feedback on "DraftsService"](https://devforum.roblox.com/t/feedback-on-draftsservice/5035253)** · Roblox Developer Forum latest · 2026-12-16
-  - Feed excerpt: Could you please provide “regular” documentation? with table of methods, their signatures and used types with links to their documentation? Please check, for example: Instance \| Documentation - Roblox Creator Hub Thank you! Affected URL: Dr
-- **[EditorQuality should be editable without having to leave the Device Simulator open!](https://devforum.roblox.com/t/editorquality-should-be-editable-without-having-to-leave-the-device-simulator-open/5035273)** · Roblox Developer Forum latest · 2026-12-16
-  - Feed excerpt: As a roblox developer, it’s currently too frustrating to both change certain studio settings, and to utilize the new device simulator due to some recent changes to how EditorQuality is treated. Because the new Device Simulator also allows s
-- **[How to enable the new light attenuation mode](https://devforum.roblox.com/t/how-to-enable-the-new-light-attenuation-mode/5035284)** · Roblox Developer Forum latest · 2026-12-16
-  - Feed excerpt: Run this code in the output console thingy game.Lighting.LightAttenuationMode = Enum.LightAttenuationMode.Realistic Your game now uses the new light attenuation mode, however it won’t do anything until the feature is actually released. If y
-- **[Roblox confirms unavailable avatar item credits, but my Robux balance never increases](https://devforum.roblox.com/t/roblox-confirms-unavailable-avatar-item-credits-but-my-robux-balance-never-increases/5035282)** · Roblox Developer Forum latest · 2026-12-16
-  - Feed excerpt: Description Hello Roblox, I am experiencing an issue with Robux credits for avatar clothing items that are no longer available. I received seven official Roblox notifications stating that the amounts I originally paid for unavailable avatar
+- **[\[Full Release\] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud](https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325)** · Roblox Developer Forum latest · 2026-12-16
+  - Feed excerpt: Key Takeaways You can now use the asset creation APIs CreateAssetAsync and CreateAssetVersionAsync in plugins, Assistant, MCP, and Open Cloud Luau Execution. The new, simpler CreatePlatformContentAsync API provides better ergonomics and use
+- **[\[Full Release\] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud](https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325)** · Roblox updates category (availability may vary) · 2026-12-16
+  - Feed excerpt: Key Takeaways You can now use the asset creation APIs CreateAssetAsync and CreateAssetVersionAsync in plugins, Assistant, MCP, and Open Cloud Luau Execution. The new, simpler CreatePlatformContentAsync API provides better ergonomics and use
+- **[Drafts are broken since the latest update](https://devforum.roblox.com/t/drafts-are-broken-since-the-latest-update/5035337)** · Roblox Developer Forum latest · 2026-12-16
+  - Feed excerpt: The drafts UI frequently breaks whenever a new draft is created as of the latest Studio update. It just doesn’t show anything. 2 posts - 2 participants Read full topic
+- **[How to script story games? dudeee](https://devforum.roblox.com/t/how-to-script-story-games-dudeee/5035404)** · Roblox Developer Forum latest · 2026-12-16
+  - Feed excerpt: Heyya! Im an inde develoepr, and i create story games (usually some Psychological horror stuff). I jst realized that my storyline structure is.. incorrect, and not really handy. I didnt find ANY tutorials on it, thats why i created this top
+- **[Characters still desync between client and server, now at random positions instead of 0,0,0](https://devforum.roblox.com/t/characters-still-desync-between-client-and-server-now-at-random-positions-instead-of-000/5035329)** · Roblox Developer Forum latest · 2026-12-16
+  - Feed excerpt: This is a follow-up to my previous report, which is now closed: Character position desync between client and server @sleepysheep319 asked us to let you know if we were still seeing desyncs after the ImprovedPhysicsReplication fixes. We stil
+- **[Feedback on retro battlegrounds game](https://devforum.roblox.com/t/feedback-on-retro-battlegrounds-game/5035411)** · Roblox Developer Forum latest · 2026-12-16
+  - Feed excerpt: Roblox fighters.exe retro flipbook-styled battlegrounds everything can be destroyed! 📱💻🎮 You can play on any device. (CONSOLE, PC, MOBILE) ⭐ Please consider liking and favoriting the game for more updates. 🖥️ Controls Q - Dash F - Block (ta
+- **[I can't close this new studio API](https://devforum.roblox.com/t/i-cant-close-this-new-studio-api/5035316)** · Roblox Developer Forum latest · 2026-12-16
+  - Feed excerpt: I can’t close this new studio API window labeled “Describe a mesh” it loads whenever I open up the app youtube video link showcasing the bug 2 posts - 2 participants Read full topic
+- **[Is my game good so far?](https://devforum.roblox.com/t/is-my-game-good-so-far/5035342)** · Roblox Developer Forum latest · 2026-12-16
+  - Feed excerpt: These are some screenshots from the game so-far, the game only has around 560 ccu while im writing this, imo its dead 3 posts - 2 participants Read full topic
+- **[Ok fix this script or die](https://devforum.roblox.com/t/ok-fix-this-script-or-die/5035389)** · Roblox Developer Forum latest · 2026-12-16
+  - Feed excerpt: if part:HasTag("SandboxFavouriteOnlyBlock") then local AvatarEditorService = game:GetService("AvatarEditorService") local Success, IsFavorited = pcall(function() return AvatarEditorService:GetFavoriteAsync(game.GameId, Enum.AvatarItemType.A
 
 ---
 

@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "dfc8d8828fe365700ffd4bda3100dfdd5d38d4b9",
+      "head": "ead3b679b2f31d4f5387f7fb054571ed2e4c9d66",
       "head_subject": "chore: Update CHANGELOG.md and feed.xml",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.348",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "release_tag": "v2.1.350",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "6bb82b6315d402cf27d3835b26fb54b72eb91b4b",
-      "head_subject": "launch: handle OpenCode V1 with a V2 profile (#20537)",
+      "head": "d7cb22ecf9b3f426fb393f7e340c84d13bb0f18c",
+      "head_subject": "mlx: add GLM 5.3 and 5.3 Flash support (#20439)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.22",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
@@ -249,6 +249,7 @@
     "cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases",
     "cherrypath0/tuxblox",
     "chiragmangaldev3112/agent-playbooks",
+    "chteau/rbx-native",
     "cnlinxi/LLM-paper-daily",
     "codenameone/CodenameOne",
     "cxyfreedom/website-hot-hub",

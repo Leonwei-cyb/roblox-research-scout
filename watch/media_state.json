@@ -1,13 +1,5 @@
 {
   "seen": [
-    "8565c7a19b0a9f17ab946461",
-    "265a7eeedc319ce70c1d9359",
-    "97745aa1ba2477557329d43d",
-    "c6841a36198658e4678ea059",
-    "e31032c0ab7ca9c4ea5cd656",
-    "04e6c978435fa7eea7959c9b",
-    "58514cd28937463486e676e3",
-    "c7f9ae9934bd7ff7e8794261",
     "66f992aba50d7270f84a8344",
     "76e6e3d21e53631c49f71348",
     "2b568f40ad518bae7198d4a8",
@@ -3999,7 +3991,15 @@
     "a1d9735be17bf3353e0b403f",
     "5d31b4f9fd8ef8c08d854fab",
     "c7b5407f9015a3ac3a8a68b1",
-    "986e4ae65d52e2b92e19e554"
+    "986e4ae65d52e2b92e19e554",
+    "8949a8e5b071f6db55679a8a",
+    "2b5d71617b3cab9f8d81599e",
+    "6c8742ad096777ae9676176a",
+    "f357cfaf6ef81eb99c1b17f6",
+    "175ce4ddd4b34008729cc4c9",
+    "aa02359791655b5b0a04c2f0",
+    "14fc919c1a5b02481d4361a6",
+    "d3c87c13d88def5829edbf93"
   ],
   "items": [
     {
@@ -4024,6 +4024,18 @@
       "excerpt": "",
       "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
       "id": "f38384cf1464edf0cd91618f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Is my game good so far?",
+      "url": "https://devforum.roblox.com/t/is-my-game-good-so-far/5035342",
+      "published": "2026-12-16",
+      "excerpt": "These are some screenshots from the game so-far, the game only has around 560 ccu while im writing this, imo its dead 3 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/is-my-game-good-so-far/5035342.rss",
+      "id": "f357cfaf6ef81eb99c1b17f6"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4065,6 +4077,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "I can't close this new studio API",
+      "url": "https://devforum.roblox.com/t/i-cant-close-this-new-studio-api/5035316",
+      "published": "2026-12-16",
+      "excerpt": "I can’t close this new studio API window labeled “Describe a mesh” it loads whenever I open up the app youtube video link showcasing the bug 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/i-cant-close-this-new-studio-api/5035316.rss",
+      "id": "d3c87c13d88def5829edbf93"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Realistic Map For My Game (AI 3D models)",
       "url": "https://devforum.roblox.com/t/realistic-map-for-my-game-ai-3d-models/5034713",
       "published": "2026-12-16",
@@ -4092,7 +4116,7 @@
       "title": "Feedback on \"DraftsService\"",
       "url": "https://devforum.roblox.com/t/feedback-on-draftsservice/5035253",
       "published": "2026-12-16",
-      "excerpt": "Could you please provide “regular” documentation? with table of methods, their signatures and used types with links to their documentation? Please check, for example: Instance | Documentation - Roblox Creator Hub Thank you! Affected URL: DraftsService | Documentation - Roblox Creator Hub 3 posts - 2",
+      "excerpt": "Could you please provide “regular” documentation? with table of methods, their signatures and used types with links to their documentation? Please check, for example: Instance | Documentation - Roblox Creator Hub Thank you! Affected URL: DraftsService | Documentation - Roblox Creator Hub 4 posts - 3",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-on-draftsservice/5035253.rss",
       "id": "c7b5407f9015a3ac3a8a68b1"
@@ -4132,6 +4156,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/need-help-recovering-roblox-account-from-being-hacked/5034792.rss",
       "id": "b13ab7f6774ba9bd56bf1305"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Characters still desync between client and server, now at random positions instead of 0,0,0",
+      "url": "https://devforum.roblox.com/t/characters-still-desync-between-client-and-server-now-at-random-positions-instead-of-000/5035329",
+      "published": "2026-12-16",
+      "excerpt": "This is a follow-up to my previous report, which is now closed: Character position desync between client and server @sleepysheep319 asked us to let you know if we were still seeing desyncs after the ImprovedPhysicsReplication fixes. We still are in San Aurie , but the behavior has changed. Before th",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/characters-still-desync-between-client-and-server-now-at-random-positions-instead-of-000/5035329.rss",
+      "id": "aa02359791655b5b0a04c2f0"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4209,6 +4245,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Feedback on retro battlegrounds game",
+      "url": "https://devforum.roblox.com/t/feedback-on-retro-battlegrounds-game/5035411",
+      "published": "2026-12-16",
+      "excerpt": "Roblox fighters.exe retro flipbook-styled battlegrounds everything can be destroyed! 📱💻🎮 You can play on any device. (CONSOLE, PC, MOBILE) ⭐ Please consider liking and favoriting the game for more updates. 🖥️ Controls Q - Dash F - Block (tap it right as a hit lands to... yo if anyone would like to g",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-retro-battlegrounds-game/5035411.rss",
+      "id": "8949a8e5b071f6db55679a8a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "When will Roblox add advertising for avatar background ugc?",
       "url": "https://devforum.roblox.com/t/when-will-roblox-add-advertising-for-avatar-background-ugc/5034800",
       "published": "2026-12-16",
@@ -4264,6 +4312,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-to-enable-the-new-light-attenuation-mode/5035284.rss",
       "id": "6d3ee1a3a9238f504c39a0be"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Ok fix this script or die",
+      "url": "https://devforum.roblox.com/t/ok-fix-this-script-or-die/5035389",
+      "published": "2026-12-16",
+      "excerpt": "if part:HasTag(\"SandboxFavouriteOnlyBlock\") then local AvatarEditorService = game:GetService(\"AvatarEditorService\") local Success, IsFavorited = pcall(function() return AvatarEditorService:GetFavoriteAsync(game.GameId, Enum.AvatarItemType.Asset) end) if Success then if not IsFavorited then showCoold",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ok-fix-this-script-or-die/5035389.rss",
+      "id": "6c8742ad096777ae9676176a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4388,6 +4448,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "How to script story games? dudeee",
+      "url": "https://devforum.roblox.com/t/how-to-script-story-games-dudeee/5035404",
+      "published": "2026-12-16",
+      "excerpt": "Heyya! Im an inde develoepr, and i create story games (usually some Psychological horror stuff). I jst realized that my storyline structure is.. incorrect, and not really handy. I didnt find ANY tutorials on it, thats why i created this topic. About my skills what i know about scripting: Modules Rem",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-script-story-games-dudeee/5035404.rss",
+      "id": "2b5d71617b3cab9f8d81599e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Perseida Brawl – 120+ weapons ragdoll sandbox, now with multiplayer!",
       "url": "https://devforum.roblox.com/t/perseida-brawl-%E2%80%93-120-weapons-ragdoll-sandbox-now-with-multiplayer/5034906",
       "published": "2026-12-16",
@@ -4407,6 +4479,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/same-place-version-sometimes-runs-normally-but-other-public-servers-shut-down-out-of-memory-before-joins/5034608.rss",
       "id": "196b833ea70b105049c5be49"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Drafts are broken since the latest update",
+      "url": "https://devforum.roblox.com/t/drafts-are-broken-since-the-latest-update/5035337",
+      "published": "2026-12-16",
+      "excerpt": "The drafts UI frequently breaks whenever a new draft is created as of the latest Studio update. It just doesn’t show anything. 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/drafts-are-broken-since-the-latest-update/5035337.rss",
+      "id": "175ce4ddd4b34008729cc4c9"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
+      "url": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325",
+      "published": "2026-12-16",
+      "excerpt": "Key Takeaways You can now use the asset creation APIs CreateAssetAsync and CreateAssetVersionAsync in plugins, Assistant, MCP, and Open Cloud Luau Execution. The new, simpler CreatePlatformContentAsync API provides better ergonomics and uses modern datatypes. All 3 APIs now automatically handle nest",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325.rss",
+      "id": "14fc919c1a5b02481d4361a6"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11084,101 +11180,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ultimate-combat-animation-bundle-%E2%80%93-524-animations/5021214.rss",
       "id": "7120c07c37b037bb67f776d5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Restaurant game classified as Social Hangout?",
-      "url": "https://devforum.roblox.com/t/restaurant-game-classified-as-social-hangout/5021698",
-      "published": "2026-12-07",
-      "excerpt": "Hi! My game Thai BBQ Restaurant lost its maturity rating after review, and I was told to mark it as a Social Hangout. The main gameplay is cooking: grab food at the buffet, grill it at your table and eat it. There are leaderboards and rewards too. Voice chat and emotes are extras, not the focus. Sim",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/restaurant-game-classified-as-social-hangout/5021698.rss",
-      "id": "6ea5438e7fa4f0fd9c287ae1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox game can't get a single homepage impression while others reach thousands",
-      "url": "https://devforum.roblox.com/t/roblox-game-cant-get-a-single-homepage-impression-while-others-reach-thousands/5021907",
-      "published": "2026-12-07",
-      "excerpt": "I’m currently trying to kickstart a new Roblox game i’ve made, but homepage reccomendations haven’t been working. I’ve checked all the neccessary steps to fix; turning on homepage reccomendations, deleting all but one thumbnail, submitting a reduced exposure form, but nothing worked. It should also ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-game-cant-get-a-single-homepage-impression-while-others-reach-thousands/5021907.rss",
-      "id": "6d31d1f2d2143f35d22f122c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Renaming types in the Script Editor",
-      "url": "https://devforum.roblox.com/t/renaming-types-in-the-script-editor/5021926",
-      "published": "2026-12-07",
-      "excerpt": "Right now, you can rename variables and functions using Rename Document Symbol or Cmd+Shift+R in the Script Editor, but you cannot rename types and when renaming a symbol, it will not select instances of that variable in type definitions (with typeof() ). It would be nice to have this feature to imp",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/renaming-types-in-the-script-editor/5021926.rss",
-      "id": "6b5e82511da5411489b1f94c"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "BEN DID BEST ADMIN ABUSE I'M HAPPYYY😊 #stealanegg #roblox - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56YzA0WC1kNkc4MjhuaWZ1dTg5R0UtOFNtSmVBaFRieUxYNDVaZ1RpOHlOZC0xdU1HUWJUX0Y1b0RmZkJHdHc1Y0RpM3FlNTV5ei00dlRR?oc=5",
-      "published": "2026-12-07",
-      "excerpt": "BEN DID BEST ADMIN ABUSE I'M HAPPYYY😊 #stealanegg #roblox Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "662706b0f953c79fa5454113"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Asset with missing/duplicate versions",
-      "url": "https://devforum.roblox.com/t/asset-with-missingduplicate-versions/5021526",
-      "published": "2026-12-07",
-      "excerpt": "This asset seems to have duplicate/missing versions: https://create.roblox.com/store/asset/913402848/Mocap-Walk When querying /assets/v1/assets/{assetId}/versions ( curl \"https://apis.roblox.com/assets/v1/assets/913402848/versions?maxPageSize=50\" --header \"x-api-key: $env:ROBLOX_API_KEY\" ), version ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/asset-with-missingduplicate-versions/5021526.rss",
-      "id": "4ef133505e55a16893336201"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "league of legends: wreck the nexus and teamfight tactics: spatula smackdown hit roblox dec 9",
-      "url": "https://www.youtube.com/shorts/o9ZF_CO-zy0",
-      "published": "2026-12-07",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "4c393ca8fb452ce061bd6342"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Allow for disabling of every owned private server",
-      "url": "https://devforum.roblox.com/t/allow-for-disabling-of-every-owned-private-server/5021633",
-      "published": "2026-12-07",
-      "excerpt": "It is currently super tedious to disable private servers once i have reached my 100 free private server limit, especially with the multiple pages of them, it’d be way easier if i were able to disable every private server with a button instead of flipping through pages of private servers to find acti",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/allow-for-disabling-of-every-owned-private-server/5021633.rss",
-      "id": "48ac267f6108063c74c6b570"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Why is nobody playing my game",
-      "url": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5021256",
-      "published": "2026-12-07",
-      "excerpt": "Roblox Sandbox An infinite field of grass where you can build to your hearts desire Inspired by the classic building game with the same name: https://www.roblox.com/games/46315274/Sandbox I worked so hard on it but it has 0 ccu 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5021256.rss",
-      "id": "40b6936e8c70e1c62b437651"
     }
   ]
 }

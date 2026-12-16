@@ -20,5 +20,5 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Claude / automation / testing
 
+- **[\[Full Release\] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud](https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325)** — Public text/page, video not confirmed
 - **[Looking for Honest Playtesters!](https://devforum.roblox.com/t/looking-for-honest-playtesters/5035017)** — Public text/page, video not confirmed
-- **[New Visual Audio Debugging Tools in Studio](https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755)** — Public text/page, video not confirmed
