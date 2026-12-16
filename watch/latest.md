@@ -2,8 +2,8 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — anthropic: honor supported effort with thinking enabled (#20556).
-- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — UI - Watch list: the title column could be squeezed to one letter wide between 768 and 1199px, it now keeps room for a few words (#4978) (#4979).
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Update CREDITS.md (#9803).
+- **Source updated:** [Roblox/creator-docs](https://github.com/Roblox/creator-docs) — update Open Source Docs from Roblox internal teams.
+- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — Checks - A check that never finished fetching kept its worker from all other watches, it is now stopped after 5 minutes (#4985).
+- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat: add and edit log steps in the app (#230).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

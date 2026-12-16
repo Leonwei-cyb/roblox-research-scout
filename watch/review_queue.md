@@ -20,5 +20,5 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Claude / automation / testing
 
-- **[Luau Cloud Execution uses the API Key User's beta program channel instead of LIVE (or allowing it to be specified)](https://devforum.roblox.com/t/luau-cloud-execution-uses-the-api-key-users-beta-program-channel-instead-of-live-or-allowing-it-to-be-specified/5032757)** — Public text/page, video not confirmed
+- **[Looking for Honest Playtesters!](https://devforum.roblox.com/t/looking-for-honest-playtesters/5035017)** — Public text/page, video not confirmed
 - **[New Visual Audio Debugging Tools in Studio](https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755)** — Public text/page, video not confirmed

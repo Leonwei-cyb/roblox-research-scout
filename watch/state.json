@@ -41,7 +41,7 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "922ac3d7c12ab39fddc98867221b3c7ee9c71b8b",
+      "head": "84ac14c1fd079053abef91d87f83041c509e2bfa",
       "head_subject": "update Open Source Docs from Roblox internal teams",
       "name": "Roblox/creator-docs",
       "release_tag": "",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "f4e4efe9dce1a28ba3ceeed53df9c1a2de952fbf",
-      "head_subject": "UI - Watch list: the title column could be squeezed to one letter wide between 768 and 1199px, it now keeps room for a few words (#4978) (#4979)",
+      "head": "c725602f9b6d82e4ff592711ec16458a157cd199",
+      "head_subject": "Checks - A check that never finished fetching kept its worker from all other watches, it is now stopped after 5 minutes (#4985)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.3",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3",
@@ -121,8 +121,8 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "d8bf2d216e6679a34aabf1c2f8ed5dd4804ac06d",
-      "head_subject": "refactor: retire include_fields into a step's fields map (#229)",
+      "head": "1c73f1ba4b6ed35597184278046977faea2db175",
+      "head_subject": "feat: add and edit log steps in the app (#230)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
