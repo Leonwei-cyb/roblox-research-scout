@@ -49,8 +49,8 @@
       "url": "https://github.com/Roblox/creator-docs"
     },
     "Roblox/luau": {
-      "head": "d87dca357ec377579c12e68651356f7d08fbedfb",
-      "head_subject": "Sync to upstream/release/750 (#3189)",
+      "head": "d991dad59c209f02ffa3579c2451dd45cc0255bb",
+      "head_subject": "Optimize table.clear and lua_cleartable by clearing whole cache lines (#3196)",
       "name": "Roblox/luau",
       "release_tag": "0.750",
       "release_url": "https://github.com/luau-lang/luau/releases/tag/0.750",
@@ -121,8 +121,8 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "1c73f1ba4b6ed35597184278046977faea2db175",
-      "head_subject": "feat: add and edit log steps in the app (#230)",
+      "head": "b7201515a95776ce99eeb18414a3f78b88f62fc6",
+      "head_subject": "feat: add and edit webhook steps in the app (#231)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
@@ -276,6 +276,7 @@
     "huginn/huginn",
     "huytran1120/vie-agentic-skills",
     "inspectsoftware/RoALT",
+    "instruktlabs/greenware",
     "isaiahagi/roblox-ai",
     "ivar-anon/roblox-dev",
     "iwankh/Roblox-Utility-Vault",

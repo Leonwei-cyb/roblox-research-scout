@@ -1,7 +1,5 @@
 {
   "seen": [
-    "8c6acfd288e1655cc9b1bcb0",
-    "72ab19c676e8abd278d0932a",
     "6a2e581f83203d215b9914b1",
     "a038cec9491804fed244a920",
     "a71263eeaa4a3d1c2771e473",
@@ -3999,7 +3997,9 @@
     "26ec59d42deec3434533a386",
     "9d47f70ca5a91a655bc16527",
     "1715534166f9aa1bbbfe3344",
-    "10cf220ec491d5c58f0f5b5a"
+    "10cf220ec491d5c58f0f5b5a",
+    "8d7ae93387f51b5ff61f18a6",
+    "33be162629df649deb1a9688"
   ],
   "items": [
     {
@@ -4173,6 +4173,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Black stroke displaying on my simple white dot image",
+      "url": "https://devforum.roblox.com/t/black-stroke-displaying-on-my-simple-white-dot-image/5035196",
+      "published": "2026-12-16",
+      "excerpt": "Despise having Default/Pixelated in ColorMapContent, we can still see black lines on simple textures, I wonder why? In studio : In texture : I tried to sharp my white image as possible. The black lines can be less seen with a blended stroke. 3 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/black-stroke-displaying-on-my-simple-white-dot-image/5035196.rss",
+      "id": "8d7ae93387f51b5ff61f18a6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "When will Roblox add advertising for avatar background ugc?",
       "url": "https://devforum.roblox.com/t/when-will-roblox-add-advertising-for-avatar-background-ugc/5034800",
       "published": "2026-12-16",
@@ -4288,6 +4300,17 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/model-academy-game-stuck-in-final-under-16-review-past-48-hours-%E2%80%94-all-items-completed-and-green-check-marked/5034971.rss",
       "id": "41407ee2945d6f4fd7086069"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "Roblox RIVALS joins the Esports Nations Cup!",
+      "url": "https://www.youtube.com/watch?v=lbiBX-sOVUY",
+      "published": "2026-12-16",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "33be162629df649deb1a9688"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4642,7 +4665,7 @@
       "title": "Release Notes for 751",
       "url": "https://devforum.roblox.com/t/release-notes-for-751/5034216",
       "published": "2026-12-15",
-      "excerpt": "Hi all, Release 751 has arrived, just on time for the holidays! Enjoy, build even more cool things, and see you all in 2027! create.roblox.com Introduced in version 751 | Documentation - Roblox Creator Hub Release Notes for Roblox Studio Version 751 IgnisRBX 16 posts - 14 participants Read full topi",
+      "excerpt": "Hi all, Release 751 has arrived, just on time for the holidays! Enjoy, build even more cool things, and see you all in 2027! create.roblox.com Introduced in version 751 | Documentation - Roblox Creator Hub Release Notes for Roblox Studio Version 751 IgnisRBX 18 posts - 15 participants Read full topi",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/release-notes-for-751/5034216.rss",
       "id": "819b0985d25b5ccd006908bf"
@@ -11156,30 +11179,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/free-fishing-system-fish-that-fight-on-the-line-a-90-stud-leviathan-all-motion-in-code/5021423.rss",
       "id": "3b15804a8afa4c0f30eac6c3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FOR HIRE] Roblox Game Tester | Long-Term & One-Time Playtests",
-      "url": "https://devforum.roblox.com/t/for-hire-roblox-game-tester-long-term-one-time-playtests/5021471",
-      "published": "2026-12-07",
-      "excerpt": "About Me Hey, I’m Angi_Bro! I’ve been playing Roblox since 2017 and have experienced many different games along the way. What to Expect You can expect a high-quality playtest where I actively play your game, try to break things, and identify both the good and bad aspects. For example, in a game like",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/for-hire-roblox-game-tester-long-term-one-time-playtests/5021471.rss",
-      "id": "345353ed0ce667828daf135f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Reduced exposure",
-      "url": "https://devforum.roblox.com/t/reduced-exposure/5021863",
-      "published": "2026-12-07",
-      "excerpt": "I made a Roblox wrapped type of game, I was the first to make it in I think October, and since then other games are copying my style. Roblox recently put this label on my game “Your experience has reduced exposure across Home, Search, and Charts” Is there any staff on this forum who can look at this",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/reduced-exposure/5021863.rss",
-      "id": "3227aa523400aec8e1707e7e"
     }
   ]
 }
