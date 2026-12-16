@@ -41,8 +41,8 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "84ac14c1fd079053abef91d87f83041c509e2bfa",
-      "head_subject": "update Open Source Docs from Roblox internal teams",
+      "head": "77814f2363cb97e1fe1ec757347b84d99ac1fd2d",
+      "head_subject": "Check client argument types in remote samples (#1611)",
       "name": "Roblox/creator-docs",
       "release_tag": "",
       "release_url": "",
@@ -73,8 +73,8 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "6db6a63d593b8ec418e01b68639f16b63ca2f21c",
-      "head_subject": "chore: Update mods/",
+      "head": "dfc8d8828fe365700ffd4bda3100dfdd5d38d4b9",
+      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.348",
       "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "c725602f9b6d82e4ff592711ec16458a157cd199",
-      "head_subject": "Checks - A check that never finished fetching kept its worker from all other watches, it is now stopped after 5 minutes (#4985)",
+      "head": "6d7089fb6863820c010e8dda19864ab4e5086e80",
+      "head_subject": "Checks - Lowering the number of workers could lose checks that were running or just queued, a removed worker now finishes its check first (#4988)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.3",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "b0741f3afda6eb4416849462805206a3937a5589",
-      "head_subject": "anthropic: honor supported effort with thinking enabled (#20556)",
+      "head": "6bb82b6315d402cf27d3835b26fb54b72eb91b4b",
+      "head_subject": "launch: handle OpenCode V1 with a V2 profile (#20537)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.22",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",

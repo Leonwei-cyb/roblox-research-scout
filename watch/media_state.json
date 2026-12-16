@@ -1,10 +1,5 @@
 {
   "seen": [
-    "6a2e581f83203d215b9914b1",
-    "a038cec9491804fed244a920",
-    "a71263eeaa4a3d1c2771e473",
-    "3cb5e81a63379d3702cd1fe2",
-    "fbf82110483dd75135ca7293",
     "8565c7a19b0a9f17ab946461",
     "265a7eeedc319ce70c1d9359",
     "97745aa1ba2477557329d43d",
@@ -3999,7 +3994,12 @@
     "1715534166f9aa1bbbfe3344",
     "10cf220ec491d5c58f0f5b5a",
     "8d7ae93387f51b5ff61f18a6",
-    "33be162629df649deb1a9688"
+    "33be162629df649deb1a9688",
+    "6d3ee1a3a9238f504c39a0be",
+    "a1d9735be17bf3353e0b403f",
+    "5d31b4f9fd8ef8c08d854fab",
+    "c7b5407f9015a3ac3a8a68b1",
+    "986e4ae65d52e2b92e19e554"
   ],
   "items": [
     {
@@ -4086,6 +4086,18 @@
       "id": "c7c4b40edba4bf41b73817bb"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback on \"DraftsService\"",
+      "url": "https://devforum.roblox.com/t/feedback-on-draftsservice/5035253",
+      "published": "2026-12-16",
+      "excerpt": "Could you please provide “regular” documentation? with table of methods, their signatures and used types with links to their documentation? Please check, for example: Instance | Documentation - Roblox Creator Hub Thank you! Affected URL: DraftsService | Documentation - Roblox Creator Hub 3 posts - 2",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-draftsservice/5035253.rss",
+      "id": "c7b5407f9015a3ac3a8a68b1"
+    },
+    {
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
@@ -4132,6 +4144,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/allow-users-to-gift-roblox-plus-subscriptions/5035132.rss",
       "id": "a35bd671bd18c3a6998de18b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox confirms unavailable avatar item credits, but my Robux balance never increases",
+      "url": "https://devforum.roblox.com/t/roblox-confirms-unavailable-avatar-item-credits-but-my-robux-balance-never-increases/5035282",
+      "published": "2026-12-16",
+      "excerpt": "Description Hello Roblox, I am experiencing an issue with Robux credits for avatar clothing items that are no longer available. I received seven official Roblox notifications stating that the amounts I originally paid for unavailable avatar clothing items had been credited to my account. However, de",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-confirms-unavailable-avatar-item-credits-but-my-robux-balance-never-increases/5035282.rss",
+      "id": "a1d9735be17bf3353e0b403f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4233,6 +4257,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "How to enable the new light attenuation mode",
+      "url": "https://devforum.roblox.com/t/how-to-enable-the-new-light-attenuation-mode/5035284",
+      "published": "2026-12-16",
+      "excerpt": "Run this code in the output console thingy game.Lighting.LightAttenuationMode = Enum.LightAttenuationMode.Realistic Your game now uses the new light attenuation mode, however it won’t do anything until the feature is actually released. If you want to see an effect now, run this: game.Lighting.LightA",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-enable-the-new-light-attenuation-mode/5035284.rss",
+      "id": "6d3ee1a3a9238f504c39a0be"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Final Review For Age Check Is Taking Longer Than Stated",
       "url": "https://devforum.roblox.com/t/final-review-for-age-check-is-taking-longer-than-stated/5034587",
       "published": "2026-12-16",
@@ -4252,6 +4288,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/free-futuristic-fully-scripted-healing-pad-model/5034754.rss",
       "id": "61829d001e1ea5d0d20f0251"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "EditorQuality should be editable without having to leave the Device Simulator open!",
+      "url": "https://devforum.roblox.com/t/editorquality-should-be-editable-without-having-to-leave-the-device-simulator-open/5035273",
+      "published": "2026-12-16",
+      "excerpt": "As a roblox developer, it’s currently too frustrating to both change certain studio settings, and to utilize the new device simulator due to some recent changes to how EditorQuality is treated. Because the new Device Simulator also allows simulating quality levels, Roblox engineers had to decide how",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/editorquality-should-be-editable-without-having-to-leave-the-device-simulator-open/5035273.rss",
+      "id": "5d31b4f9fd8ef8c08d854fab"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4665,7 +4713,7 @@
       "title": "Release Notes for 751",
       "url": "https://devforum.roblox.com/t/release-notes-for-751/5034216",
       "published": "2026-12-15",
-      "excerpt": "Hi all, Release 751 has arrived, just on time for the holidays! Enjoy, build even more cool things, and see you all in 2027! create.roblox.com Introduced in version 751 | Documentation - Roblox Creator Hub Release Notes for Roblox Studio Version 751 IgnisRBX 18 posts - 15 participants Read full topi",
+      "excerpt": "Hi all, Release 751 has arrived, just on time for the holidays! Enjoy, build even more cool things, and see you all in 2027! create.roblox.com Introduced in version 751 | Documentation - Roblox Creator Hub Release Notes for Roblox Studio Version 751 IgnisRBX 20 posts - 16 participants Read full topi",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/release-notes-for-751/5034216.rss",
       "id": "819b0985d25b5ccd006908bf"
@@ -11131,54 +11179,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5021256.rss",
       "id": "40b6936e8c70e1c62b437651"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Only today with ben in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wNWROdlJMdGdpTFBNdFlUXzByNUJueUVKeEZuREtRWTFDczVlVXR1bGYyNTBhX2VBUVF3VUR0aHlaZDBDMDBRYWxCVWR0TDRLbEMyNEVn?oc=5",
-      "published": "2026-12-07",
-      "excerpt": "Only today with ben in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "408766a25e8269f0206a208d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Is it possible to promote your have over 16+ cap?",
-      "url": "https://devforum.roblox.com/t/is-it-possible-to-promote-your-have-over-16-cap/5021921",
-      "published": "2026-12-07",
-      "excerpt": "Platform is flooded with garbage that is supposed to be isolated inside 16+ trap, yet they manage to bypass it somehow. Who on the forum actually made something that is not AI-made garbage with acidic colored chatGPT icon without spending 50.000R$ on age limit remover? Is 100+ online in 16+ audience",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/is-it-possible-to-promote-your-have-over-16-cap/5021921.rss",
-      "id": "3e186817ef1f1e6448eac441"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "I'm not being able to remove the accessory if my avatar is currently set up (Android)",
-      "url": "https://devforum.roblox.com/t/im-not-being-able-to-remove-the-accessory-if-my-avatar-is-currently-set-up-android/5021406",
-      "published": "2026-12-07",
-      "excerpt": "Going to the catalog and also having one of my avatar already equipped,I can’t unequip some of the accessories which is very annoying because of always having to switch my avatar and switch back to my avatar to do the following changes. For example I was trying to remove the architect winning helmet",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/im-not-being-able-to-remove-the-accessory-if-my-avatar-is-currently-set-up-android/5021406.rss",
-      "id": "3d9f0b2cfb70d7b9d2566cb9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FREE] Fishing System: fish that fight on the line, a 90-stud Leviathan, all motion in code",
-      "url": "https://devforum.roblox.com/t/free-fishing-system-fish-that-fight-on-the-line-a-90-stud-leviathan-all-motion-in-code/5021423",
-      "published": "2026-12-07",
-      "excerpt": "Hey, I’m Duphalak from Vanta Systems. This is the fishing system from our last clip, free. Hold to cast, wait for the bite, click fast to reel, and the fish flies into your hand. Sell your bag to the merchant. That is the whole loop, and it works the moment you drop it in. What’s in it 25 fish from ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-fishing-system-fish-that-fight-on-the-line-a-90-stud-leviathan-all-motion-in-code/5021423.rss",
-      "id": "3b15804a8afa4c0f30eac6c3"
     }
   ]
 }
