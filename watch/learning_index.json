@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 592,
+  "unique_posts": 593,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -123,6 +123,22 @@
         "world and visual design",
         "player feedback and marketing",
         "tools and performance"
+      ],
+      "score": 10,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034471:1",
+      "url": "https://devforum.roblox.com/t/i-made-a-pet-collecting-game-where-you-can-transform-%C4%B1nto-your-pets-feedback-wanted/5034471",
+      "title": "I made a pet collecting game where you can transform ınto your pets feedback wanted",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-16",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "animation and audio",
+        "genres and successful loops",
+        "player feedback and marketing"
       ],
       "score": 10,
       "evidence": "UNVIEWED_METADATA"
@@ -855,48 +871,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5020380:1",
-      "url": "https://devforum.roblox.com/t/how-to-work-with-animationconstraints-or-revert-back-to-motor6ds-avatarjointupgrade/5020380",
-      "title": "How to work with AnimationConstraints, or revert back to Motor6Ds (AvatarJointUpgrade)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "animation and audio"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5020491:1",
-      "url": "https://devforum.roblox.com/t/default-60-fps-on-phone-is-actually-120-fps/5020491",
-      "title": "Default (60 FPS) on phone is actually 120 FPS",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5020826:1",
-      "url": "https://devforum.roblox.com/t/made-a-railroad-crossing-signal-wanting-feedback/5020826",
-      "title": "Made a Railroad Crossing Signal - Wanting Feedback",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design",
-        "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5021020:1",
       "url": "https://devforum.roblox.com/t/would-you-trust-include-to-rewrite-your-luau-in-studio/5021020",
       "title": "Would you trust #Include to rewrite your Luau in Studio?",
@@ -1497,19 +1471,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5019613:1",
-      "url": "https://devforum.roblox.com/t/adjust-the-right-click-menu-and-more/5019613",
-      "title": "Adjust the right click menu and MORE!",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5019841:1",
       "url": "https://devforum.roblox.com/t/skyfall-engine-%E2%80%94-a-godot-based-engine-with-luau-and-a-familiar-studio-workflow/5019841",
       "title": "SkyFall Engine — A Godot-Based Engine with Luau and a Familiar Studio Workflow",
@@ -1536,19 +1497,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5020629:1",
-      "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-over-a-week-with-all-requirements-met/5020629",
-      "title": "Kids & Select final review stuck for over a week with all requirements met",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5020757:1",
       "url": "https://devforum.roblox.com/t/gui-scripting-theory/5020757",
       "title": "GUI Scripting Theory",
@@ -1565,19 +1513,6 @@
       "key": "devforum:5021007:1",
       "url": "https://devforum.roblox.com/t/plugin-save-data-getting-wiped-when-i-launch-roblox-studio-for-the-first-time-my-computer-is-awake/5021007",
       "title": "Plugin Save Data getting wiped when I launch Roblox Studio for the first time my computer is awake",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5021012:1",
-      "url": "https://devforum.roblox.com/t/compose-luau-macros-diagnostics-and-autocomplete-in-include/5021012",
-      "title": "Compose Luau macros, diagnostics and autocomplete in #Include",
       "source": "roblox-devforum-latest",
       "published": "2026-12-06",
       "kind": "devforum",
@@ -3392,31 +3327,42 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5020151:1",
-      "url": "https://devforum.roblox.com/t/generationservice-generatemodelasync-returns-invisible-meshes-despite-successful-generation/5020151",
-      "title": "GenerationService GenerateModelAsync() returns invisible meshes despite successful generation",
+      "key": "devforum:5034587:1",
+      "url": "https://devforum.roblox.com/t/final-review-for-age-check-is-taking-longer-than-stated/5034587",
+      "title": "Final Review For Age Check Is Taking Longer Than Stated",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
+      "published": "2026-12-16",
       "kind": "devforum",
       "signals": [
-        "world and visual design",
-        "tools and performance"
+        "player feedback and marketing"
       ],
-      "score": 4,
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5020541:1",
-      "url": "https://devforum.roblox.com/t/fallen-mask-%E2%80%94-25d-multiplayer-arena-game-development-portfolio/5020541",
-      "title": "Fallen Mask — 2.5D Multiplayer Arena | Game Development Portfolio",
+      "key": "devforum:5034608:1",
+      "url": "https://devforum.roblox.com/t/same-place-version-sometimes-runs-normally-but-other-public-servers-shut-down-out-of-memory-before-joins/5034608",
+      "title": "Same place version sometimes runs normally but other public servers shut down out of memory before joins",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
+      "published": "2026-12-16",
       "kind": "devforum",
       "signals": [
-        "building and purchases",
         "tools and performance"
       ],
-      "score": 4,
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034697:1",
+      "url": "https://devforum.roblox.com/t/we-have-the-best-audio-player/5034697",
+      "title": "We have the best Audio Player",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-16",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3798,6 +3744,34 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5034216:1",
+      "url": "https://devforum.roblox.com/t/release-notes-for-751/5034216",
+      "title": "Release Notes for 751",
+      "source": "roblox-devforum-updates",
+      "published": "2026-12-15",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034613:1",
+      "url": "https://devforum.roblox.com/t/itzfiredeveloper-modeller-porfolio/5034613",
+      "title": "ItzFireDeveloper - Modeller Porfolio",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-16",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "world and visual design"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:2eNtHHo7Lmg",
       "url": "https://www.youtube.com/shorts/2eNtHHo7Lmg",
       "title": "bring an umbrella. or don't. Giftsplosion starts Dec 17.",
@@ -3982,45 +3956,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5019460:1",
-      "url": "https://devforum.roblox.com/t/attributes-create-copy-and-manage-instance-attributes-with-ease/5019460",
-      "title": "Attributes + | Create, copy, and manage instance attributes with ease",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5019488:1",
-      "url": "https://devforum.roblox.com/t/rights-manager-falsely-rejects-claims-and-suspends-original-creators-after-third-party-free-re-uploads/5019488",
-      "title": "Rights Manager falsely rejects claims and suspends original creators after third-party free re-uploads",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5019954:1",
-      "url": "https://devforum.roblox.com/t/toolruntime-lifecycle-tool-manager/5019954",
-      "title": "ToolRuntime: Lifecycle tool manager",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5142,20 +5077,48 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5019374:1",
-      "url": "https://devforum.roblox.com/t/how-did-i-got-5-robux/5019374",
-      "title": "How did I got 5 robux?",
+      "key": "devforum:5034447:1",
+      "url": "https://devforum.roblox.com/t/is-it-bad-practice-to-have-a-module-functions-purpose-be-calling-a-single-other-module-function/5034447",
+      "title": "Is it bad practice to have a module function's purpose be calling a single other module function?",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-06",
+      "published": "2026-12-16",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5019943:1",
-      "url": "https://devforum.roblox.com/t/strange-bathtub-war-500-ccu-game-taken-down-over-tsc-api/5019943",
-      "title": "Strange Bathtub War (500 CCU) Game taken down over TSC API",
+      "key": "devforum:5034532:1",
+      "url": "https://devforum.roblox.com/t/collection-debugger-spams-table-index-is-nil-in-play/5034532",
+      "title": "Collection Debugger spams \"table index is nil\" in Play",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-16",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034707:1",
+      "url": "https://devforum.roblox.com/t/nesquicks-fast-optimized-nes-emulator-with-real-apu-emulation/5034707",
+      "title": "NESQuicks - fast, optimized NES emulator with real APU emulation",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-16",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5019954:1",
+      "url": "https://devforum.roblox.com/t/toolruntime-a-better-way-to-manage-tool-lifecycles/5019954",
+      "title": "ToolRuntime - A Better Way to Manage Tool Lifecycles",
       "source": "roblox-devforum-latest",
       "published": "2026-12-06",
       "kind": "devforum",
@@ -6957,6 +6920,50 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5034462:1",
+      "url": "https://devforum.roblox.com/t/clipping-surface-guis-screen3d/5034462",
+      "title": "Clipping Surface Gui's \"Screen3D\"",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-16",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034481:1",
+      "url": "https://devforum.roblox.com/t/why-dont-i-have-access-to-roblox-outfit-publishing/5034481",
+      "title": "Why Don't I Have Access to Roblox Outfit Publishing?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-16",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034546:1",
+      "url": "https://devforum.roblox.com/t/android-alpine-ascents-community-%E2%80%93-announcement-editor-list-formatting-issue/5034546",
+      "title": "[Android] Alpine Ascents Community – Announcement Editor List Formatting Issue",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-16",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5034650:1",
+      "url": "https://devforum.roblox.com/t/fastest-nes-emulator-20-100-accuracy/5034650",
+      "title": "Fastest NES emulator 2.0 ( 100% Accuracy )",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-16",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -6975,17 +6982,6 @@
       "title": "Plasmanode (@plasma_node) - X",
       "source": "x-ui",
       "published": "2026-12-12",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiQEFVX3lxTFB1WEFQeHdYei12R1RkTG5hRk9nZU0wQm0telBxTnFQUTBrRk92VDg4eWk5YWJLLXpvUURPRkt1RnQ",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB1WEFQeHdYei12R1RkTG5hRk9nZU0wQm0telBxTnFQUTBrRk92VDg4eWk5YWJLLXpvUURPRkt1RnQ?oc=5",
-      "title": "HenryDillman (@HenryDillman0) - X",
-      "source": "x-ui",
-      "published": "2026-12-06",
       "kind": "index-only",
       "signals": [],
       "score": 0,
@@ -7415,6 +7411,19 @@
       "title": "*NEW UPDATE* Onett Opened Test Realm For EVERYONE! How To Join Guide (Bee Swarm Simulator) #roblox #bananabss - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-12-08",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMibEFVX3lxTE01Y0R1akRsck5FNm5Gd3VRLTd0eHplYWtVVXNBV0NsVFZ6SjhZTTNsZko5Z1FkNmlYQnRrZThuZkZlUzJ4cGdhWm5OSTRPYzVSOVZraFcxYXI2cVhlcmZSQ3l3S01VaVdHNktvSg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01Y0R1akRsck5FNm5Gd3VRLTd0eHplYWtVVXNBV0NsVFZ6SjhZTTNsZko5Z1FkNmlYQnRrZThuZkZlUzJ4cGdhWm5OSTRPYzVSOVZraFcxYXI2cVhlcmZSQ3l3S01VaVdHNktvSg?oc=5",
+      "title": "How to unlock the Divine Gingerbread Dragon in Steal an Egg #Roblox #StealanEgg - TikTok",
+      "source": "brock-tiktok",
+      "published": "2026-12-16",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"

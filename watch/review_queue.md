@@ -6,7 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[Studio UI - UI renders past its bounds while Device Simulator shows the bounds for the ScreenInsets but also renders past them](https://devforum.roblox.com/t/studio-ui-ui-renders-past-its-bounds-while-device-simulator-shows-the-bounds-for-the-screeninsets-but-also-renders-past-them/5032723)** — Public text/page, video not confirmed
+- **[I made a pet collecting game where you can transform ınto your pets feedback wanted](https://devforum.roblox.com/t/i-made-a-pet-collecting-game-where-you-can-transform-%C4%B1nto-your-pets-feedback-wanted/5034471)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 

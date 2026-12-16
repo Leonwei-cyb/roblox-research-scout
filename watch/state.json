@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "2bc8a990bde34742b0038e87546c44054bbf9cc0",
-      "head_subject": "Update OIDC docs to cover adding to existing installation (#9800)",
+      "head": "a02e0f512359a4ac89041be710e466d042b6a9e7",
+      "head_subject": "i18n: pl (#9801)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "423b0af50385d0ad9dbe50a1bed290556f005a77",
+      "head": "6db6a63d593b8ec418e01b68639f16b63ca2f21c",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.348",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "f7bb692034dc842711bdec345f0ada3c18e96429",
-      "head_subject": "feat: steps take other steps' outputs, so deliveries send what Extract found (#228)",
+      "head": "d8bf2d216e6679a34aabf1c2f8ed5dd4804ac06d",
+      "head_subject": "refactor: retire include_fields into a step's fields map (#229)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "e8dafdb558951755838c6de4e396a15052e2ce84",
-      "head_subject": "openai: honor max_completion_tokens (#20513)",
+      "head": "ba6ee8f4932fb2a3c7da9587cccf5c11a963742b",
+      "head_subject": "ci: install Windows dependencies from the runner temp dir (#20565)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.22",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
@@ -178,6 +178,7 @@
     "EvoLinkAI/Awesome-Nano-Banana-3-usecases-library",
     "FigureSultanLast/roblox-ai-studio-agent",
     "Frank-ZY-Dou/awesome-ai-3d-modeling-robotics",
+    "FreedomIntelligence/Awesome-Code-World-Model",
     "FreshRSS/FreshRSS",
     "GameDev-Toolkit/awesome-GameDev-tool",
     "Geek-Cheth/AI-Tools-Hub",

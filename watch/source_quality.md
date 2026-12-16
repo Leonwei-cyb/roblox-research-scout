@@ -30,11 +30,11 @@ Google News redirect links are not resolved: the current article format needs Go
 |---|---:|
 | www.instagram.com | 21 |
 | www.youtube.com | 12 |
-| www.tiktok.com | 5 |
-| x.com | 2 |
+| www.tiktok.com | 6 |
 | theoptimist.news | 1 |
 | www.invenglobal.com | 1 |
 | www.primetimer.com | 1 |
+| x.com | 1 |
 
 ## Actionable interpretation
 
