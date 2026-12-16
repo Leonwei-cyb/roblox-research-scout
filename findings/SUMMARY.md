@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-15T14:27:17Z (schedule, partial)
-- Repos tracked: 389; adopt 0, needs-test 243, reject 146
-- Actionable backlog: 226
-- Feed health: deferred 6, ok 30
+- Last run: 2026-12-16T07:25:07Z (local, partial)
+- Repos tracked: 388; adopt 0, needs-test 244, reject 144
+- Actionable backlog: 227
+- Feed health: deferred 4, ok 34
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -19,8 +19,8 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin 777genius/universal-agent-plugins@​0109856, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [agent-sh/agentsys](https://github.com/agent-sh/agentsys/tree/523854f14149d98245ec4f67f91824a19957c498)
   - Pin agent-sh/agentsys@​523854f, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-- **Wheel** · score 100 · [alamops/agetor](https://github.com/alamops/agetor/tree/a846a61cc4bab406c9742d859cc57a6045f620a5)
-  - Pin alamops/agetor@​a846a61, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+- **Wheel** · score 100 · [alamops/agetor](https://github.com/alamops/agetor/tree/fc14f983fd3a698461d18698b295639f38823b64)
+  - Pin alamops/agetor@​fc14f98, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [AmethystLuna/embedded-workbench](https://github.com/AmethystLuna/embedded-workbench/tree/bcd53e6f4524c8ca5760554c846d4a1f2dba1010)
   - Pin AmethystLuna/embedded-workbench@​bcd53e6, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Work/dashboard** · score 100 · [antropos17/Aegis](https://github.com/antropos17/Aegis/tree/9df908d2cef5a5c34c5594da885f8f705217c42b)
@@ -31,9 +31,42 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin awslabs/cli-agent-orchestrator@​6673446, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **hub** · score 100 · [Chrrxs/robloxstudio-mcp](https://github.com/Chrrxs/robloxstudio-mcp/tree/2a7be5d77d2e33fa313bac8f51ea2fccb2ad430b)
   - Pin Chrrxs/robloxstudio-mcp@​2a7be5d, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Roblox game QA and evidence capture.
-- **Wheel** · score 100 · [escoffier-labs/brigadestack](https://github.com/escoffier-labs/brigadestack/tree/1470dabdb36b17531adf9665b7efa4f461b18679)
-  - Pin escoffier-labs/brigadestack@​1470dab, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+- **Wheel** · score 100 · [escoffier-labs/brigadestack](https://github.com/escoffier-labs/brigadestack/tree/02ee148de153a2e3ecfde5cdbd2fdc297807171a)
+  - Pin escoffier-labs/brigadestack@​02ee148, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/840fce2ae72d5d78083e5ca30dfe90cf2037fbe9)
   - Pin IAPro-Community/Orquestrador-Maestro@​840fce2, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+
+## Changes this run
+
+- Issue updated: open-mercato/cezar #2750 Bound the skill-copy manifest hashing in skills-provision
+- Issue updated: open-mercato/cezar #2216 Fix: Continue shows the old closed status while restoring a reclaimed worktree
+- Issue updated: open-mercato/cezar #2877 A task stopped by the memory limit is recorded as done
+- Issue updated: open-mercato/cezar #2836 Fix: update the desktop ZIP dependencies to a patched version
+- Issue updated: open-mercato/cezar #2842 Windows: allow pointing the cockpit's own gh calls at a wrapper \(CEZ\_GH\_BIN\)
+- Issue updated: alamops/agetor #337 macOS: external APFS repository has no branches in Agetor and Git shows no removable-volume prompt
+- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
+- Issue updated: obra/superpowers #2799 test-driven-development: a RED test built from a confidential user document copies its real figures
+- Issue updated: obra/superpowers #2683 subagent-driven-development: review-package balloons to 100+ KB when the diff touches files with ver
+- Issue updated: obra/superpowers #2372 Codex Desktop: brainstorming approval gates skipped after skill read \(6.4.1\)
+- Issue updated: obra/superpowers #2406 task-brief: the last task of a section absorbs the following non-Task heading and its prose
+- Issue updated: obra/superpowers #2286 verification-before-completion: the skill requires fresh evidence but never asks where the evidence
+- New candidate: steipete/pi-mono (reject)
+- Issue updated: earendil-works/pi #9129 On Windows, bash timeout kill leaves pipeline processes orphaned
+- Issue updated: earendil-works/pi #9656 Mouse wheel scrolls prompt history instead of transcript in fullscreen on Windows + Zellij
+- Issue updated: earendil-works/pi #8810 Extension-registered providers: fresh sessions intermittently ignore defaultProvider/defaultModel an
+- Issue updated: ComposioHQ/awesome-claude-skills #2575 Live WebMCP search & agent-ready companion for awesome-claude-skills
+- Issue updated: ComposioHQ/awesome-claude-skills #2576 Pin package versions in connect installation instructions
+- New candidate: OpenHands/OpenHands (reject)
+- New candidate: modelcontextprotocol/servers (reject)
+- New candidate: anthropics/claude-code (reject)
+- New candidate: openai/codex (reject)
+- Release: rojo-rbx/rojo v7.7.1 to v7.8.0
+- Issue updated: rojo-rbx/rojo #1235 '\*.model.jsonc' files are not recognized
+- Issue updated: Shubhamsaboo/awesome-llm-apps #1565 Proposal: governed ERP purchase-order approval agent with evaluation gate, human approval, and audit
+- New candidate: creosB/AI-Side-Panel-Extension (reject)
+- New candidate: Robbings/chatgpt-graph-navigator (reject)
+- New candidate: keyonzeng/prompt\_ark (reject)
+- New candidate: ollama/ollama (reject)
+- Issue updated: totec448-spec/chat-on-steroids #2571 Model discovery repeatedly returns restore\_failed and blocks Instant sends with shared allowance at
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
