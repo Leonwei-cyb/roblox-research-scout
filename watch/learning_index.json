@@ -655,6 +655,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5036022:1",
+      "url": "https://devforum.roblox.com/t/large-spike-in-mobile-crashes-following-pre-roll-ad-rollout/5036022",
+      "title": "Large spike in mobile crashes following pre-roll ad rollout",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "player feedback and marketing"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5025072:1",
       "url": "https://devforum.roblox.com/t/studio-beta-uiblur/5025072",
       "title": "[Studio Beta] UIBlur",
@@ -871,20 +885,6 @@
         "building and purchases"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5022158:1",
-      "url": "https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158",
-      "title": "Observability: A New Set of Tools to Debug with Session Browser, Client Logs and Server Management",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-07",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1490,29 +1490,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5021796:1",
-      "url": "https://devforum.roblox.com/t/open-cloud-api-key-management-on-mobile/5021796",
-      "title": "Open Cloud API Key Management on Mobile",
+      "key": "devforum:5036005:1",
+      "url": "https://devforum.roblox.com/t/sr-road-builder/5036005",
+      "title": "[SR] Road Builder",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-07",
+      "published": "2026-12-17",
       "kind": "devforum",
       "signals": [
-        "first-session and mobile"
+        "building and purchases",
+        "tools and performance"
       ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5021932:1",
-      "url": "https://devforum.roblox.com/t/urgent-now-looking-for-an-animator-for-a-fishing-animation-2-short-loops/5021932",
-      "title": "[URGENT / NOW] Looking for an Animator for a Fishing Animation (2 Short Loops)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-07",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3424,17 +3412,55 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5022403:1",
-      "url": "https://devforum.roblox.com/t/improving-consistent-gameplay-in-avatar-settings/5022403",
-      "title": "Improving Consistent Gameplay in Avatar Settings",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-07",
+      "key": "devforum:5036067:1",
+      "url": "https://devforum.roblox.com/t/playersrigs-being-flung-after-ragdoll/5036067",
+      "title": "Players/rigs being flung after ragdoll",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
       "kind": "devforum",
       "signals": [
-        "player feedback and marketing",
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036077:1",
+      "url": "https://devforum.roblox.com/t/is-the-expedited-review-refund-devex-eligible/5036077",
+      "title": "Is the Expedited Review refund DevEx eligible?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036080:1",
+      "url": "https://devforum.roblox.com/t/error-with-roblox-studio-cant-open-project/5036080",
+      "title": "Error with Roblox Studio, can't open project",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [
         "tools and performance"
       ],
-      "score": 4,
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036156:1",
+      "url": "https://devforum.roblox.com/t/edit-datamodel-is-not-available-in-play-mode-studio-mcp/5036156",
+      "title": "Edit datamodel is not available in Play mode (Studio MCP)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3908,33 +3934,11 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "youtube:3mETsG3khio",
-      "url": "https://www.youtube.com/shorts/3mETsG3khio",
-      "title": "there’s only one way to the top, and it’s through dueling grounds, illegal soccer, and rivals.",
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "published": "2026-12-07",
-      "kind": "youtube",
-      "signals": [],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "youtube:9jF36lrp5-4",
       "url": "https://www.youtube.com/watch?v=9jF36lrp5-4",
       "title": "Creator Showdown Seoul (English)",
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "published": "2026-12-11",
-      "kind": "youtube",
-      "signals": [],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "youtube:CpVG34JIhxY",
-      "url": "https://www.youtube.com/shorts/CpVG34JIhxY",
-      "title": "korblox deathwalker is back to close out plus days as the fifth and final drop.",
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "published": "2026-12-07",
       "kind": "youtube",
       "signals": [],
       "score": 4,
@@ -4092,32 +4096,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5021265:1",
-      "url": "https://devforum.roblox.com/t/headache-%E2%80%94-devlog-1-lily-movement-faces-and-cutscenes/5021265",
-      "title": "Headache — Devlog #1: Lily, movement, faces and cutscenes",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-07",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5021745:1",
-      "url": "https://devforum.roblox.com/t/bodysuits-structure-etc/5021745",
-      "title": "Bodysuits - structure etc",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-07",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5252,53 +5230,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5021167:1",
-      "url": "https://devforum.roblox.com/t/critical-2fa-account-recovery-flaw-allowing-attackers-to-bypass-2fa-via-past-billing-email/5021167",
-      "title": "Critical 2FA account recovery flaw allowing attackers to bypass 2FA via past billing email",
+      "key": "devforum:5036125:1",
+      "url": "https://devforum.roblox.com/t/not-connecting-to-localhost/5036125",
+      "title": "Not Connecting to localhost",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-07",
+      "published": "2026-12-17",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5021234:1",
-      "url": "https://devforum.roblox.com/t/does-gameloaded-fire-before-or-after-startergui-loads/5021234",
-      "title": "Does game.Loaded fire before or after StarterGui loads?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-07",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
       "key": "devforum:5021320:1",
       "url": "https://devforum.roblox.com/t/id-verification-consistently-fails/5021320",
       "title": "ID Verification Consistently Fails",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-07",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5021685:1",
-      "url": "https://devforum.roblox.com/t/is-collecting-classic-clothing-data-ids-names-creation-dates-allowed-under-the-november-2026-terms-of-use/5021685",
-      "title": "Is collecting classic clothing data (IDs, names, creation dates) allowed under the November 2026 Terms of Use?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-07",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5021861:1",
-      "url": "https://devforum.roblox.com/t/textchatservice-api-takedown/5021861",
-      "title": "TextChatService API Takedown",
       "source": "roblox-devforum-latest",
       "published": "2026-12-07",
       "kind": "devforum",
@@ -7078,6 +7025,61 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5036042:1",
+      "url": "https://devforum.roblox.com/t/introducing-the-roblox-api-archive/5036042",
+      "title": "Introducing: The Roblox API Archive!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036117:1",
+      "url": "https://devforum.roblox.com/t/moderation-concern/5036117",
+      "title": "Moderation Concern",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036127:1",
+      "url": "https://devforum.roblox.com/t/samurai-era-battlefields-pvp-clan-war-is-my-game-boring-or-interesting/5036127",
+      "title": "Samurai Era Battlefields PvP clan war Is my game boring or interesting?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036133:1",
+      "url": "https://devforum.roblox.com/t/island-cleaner-the-story-of-kai/5036133",
+      "title": "Island Cleaner -- The Story of Kai --",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036151:1",
+      "url": "https://devforum.roblox.com/t/need-to-banning-40-methods-scams/5036151",
+      "title": "Need to banning 40% methods scams",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -7474,13 +7476,11 @@
     {
       "key": "news.google.com/rss/articles/CBMibEFVX3lxTE1GNk9xbE1QUzdUek5CbTZpQlZTUFF3MW9HMVRydmsxS3paT3ZGVUJ0T2dnNzlta0lQS3Z6cHhaVzZ1UVVDUHBvMEJ5VG9pYUFGM29aMmN5UFY3WDlHUXlLbmlEODkxbC1PREFnZQ",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNk9xbE1QUzdUek5CbTZpQlZTUFF3MW9HMVRydmsxS3paT3ZGVUJ0T2dnNzlta0lQS3Z6cHhaVzZ1UVVDUHBvMEJ5VG9pYUFGM29aMmN5UFY3WDlHUXlLbmlEODkxbC1PREFnZQ?oc=5",
-      "title": "I Leaked The Krampus Castle in Steal An Egg #Roblox #StealanEgg - TikTok",
+      "title": "Brockodile - TikTok",
       "source": "brock-tiktok",
       "published": "2026-12-17",
       "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
+      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

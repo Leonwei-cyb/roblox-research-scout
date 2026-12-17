@@ -10,9 +10,9 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 536
+- devforum: 538
 - index-only: 36
-- youtube: 22
+- youtube: 20
 
 ## First-Session And Mobile
 

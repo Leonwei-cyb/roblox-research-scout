@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "bc61e1992459e7ca0487f367473ca3cc8f61272e",
-      "head_subject": "Update CREDITS.md (#9803)",
+      "head": "e5cf072748aa0eab7eb4772a503187b692a7906a",
+      "head_subject": "Add an extension to generate Synthetic Data (#9808)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "ffdfe9fa9d4611a6faddfbbfc16d3bdfaac3bf4c",
+      "head": "6ddcb4a94cd8e65f335fa2f595f687e28b5d2922",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.351",
@@ -89,11 +89,11 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "6d7089fb6863820c010e8dda19864ab4e5086e80",
-      "head_subject": "Checks - Lowering the number of workers could lose checks that were running or just queued, a removed worker now finishes its check first (#4988)",
+      "head": "9c3ed979f69d02b4e4d89135a995f0135175a28a",
+      "head_subject": "0.71.4",
       "name": "dgtlmoon/changedetection.io",
-      "release_tag": "0.71.3",
-      "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3",
+      "release_tag": "0.71.4",
+      "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",
       "url": "https://github.com/dgtlmoon/changedetection.io"
     },
     "fagemx/gstack-game": {
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "9b5190cc414ee348de2a31ce64d61138355edd1a",
-      "head_subject": "model/parsers: return unparsed qwen tool calls as content without tools (#20597)",
+      "head": "24ed293117bcd7f38404b8ad4d9db3fdc35febe2",
+      "head_subject": "mlxrunner: evaluate persistent cache state during pipelined decoding (#20606)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.23",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",

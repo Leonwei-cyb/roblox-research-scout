@@ -2,9 +2,9 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [Roblox/creator-docs](https://github.com/Roblox/creator-docs) — Specify valid digest algorithms for 'digestAlgorithm' in the 'rbx' header (#1610).
-- **Release:** [anthropics/claude-code](https://github.com/anthropics/claude-code) v2.1.350 → v2.1.351.
-- **Release:** [ollama/ollama](https://github.com/ollama/ollama) v0.40.22 → v0.40.23.
-- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat: saved webhooks in Settings, the API and the CLI (#234).
+- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
+- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — mlxrunner: evaluate persistent cache state during pipelined decoding (#20606).
+- **Release:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) 0.71.3 → 0.71.4.
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Add an extension to generate Synthetic Data (#9808).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

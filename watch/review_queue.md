@@ -21,4 +21,4 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 ## Claude / automation / testing
 
 - **[\[Full Release\] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud](https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325)** — Public text/page, video not confirmed
-- **[Looking for Honest Playtesters!](https://devforum.roblox.com/t/looking-for-honest-playtesters/5035017)** — Public text/page, video not confirmed
+- **[Edit datamodel is not available in Play mode (Studio MCP)](https://devforum.roblox.com/t/edit-datamodel-is-not-available-in-play-mode-studio-mcp/5036156)** — Public text/page, video not confirmed
