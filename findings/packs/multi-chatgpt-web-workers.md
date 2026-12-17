@@ -2,9 +2,9 @@
 
 Problem-first GitHub search, one bounded run. Not full GitHub coverage: GitHub search returns at most 15 results per query here, ranked by GitHub's own relevance.
 
-- Run: 2026-12-16T21:24:17Z (schedule) - **PARTIAL**: search stopped early: GitHub rate limit for /search/code
+- Run: 2026-12-17T06:38:49Z (schedule) - **PARTIAL**: search stopped early: GitHub rate limit for /search/code
 - API calls: 30 total (rest 30)
-- Distinct repos found: 156; inspected: 0
+- Distinct repos found: 155; inspected: 0
 
 ## Rediscovery check (known repos were NOT used as search input)
 
