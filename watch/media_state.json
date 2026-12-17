@@ -1,7 +1,5 @@
 {
   "seen": [
-    "c34ad32961f79446b6169368",
-    "9d66a370e3f2a8cabbc5a676",
     "a3d30d4eaa0aef71cda5072a",
     "5ce1ce49dbb280c7a3fd6ae4",
     "8a4d90f73c5b977ea6038a90",
@@ -3999,7 +3997,9 @@
     "68a97a4fab54a6c0b5e4a3bd",
     "7a7683c372bd789977d7a6ea",
     "616cb21a0bc094bad2d5bf36",
-    "f028f0b0697aa3cbbcaa32f9"
+    "f028f0b0697aa3cbbcaa32f9",
+    "4837f886c58b60813d13d317",
+    "c1134fc1405f2d9ff090bc62"
   ],
   "items": [
     {
@@ -4169,6 +4169,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/fast-cast-terminate-error/5036255.rss",
       "id": "c7ce9ba588f3285ec7e11d4e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Ban Unban And Logs from Discord to Roblox",
+      "url": "https://devforum.roblox.com/t/ban-unban-and-logs-from-discord-to-roblox/5036833",
+      "published": "2026-12-17",
+      "excerpt": "Created an open source framework using the player-restriction API in Roblox allowing players to Ban Unban, And create a log of bans from their experience in discord. Attached is the github repo for anyone interested github.com GitHub - Xezt-dev/BPSBot: Discord bot for the BPS games. main Discord bot",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ban-unban-and-logs-from-discord-to-roblox/5036833.rss",
+      "id": "c1134fc1405f2d9ff090bc62"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4426,6 +4438,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Just a buffer module code so ignoring it idk",
+      "url": "https://devforum.roblox.com/t/just-a-buffer-module-code-so-ignoring-it-idk/5036851",
+      "published": "2026-12-17",
+      "excerpt": "Hi there, I have scripted a buffer module but I don’t know what to do with it So just try it yourself Here is the code (click for more details) *I think it may useful for u ig 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/just-a-buffer-module-code-so-ignoring-it-idk/5036851.rss",
+      "id": "4837f886c58b60813d13d317"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Ads Manager: no \"All experiences\" option when viewing as a group",
       "url": "https://devforum.roblox.com/t/ads-manager-no-all-experiences-option-when-viewing-as-a-group/5036381",
       "published": "2026-12-17",
@@ -4477,7 +4501,7 @@
       "title": "Working on a [ Early 2015 - Late 2015 ] revival game",
       "url": "https://devforum.roblox.com/t/working-on-a-early-2015-late-2015-revival-game/5036598",
       "published": "2026-12-17",
-      "excerpt": "this is a footage from the game what do you think of it? 12 posts - 3 participants Read full topic",
+      "excerpt": "this is a footage from the game what do you think of it? 13 posts - 4 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/working-on-a-early-2015-late-2015-revival-game/5036598.rss",
       "id": "26feb5c887195596ef48e3ce"
@@ -11159,30 +11183,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/assetman-to-the-rescue-of-your-local-assets/5023188.rss",
       "id": "4291897dc560090453468968"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[QA TESTERS WANTED] Freeroam FPS/Melee Combat Inspired by Criminality",
-      "url": "https://devforum.roblox.com/t/qa-testers-wanted-freeroam-fpsmelee-combat-inspired-by-criminality/5022957",
-      "published": "2026-12-08",
-      "excerpt": "Hey everyone, I’m currently working on a freeroam FPS inspired by Criminality and Blackout: Revival , with a focus on gunplay, melee combat, and an open environment. I’m looking for people interested in helping out as QA testers . The role will involve testing work-in-progress features, identifying ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/qa-testers-wanted-freeroam-fpsmelee-combat-inspired-by-criminality/5022957.rss",
-      "id": "40a23289f9c205e999a09104"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[HIRING] CIVBOX is looking for an artist!",
-      "url": "https://devforum.roblox.com/t/hiring-civbox-is-looking-for-an-artist/5023631",
-      "published": "2026-12-08",
-      "excerpt": "Introduction Hello , I’m Imu and I’m the lead developer at civbox. We’re currently looking for talented artists who have the ability to make thumbnails and icons for our game! We’d love to also be able stay in contact with you as well in order to commission more art for future and current projects! ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/hiring-civbox-is-looking-for-an-artist/5023631.rss",
-      "id": "3fa21b7ee38694ce2c11b4c1"
     }
   ]
 }

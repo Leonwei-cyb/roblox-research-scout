@@ -73,8 +73,8 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "d7e930fd347c22433e4408ac1922c162be0bfa16",
-      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
+      "head": "41aef5c7da2d1109f3c090eefa4b94fb7d68a685",
+      "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.352",
       "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "3a5281e28ea6e1c739685bc015726b3c1025ec2d",
-      "head_subject": "feat: saved webhooks in Settings, the API and the CLI (#234)",
+      "head": "f968e0818ff2d845fd5939df99898b522353d9d9",
+      "head_subject": "feat: webhook steps send to saved webhooks (#235)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "d285a1ceff6d10dab9b15e8a795f8822a43edc9c",
-      "head_subject": "build: update Go toolchain and dependencies (#20635)",
+      "head": "2dc9fcfd056a0f92b3abb3dd73fb206da931741c",
+      "head_subject": "mlxrunner: leave a qwen4 head that is not 8-bit to the target (#20592)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.23",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
@@ -182,6 +182,7 @@
     "FreshRSS/FreshRSS",
     "GameDev-Toolkit/awesome-GameDev-tool",
     "Geek-Cheth/AI-Tools-Hub",
+    "Intelfy-Co/rbx-headless",
     "IrtezaAsadRizvi/ai-megalist",
     "JackEasons/github-trending",
     "JefferyLee/awesome-vibe-coded-apps",
