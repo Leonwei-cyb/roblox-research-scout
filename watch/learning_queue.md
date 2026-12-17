@@ -6,13 +6,13 @@ Active game: **UNKNOWN**. No game-specific tests are proposed.
 Every captured public lead was triaged and deduplicated; this is NOT every post
 on X, Instagram, TikTok or the wider internet. Inaccessible sources stay UNKNOWN.
 
-Records processed: 600; unique posts: 593; fully reviewed: 0.
+Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 532
-- index-only: 40
-- youtube: 21
+- devforum: 536
+- index-only: 36
+- youtube: 22
 
 ## First-Session And Mobile
 
