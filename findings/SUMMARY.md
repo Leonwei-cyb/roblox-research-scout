@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-17T19:59:53Z (local, ok)
+- Last run: 2026-12-17T22:30:24Z (schedule, partial)
 - Repos tracked: 384; adopt 0, needs-test 245, reject 139
 - Actionable backlog: 228
-- Feed health: ok 38
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​02ee148, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/840fce2ae72d5d78083e5ca30dfe90cf2037fbe9)
   - Pin IAPro-Community/Orquestrador-Maestro@​840fce2, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: open-mercato/cezar #2226 Release line release/v0.20.x is red
-- Issue updated: open-mercato/cezar #2928 The memory limit counts shared memory once per process, so tasks are paused well below what they use
-- Issue updated: open-mercato/cezar #2921 Assistant messages are rendered twice: item.completed message and text event carry the same text
-- Issue updated: open-mercato/cezar #2842 Windows: allow pointing the cockpit's own gh calls at a wrapper \(CEZ\_GH\_BIN\)
-- Issue updated: open-mercato/cezar #2887 Test suite starts the real agent CLIs and Chrome installed on the developer's machine
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- Issue updated: obra/superpowers #2377 Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models
-- Issue updated: obra/superpowers #2451 subagent-driven-development / executing-plans: the final report should be derived from a plan-to-dif
-- Issue updated: obra/superpowers #2638 writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendat
-- Issue updated: obra/superpowers #2809 SessionStart hook ignores skillOverrides "name-only", always injects full using-superpowers SKILL.md
-- Issue updated: obra/superpowers #2403 requesting-code-review defaults BASE\_SHA to HEAD\~1, which other skills forbid
-- New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #13258 pi-durable: support durable extension work at run boundaries
-- Issue updated: earendil-works/pi #7010 Normalize optional object tool schemas for OpenAI-compatible providers
-- Issue updated: earendil-works/pi #13255 Fullscreen mode loses scroll position when the terminal is resized
-- Issue updated: earendil-works/pi #5363 Add amazon-bedrock-mantle provider for OpenAI-compatible models
-- Issue updated: earendil-works/pi #10737 MCP OAuth: refresh rejected with access\_denied leaves the server failed instead of asking for sign-i
-- Issue updated: ComposioHQ/awesome-claude-skills #2588 Skill submission: spider-web \(Communication & Writing\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2576 Pin package versions in connect installation instructions
-- Issue updated: ComposioHQ/awesome-claude-skills #2587 Skill submission: PromptSharper \(Development & Code Tools\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2455 Skill submission: Motion Graphics Skills \(Creative & Media\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2586 Skill submission: duplicate-file-detective-lite \(Productivity & Organization\)
-- New candidate: OpenHands/OpenHands (reject)
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- New candidate: openai/codex (reject)
-- New candidate: creosB/AI-Side-Panel-Extension (reject)
-- New candidate: Robbings/chatgpt-graph-navigator (reject)
-- New candidate: keyonzeng/prompt\_ark (reject)
-- New candidate: ollama/ollama (reject)
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
