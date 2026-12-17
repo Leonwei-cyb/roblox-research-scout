@@ -5,12 +5,22 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Ai Development
+
+- **[Best Claude Skills for Roblox Studio (Top 10) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqNmJJMXNLNkVwSlFoZ3JZck95eGY2QlVnVjNOZTJPT0hWNU45a081WFY0YnR1NE5wZWdrZGlWa3JDSXBqYTRIczFNSVVaQVltbFV4ZjVB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-15
+  - Feed excerpt: Best Claude Skills for Roblox Studio (Top 10) YouTube
+
+## Roblox Creator / Steal An Egg
+
+- **[steal an egg #stealanegg #roblox #robloxgames - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iM2E3MmRzUGRURy1jWFp4cURlVTY5S3d0Q2tBb0ZSN3h6SDltbDFoNXUtNVUzazh4ODUtdzUyV1RDcmhhUUx4RTNOYXhSd3F5Qm9DLTNB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-17
+  - Feed excerpt: steal an egg #stealanegg #roblox #robloxgames Instagram
+
 ## Roblox Updates
 
-- **[Ban Unban And Logs from Discord to Roblox](https://devforum.roblox.com/t/ban-unban-and-logs-from-discord-to-roblox/5036833)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: Created an open source framework using the player-restriction API in Roblox allowing players to Ban Unban, And create a log of bans from their experience in discord. Attached is the github repo for anyone interested github.com GitHub - Xezt
-- **[Just a buffer module code so ignoring it idk](https://devforum.roblox.com/t/just-a-buffer-module-code-so-ignoring-it-idk/5036851)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: Hi there, I have scripted a buffer module but I don’t know what to do with it So just try it yourself Here is the code (click for more details) *I think it may useful for u ig 1 post - 1 participant Read full topic
+- **[Cant reset 2FA due to it needing a 2 factor authentication code and i lost my phone](https://devforum.roblox.com/t/cant-reset-2fa-due-to-it-needing-a-2-factor-authentication-code-and-i-lost-my-phone/5036974)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: Hi, I’m having a problem right now: I cant transfer my 2fa app to my new phone after losing my old one, Roblox’s AI keeps giving the same answer “Reset your account” which itself needs a 2fa code to finish, which i obviously cant provide I’
+- **[Questionnaire Stuck 16+ pending](https://devforum.roblox.com/t/questionnaire-stuck-16-pending/5036992)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: Hello, The game meets all the requirements to be all ages and has been stuck on 48 hour pending. Page URL: https://www.roblox.com/games/7422332971/Middle-School 1 post - 1 participant Read full topic
 
 ---
 

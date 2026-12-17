@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "4899f6867de371fa5b766ede35fdba9116be28fd",
-      "head_subject": "fix: rewrite img src from srcset when src is a data: URI placeholder (#8843)",
+      "head": "4b56327a5e07b406235e0062b67c9d20dd0e5269",
+      "head_subject": "Reset the endless-mode state after a failed load-more request (#9816)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "f6c1e04a19949bef0ca2124887561455a82d8ed8",
+      "head": "c1620c866d3cc4c4e7d695d6125f55baa620afd8",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.352",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "f968e0818ff2d845fd5939df99898b522353d9d9",
-      "head_subject": "feat: webhook steps send to saved webhooks (#235)",
+      "head": "b3273fd69038a869b0338618a767e3ab3f3eb001",
+      "head_subject": "fix: follow-ups from the saved webhooks review (#235) (#236)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "6a0c361e7b0ffcc28e13051a39c119a5138fd7cb",
-      "head_subject": "model/renderers: support MolmoWeb2 browser actions (#20604)",
+      "head": "2c71c15f6d14a8e7ad84f670b1f5699b05bfe0cd",
+      "head_subject": "docs: document openai audio endpoints in openapi (#20390)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.23",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
