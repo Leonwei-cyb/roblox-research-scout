@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "e5cf072748aa0eab7eb4772a503187b692a7906a",
-      "head_subject": "Add an extension to generate Synthetic Data (#9808)",
+      "head": "4899f6867de371fa5b766ede35fdba9116be28fd",
+      "head_subject": "fix: rewrite img src from srcset when src is a data: URI placeholder (#8843)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -41,8 +41,8 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "998990ac2260ba40f9225b432e02d05d9015d739",
-      "head_subject": "Specify valid digest algorithms for 'digestAlgorithm' in the 'rbx' header (#1610)",
+      "head": "f54a821307bbfd88e3fdc561bc32e3d145ea8716",
+      "head_subject": "update Open Source Docs from Roblox internal teams",
       "name": "Roblox/creator-docs",
       "release_tag": "",
       "release_url": "",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "9c3ed979f69d02b4e4d89135a995f0135175a28a",
-      "head_subject": "0.71.4",
+      "head": "b0e770052e67babcf673429fa92505d52ce62e7a",
+      "head_subject": "History - With a limit on history items, a page that went back to earlier text lost its newest snapshot and sent no notification, a snapshot file a kept item still uses is no longe",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",
@@ -254,6 +254,7 @@
     "codenameone/CodenameOne",
     "cxyfreedom/website-hot-hub",
     "daftAI2026/awesome-jev",
+    "dev-district/awesome-roblox-skills",
     "devanshutak25/3d-resources",
     "dgtlmoon/changedetection.io",
     "drewbitt/starred",

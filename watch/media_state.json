@@ -1,20 +1,5 @@
 {
   "seen": [
-    "00bc983ef9b1b4e5c59ed806",
-    "596a3f219f34f0cd47654eea",
-    "cc6797c67fa45e6a5a4dd22b",
-    "16a60f21d2128bbaa50cf2b6",
-    "d2a8fad0dc7c834e725ad5cf",
-    "99d9c4bc3ccf7523bf081dff",
-    "21b1a910b0965e62b1d1cfc3",
-    "a6a28573803cb7d83116b206",
-    "896f1ea5b95a6d8b18a07c09",
-    "b662b4c4e39fd02851493c48",
-    "79370d65bae6dac287300ba4",
-    "2ed979c1e7564c5a3a65a888",
-    "6044a83aa9dfaffff723beb2",
-    "9851601aa1cfe8b9e4626036",
-    "16cac0d45c7062206292a1bb",
     "a3083c214831996eb2dbe3bf",
     "f4e819be387d4f8755d3027c",
     "7a26a8e5cca6c4bffc432e7c",
@@ -3999,7 +3984,22 @@
     "b94a3dc28f513cb395b25e81",
     "900570b9f98046974160c9ae",
     "f8308ea6252884982ca2f2e7",
-    "adbf5d700755941f4690b1c1"
+    "adbf5d700755941f4690b1c1",
+    "d166b4fa6fb92a0241081dba",
+    "148dbc0039173f0fc0b28d3b",
+    "d51e8cfab1bc048a7246a169",
+    "1385fb0a6557c474d0a5c315",
+    "bfdf5b862bfbbb08d7a97167",
+    "aa9e84bb159435ceecade4e8",
+    "f16b62d0e85a88d7a48907f0",
+    "4045b3692f62f636d6541578",
+    "3545a307c16cec8ca266cab4",
+    "6fd6308cef6614d20633d8cf",
+    "98cdd983e311d2c3530343a8",
+    "c7ce9ba588f3285ec7e11d4e",
+    "f57c2f9a97eebd32c0bd0216",
+    "81f4cdd16dc13743d42a38fb",
+    "b37f018184404cc0dc1eb8cc"
   ],
   "items": [
     {
@@ -4025,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/large-spike-in-mobile-crashes-following-pre-roll-ad-rollout/5036022.rss",
       "id": "f8308ea6252884982ca2f2e7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Command Bar warning when inserting code",
+      "url": "https://devforum.roblox.com/t/command-bar-warning-when-inserting-code/5036415",
+      "published": "2026-12-17",
+      "excerpt": "Reproduce the issue: paste any text into the Command Bar This warning will appear every single time, regardless of the code’s content or the fact that the text was copied from the Command Bar itself. This warning is rather superfluous and hinders my experience using Command Bar. Expected behavior I ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/command-bar-warning-when-inserting-code/5036415.rss",
+      "id": "f16b62d0e85a88d7a48907f0"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4066,6 +4078,54 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roblox support ghosting me after my game was falsely taken down for copyright",
+      "url": "https://devforum.roblox.com/t/roblox-support-ghosting-me-after-my-game-was-falsely-taken-down-for-copyright/5036465",
+      "published": "2026-12-17",
+      "excerpt": "Its been over a week since my game was taken down due to someone submitting false dcma reports to it, and every time i try to get help roblox completely ignores me and refuses to let me talk to a representative. i have legally signed documents that prove my ownership over everything in my game, and ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-support-ghosting-me-after-my-game-was-falsely-taken-down-for-copyright/5036465.rss",
+      "id": "d51e8cfab1bc048a7246a169"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Community locked since Dec 2 with no violation listed. How can I get it reviewed?",
+      "url": "https://devforum.roblox.com/t/community-locked-since-dec-2-with-no-violation-listed-how-can-i-get-it-reviewed/5036469",
+      "published": "2026-12-17",
+      "excerpt": "1. What do you want to achieve? I want the community “plague town” (ID 123357616) unlocked so I can update my game “My Thai Collect!” and access its revenue again. 2. What is the issue? This account shookuromi, was the previous owner of the community. On December 2, I transferred ownership to my oth",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/community-locked-since-dec-2-with-no-violation-listed-how-can-i-get-it-reviewed/5036469.rss",
+      "id": "d166b4fa6fb92a0241081dba"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Fast Cast terminate error",
+      "url": "https://devforum.roblox.com/t/fast-cast-terminate-error/5036255",
+      "published": "2026-12-17",
+      "excerpt": "I’m currently using Fast Cast: Redux in my game to simulate ball physics and as of right now its working surprisingly well, however every time the ball collides with a surface this error pops up: 17:53:36.677 ReplicatedStorage.FastCastRedux.ActiveCast:325: attempt to call missing method 'Terminate' ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/fast-cast-terminate-error/5036255.rss",
+      "id": "c7ce9ba588f3285ec7e11d4e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Weird error messages",
+      "url": "https://devforum.roblox.com/t/weird-error-messages/5036443",
+      "published": "2026-12-17",
+      "excerpt": "Hi DevForum users! So, today i inserted a RBXM file to my studio place, and it was going ok until for some reasson theres error messages from those scripts that no longer exist, i dont know if yall understand me because this dosent make anysense, but basically it sends me errors of no longer existin",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/weird-error-messages/5036443.rss",
+      "id": "bfdf5b862bfbbb08d7a97167"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Players/rigs being flung after ragdoll",
       "url": "https://devforum.roblox.com/t/playersrigs-being-flung-after-ragdoll/5036067",
       "published": "2026-12-17",
@@ -4090,6 +4150,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "My game has horrible stats, please help!",
+      "url": "https://devforum.roblox.com/t/my-game-has-horrible-stats-please-help/5036419",
+      "published": "2026-12-17",
+      "excerpt": "Hello! Recently my game [ My Ear Clinic | Play on Roblox ] Has been getting an increase in Players, but my stats are really bad, so I can’t retain any of the players I’m getting! I’ve tried many things, but I think it would be really helpful to get some feedback from the people of the devforum! Than",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/my-game-has-horrible-stats-please-help/5036419.rss",
+      "id": "aa9e84bb159435ceecade4e8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Latest Studio Update causes extreme flickering",
       "url": "https://devforum.roblox.com/t/latest-studio-update-causes-extreme-flickering/5035733",
       "published": "2026-12-17",
@@ -4109,6 +4181,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/moderation-concern/5036117.rss",
       "id": "a157799e780e7dbeb495373c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Is my game ready for release?",
+      "url": "https://devforum.roblox.com/t/is-my-game-ready-for-release/5036272",
+      "published": "2026-12-17",
+      "excerpt": "I have been working on my game for a while now, and was wondering whether my game is ready for release or if it needs more work. I am aware that more content is needed, but any suggestions for the game(QOL, polishing, bugs, improvements) at all is appreciated! Also please ignore the thumbnails - onl",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/is-my-game-ready-for-release/5036272.rss",
+      "id": "98cdd983e311d2c3530343a8"
     },
     {
       "source": "roblox-devforum-updates",
@@ -4198,6 +4282,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roblox studio core plugin scripts throws an error when i'm playtesting",
+      "url": "https://devforum.roblox.com/t/roblox-studio-core-plugin-scripts-throws-an-error-when-im-playtesting/5036297",
+      "published": "2026-12-17",
+      "excerpt": "For some reason when i play test, a certain script from roblox’s own collection debugger plugin keeps throwing an error, like 50 times (since i’m using 50 collections in my game i presume) i sent all the important files in the private content section. I have all the betas activated but i’m not in an",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-studio-core-plugin-scripts-throws-an-error-when-im-playtesting/5036297.rss",
+      "id": "6fd6308cef6614d20633d8cf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Is the Expedited Review refund DevEx eligible?",
       "url": "https://devforum.roblox.com/t/is-the-expedited-review-refund-devex-eligible/5036077",
       "published": "2026-12-17",
@@ -4222,6 +4318,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Ads Manager: no \"All experiences\" option when viewing as a group",
+      "url": "https://devforum.roblox.com/t/ads-manager-no-all-experiences-option-when-viewing-as-a-group/5036381",
+      "published": "2026-12-17",
+      "excerpt": "In Ads Manager → Manage ads, when “Viewing as” is set to my personal account, I can see every campaign across all my experiences at once. When I view as my group, the Experience filter is locked to one experience and there’s no “All” option, so I have to click through each game one by one to see wha",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ads-manager-no-all-experiences-option-when-viewing-as-a-group/5036381.rss",
+      "id": "4045b3692f62f636d6541578"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Island Cleaner -- The Story of Kai --",
       "url": "https://devforum.roblox.com/t/island-cleaner-the-story-of-kai/5036133",
       "published": "2026-12-17",
@@ -4229,6 +4337,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/island-cleaner-the-story-of-kai/5036133.rss",
       "id": "3bd3b56507d6b606d2c8a431"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox Denied My Appeal the Same Minute I Sent It",
+      "url": "https://devforum.roblox.com/t/roblox-denied-my-appeal-the-same-minute-i-sent-it/5036361",
+      "published": "2026-12-17",
+      "excerpt": "At 7:00 AM Roblox received my appeal and told me to expect an answer within 5 business days. At 7:00 AM Roblox denied it. I run a studio with a community of over 1,000,000 members. I am locked out of it for two weeks. ## 1. What I got flagged for I got flagged for directing Users Off-Platform. Asset",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-denied-my-appeal-the-same-minute-i-sent-it/5036361.rss",
+      "id": "3545a307c16cec8ca266cab4"
     },
     {
       "source": "roblox-devforum-updates",
@@ -4265,6 +4385,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/error-with-roblox-studio-cant-open-project/5036080.rss",
       "id": "1d20ae47c3015c9fe9f4640d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Help identifying players leaving quickly",
+      "url": "https://devforum.roblox.com/t/help-identifying-players-leaving-quickly/5036466",
+      "published": "2026-12-17",
+      "excerpt": "My game has a high bounce rate with players leaving before 3 minutes. Would appreciate if anyone could join and help me identify what’s causing the drop off. Roblox Pirate Mayhem 💥 Set sail in an all-out battle for the seas! Team up with fellow pirates, fire the cannons, board their ship, and sink t",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/help-identifying-players-leaving-quickly/5036466.rss",
+      "id": "148dbc0039173f0fc0b28d3b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Need honest feedback on this game",
+      "url": "https://devforum.roblox.com/t/need-honest-feedback-on-this-game/5036446",
+      "published": "2026-12-17",
+      "excerpt": "Need to know if the core gameplay is fun or just not made for the roblox playerbase, from looking at the analytics of those who did play my game it seems most leave within the first match. Roblox [NEW] Blast Arena 💥 GAMEPLAY: Use weapons and abilities to blast players off the map, dodge attacks, and",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/need-honest-feedback-on-this-game/5036446.rss",
+      "id": "1385fb0a6557c474d0a5c315"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4972,6 +5116,18 @@
       "id": "f94b657784b6b2862027acbf"
     },
     {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "Unexpected Troll Hydra Serpent 🐍 - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlRUI1Mm5WSE9OTGpLSGEzTFFQdzJ4dy1PZDJzLTJmSTBlWEw4ZDNLbUFiUmZFaHhmSThkZXlZWjlhQjYwQm5mWndPYzJCSXR0WFFsc0dR?oc=5",
+      "published": "2026-12-15",
+      "excerpt": "Unexpected Troll Hydra Serpent 🐍 Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "f57c2f9a97eebd32c0bd0216"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -5186,13 +5342,25 @@
       "id": "837312afd8508ab062469888"
     },
     {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "Best Admin Ben Helped Cute Plushie Freddy 😻 in Steal An Egg #stealaneggroblox #stealanegg #roblox - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13TnJ0bDhaczZ6ZThSN1hKcFEzR1ZCLWprYnBxaV9obnZPMGh3bm1IV1JwY2FQVks1UEh2bS1BQ29aelV5TTlxYUpsQ003V1VEZ2lTWlJ3?oc=5",
+      "published": "2026-12-15",
+      "excerpt": "Best Admin Ben Helped Cute Plushie Freddy 😻 in Steal An Egg #stealaneggroblox #stealanegg #roblox Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "81f4cdd16dc13743d42a38fb"
+    },
+    {
       "source": "roblox-devforum-updates",
       "label": "Roblox updates category (availability may vary)",
       "category": "roblox_updates",
       "title": "Release Notes for 751",
       "url": "https://devforum.roblox.com/t/release-notes-for-751/5034216",
       "published": "2026-12-15",
-      "excerpt": "Hi all, Release 751 has arrived, just on time for the holidays! Enjoy, build even more cool things, and see you all in 2027! create.roblox.com Introduced in version 751 | Documentation - Roblox Creator Hub Release Notes for Roblox Studio Version 751 IgnisRBX 22 posts - 16 participants Read full topi",
+      "excerpt": "Hi all, Release 751 has arrived, just on time for the holidays! Enjoy, build even more cool things, and see you all in 2027! create.roblox.com Introduced in version 751 | Documentation - Roblox Creator Hub Release Notes for Roblox Studio Version 751 IgnisRBX 23 posts - 16 participants Read full topi",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/release-notes-for-751/5034216.rss",
       "id": "819b0985d25b5ccd006908bf"
@@ -11015,172 +11183,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/enforcement-notice-repeatedly-changes-linked-usernamereference-id-all-entries-missing-from-violations-appeals/5023396.rss",
       "id": "25d0dff71d1e822bb95c6e19"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How Can I Optimize Checking Multiple Tween Completion?",
-      "url": "https://devforum.roblox.com/t/how-can-i-optimize-checking-multiple-tween-completion/5022907",
-      "published": "2026-12-08",
-      "excerpt": "Introduction: Hello all! I am staring at my mildly disgusting code wondering how I can improve it and coming up with basically nothing. I have poked around in the documentation for Tweens, TweenService, etc, and have come up short. I can think of other ways to do it, but none where it is realistical",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-can-i-optimize-checking-multiple-tween-completion/5022907.rss",
-      "id": "25173ad683c0ffcc5ac79b0f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Unnecessary mesh deformation on Blocky 1.0 Rig",
-      "url": "https://devforum.roblox.com/t/unnecessary-mesh-deformation-on-blocky-10-rig/5023846",
-      "published": "2026-12-08",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/unnecessary-mesh-deformation-on-blocky-10-rig/5023846.rss",
-      "id": "1f4b21d075bb1567db2ceddb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FOR HIRE] Roblox Game Tester | Long-Term & One-Time Playtests",
-      "url": "https://devforum.roblox.com/t/for-hire-roblox-game-tester-long-term-one-time-playtests/5022915",
-      "published": "2026-12-08",
-      "excerpt": "About Me Hey, I’m Angi_Bro! I’ve been playing Roblox since 2017 and have experienced many different games along the way. What to Expect You can expect a high-quality playtest where I actively play your game, try to break things, and identify both the good and bad aspects. For example, in a game like",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/for-hire-roblox-game-tester-long-term-one-time-playtests/5022915.rss",
-      "id": "15252d0231d87933747b9440"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Native code gen disabled?",
-      "url": "https://devforum.roblox.com/t/native-code-gen-disabled/5023237",
-      "published": "2026-12-08",
-      "excerpt": "Native code gen does not seem to be running on live servers or studio instances for what I’ve been able to measure. Is anyone else having this issue? 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/native-code-gen-disabled/5023237.rss",
-      "id": "142c8090a86b1a16a2fa5d62"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "We need the ability to draw Interactable/Scriptable \"Zones\"",
-      "url": "https://devforum.roblox.com/t/we-need-the-ability-to-draw-interactablescriptable-zones/5023701",
-      "published": "2026-12-08",
-      "excerpt": "Currently, making a “zone” is quite easy and possible, just take a part strecth it how you like add some touched and touchened events and then it’s over but touch events are like it’s name describes, events that were initially made for touch, not for creating zones so it leads us to some inconvenien",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/we-need-the-ability-to-draw-interactablescriptable-zones/5023701.rss",
-      "id": "12be3a57b0bf22dd76b1359c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feedback wanted: Lanternbrook Garden, a cozy cottage garden where cats visit by day and moths by night",
-      "url": "https://devforum.roblox.com/t/feedback-wanted-lanternbrook-garden-a-cozy-cottage-garden-where-cats-visit-by-day-and-moths-by-night/5023887",
-      "published": "2026-12-08",
-      "excerpt": "Hi everyone! I’m a solo dev, and this is my first game: Lanternbrook Garden . It’s a cozy collecting game set in a little cottage garden. Cats wander in during the day, and once the sun sets and you light your lanterns, moths drift in toward the glow. It’s been public since Nov 21, and I’d really lo",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-wanted-lanternbrook-garden-a-cozy-cottage-garden-where-cats-visit-by-day-and-moths-by-night/5023887.rss",
-      "id": "11cde56198e6cdd712341ee2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How do i post my song?",
-      "url": "https://devforum.roblox.com/t/how-do-i-post-my-song/5022771",
-      "published": "2026-12-08",
-      "excerpt": "What do you want to achieve? Keep it simple and clear! I want to post this song to creator store so I can use for Slap Battles custom glove audio /secure-uploads/uploads/original/5X/a/0/e/c/a0ecab7121c8d65b1a25e8f84379eeb1a64889bb.mp3 What is the issue? Include screenshots / videos if possible! It w",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-do-i-post-my-song/5022771.rss",
-      "id": "1017d2f49340f0d506dbc9b9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Question about a newer \"UpdateParticles\" microprofiler tag taking up alot frametime",
-      "url": "https://devforum.roblox.com/t/question-about-a-newer-updateparticles-microprofiler-tag-taking-up-alot-frametime/5023695",
-      "published": "2026-12-08",
-      "excerpt": "For the past few months to a year, ive been experiencing this tag using up so much frametime, i dont think it existed before, so whenever im in a heavy scene in any game, im starting to drop frames due to everything else also being rendered. I didnt post this in bug reports because it might just not",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/question-about-a-newer-updateparticles-microprofiler-tag-taking-up-alot-frametime/5023695.rss",
-      "id": "0ae4421b01de723f830479cf"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Introducing Spawn Effects",
-      "url": "https://devforum.roblox.com/t/introducing-spawn-effects/5022561",
-      "published": "2026-12-08",
-      "excerpt": "Key Takeaways Spawn Effects are coming for free and paid Plus subscribers, adding animations when avatars enter or respawn in games. You can disable them per game in Studio. Find the toggle under File > Avatar Settings > Enable Spawn Effects in Studio. Hi Creators, Starting tomorrow, players with a ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/introducing-spawn-effects/5022561.rss",
-      "id": "09feaecade577654dda9e086"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "Roblox Build rolling out this week in the US",
-      "url": "https://www.youtube.com/shorts/q2pdk0UP6MU",
-      "published": "2026-12-08",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "08da286d8e500d84e8354890"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "Kickflip City Clip 2",
-      "url": "https://www.youtube.com/watch?v=cqQd0GrITIY",
-      "published": "2026-12-08",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "051cb9234ea244878d683295"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Kids & Select Review is delaying",
-      "url": "https://devforum.roblox.com/t/kids-select-review-is-delaying/5023268",
-      "published": "2026-12-08",
-      "excerpt": "Seems like the review queue is broken or slowed down somewhere because I’m pretty sure the engaged players threshold is hundreds of people higher than needed and it’s been a while by now. External Image Creator Hub Creator Dashboard Make anything you can imagine. Everything you need to start buildin",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/kids-select-review-is-delaying/5023268.rss",
-      "id": "01cdfe9691e9d4c63a6a88c4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "ID Verification Consistently Fails",
-      "url": "https://devforum.roblox.com/t/id-verification-consistently-fails/5021320",
-      "published": "2026-12-07",
-      "excerpt": "Expected behavior Well, when I see that I’ve been verified as 21+, I expect that my ID has been verified as that I am indeed 21 or older. A private message is associated with this bug report 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/id-verification-consistently-fails/5021320.rss",
-      "id": "fefa03aef86b51deeb4c0667"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Sunny Farm: a calm farm game where every customer judges your price. Would you try the first 5 minutes?",
-      "url": "https://devforum.roblox.com/t/sunny-farm-a-calm-farm-game-where-every-customer-judges-your-price-would-you-try-the-first-5-minutes/5021924",
-      "published": "2026-12-07",
-      "excerpt": "Play Sunny Farm: Grow & Sell (free; rated 16+ for now, under-16 accounts can ask a parent to unlock it) Hi! Sunny Farm is a small, calm farming game. I’m looking for a few people to play the first 5 to 10 minutes and tell me where it gets confusing or boring. What you do Grow 18 crops, plus 6 rare s",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/sunny-farm-a-calm-farm-game-where-every-customer-judges-your-price-would-you-try-the-first-5-minutes/5021924.rss",
-      "id": "f894db0a256f7ec6a3d19f66"
     }
   ]
 }
