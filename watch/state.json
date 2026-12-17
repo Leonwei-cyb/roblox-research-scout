@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "6ddcb4a94cd8e65f335fa2f595f687e28b5d2922",
-      "head_subject": "chore: Update mods/",
+      "head": "d7e930fd347c22433e4408ac1922c162be0bfa16",
+      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.351",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "release_tag": "v2.1.352",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "232b3292275436cef319f3166ae3a74f2b6e42fc",
-      "head_subject": "llama.cpp: version bump b13396 (#20602)",
+      "head": "d285a1ceff6d10dab9b15e8a795f8822a43edc9c",
+      "head_subject": "build: update Go toolchain and dependencies (#20635)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.23",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",

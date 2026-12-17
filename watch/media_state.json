@@ -1,8 +1,5 @@
 {
   "seen": [
-    "dd7cb93bd8418bd0ba77649c",
-    "7921fe8f2811cd5ba87576cb",
-    "227cfc47c19be16fc51c106f",
     "c34ad32961f79446b6169368",
     "9d66a370e3f2a8cabbc5a676",
     "a3d30d4eaa0aef71cda5072a",
@@ -3999,7 +3996,10 @@
     "dd6f1fad5752f735b70df871",
     "259fca4f17800004583dc572",
     "063d65c708f504495f47065a",
-    "68a97a4fab54a6c0b5e4a3bd"
+    "68a97a4fab54a6c0b5e4a3bd",
+    "7a7683c372bd789977d7a6ea",
+    "616cb21a0bc094bad2d5bf36",
+    "f028f0b0697aa3cbbcaa32f9"
   ],
   "items": [
     {
@@ -4049,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/command-bar-warning-when-inserting-code/5036415.rss",
       "id": "f16b62d0e85a88d7a48907f0"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Trouble Making Ads For My Roblox Game",
+      "url": "https://devforum.roblox.com/t/trouble-making-ads-for-my-roblox-game/5036717",
+      "published": "2026-12-17",
+      "excerpt": "Hello, I am currently having troubles making ads on my Roblox game and was wondering if anyone has this same issue. Every time I go to make an ad for my Roblox game in my group, it gives me a “Creation Failed” message saying to please try again later. Has anyone else run into this issue and how can ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/trouble-making-ads-for-my-roblox-game/5036717.rss",
+      "id": "f028f0b0697aa3cbbcaa32f9"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4354,6 +4366,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "New sub-property to force shadows on parts (even if transparent)",
+      "url": "https://devforum.roblox.com/t/new-sub-property-to-force-shadows-on-parts-even-if-transparent/5036740",
+      "published": "2026-12-17",
+      "excerpt": "As a roblox developer, it’s currently impossible for me to create an immersive scenario in my game due to transparent parts not being able to cast a shadow no matter what. Ways around it like setting the part to forcefield and math.huge do not work here. MY PROBLEM For me personally, it’s a problem ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/new-sub-property-to-force-shadows-on-parts-even-if-transparent/5036740.rss",
+      "id": "7a7683c372bd789977d7a6ea"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Roblox studio core plugin scripts throws an error when i'm playtesting",
       "url": "https://devforum.roblox.com/t/roblox-studio-core-plugin-scripts-throws-an-error-when-im-playtesting/5036297",
       "published": "2026-12-17",
@@ -4361,6 +4385,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-studio-core-plugin-scripts-throws-an-error-when-im-playtesting/5036297.rss",
       "id": "6fd6308cef6614d20633d8cf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "False \"Misusing Roblox Systems\" detection: experience pulled from Select, then removed with no record, after the appeal was accepted",
+      "url": "https://devforum.roblox.com/t/false-misusing-roblox-systems-detection-experience-pulled-from-select-then-removed-with-no-record-after-the-appeal-was-accepted/5036739",
+      "published": "2026-12-17",
+      "excerpt": "My experience Türk Cezaevi (Place ID 89924130669271) was removed on Dec 17, 2026. Four days earlier, Roblox had accepted my appeal for the only violation on it and confirmed that no rule was broken. The removal came with no email and no violation record: the “Send appeal” button leads to a page wher",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/false-misusing-roblox-systems-detection-experience-pulled-from-select-then-removed-with-no-record-after-the-appeal-was-accepted/5036739.rss",
+      "id": "616cb21a0bc094bad2d5bf36"
     },
     {
       "source": "roblox-devforum-latest",
@@ -5122,7 +5158,7 @@
       "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
       "url": "https://devforum.roblox.com/t/studio-updates-better-studio-performance-and-new-mcp-capabilities/5035671",
       "published": "2026-12-16",
-      "excerpt": "Key Takeaways Studio now uses up to 18% less memory at startup, and MCP agents can edit during playtests, request permissions, build and test plugins in one session, and open and save places. Agent playtests now run at full frame rate in the background. Hi Creators, We’re closing out the year with a",
+      "excerpt": "Key Takeaways Studio now uses up to 18% less memory at startup, and MCP agents can edit during playtests, request permissions, build and test plugins in one session, and open and save places. Agent playtests now run at full frame rate in the background. [Update] December 17, 2026 DevOdysseus: The ca",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-updates-better-studio-performance-and-new-mcp-capabilities/5035671.rss",
       "id": "1391644431167980f009601b"
@@ -11147,42 +11183,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/hiring-civbox-is-looking-for-an-artist/5023631.rss",
       "id": "3fa21b7ee38694ce2c11b4c1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Screenshot and CaptureService is broken",
-      "url": "https://devforum.roblox.com/t/roblox-screenshot-and-captureservice-is-broken/5022828",
-      "published": "2026-12-08",
-      "excerpt": "Apparently when screenshotting or using Alt+1 (CaptureService) to take a picture on Magic Research Facility , the resolution of the screenshot is broken. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-screenshot-and-captureservice-is-broken/5022828.rss",
-      "id": "3f7a461e8cf2864759188953"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Limiteds aren't showing up in inventory",
-      "url": "https://devforum.roblox.com/t/roblox-limiteds-arent-showing-up-in-inventory/5022729",
-      "published": "2026-12-08",
-      "excerpt": "My inventory is missing many Roblox Limited items after careful examination. I still “own” these items but cannot find them in either my inventory or the avatar editor. Steps to reproduce: Roblox uses this API to check what Limited items are owned by the User https://trades.roblox.com/v2/users/USER_",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-limiteds-arent-showing-up-in-inventory/5022729.rss",
-      "id": "3ecfbca49aa536c0b1b83209"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Dev Ex Delays | Early December",
-      "url": "https://devforum.roblox.com/t/dev-ex-delays-early-december/5023105",
-      "published": "2026-12-08",
-      "excerpt": "Is anyone else’s Dev Ex this month simply not going through? I managed to actually initiate the payout on the 30th of November and its the 8th already and there is no sign of my payment hitting. I was told delays would be more rampant mid December, but it seems like the delays are already here. Has ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/dev-ex-delays-early-december/5023105.rss",
-      "id": "3a10b3d732be114a9f8b0fe7"
     }
   ]
 }

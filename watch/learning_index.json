@@ -1517,19 +1517,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5022729:1",
-      "url": "https://devforum.roblox.com/t/roblox-limiteds-arent-showing-up-in-inventory/5022729",
-      "title": "Roblox Limiteds aren't showing up in inventory",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5022823:1",
       "url": "https://devforum.roblox.com/t/server-management-tab-has-vanished/5022823",
       "title": "Server Management Tab Has Vanished",
@@ -3462,6 +3449,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5036717:1",
+      "url": "https://devforum.roblox.com/t/trouble-making-ads-for-my-roblox-game/5036717",
+      "title": "Trouble Making Ads For My Roblox Game",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5023240:1",
       "url": "https://devforum.roblox.com/t/include-14-from-your-first-header-to-nested-macro-calls/5023240",
       "title": "#Include 1.4 from your first header to nested macro calls",
@@ -5274,17 +5274,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5022828:1",
-      "url": "https://devforum.roblox.com/t/roblox-screenshot-and-captureservice-is-broken/5022828",
-      "title": "Roblox Screenshot and CaptureService is broken",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5022949:1",
       "url": "https://devforum.roblox.com/t/ive-been-working-on-this-map-for-3-days-the-idea-is-to-create-a-pvp-fighting-map-inspired-by-fivem-maps-hope-you-guys-like-it/5022949",
       "title": "I've been working on this map for 3 days! The idea is to create a PvP fighting map inspired by FiveM maps. Hope you guys like it!",
@@ -5310,17 +5299,6 @@
       "key": "devforum:5023030:1",
       "url": "https://devforum.roblox.com/t/games-on-roblox-no-longer-show-any-recommendations/5023030",
       "title": "Games on Roblox no longer show any recommendations",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5023105:1",
-      "url": "https://devforum.roblox.com/t/dev-ex-delays-early-december/5023105",
-      "title": "Dev Ex Delays | Early December",
       "source": "roblox-devforum-latest",
       "published": "2026-12-08",
       "kind": "devforum",
@@ -7048,6 +7026,28 @@
       "key": "devforum:5036636:1",
       "url": "https://devforum.roblox.com/t/unable-to-appeal-for-trailer-rejection/5036636",
       "title": "Unable to appeal for trailer rejection",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036739:1",
+      "url": "https://devforum.roblox.com/t/false-misusing-roblox-systems-detection-experience-pulled-from-select-then-removed-with-no-record-after-the-appeal-was-accepted/5036739",
+      "title": "False \"Misusing Roblox Systems\" detection: experience pulled from Select, then removed with no record, after the appeal was accepted",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036740:1",
+      "url": "https://devforum.roblox.com/t/new-sub-property-to-force-shadows-on-parts-even-if-transparent/5036740",
+      "title": "New sub-property to force shadows on parts (even if transparent)",
       "source": "roblox-devforum-latest",
       "published": "2026-12-17",
       "kind": "devforum",
