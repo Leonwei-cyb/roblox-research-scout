@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 594,
+  "unique_posts": 595,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -157,21 +157,6 @@
         "player feedback and marketing"
       ],
       "score": 10,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5023422:1",
-      "url": "https://devforum.roblox.com/t/first-game-stack-the-sleigh-%E2%80%94-looking-for-honest-feedback-pc-and-mobile/5023422",
-      "title": "First game: Stack the Sleigh — looking for honest feedback (PC and mobile)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "economy and income",
-        "player feedback and marketing"
-      ],
-      "score": 9,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1486,6 +1471,34 @@
       "signals": [
         "first-session and mobile",
         "player feedback and marketing"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036549:1",
+      "url": "https://devforum.roblox.com/t/how-do-i-get-my-script-to-work/5036549",
+      "title": "How do I get my script to work",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036604:1",
+      "url": "https://devforum.roblox.com/t/network-simulation-animation-jitter-bug/5036604",
+      "title": "Network Simulation Animation Jitter Bug",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "tools and performance"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -3436,6 +3449,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5036683:1",
+      "url": "https://devforum.roblox.com/t/ai-support-agent-gives-out-generic-advice-when-trying-to-contact-support-over-compromised-account-with-fraudulent-purchases/5036683",
+      "title": "AI support agent gives out generic advice when trying to contact Support over compromised account with fraudulent purchases",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5023240:1",
       "url": "https://devforum.roblox.com/t/include-14-from-your-first-header-to-nested-macro-calls/5023240",
       "title": "#Include 1.4 from your first header to nested macro calls",
@@ -4073,19 +4099,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5022605:1",
-      "url": "https://devforum.roblox.com/t/aju-removes-basic-access-to-developers-custom-ragdoll-system/5022605",
-      "title": "AJU removes basic access to developers' custom ragdoll system",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5022645:1",
       "url": "https://devforum.roblox.com/t/treacherous-tides-open-world-pirate-mmo-looking-for-playtesters-pc-xbox-ps/5022645",
       "title": "Treacherous Tides | Open-world pirate MMO looking for playtesters (PC / Xbox / PS)",
@@ -4154,19 +4167,6 @@
       "key": "devforum:5023215:1",
       "url": "https://devforum.roblox.com/t/is-supportrobloxcom-still-monitored/5023215",
       "title": "Is support@roblox.com still monitored?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5023396:1",
-      "url": "https://devforum.roblox.com/t/enforcement-notice-repeatedly-changes-linked-usernamereference-id-all-entries-missing-from-violations-appeals/5023396",
-      "title": "Enforcement notice repeatedly changes linked username/reference ID; all entries missing from Violations & Appeals",
       "source": "roblox-devforum-latest",
       "published": "2026-12-08",
       "kind": "devforum",
@@ -5217,6 +5217,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5036620:1",
+      "url": "https://devforum.roblox.com/t/json-paste-feature-blocks-me-from-pasting-into-color-widget/5036620",
+      "title": "JSON Paste feature blocks me from pasting into color widget",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [
+        "board game and turn flow"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5022630:1",
       "url": "https://devforum.roblox.com/t/robin-pooling-caching-and-cleanup-for-roblox-with-benchmarks/5022630",
       "title": "Ro_Bin - pooling, caching and cleanup for Roblox, with benchmarks",
@@ -5272,17 +5285,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5022850:1",
-      "url": "https://devforum.roblox.com/t/cannot-copy-paste-packages/5022850",
-      "title": "Cannot Copy & Paste Packages",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5022949:1",
       "url": "https://devforum.roblox.com/t/ive-been-working-on-this-map-for-3-days-the-idea-is-to-create-a-pvp-fighting-map-inspired-by-fivem-maps-hope-you-guys-like-it/5022949",
       "title": "I've been working on this map for 3 days! The idea is to create a PvP fighting map inspired by FiveM maps. Hope you guys like it!",
@@ -5316,17 +5318,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5023056:1",
-      "url": "https://devforum.roblox.com/t/texture-with-pixelated-sampling-does-not-render-correctly-on-ios-device/5023056",
-      "title": "Texture with Pixelated sampling does not render correctly on IOS device",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5023105:1",
       "url": "https://devforum.roblox.com/t/dev-ex-delays-early-december/5023105",
       "title": "Dev Ex Delays | Early December",
@@ -5341,17 +5332,6 @@
       "key": "devforum:5023157:1",
       "url": "https://devforum.roblox.com/t/unable-to-collect-badges-due-to-a-technical-limitation/5023157",
       "title": "Unable to collect badges due to a technical limitation",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5023173:1",
-      "url": "https://devforum.roblox.com/t/web-play-beta-fatalruntimeerror-rsl-panic-4472ae0-manager23-rbx-worker-a-unreachable/5023173",
-      "title": "[Web Play Beta] FatalRuntimeError: RSL - panic: 4472ae0-Manager,23 (RBX Worker A unreachable)",
       "source": "roblox-devforum-latest",
       "published": "2026-12-08",
       "kind": "devforum",
@@ -5459,17 +5439,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5023722:1",
-      "url": "https://devforum.roblox.com/t/rcc-rendered-my-avatar-with-issue-probably-unloaded-mesh-position-center-foot-and-hand-lower/5023722",
-      "title": "RCC-Rendered My Avatar With Issue Probably UnLoaded Mesh Position (Center Foot And Hand-Lower)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5023784:1",
       "url": "https://devforum.roblox.com/t/schr%C3%B6dingers-footnotes-footnote-numbering-changes-when-collapsing-dropdowns/5023784",
       "title": "Schrödinger's footnotes (footnote numbering changes when collapsing dropdowns)",
@@ -5495,17 +5464,6 @@
       "key": "devforum:5023922:1",
       "url": "https://devforum.roblox.com/t/robloxs-enforcement-bans-and-broken-moderation-system-are-becoming-a-serious-problem/5023922",
       "title": "Roblox's enforcement bans and broken moderation system are becoming a serious problem",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5023939:1",
-      "url": "https://devforum.roblox.com/t/hit-confirmation-help/5023939",
-      "title": "Hit Confirmation Help",
       "source": "roblox-devforum-latest",
       "published": "2026-12-08",
       "kind": "devforum",
@@ -7054,6 +7012,50 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5036583:1",
+      "url": "https://devforum.roblox.com/t/issue-with-how-the-bundle-validator-treats-non-i-pose-rig-attachments/5036583",
+      "title": "Issue with how the bundle validator treats non i-pose rig attachments",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036598:1",
+      "url": "https://devforum.roblox.com/t/working-on-a-early-2015-late-2015-revival-game/5036598",
+      "title": "Working on a [ Early 2015 - Late 2015 ] revival game",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036623:1",
+      "url": "https://devforum.roblox.com/t/roblox-support-the-email-you-are-currently-contacting-us-from-is-not-a-valid-email-for-the-account/5036623",
+      "title": "Roblox Support / / \"The email you are currently contacting us from is not a valid email for the account\"",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5036636:1",
+      "url": "https://devforum.roblox.com/t/unable-to-appeal-for-trailer-rejection/5036636",
+      "title": "Unable to appeal for trailer rejection",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -7379,6 +7381,19 @@
       "title": "Today admin secret in my game with brockodile in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-12-09",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBEd0p6ZGlqV3NkbUp0cm1HdXhWWlBUNUZMWFQ1d1JjdDJhYXYwQVRMZ2k1NkVfMzlUMDFQRDV5NlBvRjVlT3lrMFlNLTdpdFptOXJRUkln",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEd0p6ZGlqV3NkbUp0cm1HdXhWWlBUNUZMWFQ1d1JjdDJhYXYwQVRMZ2k1NkVfMzlUMDFQRDV5NlBvRjVlT3lrMFlNLTdpdFptOXJRUkln?oc=5",
+      "title": "How to unlock the Secret Mines in Steal An Egg #roblox #stealanegg #robloxreels - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-13",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"

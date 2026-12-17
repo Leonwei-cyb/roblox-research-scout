@@ -1,15 +1,5 @@
 {
   "seen": [
-    "a3083c214831996eb2dbe3bf",
-    "f4e819be387d4f8755d3027c",
-    "7a26a8e5cca6c4bffc432e7c",
-    "943d7ec14bc1c266764a1657",
-    "a4b183388bc6514343f24003",
-    "9a84e590636b15cb1211b998",
-    "635b332bb645f8497606bb01",
-    "313e7ed8d09405ce05bd24dd",
-    "e52bdc42aeeb9131444eeb45",
-    "8878f97e2ca4def4821f33c7",
     "dd7cb93bd8418bd0ba77649c",
     "7921fe8f2811cd5ba87576cb",
     "227cfc47c19be16fc51c106f",
@@ -3999,7 +3989,17 @@
     "c7ce9ba588f3285ec7e11d4e",
     "f57c2f9a97eebd32c0bd0216",
     "81f4cdd16dc13743d42a38fb",
-    "b37f018184404cc0dc1eb8cc"
+    "b37f018184404cc0dc1eb8cc",
+    "e50b5a8eed99292ab5248fa3",
+    "bccc3665ca218eb6d28e30a7",
+    "ab85b326365c6e22fb87278d",
+    "d3b13f8043c00b540517172b",
+    "f58110f468b879c03bce5846",
+    "26feb5c887195596ef48e3ce",
+    "dd6f1fad5752f735b70df871",
+    "259fca4f17800004583dc572",
+    "063d65c708f504495f47065a",
+    "68a97a4fab54a6c0b5e4a3bd"
   ],
   "items": [
     {
@@ -4025,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/large-spike-in-mobile-crashes-following-pre-roll-ad-rollout/5036022.rss",
       "id": "f8308ea6252884982ca2f2e7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Network Simulation Animation Jitter Bug",
+      "url": "https://devforum.roblox.com/t/network-simulation-animation-jitter-bug/5036604",
+      "published": "2026-12-17",
+      "excerpt": "With Network Simulation, my animations are all jittery. This is new and exclusive to testing in Studio. I have a published live version of the game that does not have this issue and none of my animation playback handling is different. As shown in the video, if I switch Network Simulation off, the ji",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/network-simulation-animation-jitter-bug/5036604.rss",
+      "id": "f58110f468b879c03bce5846"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4066,6 +4078,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "AI support agent gives out generic advice when trying to contact Support over compromised account with fraudulent purchases",
+      "url": "https://devforum.roblox.com/t/ai-support-agent-gives-out-generic-advice-when-trying-to-contact-support-over-compromised-account-with-fraudulent-purchases/5036683",
+      "published": "2026-12-17",
+      "excerpt": "Hello, My account got hacked and fraudulent purchases were made, so I tried to contact Support but the AI chatbot doesn’t open a Ticket no matter what I do. This issue was already present in 2024 when this chatbot was first introduced before quickly being scrapped. Why did y’all bring it back? Expec",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ai-support-agent-gives-out-generic-advice-when-trying-to-contact-support-over-compromised-account-with-fraudulent-purchases/5036683.rss",
+      "id": "e50b5a8eed99292ab5248fa3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Samurai Era Battlefields PvP clan war Is my game boring or interesting?",
       "url": "https://devforum.roblox.com/t/samurai-era-battlefields-pvp-clan-war-is-my-game-boring-or-interesting/5036127",
       "published": "2026-12-17",
@@ -4078,6 +4102,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Issue with how the bundle validator treats non i-pose rig attachments",
+      "url": "https://devforum.roblox.com/t/issue-with-how-the-bundle-validator-treats-non-i-pose-rig-attachments/5036583",
+      "published": "2026-12-17",
+      "excerpt": "there has been this issue that was present since a-posing and t-posing bundles have been directly uploadable the validator treats every bundle that isnt fully straight as a non i-pose bundle and that leads to errors like these a bundle thats has the arms be at max bounds (2, 4.5, 2) doesnt validate ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/issue-with-how-the-bundle-validator-treats-non-i-pose-rig-attachments/5036583.rss",
+      "id": "dd6f1fad5752f735b70df871"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Roblox support ghosting me after my game was falsely taken down for copyright",
       "url": "https://devforum.roblox.com/t/roblox-support-ghosting-me-after-my-game-was-falsely-taken-down-for-copyright/5036465",
       "published": "2026-12-17",
@@ -4085,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-support-ghosting-me-after-my-game-was-falsely-taken-down-for-copyright/5036465.rss",
       "id": "d51e8cfab1bc048a7246a169"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "JSON Paste feature blocks me from pasting into color widget",
+      "url": "https://devforum.roblox.com/t/json-paste-feature-blocks-me-from-pasting-into-color-widget/5036620",
+      "published": "2026-12-17",
+      "excerpt": "I can’t paste a hex color into the macOS color widget. Expected behavior I should be able to paste a hex color. JSON paste should not be involved. 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/json-paste-feature-blocks-me-from-pasting-into-color-widget/5036620.rss",
+      "id": "d3b13f8043c00b540517172b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4126,6 +4174,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Unable to appeal for trailer rejection",
+      "url": "https://devforum.roblox.com/t/unable-to-appeal-for-trailer-rejection/5036636",
+      "published": "2026-12-17",
+      "excerpt": "Have been having this issue on my last 2 games. My trailer gets rejected (even though I have no idea why I think they are fine) and when I try to appeal it gives an error A private message is associated with this bug report 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unable-to-appeal-for-trailer-rejection/5036636.rss",
+      "id": "bccc3665ca218eb6d28e30a7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Players/rigs being flung after ragdoll",
       "url": "https://devforum.roblox.com/t/playersrigs-being-flung-after-ragdoll/5036067",
       "published": "2026-12-17",
@@ -4145,6 +4205,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sr-road-builder/5036005.rss",
       "id": "adbf5d700755941f4690b1c1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox Support / / \"The email you are currently contacting us from is not a valid email for the account\"",
+      "url": "https://devforum.roblox.com/t/roblox-support-the-email-you-are-currently-contacting-us-from-is-not-a-valid-email-for-the-account/5036623",
+      "published": "2026-12-17",
+      "excerpt": "I’m absolutely sick of the ignorance coming from this company and how unhelpful Roblox Support is, I appealed numerous times after getting false banned when Roblox misinterpreted the admin command system in my game as a custom chat system. Every one of my tickets are getting closed with the reason “",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-support-the-email-you-are-currently-contacting-us-from-is-not-a-valid-email-for-the-account/5036623.rss",
+      "id": "ab85b326365c6e22fb87278d"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4361,6 +4433,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/beta-game-server-apis-for-team-test-and-team-create/5035788.rss",
       "id": "2fbe475ee289d541e46cc8d2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Working on a [ Early 2015 - Late 2015 ] revival game",
+      "url": "https://devforum.roblox.com/t/working-on-a-early-2015-late-2015-revival-game/5036598",
+      "published": "2026-12-17",
+      "excerpt": "this is a footage from the game what do you think of it? 12 posts - 3 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/working-on-a-early-2015-late-2015-revival-game/5036598.rss",
+      "id": "26feb5c887195596ef48e3ce"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How do I get my script to work",
+      "url": "https://devforum.roblox.com/t/how-do-i-get-my-script-to-work/5036549",
+      "published": "2026-12-17",
+      "excerpt": "local gui = script.Parent.DialogGui local Player = game:GetService(“Players”) local playerGui = Player.PlayerGui local proxPrompt = script.Parent.ProximityPrompt local function CloneGui() gui:Clone() gui.Parent = playerGui end proxPrompt.Triggered:Connect(CloneGui) 4 posts - 4 participants Read full",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-do-i-get-my-script-to-work/5036549.rss",
+      "id": "259fca4f17800004583dc572"
     },
     {
       "source": "roblox-devforum-latest",
@@ -6936,6 +7032,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-on-verifiedlevel/5030957.rss",
       "id": "06b7ebfc70322a77c40bad0f"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "How to unlock the Secret Mines in Steal An Egg #roblox #stealanegg #robloxreels - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEd0p6ZGlqV3NkbUp0cm1HdXhWWlBUNUZMWFQ1d1JjdDJhYXYwQVRMZ2k1NkVfMzlUMDFQRDV5NlBvRjVlT3lrMFlNLTdpdFptOXJRUkln?oc=5",
+      "published": "2026-12-13",
+      "excerpt": "How to unlock the Secret Mines in Steal An Egg #roblox #stealanegg #robloxreels Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "063d65c708f504495f47065a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11075,114 +11183,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/dev-ex-delays-early-december/5023105.rss",
       "id": "3a10b3d732be114a9f8b0fe7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Texture with Pixelated sampling does not render correctly on IOS device",
-      "url": "https://devforum.roblox.com/t/texture-with-pixelated-sampling-does-not-render-correctly-on-ios-device/5023056",
-      "published": "2026-12-08",
-      "excerpt": "The new “Pixelated” sampling mode for the Texture instance does not render correctly on my IOS device. The Texture is blurry, incorrectly sized and distorts as the object moves. A private message is associated with this bug report 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/texture-with-pixelated-sampling-does-not-render-correctly-on-ios-device/5023056.rss",
-      "id": "39fc2a8a98a89522bfd20b99"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Web Play Beta] FatalRuntimeError: RSL - panic: 4472ae0-Manager,23 (RBX Worker A unreachable)",
-      "url": "https://devforum.roblox.com/t/web-play-beta-fatalruntimeerror-rsl-panic-4472ae0-manager23-rbx-worker-a-unreachable/5023173",
-      "published": "2026-12-08",
-      "excerpt": "step 1: play my own game (BloxOps) (this is also not a joke) or any heavy games step 2: play for a while Expected behavior should be able to run normally A private message is associated with this bug report 3 posts - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/web-play-beta-fatalruntimeerror-rsl-panic-4472ae0-manager23-rbx-worker-a-unreachable/5023173.rss",
-      "id": "3899ce324121339fe6d58e6b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Asset Manager is a buggy mess",
-      "url": "https://devforum.roblox.com/t/asset-manager-is-a-buggy-mess/5023566",
-      "published": "2026-12-08",
-      "excerpt": "Here are some examples of the bugs I’ve been facing as of late with the Asset Manager. 1.) Uploading an animation can sometimes take a few minutes or longer to appear. I just uploaded “s39_workout_curls” and “s39_workout_squats” to my group Flashstorm about 30 minutes ago. Searching either name in t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/asset-manager-is-a-buggy-mess/5023566.rss",
-      "id": "351bfda9d4ff670c4263efad"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Hit Confirmation Help",
-      "url": "https://devforum.roblox.com/t/hit-confirmation-help/5023939",
-      "published": "2026-12-08",
-      "excerpt": "Hello!, im starting a arcane odyssey fangame project and im trying to figure out what i should do for the hit detection. currently i am deciding on using spherecasts for projectiles, studpersecond * delta on lastpos and newpos. ive been playing roblox for a while so games usually have hitbox latency",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/hit-confirmation-help/5023939.rss",
-      "id": "33a05190478e10762b7d3a0b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Cannot Copy & Paste Packages",
-      "url": "https://devforum.roblox.com/t/cannot-copy-paste-packages/5022850",
-      "published": "2026-12-08",
-      "excerpt": "Ever since the latest “Copy/Paste as JSON” update, Packages have not been able to be copied/pasted. Prior to this update, we were able to copy/paste packages. We no longer can do this and it’s becoming a real pain when I have new packages that I need to copy and paste into another place. Expected be",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/cannot-copy-paste-packages/5022850.rss",
-      "id": "32626d93f14aa702046f1f94"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "First game: Stack the Sleigh — looking for honest feedback (PC and mobile)",
-      "url": "https://devforum.roblox.com/t/first-game-stack-the-sleigh-%E2%80%94-looking-for-honest-feedback-pc-and-mobile/5023422",
-      "published": "2026-12-08",
-      "excerpt": "Hi everyone, I just published my first Roblox game, Stack the Sleigh . Play it here: Stack the Sleigh | Play on Roblox It’s a short session game in a snowy yard. You pick up presents, pack them into a shared sleigh, and launch the sleigh to earn coins (10 per present). You can spend coins in the sho",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/first-game-stack-the-sleigh-%E2%80%94-looking-for-honest-feedback-pc-and-mobile/5023422.rss",
-      "id": "31291fcf5fb6d065a23c4190"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "RCC-Rendered My Avatar With Issue Probably UnLoaded Mesh Position (Center Foot And Hand-Lower)",
-      "url": "https://devforum.roblox.com/t/rcc-rendered-my-avatar-with-issue-probably-unloaded-mesh-position-center-foot-and-hand-lower/5023722",
-      "published": "2026-12-08",
-      "excerpt": "i did redraw my avatar that nothing updated, that means RCC renders avatar without loading Foot & Hand-Lower Mesh Position and unloaded center position center foot & Hand-lower Browser: Firefox, OS: Ubuntu. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/rcc-rendered-my-avatar-with-issue-probably-unloaded-mesh-position-center-foot-and-hand-lower/5023722.rss",
-      "id": "2c26b304cd6f6660710d4c22"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "AJU removes basic access to developers' custom ragdoll system",
-      "url": "https://devforum.roblox.com/t/aju-removes-basic-access-to-developers-custom-ragdoll-system/5022605",
-      "published": "2026-12-08",
-      "excerpt": "The AJU (Avatar Joint Upgrade) is being enforced; however, I have concerns regarding this; we have no settings to disable the ball socket joints that are automatically created, nor have access to change the settings; they are hard-coded. This makes it very difficult to make a custom ragdoll system… ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/aju-removes-basic-access-to-developers-custom-ragdoll-system/5022605.rss",
-      "id": "268b8e263666f238abd481e8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Enforcement notice repeatedly changes linked username/reference ID; all entries missing from Violations & Appeals",
-      "url": "https://devforum.roblox.com/t/enforcement-notice-repeatedly-changes-linked-usernamereference-id-all-entries-missing-from-violations-appeals/5023396",
-      "published": "2026-12-08",
-      "excerpt": "Since Dec 7, 2026, the enforcement notice on my account, which is terminated again, keeps changing. The masked linked username switches between @vT ***** and @UN *****, with different review dates and reference IDs each time. I’ve seen the notice change at least 5 times so far, and it’s still changi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/enforcement-notice-repeatedly-changes-linked-usernamereference-id-all-entries-missing-from-violations-appeals/5023396.rss",
-      "id": "25d0dff71d1e822bb95c6e19"
     }
   ]
 }

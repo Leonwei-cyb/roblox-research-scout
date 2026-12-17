@@ -7,42 +7,32 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Creator / Ai Development
 
-- **[Free AI for Roblox Studio: Full Setup Tutorial (ZeroScript) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE50YTkxZWw3LUxlV1gwSUFDYVd3VW9mQU5ZME5VVkxkY21LYWNzaXk1cmwxWGNpZHc4LV9HbUtsZE4tRXlCM1BQd0xBMUxTaDdaWVUyTUtB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-06
-  - Feed excerpt: Free AI for Roblox Studio: Full Setup Tutorial (ZeroScript) YouTube
+- **[I Made Secret Roblox Shorts with 36M Views (Using Free Claude AI) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ETlkta1gzajNoS0hMTjJ1WGtWRnB1WUNlWXh0TXBqbTRxRjE2WFFZRllmWHE3TVZzVXI2SWFTU2pWRU1yTzFYODhLeHNBZFlwYTNQcU5B?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-23
+  - Feed excerpt: I Made Secret Roblox Shorts with 36M Views (Using Free Claude AI) YouTube
 
 ## Roblox Creator / Steal An Egg
 
-- **[Best Admin Ben Helped Cute Plushie Freddy 😻 in Steal An Egg #stealaneggroblox #stealanegg #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13TnJ0bDhaczZ6ZThSN1hKcFEzR1ZCLWprYnBxaV9obnZPMGh3bm1IV1JwY2FQVks1UEh2bS1BQ29aelV5TTlxYUpsQ003V1VEZ2lTWlJ3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-15
-  - Feed excerpt: Best Admin Ben Helped Cute Plushie Freddy 😻 in Steal An Egg #stealaneggroblox #stealanegg #roblox Instagram
-- **[Unexpected Troll Hydra Serpent 🐍 - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlRUI1Mm5WSE9OTGpLSGEzTFFQdzJ4dy1PZDJzLTJmSTBlWEw4ZDNLbUFiUmZFaHhmSThkZXlZWjlhQjYwQm5mWndPYzJCSXR0WFFsc0dR?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-15
-  - Feed excerpt: Unexpected Troll Hydra Serpent 🐍 Instagram
+- **[How to unlock the Secret Mines in Steal An Egg #roblox #stealanegg #robloxreels - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEd0p6ZGlqV3NkbUp0cm1HdXhWWlBUNUZMWFQ1d1JjdDJhYXYwQVRMZ2k1NkVfMzlUMDFQRDV5NlBvRjVlT3lrMFlNLTdpdFptOXJRUkln?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-13
+  - Feed excerpt: How to unlock the Secret Mines in Steal An Egg #roblox #stealanegg #robloxreels Instagram
 
 ## Roblox Updates
 
-- **[Community locked since Dec 2 with no violation listed. How can I get it reviewed?](https://devforum.roblox.com/t/community-locked-since-dec-2-with-no-violation-listed-how-can-i-get-it-reviewed/5036469)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: 1. What do you want to achieve? I want the community “plague town” (ID 123357616) unlocked so I can update my game “My Thai Collect!” and access its revenue again. 2. What is the issue? This account shookuromi, was the previous owner of the
-- **[Is my game ready for release?](https://devforum.roblox.com/t/is-my-game-ready-for-release/5036272)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: I have been working on my game for a while now, and was wondering whether my game is ready for release or if it needs more work. I am aware that more content is needed, but any suggestions for the game(QOL, polishing, bugs, improvements) at
-- **[Roblox studio core plugin scripts throws an error when i'm playtesting](https://devforum.roblox.com/t/roblox-studio-core-plugin-scripts-throws-an-error-when-im-playtesting/5036297)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: For some reason when i play test, a certain script from roblox’s own collection debugger plugin keeps throwing an error, like 50 times (since i’m using 50 collections in my game i presume) i sent all the important files in the private conte
-- **[Ads Manager: no "All experiences" option when viewing as a group](https://devforum.roblox.com/t/ads-manager-no-all-experiences-option-when-viewing-as-a-group/5036381)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: In Ads Manager → Manage ads, when “Viewing as” is set to my personal account, I can see every campaign across all my experiences at once. When I view as my group, the Experience filter is locked to one experience and there’s no “All” option
-- **[Command Bar warning when inserting code](https://devforum.roblox.com/t/command-bar-warning-when-inserting-code/5036415)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: Reproduce the issue: paste any text into the Command Bar This warning will appear every single time, regardless of the code’s content or the fact that the text was copied from the Command Bar itself. This warning is rather superfluous and h
-- **[Fast Cast terminate error](https://devforum.roblox.com/t/fast-cast-terminate-error/5036255)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: I’m currently using Fast Cast: Redux in my game to simulate ball physics and as of right now its working surprisingly well, however every time the ball collides with a surface this error pops up: 17:53:36.677 ReplicatedStorage.FastCastRedux
-- **[Help identifying players leaving quickly](https://devforum.roblox.com/t/help-identifying-players-leaving-quickly/5036466)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: My game has a high bounce rate with players leaving before 3 minutes. Would appreciate if anyone could join and help me identify what’s causing the drop off. Roblox Pirate Mayhem 💥 Set sail in an all-out battle for the seas! Team up with fe
-- **[My game has horrible stats, please help!](https://devforum.roblox.com/t/my-game-has-horrible-stats-please-help/5036419)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: Hello! Recently my game \[ My Ear Clinic \| Play on Roblox \] Has been getting an increase in Players, but my stats are really bad, so I can’t retain any of the players I’m getting! I’ve tried many things, but I think it would be really helpfu
-- **[Need honest feedback on this game](https://devforum.roblox.com/t/need-honest-feedback-on-this-game/5036446)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: Need to know if the core gameplay is fun or just not made for the roblox playerbase, from looking at the analytics of those who did play my game it seems most leave within the first match. Roblox \[NEW\] Blast Arena 💥 GAMEPLAY: Use weapons an
-- **[Roblox Denied My Appeal the Same Minute I Sent It](https://devforum.roblox.com/t/roblox-denied-my-appeal-the-same-minute-i-sent-it/5036361)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: At 7:00 AM Roblox received my appeal and told me to expect an answer within 5 business days. At 7:00 AM Roblox denied it. I run a studio with a community of over 1,000,000 members. I am locked out of it for two weeks. ## 1. What I got flagg
-- **[Roblox support ghosting me after my game was falsely taken down for copyright](https://devforum.roblox.com/t/roblox-support-ghosting-me-after-my-game-was-falsely-taken-down-for-copyright/5036465)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: Its been over a week since my game was taken down due to someone submitting false dcma reports to it, and every time i try to get help roblox completely ignores me and refuses to let me talk to a representative. i have legally signed docume
-- **[Weird error messages](https://devforum.roblox.com/t/weird-error-messages/5036443)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: Hi DevForum users! So, today i inserted a RBXM file to my studio place, and it was going ok until for some reasson theres error messages from those scripts that no longer exist, i dont know if yall understand me because this dosent make any
+- **[AI support agent gives out generic advice when trying to contact Support over compromised account with fraudulent purchases](https://devforum.roblox.com/t/ai-support-agent-gives-out-generic-advice-when-trying-to-contact-support-over-compromised-account-with-fraudulent-purchases/5036683)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: Hello, My account got hacked and fraudulent purchases were made, so I tried to contact Support but the AI chatbot doesn’t open a Ticket no matter what I do. This issue was already present in 2024 when this chatbot was first introduced befor
+- **[How do I get my script to work](https://devforum.roblox.com/t/how-do-i-get-my-script-to-work/5036549)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: local gui = script.Parent.DialogGui local Player = game:GetService(“Players”) local playerGui = Player.PlayerGui local proxPrompt = script.Parent.ProximityPrompt local function CloneGui() gui:Clone() gui.Parent = playerGui end proxPrompt.Tr
+- **[Issue with how the bundle validator treats non i-pose rig attachments](https://devforum.roblox.com/t/issue-with-how-the-bundle-validator-treats-non-i-pose-rig-attachments/5036583)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: there has been this issue that was present since a-posing and t-posing bundles have been directly uploadable the validator treats every bundle that isnt fully straight as a non i-pose bundle and that leads to errors like these a bundle that
+- **[JSON Paste feature blocks me from pasting into color widget](https://devforum.roblox.com/t/json-paste-feature-blocks-me-from-pasting-into-color-widget/5036620)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: I can’t paste a hex color into the macOS color widget. Expected behavior I should be able to paste a hex color. JSON paste should not be involved. 1 post - 1 participant Read full topic
+- **[Network Simulation Animation Jitter Bug](https://devforum.roblox.com/t/network-simulation-animation-jitter-bug/5036604)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: With Network Simulation, my animations are all jittery. This is new and exclusive to testing in Studio. I have a published live version of the game that does not have this issue and none of my animation playback handling is different. As sh
+- **[Roblox Support / / "The email you are currently contacting us from is not a valid email for the account"](https://devforum.roblox.com/t/roblox-support-the-email-you-are-currently-contacting-us-from-is-not-a-valid-email-for-the-account/5036623)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: I’m absolutely sick of the ignorance coming from this company and how unhelpful Roblox Support is, I appealed numerous times after getting false banned when Roblox misinterpreted the admin command system in my game as a custom chat system. 
+- **[Unable to appeal for trailer rejection](https://devforum.roblox.com/t/unable-to-appeal-for-trailer-rejection/5036636)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: Have been having this issue on my last 2 games. My trailer gets rejected (even though I have no idea why I think they are fine) and when I try to appeal it gives an error A private message is associated with this bug report 1 post - 1 parti
+- **[Working on a \[ Early 2015 - Late 2015 \] revival game](https://devforum.roblox.com/t/working-on-a-early-2015-late-2015-revival-game/5036598)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: this is a footage from the game what do you think of it? 12 posts - 3 participants Read full topic
 
 ---
 
