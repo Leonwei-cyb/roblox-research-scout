@@ -1,9 +1,5 @@
 {
   "seen": [
-    "38af0075b6031d195730529c",
-    "921743b4c652b5a63e572574",
-    "daab742ad4799946489e130b",
-    "56893a71d048d4f40f5a1a6f",
     "2a37e3bc333b4119b977e43a",
     "0714d39c02763e32ba1e1fa1",
     "e63604ad1c2596311fb93e53",
@@ -3999,7 +3995,11 @@
     "8f0a3125ca75d1bea3223eea",
     "19da0aab8181e997298ef573",
     "0a725cca5707807fa49e7be1",
-    "9e0e7e7c52ed8ee32bc5f626"
+    "9e0e7e7c52ed8ee32bc5f626",
+    "60ff32f6e37b2fbcdb0eeec5",
+    "fe359bd0c0745d210b4241f3",
+    "37992676c8c9483c56d5abc1",
+    "a258750d72597980996bd130"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/incorrect-regional-pricing-after-redeeming-a-gift-card-from-another-region/5038063.rss",
       "id": "ffcabb5dfd0cc5848ca4a5a9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Is there a way to make an AlignPosition less rigid?",
+      "url": "https://devforum.roblox.com/t/is-there-a-way-to-make-an-alignposition-less-rigid/5038472",
+      "published": "2026-12-18",
+      "excerpt": "I am trying to use constraints to have a lil guy following the player above one of their shoulders, and I want it to be slightly behind the player when they move before catching up Unfortunately, when using it, the AlignPosition does not recieve the desired effect and looks like this: Whereas the ef",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/is-there-a-way-to-make-an-alignposition-less-rigid/5038472.rss",
+      "id": "fe359bd0c0745d210b4241f3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4390,6 +4402,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Game UI/UX Designer — Solys Design | Registered studio (USA LLC)",
+      "url": "https://devforum.roblox.com/t/game-uiux-designer-%E2%80%94-solys-design-registered-studio-usa-llc/5038489",
+      "published": "2026-12-18",
+      "excerpt": "Hello everyone, I am currently taking on new game UI/UX commissions (the UI preview here is done by me, background and art are from the game called Art of Rally, as I do not do renders and maps, to disclose that). I can do every kind of UI imaginable, with hundreds of games done over the years, most",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/game-uiux-designer-%E2%80%94-solys-design-registered-studio-usa-llc/5038489.rss",
+      "id": "60ff32f6e37b2fbcdb0eeec5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Did roblox's update break my idle anims>>>?",
       "url": "https://devforum.roblox.com/t/did-robloxs-update-break-my-idle-anims/5037725",
       "published": "2026-12-18",
@@ -4493,6 +4517,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/community-locked-right-after-ownership-transfer-no-violation-listed-group-funds-inaccessible/5037516.rss",
       "id": "3988b03aa7259261add98db3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Make it easier to check if an instance supports LocalTransparencyModifier",
+      "url": "https://devforum.roblox.com/t/make-it-easier-to-check-if-an-instance-supports-localtransparencymodifier/5038448",
+      "published": "2026-12-18",
+      "excerpt": "As a Roblox developer, it is currently too hard to fade arbitrary models on the client. LocalTransparencyModifier is a property of BasePart , Decal , Texture , ParticleEmitter , Beam , Trail , Fire , Smoke and Sparkles . These classes share no common class for it, so you can’t use IsA to check if th",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/make-it-easier-to-check-if-an-instance-supports-localtransparencymodifier/5038448.rss",
+      "id": "37992676c8c9483c56d5abc1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -6264,6 +6300,18 @@
       "excerpt": "",
       "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
       "id": "a4ad3075c2bf9f12bedf10de"
+    },
+    {
+      "source": "roblox-animation-showcases",
+      "label": "Google News indexed: Roblox devlog animation VFX model UI showcase site:youtube.com 2026 when:30d",
+      "category": "Animations and VFX",
+      "title": "This studio update FINALLY added UI Blur. - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZGhUb1RMd015SzlrREVuLVBWV0hWY0NEVThzVzdNcFRwR1dMbjZOODRzLWdseHdGMWxNQ3MwV2VkQUdnSEZfUEN4bF9LUVZqRE5GMnV3?oc=5",
+      "published": "2026-12-15",
+      "excerpt": "This studio update FINALLY added UI Blur. YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "a258750d72597980996bd130"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11139,54 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/open-pet-customization-game-looking-for-programming-partner-25hr/5024151.rss",
       "id": "42cd32465cabffd5e20e9b30"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Instancing View",
-      "url": "https://devforum.roblox.com/t/instancing-view/5025181",
-      "published": "2026-12-09",
-      "excerpt": "As a Roblox developer, it is currently too hard to see what instances are subject to instancing on the GPU with when building locations like caves where the same asset is usually used but differently scaled, colored, and positioned. If there was a view similar to the CollisionFidelity view and meshe",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/instancing-view/5025181.rss",
-      "id": "3ddce495dceeb21e7286b84f"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "[Beta] Let Players Join Friends in Reserved Servers",
-      "url": "https://devforum.roblox.com/t/beta-let-players-join-friends-in-reserved-servers/5025081",
-      "published": "2026-12-09",
-      "excerpt": "Key Takeaways You can now sign up to try out friend joining to reserved servers. Starting December 14, 2026, players can join their friends directly on reserved servers in the places you enroll, and those joins count toward intentional co-play. Sign up here . Hi Creators, People come to Roblox to pl",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/beta-let-players-join-friends-in-reserved-servers/5025081.rss",
-      "id": "3d1627e60c101c73d65a3ffa"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Game trailers gets repeatedly rejected",
-      "url": "https://devforum.roblox.com/t/game-trailers-gets-repeatedly-rejected/5025165",
-      "published": "2026-12-09",
-      "excerpt": "I uploaded this trailer to Roblox and it somehow got denied despite following all the rules. I linked my trailer above; I just wish the system wasn’t so vague about the rule I violated. It’s very confusing because I see several games like STAND OUT and Neighbors that are heavily edited but my traile",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/game-trailers-gets-repeatedly-rejected/5025165.rss",
-      "id": "3b7b5d4fdc48f5680eee5cd0"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How to revert back to default windows window style?",
-      "url": "https://devforum.roblox.com/t/how-to-revert-back-to-default-windows-window-style/5024965",
-      "published": "2026-12-09",
-      "excerpt": "Recently, roblox has released an update that replaces the default window frame with a custom one, this would not be an issue if said custom window did not have the tendency to overtake my taskbar rendering it unusable until I take roblox studio out of and back into fullscreen. Is there any way at al",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-revert-back-to-default-windows-window-style/5024965.rss",
-      "id": "2d04261b1358a879705bc68e"
     }
   ]
 }

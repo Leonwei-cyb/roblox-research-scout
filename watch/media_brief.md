@@ -5,18 +5,19 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Animations And Vfx
+
+- **[This studio update FINALLY added UI Blur. - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZGhUb1RMd015SzlrREVuLVBWV0hWY0NEVThzVzdNcFRwR1dMbjZOODRzLWdseHdGMWxNQ3MwV2VkQUdnSEZfUEN4bF9LUVZqRE5GMnV3?oc=5)** · Google News indexed: Roblox devlog animation VFX model UI showcase site:youtube.com 2 · 2026-12-15
+  - Feed excerpt: This studio update FINALLY added UI Blur. YouTube
+
 ## Roblox Updates
 
-- **[Save button is cut off because of Windows own toolbar and tool select glitched](https://devforum.roblox.com/t/save-button-is-cut-off-because-of-windows-own-toolbar-and-tool-select-glitched/5038353)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: While saving my Animation on Roblox, I couldn’t click Publish button. I know that there are other ways to fix that, but as you can see on the picture I attached below publish settings there is just blank white space. It should be smaller wi
-- **[Where did yall find meshes for StudBuilds?](https://devforum.roblox.com/t/where-did-yall-find-meshes-for-studbuilds/5038354)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Hello! I liked Studbuilds pretty much, and i thought that i can try to build them. I watched a tutorial, but i cant understand one thing: Where did they got those meshes ? What i mean by those meshes ? I mean these:: Is there some sort of p
-- **["Play in browser" is forced by default](https://devforum.roblox.com/t/play-in-browser-is-forced-by-default/5038360)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: When pressing Play button, Roblox website forces browser-play mode by default without option to launch application like before. 2 posts - 2 participants Read full topic
-- **[Missing elements on the new random game showcase features](https://devforum.roblox.com/t/missing-elements-on-the-new-random-game-showcase-features/5038426)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: I’ve noticed the Roblox app updated today by opening it randomly and figuring a Steal a Brainrot ad upfront. But it have some missing elements like : No Description No creator or group (only verified checkmark) Seems like the game icon was 
-- **[Searching Thumbnail Artists for my Game!](https://devforum.roblox.com/t/searching-thumbnail-artists-for-my-game/5038338)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: About Us Hi! I’m Breiwalker, making Rob Grandpa!, a co-op stealth heist game on Roblox. 1 - 4 players hop in a van, sneak into Grandpa’s house and steal loot before he wakes up. The game is not public yet, but I can share screenshots on req
+- **[Game UI/UX Designer — Solys Design \| Registered studio (USA LLC)](https://devforum.roblox.com/t/game-uiux-designer-%E2%80%94-solys-design-registered-studio-usa-llc/5038489)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Hello everyone, I am currently taking on new game UI/UX commissions (the UI preview here is done by me, background and art are from the game called Art of Rally, as I do not do renders and maps, to disclose that). I can do every kind of UI 
+- **[Is there a way to make an AlignPosition less rigid?](https://devforum.roblox.com/t/is-there-a-way-to-make-an-alignposition-less-rigid/5038472)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: I am trying to use constraints to have a lil guy following the player above one of their shoulders, and I want it to be slightly behind the player when they move before catching up Unfortunately, when using it, the AlignPosition does not re
+- **[Make it easier to check if an instance supports LocalTransparencyModifier](https://devforum.roblox.com/t/make-it-easier-to-check-if-an-instance-supports-localtransparencymodifier/5038448)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: As a Roblox developer, it is currently too hard to fade arbitrary models on the client. LocalTransparencyModifier is a property of BasePart , Decal , Texture , ParticleEmitter , Beam , Trail , Fire , Smoke and Sparkles . These classes share
 
 ---
 
