@@ -1,12 +1,5 @@
 {
   "seen": [
-    "cf307f598d2b4a62105bafa0",
-    "9df87ff320f95c225769eca6",
-    "d03667eda0beb38d3f7bc754",
-    "5031e85591c63bd026355546",
-    "8722640d5300268615e447df",
-    "5ddae1833065532fec48a389",
-    "332def728ccf3726f8fda90a",
     "14e3c89ffaba15a030750c68",
     "3b7fef5f4050d93bb09e96de",
     "220793b95793f528eca2c969",
@@ -3999,7 +3992,14 @@
     "a17f2c9e00853957151b9197",
     "7c6578a7bd1090ce276ec451",
     "d42d595f44078b1ed3eb59b7",
-    "f005e4f6bebf7b844f3882f9"
+    "f005e4f6bebf7b844f3882f9",
+    "07b834ddca1d7214be2ff689",
+    "3988b03aa7259261add98db3",
+    "1c8c31c2b5dea6af933f1619",
+    "79d63482acced24dd9b074f4",
+    "558b1f129af4a175f07294dc",
+    "9fd86ecdde9a9bcd4b484f40",
+    "a15e5f067dc6b54c645e6794"
   ],
   "items": [
     {
@@ -4078,6 +4078,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Are fictional products barcodes allowed?",
+      "url": "https://devforum.roblox.com/t/are-fictional-products-barcodes-allowed/5037454",
+      "published": "2026-12-18",
+      "excerpt": "Is this allowed? There’s a barcode on the bottom that doesn’t actually link to anything offset 4 posts - 4 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/are-fictional-products-barcodes-allowed/5037454.rss",
+      "id": "9fd86ecdde9a9bcd4b484f40"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "`asset:read` and `asset:write` missing from MCP permission",
       "url": "https://devforum.roblox.com/t/assetread-and-assetwrite-missing-from-mcp-permission/5037321",
       "published": "2026-12-18",
@@ -4102,6 +4114,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "ParticleEmitter2D has a few significant issues, that make it quite unusable",
+      "url": "https://devforum.roblox.com/t/particleemitter2d-has-a-few-significant-issues-that-make-it-quite-unusable/5037485",
+      "published": "2026-12-18",
+      "excerpt": "There are a few issues that bother me and make me to not wanna use it: GuiService’s ClipDescendantsSupportsRotation is not supported ZIndex is not universal, requiring additions of new instances for layering Particle size being limited to 500x500 Particle quality being terrible [1], which is fixable",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/particleemitter2d-has-a-few-significant-issues-that-make-it-quite-unusable/5037485.rss",
+      "id": "79d63482acced24dd9b074f4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Preset Questions with Yes and No Answer system. Would this be allowed?",
       "url": "https://devforum.roblox.com/t/preset-questions-with-yes-and-no-answer-system-would-this-be-allowed/5037184",
       "published": "2026-12-18",
@@ -4109,6 +4133,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/preset-questions-with-yes-and-no-answer-system-would-this-be-allowed/5037184.rss",
       "id": "74ec646c59017145b0231fa1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "My game was Unbanned but my Subscription remains Deleted",
+      "url": "https://devforum.roblox.com/t/my-game-was-unbanned-but-my-subscription-remains-deleted/5037460",
+      "published": "2026-12-18",
+      "excerpt": "My game got Taken Down, and I had to appeal the game. After I appealed my game was restored, however my Subscriptions page became completely empty despite having a Subscription active before the take down that had people subscribed to it. Universe ID: 6690355795 Game: 18+ Meet People Across The Worl",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/my-game-was-unbanned-but-my-subscription-remains-deleted/5037460.rss",
+      "id": "558b1f129af4a175f07294dc"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4126,6 +4162,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Community locked right after ownership transfer, no violation listed, group funds inaccessible",
+      "url": "https://devforum.roblox.com/t/community-locked-right-after-ownership-transfer-no-violation-listed-group-funds-inaccessible/5037516",
+      "published": "2026-12-18",
+      "excerpt": "Summary: My community “plague town” (ID 123357616) was locked right after I transferred ownership between two of my own accounts. It has been locked since December 2, and no violation is listed anywhere. Steps Own a community with group funds under account A (shookuromi). Transfer ownership to accou",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/community-locked-right-after-ownership-transfer-no-violation-listed-group-funds-inaccessible/5037516.rss",
+      "id": "3988b03aa7259261add98db3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Video Previews Repeatedly Rejected Despite Following the Video Quality Guidelines",
+      "url": "https://devforum.roblox.com/t/video-previews-repeatedly-rejected-despite-following-the-video-quality-guidelines/5037490",
+      "published": "2026-12-18",
+      "excerpt": "Hello, We have been experiencing an ongoing issue where our video previews are repeatedly rejected with the following message: Your video does not meet the Video Quality Guidelines. We have carefully reviewed the guidelines and created multiple versions of our video, making significant changes to el",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/video-previews-repeatedly-rejected-despite-following-the-video-quality-guidelines/5037490.rss",
+      "id": "1c8c31c2b5dea6af933f1619"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Allow custom character cleanup when a player leaves the game",
       "url": "https://devforum.roblox.com/t/allow-custom-character-cleanup-when-a-player-leaves-the-game/5037319",
       "published": "2026-12-18",
@@ -4133,6 +4193,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/allow-custom-character-cleanup-when-a-player-leaves-the-game/5037319.rss",
       "id": "0f7d72fad077c56e94976ae6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Rant against Roblox moderation",
+      "url": "https://devforum.roblox.com/t/rant-against-roblox-moderation/5037536",
+      "published": "2026-12-18",
+      "excerpt": "I spent 6 months working on a game, hundreds of hours of work and finally released it about a month ago. I spent the 50,000 Robux to get the expedited review to allow everyone to play it. And then spent about $400 on ads to get some initial players for feedback and bug fixing. I was starting to buil",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/rant-against-roblox-moderation/5037536.rss",
+      "id": "07b834ddca1d7214be2ff689"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11113,77 +11185,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/robin-pooling-caching-and-cleanup-for-roblox-with-benchmarks/5022630.rss",
       "id": "941380c0791935102e30b3e9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Idle Mower Template",
-      "url": "https://devforum.roblox.com/t/idle-mower-template/5023675",
-      "published": "2026-12-08",
-      "excerpt": "Idle Mower Basic game template for a relaxing idle lawn mower game. You can let the mower mow or drag it around. Just a chill idle game to play while you watch TV, etc. If the game is received well and gets likes, etc., I will add a global leaderboard and Gamepasses, as well as anything else people ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/idle-mower-template/5023675.rss",
-      "id": "90f39bd6d08fb8e404dac1f0"
-    },
-    {
-      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
-      "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
-      "category": "Roblox build / 3D examples",
-      "title": "You Are Making My Next Roblox Game. Seriously.",
-      "url": "https://www.youtube.com/watch?v=Rz1VufZzKfU",
-      "published": "2026-12-08",
-      "excerpt": "",
-      "creator": "RoBuilder https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ",
-      "id": "8ca7c868bd88cba04e773832"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Saving to Roblox hangs and disconnects Team Create after committing a script",
-      "url": "https://devforum.roblox.com/t/saving-to-roblox-hangs-and-disconnects-team-create-after-committing-a-script/5023938",
-      "published": "2026-12-08",
-      "excerpt": "Since around 03:15 UTC on December 8, 2026, saving to Roblox hangs after committing any script with Drafts enabled. About 60 seconds later, Studio loses its connection to the Team Create server. This happens in every place with drafts enabled we tried, for every collaborator on our team. Steps to re",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/saving-to-roblox-hangs-and-disconnects-team-create-after-committing-a-script/5023938.rss",
-      "id": "8bfe2c9c69f52da9afd5e578"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Need some help with improving Day 1 Retention on obby",
-      "url": "https://devforum.roblox.com/t/need-some-help-with-improving-day-1-retention-on-obby/5023819",
-      "published": "2026-12-08",
-      "excerpt": "Hi all, we’ve released our game on 29th Nov with daily ads, we’ve improved some stats as we gone along but D1 retention seems to be the one we’re struggling with atm We’ve introduced: daily rewards a more engaging start to the game for new players leaderboards with wins and times in the lobby roblox",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/need-some-help-with-improving-day-1-retention-on-obby/5023819.rss",
-      "id": "8adb5ce123ada6a3255eb142"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "[Studio Beta] High-Fidelity Motion: Leveling Up Roblox Character Movement",
-      "url": "https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799",
-      "published": "2026-12-08",
-      "excerpt": "Key Takeaways High-Fidelity Motion is now in Studio Beta. This opt-in system gives characters grounded, natural movement and is built with Motion Matching, Root Motion, and more than 150 new animations. Enable the CCL beta, then go to Avatar Settings > Movement > High-Fidelity. Hello Creators, Today",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799.rss",
-      "id": "8abc40eb0db6a876ff0f4a0e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Something like OAuth but for games",
-      "url": "https://devforum.roblox.com/t/something-like-oauth-but-for-games/5023751",
-      "published": "2026-12-08",
-      "excerpt": "As a Roblox developer, it is currently too hard to read a user’s inventory when it is private. The API blocks access to private inventories, which makes it difficult to create features that rely on knowing what items a player owns. I understand why inventory privacy exists, but websites can use OAut",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/something-like-oauth-but-for-games/5023751.rss",
-      "id": "89a787d3037135cb134fe6cb"
     }
   ]
 }
