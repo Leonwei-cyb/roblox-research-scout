@@ -1,8 +1,5 @@
 {
   "seen": [
-    "75a0c43860eb75f1950b7a56",
-    "8bfe4418ec3ca58e9093775d",
-    "fd6b05972905e91b3f6f4e40",
     "da7044527857372de3d7d8ce",
     "2509ade311b9660150b2653d",
     "d6c4915c3184d3594eac6f85",
@@ -3999,9 +3996,24 @@
     "db0a88c906763fc6f89b6ab9",
     "21b48d3f7120ee69b31cf961",
     "74ec646c59017145b0231fa1",
-    "a920e57b1c799e68eea41b33"
+    "a920e57b1c799e68eea41b33",
+    "e8dc38ed371107529e3a66cd",
+    "49d73edadf930fdde0f940d6",
+    "b945e9bb93ff0a38a05a775e"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Verified badge does not display on most pages",
+      "url": "https://devforum.roblox.com/t/verified-badge-does-not-display-on-most-pages/5037275",
+      "published": "2026-12-18",
+      "excerpt": "The verified badge does not display on the side bar or top bar next to the player’s display name on most pages. Home page: The only two pages I’ve seen so far that display it correctly are the messages page and the avatar page: System info: Intel Core i7-14700F, 32 GB, NVIDIA GeForce RTX 4060 Browse",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/verified-badge-does-not-display-on-most-pages/5037275.rss",
+      "id": "e8dc38ed371107529e3a66cd"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4013,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/preset-questions-with-yes-and-no-answer-system-would-this-be-allowed/5037184.rss",
       "id": "74ec646c59017145b0231fa1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Blenders preserve volume in the armeture modifier doesnt work in roblox",
+      "url": "https://devforum.roblox.com/t/blenders-preserve-volume-in-the-armeture-modifier-doesnt-work-in-roblox/5037261",
+      "published": "2026-12-18",
+      "excerpt": "I want my models joints to maintain their volume when animated using moon animation, ive exported my model as an fbx with several different settings and have been searching for any similar problems and solutions online for the past 2 hours but I cant find anything that relates to my problem what I w",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/blenders-preserve-volume-in-the-armeture-modifier-doesnt-work-in-roblox/5037261.rss",
+      "id": "49d73edadf930fdde0f940d6"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11160,30 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574.rss",
       "id": "64ae7f924d582f294238c702"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Irritating bug where undoing does not reinstate changes",
-      "url": "https://devforum.roblox.com/t/irritating-bug-where-undoing-does-not-reinstate-changes/5023425",
-      "published": "2026-12-08",
-      "excerpt": "Hello. Recently, I have been workign on a building project and have come across a VERY Irritating bug. Essentially, Undo sometimes forgets objects. I do not know how to replicate this, however I have a clip of this happening: MedalTVRobloxStudio20261208161833478 trim 1796746899992 In said clip, I ac",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/irritating-bug-where-undoing-does-not-reinstate-changes/5023425.rss",
-      "id": "63ecfbbb2ddf8fb1a01260b8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Possible way to keep textures loaded for extended periods of time",
-      "url": "https://devforum.roblox.com/t/possible-way-to-keep-textures-loaded-for-extended-periods-of-time/5023417",
-      "published": "2026-12-08",
-      "excerpt": "After recent changes to the engine, we have been struggling to find ways to keep textures loaded to memory constantly, something that is integral for certain use cases such as texture flipbooks for VFX meshes, animated user interfaces etc. Currently when trying to cycle through several textures in o",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/possible-way-to-keep-textures-loaded-for-extended-periods-of-time/5023417.rss",
-      "id": "61a1d3560298d5d453d97b9e"
     }
   ]
 }

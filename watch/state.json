@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "d689bc7251c2998f091701215b8f4cfa6cab1bef",
-      "head_subject": "refactor: whole-watch edit in one scope; serializers, views and urls as packages (#237)",
+      "head": "a26d9eebc6a753cc7aa4d18df8528adaae96dbd5",
+      "head_subject": "ci: type-check and test the CLI; CI / lint and Test / core, cli, web in parallel (#238)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "a5b506379a2d9e5584453b1427016bc030b627fc",
-      "head_subject": "docs: added descriptions to api endpoint docs (#20647)",
+      "head": "f15458bf676886a48e2d8792f8cf6735fae19794",
+      "head_subject": "llama.cpp: version bump b13448 (#20648)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.23",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
