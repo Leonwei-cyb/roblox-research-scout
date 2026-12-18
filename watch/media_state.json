@@ -1,13 +1,5 @@
 {
   "seen": [
-    "69f2041ee16530ad2a558147",
-    "d6e6238af199fe55ba631d87",
-    "9171e62f41b6018596105b07",
-    "dc519cab7f34f61c094f3562",
-    "ad96c787949b79688281d1e1",
-    "a4cb4979c713f5241fe36c3c",
-    "4355d32c5578ecd3e386b2a6",
-    "85b2b047879ea5d9d9406345",
     "65f160b6bc4c3654e4d0217c",
     "e34924846089bcd4e367bf36",
     "cc06a42d36cecfba2f2b1aa9",
@@ -3999,7 +3991,15 @@
     "909b5051b7b60bd915b5402f",
     "56167e192808c888043a3044",
     "82e9e2c76f59493d1fe8ed8b",
-    "04f3159b4b19be325c615451"
+    "04f3159b4b19be325c615451",
+    "aff324a2405af8aa06eab6c7",
+    "34f6a6c748a76895d873b5ef",
+    "34a6e8bed174b013b64ab9d7",
+    "49876248e7b2dc67593fffd4",
+    "1d460ef53f4b2493cef9a6db",
+    "ab5607a4c66fd44e90603367",
+    "176738aaaaad2b212dcaa93f",
+    "5a9658a4fbd25d8535e8013c"
   ],
   "items": [
     {
@@ -4057,10 +4057,22 @@
       "title": "[Free included] Modular Pipe and Ladder pack V1.5 update",
       "url": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790",
       "published": "2026-12-18",
-      "excerpt": "V1.5 Changelog: Converted almost everything into meshes, reducing instance count by around 85% from the original Slightly reorganized names and files to make everything appear cleaner Get the Full version here and the Basics version here 2 posts - 2 participants Read full topic",
+      "excerpt": "V1.5 Changelog: Converted almost everything into meshes, reducing instance count by around 85% from the original Slightly reorganized names and files to make everything appear cleaner Get the Full version here and the Basics version here 4 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790.rss",
       "id": "c91afe16e96b93d9d13a7fed"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Open-source TextFX",
+      "url": "https://devforum.roblox.com/t/open-source-textfx/5037970",
+      "published": "2026-12-18",
+      "excerpt": "Introduction Hello! I’d like to introduce a package of visual effects for text, with a primary focus on customizability. You’ve probably felt at some point that displaying text can feel a bit dull—I certainly felt that way in my own game. To address this, I developed this package, which is available",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-source-textfx/5037970.rss",
+      "id": "aff324a2405af8aa06eab6c7"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4073,6 +4085,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/replicating-animationconstraint-transform-changes-across-client-server-and-vice-versa/5037406.rss",
       "id": "ae194d3496455fa476cd0103"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "MindLab IQ Test: IQ Test for Roblox",
+      "url": "https://devforum.roblox.com/t/mindlab-iq-test-iq-test-for-roblox/5037897",
+      "published": "2026-12-18",
+      "excerpt": "MindLab IQ Test I wanted to make an IQ style test that actually explains how you performed instead of just throwing a random number at you. The test consists of 42 questions covering pattern recognition, logic, numerical reasoning, spatial reasoning, working memory and processing speed. You can revi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/mindlab-iq-test-iq-test-for-roblox/5037897.rss",
+      "id": "ab5607a4c66fd44e90603367"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4294,6 +4318,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "[Plugin] Gradient Tools 3.0 - Smooth gradients for parts and UI",
+      "url": "https://devforum.roblox.com/t/plugin-gradient-tools-30-smooth-gradients-for-parts-and-ui/5037944",
+      "published": "2026-12-18",
+      "excerpt": "Gradients that are actually smooth, for parts and UI. Also on itch.io What it does Gradient Tools colors parts and UI with gradients. Smooth mode paints one seamless gradient across all your selected parts, even rotated ones. Stepped mode gives each part one color and works on every shape. UI mode a",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/plugin-gradient-tools-30-smooth-gradients-for-parts-and-ui/5037944.rss",
+      "id": "49876248e7b2dc67593fffd4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How much should a short minigame teach before the first round starts?",
       "url": "https://devforum.roblox.com/t/how-much-should-a-short-minigame-teach-before-the-first-round-starts/5037846",
       "published": "2026-12-18",
@@ -4318,6 +4354,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "FPS Selector not working as intended on MacOS",
+      "url": "https://devforum.roblox.com/t/fps-selector-not-working-as-intended-on-macos/5037964",
+      "published": "2026-12-18",
+      "excerpt": "specs: 24gb ram m4 pro chip macos 15.5 Since today’s roblox update, the fps selectors for MacOS seem to not be working properly, they are always set to a minimum of your monitors fps divided by an integer. Also if anyone from Roblox is reading this, please disable the Metal display sync flag for the",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/fps-selector-not-working-as-intended-on-macos/5037964.rss",
+      "id": "34f6a6c748a76895d873b5ef"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Character loses NetworkOwnership after being unwelded from anchored parts w/ custom movement system",
+      "url": "https://devforum.roblox.com/t/character-loses-networkownership-after-being-unwelded-from-anchored-parts-w-custom-movement-system/5037962",
+      "published": "2026-12-18",
+      "excerpt": "Hello all! I have been working on a custom movement system that utilises a plethora of Physics constraints on the HumanoidRootPart to achieve a custom grounding and movement and humanoid states to better meet the requirements for my game. Another thing I have in my game is the ability to attach play",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/character-loses-networkownership-after-being-unwelded-from-anchored-parts-w-custom-movement-system/5037962.rss",
+      "id": "34a6e8bed174b013b64ab9d7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Questions in regards to Roblox's \"Directing users off-platform.\"",
       "url": "https://devforum.roblox.com/t/questions-in-regards-to-robloxs-directing-users-off-platform/5037687",
       "published": "2026-12-18",
@@ -4325,6 +4385,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/questions-in-regards-to-robloxs-directing-users-off-platform/5037687.rss",
       "id": "2c87775a751a7ca01e422c0f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Plugin + Open-source library] Geode 0.8.0: data framework with ~0.7 s server hops, plus Loupe, a free Studio plugin for your saved data",
+      "url": "https://devforum.roblox.com/t/plugin-open-source-library-geode-080-data-framework-with-07-s-server-hops-plus-loupe-a-free-studio-plugin-for-your-saved-data/5037939",
+      "published": "2026-12-18",
+      "excerpt": "When a player hops servers, Geode has their data ready on the new server in about 0.7 s. ProfileStore takes 5.5 s and ProfileService 7.2 s. That’s the median of 15 hops over the last five bench runs, Oct 31 to Dec 2, on live Roblox servers. Every number, request and timeline is on the benchmarks pag",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/plugin-open-source-library-geode-080-data-framework-with-07-s-server-hops-plus-loupe-a-free-studio-plugin-for-your-saved-data/5037939.rss",
+      "id": "1d460ef53f4b2493cef9a6db"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4349,6 +4421,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/activating-a-free-trial-does-not-fire-promptgamepasspurchasefinished/5037718.rss",
       "id": "1c44cc2fc38231d4b1279379"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Significant increase in server crashes",
+      "url": "https://devforum.roblox.com/t/significant-increase-in-server-crashes/5037895",
+      "published": "2026-12-18",
+      "excerpt": "There has been a significant increase in server crashes attributed to Roblox. No changes have been made on our end. A private message is associated with this bug report 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/significant-increase-in-server-crashes/5037895.rss",
+      "id": "176738aaaaad2b212dcaa93f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -6132,6 +6216,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/analog-inspired-piano-interfaces/5033767.rss",
       "id": "5d81a861fbf95980a11a25f3"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "Noob Bacon VS Evil Rosa😂 Egg! . #stealaneggroblox #stealanegg #roblox - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CZmNrb1RCeUQ0MzhubkpfOVBVN0Fob3V5ZUFUVUxROVJYYjZ1d1dRTnJ0N0V4ZGw1dHhSRkZwNFJXZzdycnl6aFVVWnVqZUpzVHlkZlpn?oc=5",
+      "published": "2026-12-15",
+      "excerpt": "Noob Bacon VS Evil Rosa😂 Egg! . #stealaneggroblox #stealanegg #roblox Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "5a9658a4fbd25d8535e8013c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11091,101 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cant-use-draggers-to-scale-model-down-below-scale1/5022625.rss",
       "id": "e98d1307505b1f8a502a0d60"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Friends List Not Showing on Home Page and Incorrect Add Friend Button",
-      "url": "https://devforum.roblox.com/t/friends-list-not-showing-on-home-page-and-incorrect-add-friend-button/5022758",
-      "published": "2026-12-08",
-      "excerpt": "Description: I’m experiencing an issue with my Roblox Friends List on both the Android application and the website. My friends are not appearing in the Friends section on the Home page. Additionally, when I search for an existing friend’s username, the search results display an Add Friend button, ev",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/friends-list-not-showing-on-home-page-and-incorrect-add-friend-button/5022758.rss",
-      "id": "e9612379e7805ba409702cbf"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "I've been working on this map for 3 days! The idea is to create a PvP fighting map inspired by FiveM maps. Hope you guys like it!",
-      "url": "https://devforum.roblox.com/t/ive-been-working-on-this-map-for-3-days-the-idea-is-to-create-a-pvp-fighting-map-inspired-by-fivem-maps-hope-you-guys-like-it/5022949",
-      "published": "2026-12-08",
-      "excerpt": "PvP Map 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ive-been-working-on-this-map-for-3-days-the-idea-is-to-create-a-pvp-fighting-map-inspired-by-fivem-maps-hope-you-guys-like-it/5022949.rss",
-      "id": "e90d9afee08b8e2b1f6986c4"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "Kickflip City Clip 1",
-      "url": "https://www.youtube.com/watch?v=h3nHlFNItCI",
-      "published": "2026-12-08",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "e51f70089e2c1dd3bd4d842e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "#Include 1.4 from your first header to nested macro calls",
-      "url": "https://devforum.roblox.com/t/include-14-from-your-first-header-to-nested-macro-calls/5023240",
-      "published": "2026-12-08",
-      "excerpt": "#Include 1.4 from your first header to nested macro calls A header copies source. A macro generates source. An editor provider helps someone write the input that the macro expects. This tutorial builds each piece so you can see what data crosses each boundary and write a generator for your own proje",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/include-14-from-your-first-header-to-nested-macro-calls/5023240.rss",
-      "id": "e48f808ea59f208a39b5d742"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox's enforcement bans and broken moderation system are becoming a serious problem",
-      "url": "https://devforum.roblox.com/t/robloxs-enforcement-bans-and-broken-moderation-system-are-becoming-a-serious-problem/5023922",
-      "published": "2026-12-08",
-      "excerpt": "Roblox’s current moderation system is becoming increasingly concerning, especially when it comes to enforcement bans, commonly referred to as IP bans, and false positives. Today, I uploaded a theater map from Indigo Park that contained several environmental textures. Some of these textures were inco",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/robloxs-enforcement-bans-and-broken-moderation-system-are-becoming-a-serious-problem/5023922.rss",
-      "id": "dd25155057edc6230023f5f7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How do I get a corrected experience reviewed when Issues & appeals shows no issues?",
-      "url": "https://devforum.roblox.com/t/how-do-i-get-a-corrected-experience-reviewed-when-issues-appeals-shows-no-issues/5022598",
-      "published": "2026-12-08",
-      "excerpt": "Has anyone here had a Roblox experience reopened after fixing the content that led to its removal? I’m trying to get the current version of 13 Days to Escape reviewed, and I can’t find the takedown on the game’s Issues & appeals page. Our game peaked at about 50,000 concurrent players before Roblox ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-do-i-get-a-corrected-experience-reviewed-when-issues-appeals-shows-no-issues/5022598.rss",
-      "id": "dc15cc2964e7d17b428cf45f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Unable to collect badges due to a technical limitation",
-      "url": "https://devforum.roblox.com/t/unable-to-collect-badges-due-to-a-technical-limitation/5023157",
-      "published": "2026-12-08",
-      "excerpt": "Im making this devforum post in continuity of my previous post about the subject, that got marked as closed, without any updates or fixes from staff, See previous post here: Badges not awarding to my user anymore - #64 by Xwar1 At first, the post got disregarded by a staff member, and after the comm",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/unable-to-collect-badges-due-to-a-technical-limitation/5023157.rss",
-      "id": "d9eaf714684bc6f3698f97bc"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Studio FPS Cap Decreases as Panels are Opened",
-      "url": "https://devforum.roblox.com/t/studio-fps-cap-decreases-as-panels-are-opened/5022895",
-      "published": "2026-12-08",
-      "excerpt": "When I open more docked panels in Roblox Studio, the frame rate drops even though the FPS cap stays at 60 FPS. For example, with 2 panels open, Studio runs at about 48 FPS. After opening Explorer, Properties, Toolbox, and 1 Plugin, it drops to about ~35 FPS. GIF (click for more details) When it star",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-fps-cap-decreases-as-panels-are-opened/5022895.rss",
-      "id": "d2a8aeabb3b93a7d4bf1ab67"
     }
   ]
 }

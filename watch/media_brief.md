@@ -7,24 +7,25 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Creator / Steal An Egg
 
-- **[How to draw sprunki Black different levels tutorial #artreels #animeart #drawingtutorial #cutecat #reelsinstagram - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6M2tKU2RKVXFoU0V0d0RvRmMwZ294Y3lqTjg5SGZDTWV1UFVURkNWVUhqaTl0YlhlU2FEUzBtSFdQYXI5YzRvRkFBbWtHSF9XcGg2Nl93?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-11-28
-  - Feed excerpt: How to draw sprunki Black different levels tutorial #artreels #animeart #drawingtutorial #cutecat #reelsinstagram Instagram
-- **[I got one Divine from an AA!!! + Bounty Hunt update! #stealanegg #stealegg #roblox #robloxedit #robloxfyp - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JS1c0UUNCQXkwNG5KQXdmQkNHRXZlbF9RN3hSZnFTOXVqYTRaUkJaOS1SUWlrSUswakNFRG1JTXJBOUE3b2U2UjdaLXVydHpJbFd3by1R?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-06
-  - Feed excerpt: I got one Divine from an AA!!! + Bounty Hunt update! #stealanegg #stealegg #roblox #robloxedit #robloxfyp Instagram
-- **[🌟 8 year old @jelijah plays top songs & pieces from Steal an Egg on Roblox, including Mozart, Vivaldi, and Grieg! 🥚🎶 How many did you recognize? 👀💙 #Piano #Robl](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yV0RpWFl6Yy1NQ0c3UTJKazE3bHdvcUJZNHFpdnQzSEZQMDlYSUw3SHd0TVR1bEJHc1JTNXdkLUpYc1VCNXZWMVFLRXhub0o2S2t3SGh3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-11-21
-  - Feed excerpt: 🌟 8 year old @jelijah plays top songs & pieces from Steal an Egg on Roblox, including Mozart, Vivaldi, and Grieg! 🥚🎶 How many did you recognize? 👀💙 #Piano #Roblox #StealAnEgg #PianoCover #RobloxMusic @roblox @therealbenrblx Instagram
-- **[Which Treadmill You Have... #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fdGpONHpsTHNOUmZTdFRNLWR1OHQtdnZWclZfV3UwVk9QM1Iyd1ppdWJoMFUwQzRibDVaRUVrRnhjU2FzSERVQ2laSXB5NHNya1diY0tn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-01
-  - Feed excerpt: Which Treadmill You Have... #roblox #stealanegg Instagram
-- **[Which Dragon Egg Is the BEST in Steal an Egg? 🥚🔥 #stealanegg #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE83S1RJR3l1Z2N3MGFBakRRd0FKOUpOZl9FVFY0d1AtTGt2QWRSVTVaQVRpc0ZGRmY5UXh6TU5xbDhhaHF4RWp4T0o4ZUpZQ0tHcVBxek1R?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-03
-  - Feed excerpt: Which Dragon Egg Is the BEST in Steal an Egg? 🥚🔥 #stealanegg #roblox Instagram
-- **[any other emote or song suggestions? song by @batte5517 #gaming #funny #indiegame #gamedev #askeletongame - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QbTR5UUxSV3JCd2ZETGFrQWp4NG9TemhCX2RNLWdNay1leFR4SUxtRHZ1Rk9saHk5Q0hRSjJTV1FBa3FEcG12Njk4bEYzY0tocHNpTTV3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-03
-  - Feed excerpt: any other emote or song suggestions? song by @batte5517 #gaming #funny #indiegame #gamedev #askeletongame Instagram
-- **[Steal an Egg tip: your eggs keep getting stolen? This free trick gets you a server almost to yourself 🥚 Steal an Egg doesn’t support private servers, so do this](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pMUlxRGZsbUhLYzdJZmlDTWc1SjAtVXFBV0Z5akI5WlhrNWtQSlBmcDJtSzBmQVRNMjFnaTRlREc1cW9oS011bXBxTVdrckdPdmFrMWdn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-07
-  - Feed excerpt: Steal an Egg tip: your eggs keep getting stolen? This free trick gets you a server almost to yourself 🥚 Steal an Egg doesn’t support private servers, so do this instead: 1️⃣ Open the Roblox app (not the browser) 2️⃣ Open Steal An Egg and ta
-- **[Which Treadmill you Pick 😳 #roblox #StealAnEgg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15d0pJSWlpaGk5cEhWdVNjTTJXdm5WeHJHckE5UGJpRXpYek1PSDBvX0hKUmJsWTFtaDJ5Zm14RXJ3dFhWNThqd0p5bjQwM0tmWWtObUN3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-14
-  - Feed excerpt: Which Treadmill you Pick 😳 #roblox #StealAnEgg Instagram
-- **[Your OP Admin Pet if u... #roblox #StealAnEgg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mWXB2OFE5TGdZZVNUajZaYVMzdkdlWjZrdFI3WGRicFdPUGkxTTFKMTlOVkxYQlJBRHN0NC0wdVZZSm1tZG1YY0FtV1dLbzVRNmhfUGFR?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-17
-  - Feed excerpt: Your OP Admin Pet if u... #roblox #StealAnEgg Instagram
+- **[Noob Bacon VS Evil Rosa😂 Egg! . #stealaneggroblox #stealanegg #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CZmNrb1RCeUQ0MzhubkpfOVBVN0Fob3V5ZUFUVUxROVJYYjZ1d1dRTnJ0N0V4ZGw1dHhSRkZwNFJXZzdycnl6aFVVWnVqZUpzVHlkZlpn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-15
+  - Feed excerpt: Noob Bacon VS Evil Rosa😂 Egg! . #stealaneggroblox #stealanegg #roblox Instagram
+
+## Roblox Updates
+
+- **[FPS Selector not working as intended on MacOS](https://devforum.roblox.com/t/fps-selector-not-working-as-intended-on-macos/5037964)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: specs: 24gb ram m4 pro chip macos 15.5 Since today’s roblox update, the fps selectors for MacOS seem to not be working properly, they are always set to a minimum of your monitors fps divided by an integer. Also if anyone from Roblox is read
+- **[Open-source TextFX](https://devforum.roblox.com/t/open-source-textfx/5037970)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Introduction Hello! I’d like to introduce a package of visual effects for text, with a primary focus on customizability. You’ve probably felt at some point that displaying text can feel a bit dull—I certainly felt that way in my own game. T
+- **[\[Plugin + Open-source library\] Geode 0.8.0: data framework with ~0.7 s server hops, plus Loupe, a free Studio plugin for your saved data](https://devforum.roblox.com/t/plugin-open-source-library-geode-080-data-framework-with-07-s-server-hops-plus-loupe-a-free-studio-plugin-for-your-saved-data/5037939)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: When a player hops servers, Geode has their data ready on the new server in about 0.7 s. ProfileStore takes 5.5 s and ProfileService 7.2 s. That’s the median of 15 hops over the last five bench runs, Oct 31 to Dec 2, on live Roblox servers.
+- **[Character loses NetworkOwnership after being unwelded from anchored parts w/ custom movement system](https://devforum.roblox.com/t/character-loses-networkownership-after-being-unwelded-from-anchored-parts-w-custom-movement-system/5037962)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Hello all! I have been working on a custom movement system that utilises a plethora of Physics constraints on the HumanoidRootPart to achieve a custom grounding and movement and humanoid states to better meet the requirements for my game. A
+- **[MindLab IQ Test: IQ Test for Roblox](https://devforum.roblox.com/t/mindlab-iq-test-iq-test-for-roblox/5037897)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: MindLab IQ Test I wanted to make an IQ style test that actually explains how you performed instead of just throwing a random number at you. The test consists of 42 questions covering pattern recognition, logic, numerical reasoning, spatial 
+- **[Significant increase in server crashes](https://devforum.roblox.com/t/significant-increase-in-server-crashes/5037895)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: There has been a significant increase in server crashes attributed to Roblox. No changes have been made on our end. A private message is associated with this bug report 1 post - 1 participant Read full topic
+- **[\[Plugin\] Gradient Tools 3.0 - Smooth gradients for parts and UI](https://devforum.roblox.com/t/plugin-gradient-tools-30-smooth-gradients-for-parts-and-ui/5037944)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Gradients that are actually smooth, for parts and UI. Also on itch.io What it does Gradient Tools colors parts and UI with gradients. Smooth mode paints one seamless gradient across all your selected parts, even rotated ones. Stepped mode g
 
 ---
 
