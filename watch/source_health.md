@@ -14,7 +14,7 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 - roblox-wip-2026: 4
 - roblox-news: 0
 - automation: 0
-- x-ui: 0
+- x-ui: 1
 - brock-ig-reels: 12
 - roblox-animation-showcases: 0
 - tizzy-roblox-design: 0

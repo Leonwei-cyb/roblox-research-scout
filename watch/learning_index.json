@@ -668,6 +668,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5037406:1",
+      "url": "https://devforum.roblox.com/t/replicating-animationconstraint-transform-changes-across-client-server-and-vice-versa/5037406",
+      "title": "Replicating AnimationConstraint Transform changes across client -> server and vice versa?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-18",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "tools and performance"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5025072:1",
       "url": "https://devforum.roblox.com/t/studio-beta-uiblur/5025072",
       "title": "[Studio Beta] UIBlur",
@@ -871,20 +885,6 @@
         "first-session and mobile"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5023613:1",
-      "url": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613",
-      "title": "[Early Access Program] Build Motion Controls with the Input Action System",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "building and purchases"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5308,17 +5308,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5023494:1",
-      "url": "https://devforum.roblox.com/t/experience-stuck-at-16-after-being-brought-back/5023494",
-      "title": "Experience stuck at 16+ after being brought back",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5023533:1",
       "url": "https://devforum.roblox.com/t/roblox-video-stars-french-is-listed-as-an-eligible-language-but-cannot-be-selected-in-the-application-form/5023533",
       "title": "Roblox Video Stars: French is listed as an eligible language, but cannot be selected in the application form",
@@ -7476,6 +7465,19 @@
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMia0FVX3lxTE5fOTJYZnhXREZ5Skt4dnBZUXJHRWhDaHZDZnhMQ3Jnck1rV2RJMmVRUDVpMVIxX2QwYy1VQVIwa0VQUWFMcHFrakhKZmxlUkk0QTFOTlpvZVhuQ1hNTExJcGFRLW5tenE1dy1B",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fOTJYZnhXREZ5Skt4dnBZUXJHRWhDaHZDZnhMQ3Jnck1rV2RJMmVRUDVpMVIxX2QwYy1VQVIwa0VQUWFMcHFrakhKZmxlUkk0QTFOTlpvZVhuQ1hNTExJcGFRLW5tenE1dy1B?oc=5",
+      "title": "Zombie shooter game UI for a client commissions opened dm me on discord: jackrblx #RobloxDev #RobloxArt #RobloxUI - X",
+      "source": "x-ui",
+      "published": "2026-12-17",
+      "kind": "index-only",
+      "signals": [
+        "UI and menus"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"

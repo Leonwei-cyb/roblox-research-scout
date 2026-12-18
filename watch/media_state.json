@@ -1,7 +1,5 @@
 {
   "seen": [
-    "b123e579e7c0bf80bd132db1",
-    "27367c45e33d8dcb6581396f",
     "f41dcbae85b9b8d700346704",
     "d2c7df2d38993030eb1901d7",
     "151af66777fd95a5ff3c8fb6",
@@ -3999,7 +3997,9 @@
     "b945e9bb93ff0a38a05a775e",
     "9b3926fe9fede0a0dc8d4ebf",
     "0f7d72fad077c56e94976ae6",
-    "e22bb7cfe90b039012444a19"
+    "e22bb7cfe90b039012444a19",
+    "ae194d3496455fa476cd0103",
+    "7e25d80052185fb1a66b4b95"
   ],
   "items": [
     {
@@ -4025,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-on-my-game-4cast/5037308.rss",
       "id": "e22bb7cfe90b039012444a19"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Replicating AnimationConstraint Transform changes across client -> server and vice versa?",
+      "url": "https://devforum.roblox.com/t/replicating-animationconstraint-transform-changes-across-client-server-and-vice-versa/5037406",
+      "published": "2026-12-18",
+      "excerpt": "Hi, I am aware of the fact that AnimationConstraint is relatively new (I just got back into studio after a few months and everything changed oh my god) and I have been messing around with the AnimationConstraint transform. I am using the transform property to point the character’s head in some direc",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/replicating-animationconstraint-transform-changes-across-client-server-and-vice-versa/5037406.rss",
+      "id": "ae194d3496455fa476cd0103"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4481,6 +4493,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cant-reset-2fa-due-to-it-needing-a-2-factor-authentication-code-and-i-lost-my-phone/5036974.rss",
       "id": "86f430f277b133e7207ad0c6"
+    },
+    {
+      "source": "x-ui",
+      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
+      "category": "UI showcases",
+      "title": "Zombie shooter game UI for a client commissions opened dm me on discord: jackrblx #RobloxDev #RobloxArt #RobloxUI - X",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fOTJYZnhXREZ5Skt4dnBZUXJHRWhDaHZDZnhMQ3Jnck1rV2RJMmVRUDVpMVIxX2QwYy1VQVIwa0VQUWFMcHFrakhKZmxlUkk0QTFOTlpvZVhuQ1hNTExJcGFRLW5tenE1dy1B?oc=5",
+      "published": "2026-12-17",
+      "excerpt": "Zombie shooter game UI for a client commissions opened dm me on discord: jackrblx #RobloxDev #RobloxArt #RobloxUI X",
+      "creator": "",
+      "publisher": "https://x.com",
+      "id": "7e25d80052185fb1a66b4b95"
     },
     {
       "source": "brock-tiktok",
@@ -11160,30 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-to-redesign-web-swinging-hero-models-to-make-them-original-and-safe-from-copyright/5023403.rss",
       "id": "719ff7d5f0fd880c02770891"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "[Early Access Program] Build Motion Controls with the Input Action System",
-      "url": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613",
-      "published": "2026-12-08",
-      "excerpt": "Key Takeaways Motion sensor input is now available as an Early Access Program, so you can build tilt-to-steer, gyro aiming, and gesture controls that work across mobile devices and supported gamepads using the Input Action System. Sign up here to try it out. Hi Creators! Motion sensors read how a de",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613.rss",
-      "id": "6a86d3e9c44b3f312e774e31"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Experience stuck at 16+ after being brought back",
-      "url": "https://devforum.roblox.com/t/experience-stuck-at-16-after-being-brought-back/5023494",
-      "published": "2026-12-08",
-      "excerpt": "Strange Bathtub War (Game ID: 16220287667), an experience with over 100M visits that was rated All Ages for a long time. What happened: The game was taken down for a TextChatService “Misusing Roblox Systems” violation. We fixed the issue: admin messaging is owner-only, announcements are filtered wit",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/experience-stuck-at-16-after-being-brought-back/5023494.rss",
-      "id": "67f5de19b33292f971e9410c"
     }
   ]
 }
