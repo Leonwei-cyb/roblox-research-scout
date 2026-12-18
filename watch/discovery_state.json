@@ -1,5 +1,4 @@
 {
-  "deferred_until": "2026-12-17T22:31:24Z",
   "etags": {
     "https://api.github.com/repos/NateBJones-Projects/OB1/git/trees/1dd6f718e217c65c47e5795dda29a0421369b08d?recursive=1": {
       "data": {
@@ -57,7 +56,7 @@
       },
       "etag": "\"16ea9b96db4bd900c60915657c1e3038cf79aa3fffdac81f01d4895e876d5054\""
     },
-    "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/git/trees/8d0e5935981dc6f65842d5c6c734ce42f6e47c75?recursive=1": {
+    "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/git/trees/3ac9164dcb28ff7f84acb3e0aafd299afb14e0db?recursive=1": {
       "data": {
         "manifests": [
           "advanced_llm_apps/chat-with-tarots/requirements.txt",
@@ -78,7 +77,7 @@
           "mcp_ai_agents/multi_mcp_agent/multi_mcp_agent.py",
           "mcp_ai_agents/multi_mcp_agent_router/agent_forge.py"
         ],
-        "tests": 165,
+        "tests": 184,
         "tests_sample": [
           "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent/test_game_over.py",
           "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent/test_app.py",
@@ -88,7 +87,7 @@
         ],
         "truncated": false
       },
-      "etag": "\"77baf42a84a36dde9ca7d7314fa05f8ead277f1d9806d2f0907bc38ffc3b630a\""
+      "etag": "\"639a1d5a43e3246f8c1f03441963cc610b11d88722a5127dbab3ac57f7d41b62\""
     },
     "https://api.github.com/repos/SillySerpent/Dichrome/git/trees/8fac1617d1352f62ecf1e32f3ccc8afe690946b6?recursive=1": {
       "data": {
@@ -221,7 +220,7 @@
       },
       "etag": "\"2dc150cc74c53961ae37ee0af40247cc803a75cf7bb0aecbfa2be7f70e2f9781\""
     },
-    "https://api.github.com/repos/ollama/ollama/git/trees/2dc9fcfd056a0f92b3abb3dd73fb206da931741c?recursive=1": {
+    "https://api.github.com/repos/ollama/ollama/git/trees/f15458bf676886a48e2d8792f8cf6735fae19794?recursive=1": {
       "data": {
         "manifests": [
           "go.mod"
@@ -247,7 +246,7 @@
         ],
         "truncated": false
       },
-      "etag": "\"d1663b6a2122122b533a611cced3aac758ed1a7fdb304e3b15e66714817b20bb\""
+      "etag": "\"2f40ba5d6f0ef52e78ed9a3373886842ea3c0b00ee560f52e340ea6b4e94a9ec\""
     },
     "https://api.github.com/repos/taishi-i/awesome-ChatGPT-repositories/git/trees/6b4cbe11c71bc5135590a63aa9ee7c27df0a7d9c?recursive=1": {
       "data": {
@@ -262,7 +261,7 @@
       },
       "etag": "\"82fa3000a5f717439bd6ab73dfefdd22414d0734be425f904844ced794664a46\""
     },
-    "https://api.github.com/repos/totec448-spec/chat-on-steroids/git/trees/9055a4f42f7e6fd261903b56ceef34fb633c7f72?recursive=1": {
+    "https://api.github.com/repos/totec448-spec/chat-on-steroids/git/trees/9923e475755771fa7edbbad9b216e54c76ed3eb0?recursive=1": {
       "data": {
         "manifests": [
           "package.json",
@@ -279,7 +278,7 @@
           "scripts/verify-agent-output.cjs",
           "scripts/verify-background-process-dock.cjs"
         ],
-        "tests": 608,
+        "tests": 619,
         "tests_sample": [
           "docs/superpowers/specs/2026-10-11-app-id-attribution-design.md",
           "docs/superpowers/specs/2026-10-11-tab-group-placement-design.md",
@@ -289,8 +288,8 @@
         ],
         "truncated": false
       },
-      "etag": "\"0c168dfb763a8d8a12372a01041966d536879e74f160cf9263c65bf925830da1\""
+      "etag": "\"4a7a3fb00b5299258135991468eee7119df45c5298e90478f795f43cb83a1048\""
     }
   },
-  "last_run": "2026-12-17T22:30:24Z"
+  "last_run": "2026-12-18T05:11:39Z"
 }
