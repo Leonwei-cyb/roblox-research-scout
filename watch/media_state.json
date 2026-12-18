@@ -1,7 +1,5 @@
 {
   "seen": [
-    "9fb51167c79fa57427f0ec02",
-    "e9f3a8d4111a890bd17dbb50",
     "75a0c43860eb75f1950b7a56",
     "8bfe4418ec3ca58e9093775d",
     "fd6b05972905e91b3f6f4e40",
@@ -3999,9 +3997,23 @@
     "cbdbe31cca44bbb4ba4338c9",
     "3e2b3d5d39a0a7adc340b4c2",
     "db0a88c906763fc6f89b6ab9",
-    "21b48d3f7120ee69b31cf961"
+    "21b48d3f7120ee69b31cf961",
+    "74ec646c59017145b0231fa1",
+    "a920e57b1c799e68eea41b33"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Preset Questions with Yes and No Answer system. Would this be allowed?",
+      "url": "https://devforum.roblox.com/t/preset-questions-with-yes-and-no-answer-system-would-this-be-allowed/5037184",
+      "published": "2026-12-18",
+      "excerpt": "Hi I am working on a game where players pretend to be an object or something similar and other players have to ask questions to try and figure out what they are. To ask the questions such as. “Is this object made of plastic” we have made a UI with a list of possible questions, players just click the",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/preset-questions-with-yes-and-no-answer-system-would-this-be-allowed/5037184.rss",
+      "id": "74ec646c59017145b0231fa1"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4301,6 +4313,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/latest-studio-update-causes-extreme-flickering/5035733.rss",
       "id": "a980740999158eece098df93"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "I Leaked The Krampus Castle in Steal An Egg #roblox #stealanegg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnWXZJeTR5bW1zWHZTODdFN19PVmdHM2Z4QS1waXJqXzM4QUJkSGczSmtOT0toWmRNbHZQR2tYSjNpM3dJemdiakhzZzBsZnBhcnFOd0hB?oc=5",
+      "published": "2026-12-17",
+      "excerpt": "I Leaked The Krampus Castle in Steal An Egg #roblox #stealanegg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "a920e57b1c799e68eea41b33"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11160,30 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/possible-way-to-keep-textures-loaded-for-extended-periods-of-time/5023417.rss",
       "id": "61a1d3560298d5d453d97b9e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Cannot overwrite animation, new animation not listed in overwrite list",
-      "url": "https://devforum.roblox.com/t/cannot-overwrite-animation-new-animation-not-listed-in-overwrite-list/5023202",
-      "published": "2026-12-08",
-      "excerpt": "Newly published animation is not listed in “overwrite as” list of animation publish and only shows in Asset Manager and now i have to change id of animation when i have to change something in animation, wow. (i think this change is because of Toolbox to Asset Manager but this is absolutely useless c",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/cannot-overwrite-animation-new-animation-not-listed-in-overwrite-list/5023202.rss",
-      "id": "5b67fcf42f3e0e0e94c8f06b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "R6 Custom Animations Are Not Playing",
-      "url": "https://devforum.roblox.com/t/r6-custom-animations-are-not-playing/5023926",
-      "published": "2026-12-08",
-      "excerpt": "For your insight I have being trying to develop a personal movement system. Before I have decided to switch and play around with CCL ( Character Controller Library ) because I thought it might fit better but exactly during that I have encountered the issue animations. Because of that I’ve decided to",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/r6-custom-animations-are-not-playing/5023926.rss",
-      "id": "5a82b0d1d0e43fc30d8bf50c"
     }
   ]
 }
