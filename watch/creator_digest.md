@@ -16,8 +16,8 @@ Account provenance: [https://linktr.ee/Brockodile](https://linktr.ee/Brockodile)
 - [youtube](https://www.youtube.com/@brockkodile) — developer Linktree; direct posts: handle verified; UC channel ID not confirmed
 - [roblox](https://www.roblox.com/users/3889785873/profile) — developer Linktree; direct posts: public profile
 
-**Collected media leads:** 1 matched metadata records.
-- [Today admin secret in my game with brockodile in Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBTHVYX1FTTmxKZjlvYUs4OWw4U0p0TFhWY1o5dk1QR3ZzWk1vWl9mUU8tdWxrLWE0MjNjX0tsNzBfSWxBRktSTjZ6WnQ5VG04OWc2TkZ3?oc=5) — indexed public mention — authorship NOT verified · 2026-12-09
+**Collected media leads:** 0 matched metadata records.
+- None verified in currently collected public feeds.
 
 ## Tizzy RBLX — Roblox game design
 
