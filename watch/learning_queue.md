@@ -10,8 +10,8 @@ Records processed: 600; unique posts: 593; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 533
-- index-only: 44
+- devforum: 534
+- index-only: 43
 - youtube: 16
 
 ## First-Session And Mobile
@@ -56,7 +56,7 @@ Records processed: 600; unique posts: 593; fully reviewed: 0.
 ## Player Feedback And Marketing
 
 - [Sunbrick Builders: a whole server builds one monument together. Reworked after forum feedback, what still feels off?](https://devforum.roblox.com/t/sunbrick-builders-a-whole-server-builds-one-monument-together-reworked-after-forum-feedback-what-still-feels-off/5022991) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [\[Studio Beta\] Draft Status: Keep Building With Fewer Interruptions](https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Roblox Core UI (Topbar) intermittently missing on mobile devices](https://devforum.roblox.com/t/roblox-core-ui-topbar-intermittently-missing-on-mobile-devices/5027427) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Tools And Performance
 

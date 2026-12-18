@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "3670264f38ed301997ba75f0e29a2495b63d32bc",
-      "head_subject": "Import - A value in a Wachete spreadsheet column with no title made the whole row fail, that cell is now left out (#5006)",
+      "head": "a2392a9edc39b3f172e6eaa0542d5f2e2a183dd3",
+      "head_subject": "build(deps): bump cryptography from 50.0.2 to 51.0.1 (#4970)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",
@@ -239,6 +239,7 @@
     "anthropics/claude-code",
     "arielshakaramiro/trending-ai-repos",
     "asigalov61/Tegridy-MIDI-Dataset",
+    "awesomeopen/awesome-open",
     "azharshkh/customus-credit-api",
     "bagidea/bagidea-office",
     "bailo167/awesome-game-mashups",

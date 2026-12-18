@@ -7,12 +7,12 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Roblox studio error](https://devforum.roblox.com/t/roblox-studio-error/5037695)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: For some reason this error keeps popping up on my output tab : \[Roblox\]\[Debugger.Debugger.Packages._Index.Rodux-31ab8d40-3.3.0.Rodux.Store\] TeamCreateCollaborators.TeamCreateCollaborators.Packages._Index.Rodux-31ab8d40-3.3.0.Rodux.Store:10:
-- **[Activating a Free Trial does not fire PromptGamePassPurchaseFinished](https://devforum.roblox.com/t/activating-a-free-trial-does-not-fire-promptgamepasspurchasefinished/5037718)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: When a free trial is activated, the documentation says that PromptGamePassPurchaseFinished is supposed to fire and return true, but it does not. When players start a free trial, the item does not get unlocked, and it says there was an error
-- **[Questions in regards to Roblox's "Directing users off-platform."](https://devforum.roblox.com/t/questions-in-regards-to-robloxs-directing-users-off-platform/5037687)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Hello, I have a game that is currently in-private development. The game uses lots of resources from third-party websites that absolutely needs crediting otherwise I’d get in trouble. However, Roblox does not allow us to promote external web
+- **[Did roblox's update break my idle anims>>>?](https://devforum.roblox.com/t/did-robloxs-update-break-my-idle-anims/5037725)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: (topic deleted by author) 1 post - 1 participant Read full topic
+- **[Game Keeps getting taken down even after TextChatService API has been uplifted before and complied](https://devforum.roblox.com/t/game-keeps-getting-taken-down-even-after-textchatservice-api-has-been-uplifted-before-and-complied/5037757)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: I’ve appealed 2 times and Roblox Support had been ignoring my case. Said that they were going to look into it but my game has been ignored for weeks now. The game is strictly labeled as 18+ and it’s already following all the guidelines of T
+- **[Roblox has Ignored me for more than 5 days](https://devforum.roblox.com/t/roblox-has-ignored-me-for-more-than-5-days/5037749)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: I’ve been appealing my games that keeps getting taken down because of the TextChatService API. Every features in my game has been going through SendAsync and some features that uses FilterBroadcastAsync occurs every 60 seconds. But they’ve 
 
 ---
 
