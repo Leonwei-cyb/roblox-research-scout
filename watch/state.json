@@ -41,7 +41,7 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "f54a821307bbfd88e3fdc561bc32e3d145ea8716",
+      "head": "e41b664146e83b096baa73e93625817208c64295",
       "head_subject": "update Open Source Docs from Roblox internal teams",
       "name": "Roblox/creator-docs",
       "release_tag": "",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "b0e770052e67babcf673429fa92505d52ce62e7a",
-      "head_subject": "History - With a limit on history items, a page that went back to earlier text lost its newest snapshot and sent no notification, a snapshot file a kept item still uses is no longe",
+      "head": "4f51496039c13265143bed234217b9beac737a72",
+      "head_subject": "fix: click X,Y at the viewport position of a document point (#4927)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",
