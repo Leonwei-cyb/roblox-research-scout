@@ -16,10 +16,8 @@ Account provenance: [https://linktr.ee/Brockodile](https://linktr.ee/Brockodile)
 - [youtube](https://www.youtube.com/@brockkodile) — developer Linktree; direct posts: handle verified; UC channel ID not confirmed
 - [roblox](https://www.roblox.com/users/3889785873/profile) — developer Linktree; direct posts: public profile
 
-**Collected media leads:** 3 matched metadata records.
-- [Brockodile - TikTok](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNk9xbE1QUzdUek5CbTZpQlZTUFF3MW9HMVRydmsxS3paT3ZGVUJ0T2dnNzlta0lQS3Z6cHhaVzZ1UVVDUHBvMEJ5VG9pYUFGM29aMmN5UFY3WDlHUXlLbmlEODkxbC1PREFnZQ?oc=5) — indexed public mention — authorship NOT verified · 2026-12-17
+**Collected media leads:** 1 matched metadata records.
 - [Today admin secret in my game with brockodile in Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBTHVYX1FTTmxKZjlvYUs4OWw4U0p0TFhWY1o5dk1QR3ZzWk1vWl9mUU8tdWxrLWE0MjNjX0tsNzBfSWxBRktSTjZ6WnQ5VG04OWc2TkZ3?oc=5) — indexed public mention — authorship NOT verified · 2026-12-09
-- [Only today Secret Admin with ben and brockodile in Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE92Ukp4WV9rWkVfbHEybWVQOE1QeUE2NlJsVlh1Ri03cEJDRlpjc0MxQV92RXJjdHk5bGh3MEo1N3VZR1dRd0k0QjQxMDZ3TnA5TV9BSC13?oc=5) — indexed public mention — authorship NOT verified · 2026-12-08
 
 ## Tizzy RBLX — Roblox game design
 

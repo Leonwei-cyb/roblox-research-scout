@@ -7,12 +7,16 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Did roblox's update break my idle anims>>>?](https://devforum.roblox.com/t/did-robloxs-update-break-my-idle-anims/5037725)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: (topic deleted by author) 1 post - 1 participant Read full topic
-- **[Game Keeps getting taken down even after TextChatService API has been uplifted before and complied](https://devforum.roblox.com/t/game-keeps-getting-taken-down-even-after-textchatservice-api-has-been-uplifted-before-and-complied/5037757)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: I’ve appealed 2 times and Roblox Support had been ignoring my case. Said that they were going to look into it but my game has been ignored for weeks now. The game is strictly labeled as 18+ and it’s already following all the guidelines of T
-- **[Roblox has Ignored me for more than 5 days](https://devforum.roblox.com/t/roblox-has-ignored-me-for-more-than-5-days/5037749)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: I’ve been appealing my games that keeps getting taken down because of the TextChatService API. Every features in my game has been going through SendAsync and some features that uses FilterBroadcastAsync occurs every 60 seconds. But they’ve 
+- **[\[Free included\] Modular Pipe and Ladder pack V1.5 update](https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: V1.5 Changelog: Converted almost everything into meshes, reducing instance count by around 85% from the original Slightly reorganized names and files to make everything appear cleaner Get the Full version here and the Basics version here 1 
+- **[Extended Services suspended for a large experience after a 1-day account moderation](https://devforum.roblox.com/t/extended-services-suspended-for-a-large-experience-after-a-1-day-account-moderation/5037783)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Hello, Today my account received a 1-day suspension for a texture image (a small QR-style pattern on a 3D prop). That was my mistake: the image is removed and the appeal is already sent. The problem is what happened next. Because I am the g
+- **[Group locked after owner account ban, blocking game updates and finance access](https://devforum.roblox.com/t/group-locked-after-owner-account-ban-blocking-game-updates-and-finance-access/5037821)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: My Roblox group was locked immediately after its owner account, K0ll3x_Spin, was banned with the reason “Roblox Economy.” I’m unsure which specific activity triggered this decision or how it relates to the group. I primarily use this accoun
+- **[How much should a short minigame teach before the first round starts?](https://devforum.roblox.com/t/how-much-should-a-short-minigame-teach-before-the-first-round-starts/5037846)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: I’m trying to make the first round of a multiplayer party game understandable without making the lobby wait. The game switches between modes after a vote. One asks you to capture territory by closing a loop, while others ask you to stay ali
+- **[Keyboard Party is live — looking for feedback on the first round and mobile controls](https://devforum.roblox.com/t/keyboard-party-is-live-%E2%80%94-looking-for-feedback-on-the-first-round-and-mobile-controls/5037837)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Hi! I just released Keyboard Party , my latest Roblox game. It’s a multiplayer party game where the arena is a giant mechanical keyboard. Players vote for the next mode by stepping onto keycaps in the lobby. In Capture, you draw a trail out
 
 ---
 

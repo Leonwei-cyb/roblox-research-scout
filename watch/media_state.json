@@ -1,10 +1,5 @@
 {
   "seen": [
-    "d2f30b23cf717cce5c0acaeb",
-    "28d820078fff6f3face3b5d3",
-    "65066a46f519168d957c9111",
-    "ba0b17019f70db4eed72e3d9",
-    "4e05fef776b72a03ee7e4ffa",
     "6dce9a84715bf2439da9e698",
     "6bdeb085f9f56bb8601e8735",
     "c7e4859a40619b05a8a7d184",
@@ -3999,7 +3994,12 @@
     "2c87775a751a7ca01e422c0f",
     "07e5c1d9f1ea5b2b19174e26",
     "9ebd75a494e9e652bd00c19a",
-    "5c5b75c45764b9c7def75339"
+    "5c5b75c45764b9c7def75339",
+    "48af4b563cf8313290c32af3",
+    "0cae9ab9c5a0a95b6855ed84",
+    "9bd9c0f0d482a991387cd3c3",
+    "c91afe16e96b93d9d13a7fed",
+    "54222662cb92727bcd7f2f19"
   ],
   "items": [
     {
@@ -4049,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/collectionservicecreatecollection-tools-unequipped-event-not-working/5037431.rss",
       "id": "d42d595f44078b1ed3eb59b7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Free included] Modular Pipe and Ladder pack V1.5 update",
+      "url": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790",
+      "published": "2026-12-18",
+      "excerpt": "V1.5 Changelog: Converted almost everything into meshes, reducing instance count by around 85% from the original Slightly reorganized names and files to make everything appear cleaner Get the Full version here and the Basics version here 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790.rss",
+      "id": "c91afe16e96b93d9d13a7fed"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4109,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/editing-scripts-does-not-update-script-analysis-in-team-create-with-drafts/5037637.rss",
       "id": "9c87509b5f4777390adf6417"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Group locked after owner account ban, blocking game updates and finance access",
+      "url": "https://devforum.roblox.com/t/group-locked-after-owner-account-ban-blocking-game-updates-and-finance-access/5037821",
+      "published": "2026-12-18",
+      "excerpt": "My Roblox group was locked immediately after its owner account, K0ll3x_Spin, was banned with the reason “Roblox Economy.” I’m unsure which specific activity triggered this decision or how it relates to the group. I primarily use this account to maintain and publish updates to my game. Since the grou",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/group-locked-after-owner-account-ban-blocking-game-updates-and-finance-access/5037821.rss",
+      "id": "9bd9c0f0d482a991387cd3c3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4246,6 +4270,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Extended Services suspended for a large experience after a 1-day account moderation",
+      "url": "https://devforum.roblox.com/t/extended-services-suspended-for-a-large-experience-after-a-1-day-account-moderation/5037783",
+      "published": "2026-12-18",
+      "excerpt": "Hello, Today my account received a 1-day suspension for a texture image (a small QR-style pattern on a 3D prop). That was my mistake: the image is removed and the appeal is already sent. The problem is what happened next. Because I am the group owner, Extended Services was suspended automatically, a",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/extended-services-suspended-for-a-large-experience-after-a-1-day-account-moderation/5037783.rss",
+      "id": "54222662cb92727bcd7f2f19"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Blenders preserve volume in the armeture modifier doesnt work in roblox",
       "url": "https://devforum.roblox.com/t/blenders-preserve-volume-in-the-armeture-modifier-doesnt-work-in-roblox/5037261",
       "published": "2026-12-18",
@@ -4253,6 +4289,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/blenders-preserve-volume-in-the-armeture-modifier-doesnt-work-in-roblox/5037261.rss",
       "id": "49d73edadf930fdde0f940d6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How much should a short minigame teach before the first round starts?",
+      "url": "https://devforum.roblox.com/t/how-much-should-a-short-minigame-teach-before-the-first-round-starts/5037846",
+      "published": "2026-12-18",
+      "excerpt": "I’m trying to make the first round of a multiplayer party game understandable without making the lobby wait. The game switches between modes after a vote. One asks you to capture territory by closing a loop, while others ask you to stay alive on falling keys or dodge moving walls. The hard part is e",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-much-should-a-short-minigame-teach-before-the-first-round-starts/5037846.rss",
+      "id": "48af4b563cf8313290c32af3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4325,6 +4373,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/allow-custom-character-cleanup-when-a-player-leaves-the-game/5037319.rss",
       "id": "0f7d72fad077c56e94976ae6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Keyboard Party is live — looking for feedback on the first round and mobile controls",
+      "url": "https://devforum.roblox.com/t/keyboard-party-is-live-%E2%80%94-looking-for-feedback-on-the-first-round-and-mobile-controls/5037837",
+      "published": "2026-12-18",
+      "excerpt": "Hi! I just released Keyboard Party , my latest Roblox game. It’s a multiplayer party game where the arena is a giant mechanical keyboard. Players vote for the next mode by stepping onto keycaps in the lobby. In Capture, you draw a trail outside your territory and close it to claim more of the board.",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/keyboard-party-is-live-%E2%80%94-looking-for-feedback-on-the-first-round-and-mobile-controls/5037837.rss",
+      "id": "0cae9ab9c5a0a95b6855ed84"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4774,10 +4834,10 @@
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
-      "title": "Brockodile - TikTok",
+      "title": "I Leaked The Krampus Castle in Steal An Egg #Roblox #StealanEgg | Roblox - TikTok",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNk9xbE1QUzdUek5CbTZpQlZTUFF3MW9HMVRydmsxS3paT3ZGVUJ0T2dnNzlta0lQS3Z6cHhaVzZ1UVVDUHBvMEJ5VG9pYUFGM29aMmN5UFY3WDlHUXlLbmlEODkxbC1PREFnZQ?oc=5",
       "published": "2026-12-17",
-      "excerpt": "Brockodile TikTok",
+      "excerpt": "I Leaked The Krampus Castle in Steal An Egg #Roblox #StealanEgg | Roblox TikTok",
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "7cbbcd525a4b08c811243bbe"
@@ -11125,66 +11185,6 @@
       "excerpt": "",
       "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
       "id": "cbfa441f19390a021381f2e3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Add ScriptEditorService:RegisterColorChangeCallback()",
-      "url": "https://devforum.roblox.com/t/add-scripteditorserviceregistercolorchangecallback/5023261",
-      "published": "2026-12-08",
-      "excerpt": "Add ScriptEditorService:RegisterColorChangeCallback() As a Roblox developer, it’s currently too hard to tell at a glance which text in a script is input to an editor tool and which code that tool generated. I’d like Studio plugins to be able to set a custom text color for a range in the Script Edito",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/add-scripteditorserviceregistercolorchangecallback/5023261.rss",
-      "id": "c34df688baf683870b938407"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Only today Secret Admin with ben and brockodile in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92Ukp4WV9rWkVfbHEybWVQOE1QeUE2NlJsVlh1Ri03cEJDRlpjc0MxQV92RXJjdHk5bGh3MEo1N3VZR1dRd0k0QjQxMDZ3TnA5TV9BSC13?oc=5",
-      "published": "2026-12-08",
-      "excerpt": "Only today Secret Admin with ben and brockodile in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "c2e288de5e37110ec31f5f1e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Why do we have to manually rate-limit text filtering?",
-      "url": "https://devforum.roblox.com/t/why-do-we-have-to-manually-rate-limit-text-filtering/5022985",
-      "published": "2026-12-08",
-      "excerpt": "I genuinely don’t get this update. I was already using Roblox’s own filtering API for clan names and descriptions, and apparently that’s still not enough. Now I have to manually add a 60-second cooldown to avoid getting moderated. Why isn’t this an option built into the API itself? I get the safety ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/why-do-we-have-to-manually-rate-limit-text-filtering/5022985.rss",
-      "id": "be374531cf7c38329feb8fac"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "When The Tundra Biome Leaving in Steal an Egg❄️ #roblox #stealanegg #robloxfyp #reel #entertainment - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51ZXBxU0ZJVEE4aHNlYjl3OEc2Mzh3czhiRTl1bUNrTVBsOUJZcUVONmRLdVpzdTlRNF9oaFliMkt0THpnNVFXdmdwdXk3MzZ2WXhFb3d3?oc=5",
-      "published": "2026-12-08",
-      "excerpt": "When The Tundra Biome Leaving in Steal an Egg❄️ #roblox #stealanegg #robloxfyp #reel #entertainment Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "ba4df54c79e38c75d017ae16"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Overlap and Raycast filters hold strong references to objects and prevent GC",
-      "url": "https://devforum.roblox.com/t/overlap-and-raycast-filters-hold-strong-references-to-objects-and-prevent-gc/5023716",
-      "published": "2026-12-08",
-      "excerpt": "Instances added to FilterDescendantsInstances either manually or through :AddToFilter along with the new APIs ( ExcludeInstances and IncludeInstances ) will not be allowed to be cleaned up and will remain in their respective filter list until manually removed by script. A repro (must be run in test ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/overlap-and-raycast-filters-hold-strong-references-to-objects-and-prevent-gc/5023716.rss",
-      "id": "b97cc7a0f63b43e29b74fe45"
     }
   ]
 }
