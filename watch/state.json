@@ -49,11 +49,11 @@
       "url": "https://github.com/Roblox/creator-docs"
     },
     "Roblox/luau": {
-      "head": "d991dad59c209f02ffa3579c2451dd45cc0255bb",
-      "head_subject": "Optimize table.clear and lua_cleartable by clearing whole cache lines (#3196)",
+      "head": "658989e5a686c2983fc47bbf28c20a4733aef232",
+      "head_subject": "Sync to upstream/release/751 (#3207)",
       "name": "Roblox/luau",
-      "release_tag": "0.750",
-      "release_url": "https://github.com/luau-lang/luau/releases/tag/0.750",
+      "release_tag": "0.751",
+      "release_url": "https://github.com/luau-lang/luau/releases/tag/0.751",
       "url": "https://github.com/Roblox/luau"
     },
     "Roblox/open-game-eval": {
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "4de4474060ac1a8ccab58bea729eeeddec1e2a9b",
-      "head_subject": "Tests - A request refused by the request guard for its Cookie header could not be looked into, the start and end of each cookie is now logged (#5008)",
+      "head": "a16b34a5d24db6e0c6e8ab58ddc9fba756002b4c",
+      "head_subject": "UI - Time between checks: the unit of each field was beside it and hard to scan, it is now under its field and the system default is spelled out (#5009)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",

@@ -7,18 +7,16 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Feedback - New Game Smash To Space](https://devforum.roblox.com/t/feedback-new-game-smash-to-space/5038006)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Hey all, my team and I have just finished our latest project. We are planning on launching our first mini ad campaign tomorrow and larger ones to come afterwards. We’re looking to try to get it accessible to Under-16s (our target audience f
-- **[Https://www.roblox.com/download windows download incorrectly flagged as unsafe](https://devforum.roblox.com/t/httpswwwrobloxcomdownload-windows-download-incorrectly-flagged-as-unsafe/5037996)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Windows defender (on windows 10) flagged the installer as unsafe. 3 posts - 2 participants Read full topic
-- **[Incorrect Regional Pricing After Redeeming a Gift Card From Another Region](https://devforum.roblox.com/t/incorrect-regional-pricing-after-redeeming-a-gift-card-from-another-region/5038063)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Description of the Issue My friend recently experienced an issue with Roblox’s regional pricing after redeeming a €10 Roblox gift card from a different region. After successfully redeeming the gift card, they received the corresponding Robl
-- **[Looking for long term jobs for our up and coming studio](https://devforum.roblox.com/t/looking-for-long-term-jobs-for-our-up-and-coming-studio/5038027)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: About Us Hello there! We are Scorpius Games Studio, a growing small game studio with 18 Million visits and ~1k CCU, and we are looking to expand our team in order to tackle more ambitious projects. The Team @20Gamer24 - Scripter, Owner \[FOR
-- **[Model icon in explorer](https://devforum.roblox.com/t/model-icon-in-explorer/5038030)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: What do you want to achieve? I dont like the model icon changing to another icon, it turning as “Humanoid” icon when there humanoid inside, it making me to think there a humanoid in workspace / folder but it just actually a model. What is t
-- **[Your Pet Adventures - Share your Feedback!](https://devforum.roblox.com/t/your-pet-adventures-share-your-feedback/5038001)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Your Pet Adventures is a 2D side-scrolling pet RPG on Roblox. A bird called Old Snatch steals your pup Dougie, so you pick a class (Warrior, Mage or Archer), hatch and collect pets, and fight east through eight worlds of mobs and bosses to 
+- **[MCP "Full access" breaks every open_cloud_invoke call (x-api-key too long)](https://devforum.roblox.com/t/mcp-full-access-breaks-every-opencloudinvoke-call-x-api-key-too-long/5038110)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Open a place, set MCP Permissions access level to “Full access” and save Call open_cloud_invoke with any endpoint, even GET /assets/v1/assets/(id) Result: “Header x-api-key has a value too long. Maximum length is 4480 characters.” Switching
+- **[Studio MCP can't upload assets to a group, even with asset:write allowed](https://devforum.roblox.com/t/studio-mcp-cant-upload-assets-to-a-group-even-with-assetwrite-allowed/5038104)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Group uploads through open_cloud_invoke worked until December 10. Now they fail. Open a group-owned place, allow asset:read and asset:write in MCP Permissions Call open_cloud_invoke: POST /assets/v1/assets with groupId set to the owning gro
+- **[Hiring game scouts](https://devforum.roblox.com/t/hiring-game-scouts/5038106)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: About Us Hi there! We are Worldent, a game development and acquisitions studio, focusing on LiveOps with around 200 million lifetime visits across our portfolio. About The Job We are looking for game scouts who can identify up- and coming R
+- **[My Kids & Select final review maturity rating is stuck even though its completed for both of my games](https://devforum.roblox.com/t/my-kids-select-final-review-maturity-rating-is-stuck-even-though-its-completed-for-both-of-my-games/5038080)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Both of my games show “Final review in progress. This can take up to 48 hours”. Its been over a week and it’s still stuck on this. I have the correct maturity rating on the game. Game IDs: 86508055020276, 107751141760658 Game Links: Dino Ra
+- **[\[Server Authority\] a UIButton InputBinding in an InputContext under the Player drops clicks pressed and released within one frame](https://devforum.roblox.com/t/server-authority-a-uibutton-inputbinding-in-an-inputcontext-under-the-player-drops-clicks-pressed-and-released-within-one-frame/5038192)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: ui_click_repro.rbxl (6.4 KB) With Workspace.AuthorityMode = Server , an InputContext under the Player is replicated, and the server sees its actions. This includes a context in PlayerGui , where StarterGui clones it. For an InputAction with
 
 ---
 

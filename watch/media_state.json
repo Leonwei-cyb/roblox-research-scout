@@ -1,10 +1,5 @@
 {
   "seen": [
-    "67294d28541817194ccd3ad8",
-    "a676830690dca5c36cd04765",
-    "7a05e3916dcd96562c3f0df5",
-    "c47231e554ba8d5a53ff8819",
-    "bd96e1fe1484c26c16365220",
     "0a3f493e9b9733d3ae496dbf",
     "991ca5a13440fa91ed5bcba0",
     "4f2e76020bdfcc947a530cee",
@@ -3999,7 +3994,12 @@
     "b8723218e21c33397e30d259",
     "17389be4a0cbb3848daa3589",
     "a7ecdd7522111e46e25ada86",
-    "0031c181472e3a322a1a005b"
+    "0031c181472e3a322a1a005b",
+    "53ca620fe0219d6fb664c297",
+    "5c16afbcd921b267330e9087",
+    "1022e9306a4cf8a015e1b42e",
+    "c32e6c1fe13200787bff0316",
+    "3191dabb3064dfe460c4c59a"
   ],
   "items": [
     {
@@ -4085,6 +4085,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790.rss",
       "id": "c91afe16e96b93d9d13a7fed"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio MCP can't upload assets to a group, even with asset:write allowed",
+      "url": "https://devforum.roblox.com/t/studio-mcp-cant-upload-assets-to-a-group-even-with-assetwrite-allowed/5038104",
+      "published": "2026-12-18",
+      "excerpt": "Group uploads through open_cloud_invoke worked until December 10. Now they fail. Open a group-owned place, allow asset:read and asset:write in MCP Permissions Call open_cloud_invoke: POST /assets/v1/assets with groupId set to the owning group Result: 403 “It needs the asset scope for target G(groupI",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-mcp-cant-upload-assets-to-a-group-even-with-assetwrite-allowed/5038104.rss",
+      "id": "c32e6c1fe13200787bff0316"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4330,6 +4342,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "MCP \"Full access\" breaks every open_cloud_invoke call (x-api-key too long)",
+      "url": "https://devforum.roblox.com/t/mcp-full-access-breaks-every-opencloudinvoke-call-x-api-key-too-long/5038110",
+      "published": "2026-12-18",
+      "excerpt": "Open a place, set MCP Permissions access level to “Full access” and save Call open_cloud_invoke with any endpoint, even GET /assets/v1/assets/(id) Result: “Header x-api-key has a value too long. Maximum length is 4480 characters.” Switching back to a smaller set of permissions makes calls work again",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/mcp-full-access-breaks-every-opencloudinvoke-call-x-api-key-too-long/5038110.rss",
+      "id": "5c16afbcd921b267330e9087"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "My game was Unbanned but my Subscription remains Deleted",
       "url": "https://devforum.roblox.com/t/my-game-was-unbanned-but-my-subscription-remains-deleted/5037460",
       "published": "2026-12-18",
@@ -4349,6 +4373,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/extended-services-suspended-for-a-large-experience-after-a-1-day-account-moderation/5037783.rss",
       "id": "54222662cb92727bcd7f2f19"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Server Authority] a UIButton InputBinding in an InputContext under the Player drops clicks pressed and released within one frame",
+      "url": "https://devforum.roblox.com/t/server-authority-a-uibutton-inputbinding-in-an-inputcontext-under-the-player-drops-clicks-pressed-and-released-within-one-frame/5038192",
+      "published": "2026-12-18",
+      "excerpt": "ui_click_repro.rbxl (6.4 KB) With Workspace.AuthorityMode = Server , an InputContext under the Player is replicated, and the server sees its actions. This includes a context in PlayerGui , where StarterGui clones it. For an InputAction with a UIButton InputBinding : Pressed fires one frame after the",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/server-authority-a-uibutton-inputbinding-in-an-inputcontext-under-the-player-drops-clicks-pressed-and-released-within-one-frame/5038192.rss",
+      "id": "53ca620fe0219d6fb664c297"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4421,6 +4457,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/character-loses-networkownership-after-being-unwelded-from-anchored-parts-w-custom-movement-system/5037962.rss",
       "id": "34a6e8bed174b013b64ab9d7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "My Kids & Select final review maturity rating is stuck even though its completed for both of my games",
+      "url": "https://devforum.roblox.com/t/my-kids-select-final-review-maturity-rating-is-stuck-even-though-its-completed-for-both-of-my-games/5038080",
+      "published": "2026-12-18",
+      "excerpt": "Both of my games show “Final review in progress. This can take up to 48 hours”. Its been over a week and it’s still stuck on this. I have the correct maturity rating on the game. Game IDs: 86508055020276, 107751141760658 Game Links: Dino Ragdoll and Very Realistic Ragdolls I’ve contacted support twi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/my-kids-select-final-review-maturity-rating-is-stuck-even-though-its-completed-for-both-of-my-games/5038080.rss",
+      "id": "3191dabb3064dfe460c4c59a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4505,6 +4553,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/i-saw-avengers-doomday-movie-it-revived-negative-reviews-from-critics/5037583.rss",
       "id": "15cc7ccdc0b003ec68a2e056"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Hiring game scouts",
+      "url": "https://devforum.roblox.com/t/hiring-game-scouts/5038106",
+      "published": "2026-12-18",
+      "excerpt": "About Us Hi there! We are Worldent, a game development and acquisitions studio, focusing on LiveOps with around 200 million lifetime visits across our portfolio. About The Job We are looking for game scouts who can identify up- and coming Roblox experiences based on criteria provided by our team. Yo",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/hiring-game-scouts/5038106.rss",
+      "id": "1022e9306a4cf8a015e1b42e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11127,66 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/stylerules-nested-two-or-more-folders-deep-are-not-registered-after-reopening-a-place/5024788.rss",
       "id": "0d8201ab79255e98e6d5b321"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Looking for feedback",
-      "url": "https://devforum.roblox.com/t/looking-for-feedback/5025071",
-      "published": "2026-12-09",
-      "excerpt": "I have this game , we have many players who enjoy it for very long durations but its just slowly dying. I am looking for feedback on what can be improved on it and what is fun or not, for a newbie and why it can’t keep them. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/looking-for-feedback/5025071.rss",
-      "id": "09f701bc2f18240ba0a9d132"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Native luau doesnt seem to work nor in studio nor in player?",
-      "url": "https://devforum.roblox.com/t/native-luau-doesnt-seem-to-work-nor-in-studio-nor-in-player/5025044",
-      "published": "2026-12-09",
-      "excerpt": "native for some reason doesnt do any speed ups? (the log is from the server) like i did ton of matrix multiplication benchmarks before and native usually have 3x-10x performance boost for it, but this time it seems like there’s completely nothing is going on besides getting slower? Place: native-tes",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/native-luau-doesnt-seem-to-work-nor-in-studio-nor-in-player/5025044.rss",
-      "id": "07c87cd82eaf7ab365d061c4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Literally Just Sand is looking for a Game Designer (progression and retention)",
-      "url": "https://devforum.roblox.com/t/literally-just-sand-is-looking-for-a-game-designer-progression-and-retention/5024180",
-      "published": "2026-12-09",
-      "excerpt": "About Us Hi! I’m @mg50050 , the solo developer behind Literally Just Sand , a cozy beach sandbox where players dig and shape sand, raise and breed crabs, and play together at shared sandboxes. I handle the programming, building, modelling, UI and analytics, and I’m looking for my first collaborator.",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/literally-just-sand-is-looking-for-a-game-designer-progression-and-retention/5024180.rss",
-      "id": "05c59a16d58fd1241cd2667a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FOR HIRE] WOAOW | Roblox 3D Artist for Characters, Maps, Props, UGC & Animation",
-      "url": "https://devforum.roblox.com/t/for-hire-woaow-roblox-3d-artist-for-characters-maps-props-ugc-animation/5024445",
-      "published": "2026-12-09",
-      "excerpt": "Hi, I’m WOAOW, a freelance 3D artist making game-ready assets for Roblox. I can work from a rough sketch, a reference sheet, or the art style you already have in your game. Full portfolio · woaow.studio What I can make Characters & creatures — playable characters, NPCs, pets, and bosses, with modeli",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/for-hire-woaow-roblox-3d-artist-for-characters-maps-props-ugc-animation/5024445.rss",
-      "id": "031a57a6da28bc17bfe5fdd9"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How to Use Claude AI with Roblox Studio (Full Setup Tutorial) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSjRGNTZjNU03aG5Vd1BaM0VPM242S1lnYWQ3YlIyYUlnR05FMHVfZGFPMmMtZDJfUVdZcmlFeFNfcndaNVU0LWJPS2xKQUZ2SUNQSVJR?oc=5",
-      "published": "2026-12-08",
-      "excerpt": "How to Use Claude AI with Roblox Studio (Full Setup Tutorial) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "fe8ddf8e8223107ace9ae2ce"
     }
   ]
 }
