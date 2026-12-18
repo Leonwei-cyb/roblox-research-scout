@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-18T05:11:39Z (local, ok)
+- Last run: 2026-12-18T05:55:49Z (schedule, partial)
 - Repos tracked: 383; adopt 0, needs-test 246, reject 137
 - Actionable backlog: 229
-- Feed health: ok 38
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​02ee148, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/840fce2ae72d5d78083e5ca30dfe90cf2037fbe9)
   - Pin IAPro-Community/Orquestrador-Maestro@​840fce2, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: open-mercato/cezar #2226 Release line release/v0.20.x is red
-- Issue updated: open-mercato/cezar #2930 Release line release/v0.21.x is red
-- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
-- New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #11071 ai: preserve structured provider failure metadata through AssistantMessage
-- Issue updated: earendil-works/pi #8643 Bedrock: OpenAI models reject images nested in toolResult.content
-- Issue updated: ComposioHQ/awesome-claude-skills #2584 Skill submission: tianya-skill-doctor \(技能上架体检器\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2580 Skill submission: tianya-digital-human-koubo \(数字人口播\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2578 Skill submission: xiaohongshu-content-calendar \(Business & Marketing\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2577 Skill submission: ai-due-diligence-report \(Business & Marketing\)
-- New candidate: OpenHands/OpenHands (reject)
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- New candidate: openai/codex (reject)
-- Issue updated: rojo-rbx/rojo #1311 In syncback, defer serialization of rbxms until end of process so they can be serialized in parallel
-- Issue updated: Shubhamsaboo/awesome-llm-apps #1548 Seven apps hardcode retired Gemini 2.0 model IDs and fail on first run
-- New candidate: creosB/AI-Side-Panel-Extension (reject)
-- New candidate: Robbings/chatgpt-graph-navigator (reject)
-- New candidate: keyonzeng/prompt\_ark (reject)
-- New candidate: ollama/ollama (reject)
-- New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
-- Issue updated: totec448-spec/chat-on-steroids #482 Roadmap: feature ideas in one place
-- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
-- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
-- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
-- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
-- Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
-- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
-- Release: midasmatterhorn/artcraft-skills v1.0.6 to v3.3.0
-- Release: oil-oil/oil-ui v0.33.4 to v0.37.0
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
