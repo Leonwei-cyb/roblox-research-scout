@@ -1,8 +1,5 @@
 {
   "seen": [
-    "476566dfe96267e855760051",
-    "df1114cb4f2e14625855b896",
-    "ffa6825921d026d7b9bd572b",
     "a572158c716aff0d13bdb9de",
     "c5b5124990a3f29a7073eb8a",
     "a48f39c96ba72f5da6b7641f",
@@ -3999,7 +3996,10 @@
     "9c87509b5f4777390adf6417",
     "939000339175b4ce0eb45860",
     "42727debb4e3c03ef5848777",
-    "64377f94685797e1b56d6a99"
+    "64377f94685797e1b56d6a99",
+    "1c44cc2fc38231d4b1279379",
+    "8dab064fb23975b847295da4",
+    "2c87775a751a7ca01e422c0f"
   ],
   "items": [
     {
@@ -4126,6 +4126,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roblox studio error",
+      "url": "https://devforum.roblox.com/t/roblox-studio-error/5037695",
+      "published": "2026-12-18",
+      "excerpt": "For some reason this error keeps popping up on my output tab : [Roblox][Debugger.Debugger.Packages._Index.Rodux-31ab8d40-3.3.0.Rodux.Store] TeamCreateCollaborators.TeamCreateCollaborators.Packages._Index.Rodux-31ab8d40-3.3.0.Rodux.Store:10: Received error: Caught error in reducer sabuiltin_Debugger.",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-studio-error/5037695.rss",
+      "id": "8dab064fb23975b847295da4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[Plugin + Free Tool] Economy Lab — Balancing Roblox upgrade prices with 7,000 simulated players",
       "url": "https://devforum.roblox.com/t/plugin-free-tool-economy-lab-%E2%80%94-balancing-roblox-upgrade-prices-with-7000-simulated-players/5037597",
       "published": "2026-12-18",
@@ -4153,7 +4165,7 @@
       "title": "ParticleEmitter2D has a few significant issues, that make it quite unusable",
       "url": "https://devforum.roblox.com/t/particleemitter2d-has-a-few-significant-issues-that-make-it-quite-unusable/5037485",
       "published": "2026-12-18",
-      "excerpt": "There are a few issues that bother me and make me to not wanna use it: GuiService’s ClipDescendantsSupportsRotation is not supported ZIndex is not universal, requiring additions of new instances for layering Particle size being limited to 500x500 Particle quality being terrible [1], which is fixable",
+      "excerpt": "There are a few issues that bother me and make me to not wanna use it: GuiService’s ClipDescendantsSupportsRotation is not supported , apparently it works (?) ZIndex is not universal, requiring additions of new instances for layering Size’s NumberSequence adjustment UI currently has 500px as its lim",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/particleemitter2d-has-a-few-significant-issues-that-make-it-quite-unusable/5037485.rss",
       "id": "79d63482acced24dd9b074f4"
@@ -4234,6 +4246,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Questions in regards to Roblox's \"Directing users off-platform.\"",
+      "url": "https://devforum.roblox.com/t/questions-in-regards-to-robloxs-directing-users-off-platform/5037687",
+      "published": "2026-12-18",
+      "excerpt": "Hello, I have a game that is currently in-private development. The game uses lots of resources from third-party websites that absolutely needs crediting otherwise I’d get in trouble. However, Roblox does not allow us to promote external websites or direct users off-platform. ( Roblox Community Stand",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/questions-in-regards-to-robloxs-directing-users-off-platform/5037687.rss",
+      "id": "2c87775a751a7ca01e422c0f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Video Previews Repeatedly Rejected Despite Following the Video Quality Guidelines",
       "url": "https://devforum.roblox.com/t/video-previews-repeatedly-rejected-despite-following-the-video-quality-guidelines/5037490",
       "published": "2026-12-18",
@@ -4241,6 +4265,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/video-previews-repeatedly-rejected-despite-following-the-video-quality-guidelines/5037490.rss",
       "id": "1c8c31c2b5dea6af933f1619"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Activating a Free Trial does not fire PromptGamePassPurchaseFinished",
+      "url": "https://devforum.roblox.com/t/activating-a-free-trial-does-not-fire-promptgamepasspurchasefinished/5037718",
+      "published": "2026-12-18",
+      "excerpt": "When a free trial is activated, the documentation says that PromptGamePassPurchaseFinished is supposed to fire and return true, but it does not. When players start a free trial, the item does not get unlocked, and it says there was an error. I am currently using GetPassOwnershipAsync.Active to detec",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/activating-a-free-trial-does-not-fire-promptgamepasspurchasefinished/5037718.rss",
+      "id": "1c44cc2fc38231d4b1279379"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11149,42 +11185,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/wie-kann-man-auf-einer-externen-website-roblox-login-bauen/5023461.rss",
       "id": "af94ec89ff117b6299303922"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How can I improve the quality and player retention of my racing game?",
-      "url": "https://devforum.roblox.com/t/how-can-i-improve-the-quality-and-player-retention-of-my-racing-game/5022623",
-      "published": "2026-12-08",
-      "excerpt": "How can I improve the quality and player retention of my racing game? I’ve been developing a multiplayer racing game called Downhill Rush, where players race down procedurally generated roads at extreme speeds, avoid obstacles, use weapons and compete against other players or AI opponents. I’ve spen",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-can-i-improve-the-quality-and-player-retention-of-my-racing-game/5022623.rss",
-      "id": "abe8d895c135d67f44ecf57e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Voluntarily Trusted Moderator Program (or something like that)",
-      "url": "https://devforum.roblox.com/t/voluntarily-trusted-moderator-program-or-something-like-that/5023440",
-      "published": "2026-12-08",
-      "excerpt": "It would be helpful for Not only Us but Roblox themselves to have a team lf trusted roblox players for a voluntary position working as Moderators or having moderstor duties and wprking with roblox to make the platform safer there have been countless moderation problems mentioned by the community and",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/voluntarily-trusted-moderator-program-or-something-like-that/5023440.rss",
-      "id": "abd7733df2a74e476ac93484"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FOR HIRE] Livery Designer with 4 Years of Experience",
-      "url": "https://devforum.roblox.com/t/for-hire-livery-designer-with-4-years-of-experience/5023544",
-      "published": "2026-12-08",
-      "excerpt": "About Me Hi there! I am Ace, or The_AceCrafter. I am a livery designer with over 4 years of experience designing liveries. I have created liveries with both simple and complex designs. I have experience working with various types of templates, whether it be uv maps, or other forms of templates. What",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/for-hire-livery-designer-with-4-years-of-experience/5023544.rss",
-      "id": "a65f59d81ebf7688c7d7bcf8"
     }
   ]
 }

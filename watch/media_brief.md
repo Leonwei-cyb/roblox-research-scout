@@ -7,8 +7,12 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Script analysis is broken in team create with drafts](https://devforum.roblox.com/t/script-analysis-is-broken-in-team-create-with-drafts/5037637)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Prerequisites: create empty place save to roblox enable drafts insert following two scripts enable script analysis i used ServerScriptService: Script --!strict const m = require(script.Parent.ModuleScript) local function f(t: m.T) print(t.n
+- **[Roblox studio error](https://devforum.roblox.com/t/roblox-studio-error/5037695)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: For some reason this error keeps popping up on my output tab : \[Roblox\]\[Debugger.Debugger.Packages._Index.Rodux-31ab8d40-3.3.0.Rodux.Store\] TeamCreateCollaborators.TeamCreateCollaborators.Packages._Index.Rodux-31ab8d40-3.3.0.Rodux.Store:10:
+- **[Activating a Free Trial does not fire PromptGamePassPurchaseFinished](https://devforum.roblox.com/t/activating-a-free-trial-does-not-fire-promptgamepasspurchasefinished/5037718)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: When a free trial is activated, the documentation says that PromptGamePassPurchaseFinished is supposed to fire and return true, but it does not. When players start a free trial, the item does not get unlocked, and it says there was an error
+- **[Questions in regards to Roblox's "Directing users off-platform."](https://devforum.roblox.com/t/questions-in-regards-to-robloxs-directing-users-off-platform/5037687)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Hello, I have a game that is currently in-private development. The game uses lots of resources from third-party websites that absolutely needs crediting otherwise I’d get in trouble. However, Roblox does not allow us to promote external web
 
 ---
 

@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "4f51496039c13265143bed234217b9beac737a72",
-      "head_subject": "fix: click X,Y at the viewport position of a document point (#4927)",
+      "head": "3670264f38ed301997ba75f0e29a2495b63d32bc",
+      "head_subject": "Import - A value in a Wachete spreadsheet column with no title made the whole row fail, that cell is now left out (#5006)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",
@@ -208,6 +208,7 @@
     "SagXD/awesome-stars",
     "Sagargupta16/awesome-mcp-servers",
     "SubmitGame/awesome-ai-game-dev-tools",
+    "Superwheat/renium",
     "SyphoDev-yt/roblox-ai-skills",
     "TabooHarmony/roblox-brain",
     "Tavish9/awesome-daily-AI-arxiv",
