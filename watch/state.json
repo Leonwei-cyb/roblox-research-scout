@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "a16b34a5d24db6e0c6e8ab58ddc9fba756002b4c",
-      "head_subject": "UI - Time between checks: the unit of each field was beside it and hard to scan, it is now under its field and the system default is spelled out (#5009)",
+      "head": "100a865e5e4062a97e86459056cf2575d1ded707",
+      "head_subject": "UI - The watch list and edit page had script errors in the console that no test saw, they are fixed and a browser test now fails on any (#5010)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "a26d9eebc6a753cc7aa4d18df8528adaae96dbd5",
-      "head_subject": "ci: type-check and test the CLI; CI / lint and Test / core, cli, web in parallel (#238)",
+      "head": "c19fc51ca471ee26db115a89ef280ff0db965857",
+      "head_subject": "feat: connections and a vault for account secrets (#239)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "f15458bf676886a48e2d8792f8cf6735fae19794",
-      "head_subject": "llama.cpp: version bump b13448 (#20648)",
+      "head": "4b6082e0ac2e8f295c8bf6c91c3d10ed09f0c5f5",
+      "head_subject": "mlxrunner: draft the next block behind a lone verification (#20590)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.24",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",

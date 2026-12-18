@@ -10,14 +10,14 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 537
-- index-only: 43
+- devforum: 538
+- index-only: 42
 - youtube: 14
 
 ## First-Session And Mobile
 
 - [Pre-Roll Ads: A New Way to Earn on Roblox](https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
-- [Professional UI/UX Designer](https://devforum.roblox.com/t/professional-uiux-designer/5025049) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
+- [Roblox Core UI (Topbar) intermittently missing on mobile devices](https://devforum.roblox.com/t/roblox-core-ui-topbar-intermittently-missing-on-mobile-devices/5027427) — devforum; **unviewed metadata**. Proposed test: Can a first-time desktop player finish opening placement without help text?
 
 ## Board Game And Turn Flow
 
@@ -56,7 +56,7 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 ## Player Feedback And Marketing
 
 - [\[Feedback\] +1 Pogo Jump Every Second - a solo-made simulator](https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Roblox Core UI (Topbar) intermittently missing on mobile devices](https://devforum.roblox.com/t/roblox-core-ui-topbar-intermittently-missing-on-mobile-devices/5027427) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [UI doesn't work on Player Emulator for Pre-Roll Ads Update](https://devforum.roblox.com/t/ui-doesnt-work-on-player-emulator-for-pre-roll-ads-update/5032541) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Tools And Performance
 

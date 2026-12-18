@@ -208,21 +208,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5025049:1",
-      "url": "https://devforum.roblox.com/t/professional-uiux-designer/5025049",
-      "title": "Professional UI/UX Designer",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-09",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "UI and menus",
-        "player feedback and marketing"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5025907:1",
       "url": "https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907",
       "title": "[Feedback] +1 Pogo Jump Every Second - a solo-made simulator",
@@ -3462,6 +3447,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5038252:1",
+      "url": "https://devforum.roblox.com/t/roblox-studio-editing-window-vanished/5038252",
+      "title": "Roblox Studio Editing Window vanished",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-18",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5024531:1",
       "url": "https://devforum.roblox.com/t/how-to-force-rthro-avatar-type-on-join/5024531",
       "title": "How to force Rthro avatar type on join?",
@@ -5186,6 +5184,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5038278:1",
+      "url": "https://devforum.roblox.com/t/physics-eap-not-disabling-properly/5038278",
+      "title": "Physics EAP not disabling properly",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-18",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5024002:1",
       "url": "https://devforum.roblox.com/t/add-genre-tag-filtering-for-audio-in-the-toolbox/5024002",
       "title": "Add Genre & Tag Filtering for Audio in the Toolbox",
@@ -5266,17 +5277,6 @@
       "key": "devforum:5024741:1",
       "url": "https://devforum.roblox.com/t/percentiles-bars-on-games-overview-not-being-accurate/5024741",
       "title": "Percentiles bars on game's overview not being accurate",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-09",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5024788:1",
-      "url": "https://devforum.roblox.com/t/stylerules-nested-two-or-more-folders-deep-are-not-registered-after-reopening-a-place/5024788",
-      "title": "StyleRules Nested Two or More Folders Deep Are Not Registered After Reopening a Place",
       "source": "roblox-devforum-latest",
       "published": "2026-12-09",
       "kind": "devforum",
@@ -7001,16 +7001,14 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
-      "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
-      "source": "automation",
-      "published": "2026-12-09",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
+      "key": "devforum:5038226:1",
+      "url": "https://devforum.roblox.com/t/guibutton-keeps-guistate-press-after-its-screengui-is-disabled-while-the-button-is-held/5038226",
+      "title": "GuiButton keeps GuiState = Press after its ScreenGui is disabled while the button is held",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-18",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
       "evidence": "UNVIEWED_METADATA"
     },
     {

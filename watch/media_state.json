@@ -1,8 +1,5 @@
 {
   "seen": [
-    "0a3f493e9b9733d3ae496dbf",
-    "991ca5a13440fa91ed5bcba0",
-    "4f2e76020bdfcc947a530cee",
     "a0b213887aab8b941f89c16f",
     "4f958cd1fba6290aa815793a",
     "696df10eaed7e445817bc802",
@@ -3999,7 +3996,10 @@
     "5c16afbcd921b267330e9087",
     "1022e9306a4cf8a015e1b42e",
     "c32e6c1fe13200787bff0316",
-    "3191dabb3064dfe460c4c59a"
+    "3191dabb3064dfe460c4c59a",
+    "fd3fe35180b1e75bf37f2633",
+    "2b3108ff8943847e1d2282f5",
+    "0cda518d006c39629e5fa435"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/incorrect-regional-pricing-after-redeeming-a-gift-card-from-another-region/5038063.rss",
       "id": "ffcabb5dfd0cc5848ca4a5a9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Physics EAP not disabling properly",
+      "url": "https://devforum.roblox.com/t/physics-eap-not-disabling-properly/5038278",
+      "published": "2026-12-18",
+      "excerpt": "My team enabled both the studio beta, and the beta in the workspace properties. We tested it for a bit and notice it broke a bunch of constraint related things, especially our custom vehicle kit (It flung the vehicle when you got into it). We decided it’d be best to disable it for now. However after",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/physics-eap-not-disabling-properly/5038278.rss",
+      "id": "fd3fe35180b1e75bf37f2633"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4486,6 +4498,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roblox Studio Editing Window vanished",
+      "url": "https://devforum.roblox.com/t/roblox-studio-editing-window-vanished/5038252",
+      "published": "2026-12-18",
+      "excerpt": "What do you want to achieve? I want to fix this issue and probably other people who had this problem find this post and have the solution. What is the issue? i noticed you can drag out the editing window and i made this on accident somehow it is gone now and i cant find it on my pc it is gone for ev",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-studio-editing-window-vanished/5038252.rss",
+      "id": "2b3108ff8943847e1d2282f5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[Plugin + Open-source library] Geode 0.8.0: data framework with ~0.7 s server hops, plus Loupe, a free Studio plugin for your saved data",
       "url": "https://devforum.roblox.com/t/plugin-open-source-library-geode-080-data-framework-with-07-s-server-hops-plus-loupe-a-free-studio-plugin-for-your-saved-data/5037939",
       "published": "2026-12-18",
@@ -4577,6 +4601,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/allow-custom-character-cleanup-when-a-player-leaves-the-game/5037319.rss",
       "id": "0f7d72fad077c56e94976ae6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "GuiButton keeps GuiState = Press after its ScreenGui is disabled while the button is held",
+      "url": "https://devforum.roblox.com/t/guibutton-keeps-guistate-press-after-its-screengui-is-disabled-while-the-button-is-held/5038226",
+      "published": "2026-12-18",
+      "excerpt": "gui_state_stuck_repro.rbxl (1.5 KB) A ScreenGui can be disabled while one of its buttons is held, in a frame after the press. The button then keeps GuiState = Press : after the mouse button is released; after the ScreenGui is enabled again. MouseButton1Up and Activated do not fire for that press. Mo",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/guibutton-keeps-guistate-press-after-its-screengui-is-disabled-while-the-button-is-held/5038226.rss",
+      "id": "0cda518d006c39629e5fa435"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11151,42 +11187,6 @@
       "creator": "",
       "publisher": "https://www.instagram.com",
       "id": "12ba7792911d3aeeaa96ea32"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Professional UI/UX Designer",
-      "url": "https://devforum.roblox.com/t/professional-uiux-designer/5025049",
-      "published": "2026-12-09",
-      "excerpt": "Hey, I’m Zai a senior UI/UX designer specializing in high-impact game interfaces engineered to elevate user experience and boost player retention. Great UI is more than just visual polish; it’s about intuitive navigation, immediate clarity, and keeping players immersed in your game loop. With extens",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/professional-uiux-designer/5025049.rss",
-      "id": "1296c45a2daccd2d49bf2d4d"
-    },
-    {
-      "source": "automation",
-      "label": "Google News indexed: Claude Code Roblox automation workflow game agent when:7d",
-      "category": "workflows",
-      "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
-      "published": "2026-12-09",
-      "excerpt": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code primetimer.com",
-      "creator": "",
-      "publisher": "https://www.primetimer.com",
-      "id": "1171e91a39247aa201936897"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "StyleRules Nested Two or More Folders Deep Are Not Registered After Reopening a Place",
-      "url": "https://devforum.roblox.com/t/stylerules-nested-two-or-more-folders-deep-are-not-registered-after-reopening-a-place/5024788",
-      "published": "2026-12-09",
-      "excerpt": "StyleRules nested two or more folders deep inside a StyleSheet are not registered in the StyleSheet’s rule registry after saving and reopening a place. I confirmed this by comparing the StyleSheet’s rule registry against the actual instances in the Explorer tree. In a freshly reopened session, I obs",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/stylerules-nested-two-or-more-folders-deep-are-not-registered-after-reopening-a-place/5024788.rss",
-      "id": "0d8201ab79255e98e6d5b321"
     }
   ]
 }
