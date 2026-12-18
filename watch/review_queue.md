@@ -6,7 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[\[Plugin + Free Tool\] Economy Lab — Balancing Roblox upgrade prices with 7,000 simulated players](https://devforum.roblox.com/t/plugin-free-tool-economy-lab-%E2%80%94-balancing-roblox-upgrade-prices-with-7000-simulated-players/5037597)** — Public text/page, video not confirmed
+- **[Your Pet Adventures - Share your Feedback!](https://devforum.roblox.com/t/your-pet-adventures-share-your-feedback/5038001)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 

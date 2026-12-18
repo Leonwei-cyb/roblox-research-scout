@@ -31,7 +31,7 @@ Records processed: 600; unique posts: 593; fully reviewed: 0.
 ## Economy And Income
 
 - [High minimized/idle CPU usage in Studio v750 - Built-in Lua UI windows re-render EVERY FRAME and React mutates 31 ImageRectOffsets/frame](https://devforum.roblox.com/t/high-minimizedidle-cpu-usage-in-studio-v750-built-in-lua-ui-windows-re-render-every-frame-and-react-mutates-31-imagerectoffsetsframe/5031104) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?](https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Your Pet Adventures - Share your Feedback!](https://devforum.roblox.com/t/your-pet-adventures-share-your-feedback/5038001) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Ui And Menus
 
@@ -51,11 +51,11 @@ Records processed: 600; unique posts: 593; fully reviewed: 0.
 ## Genres And Successful Loops
 
 - [Studio UI - UI renders past its bounds while Device Simulator shows the bounds for the ScreenInsets but also renders past them](https://devforum.roblox.com/t/studio-ui-ui-renders-past-its-bounds-while-device-simulator-shows-the-bounds-for-the-screeninsets-but-also-renders-past-them/5032723) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
-- [\[Feedback\] +1 Pogo Jump Every Second - a solo-made simulator](https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?](https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Player Feedback And Marketing
 
-- [Sunbrick Builders: a whole server builds one monument together. Reworked after forum feedback, what still feels off?](https://devforum.roblox.com/t/sunbrick-builders-a-whole-server-builds-one-monument-together-reworked-after-forum-feedback-what-still-feels-off/5022991) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [\[Feedback\] +1 Pogo Jump Every Second - a solo-made simulator](https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 - [Roblox Core UI (Topbar) intermittently missing on mobile devices](https://devforum.roblox.com/t/roblox-core-ui-topbar-intermittently-missing-on-mobile-devices/5027427) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Tools And Performance
