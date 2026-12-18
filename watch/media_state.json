@@ -1,9 +1,5 @@
 {
   "seen": [
-    "220793b95793f528eca2c969",
-    "2bb99db2537a33731e14fa3d",
-    "4fe8b508d67f9b1e8009eb8c",
-    "96ce5dfb4b834ab5365980eb",
     "ca6b65c139b74fda4dd81685",
     "476566dfe96267e855760051",
     "df1114cb4f2e14625855b896",
@@ -3999,7 +3995,11 @@
     "9fd86ecdde9a9bcd4b484f40",
     "a15e5f067dc6b54c645e6794",
     "88425e87b2e6ac8419a86dff",
-    "15cc7ccdc0b003ec68a2e056"
+    "15cc7ccdc0b003ec68a2e056",
+    "6365eb49c6f6442772c334fe",
+    "9c87509b5f4777390adf6417",
+    "939000339175b4ce0eb45860",
+    "42727debb4e3c03ef5848777"
   ],
   "items": [
     {
@@ -4090,6 +4090,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Editing scripts does not update script analysis in team create with drafts",
+      "url": "https://devforum.roblox.com/t/editing-scripts-does-not-update-script-analysis-in-team-create-with-drafts/5037637",
+      "published": "2026-12-18",
+      "excerpt": "Prerequisites: create empty place save to roblox enable drafts insert following two scripts enable script analysis i used ServerScriptService: Script --!strict const m = require(script.Parent.ModuleScript) local function f(t: m.T) print(t.name) end ModuleScript --!strict export type T = { name: stri",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/editing-scripts-does-not-update-script-analysis-in-team-create-with-drafts/5037637.rss",
+      "id": "9c87509b5f4777390adf6417"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "`asset:read` and `asset:write` missing from MCP permission",
       "url": "https://devforum.roblox.com/t/assetread-and-assetwrite-missing-from-mcp-permission/5037321",
       "published": "2026-12-18",
@@ -4097,6 +4109,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/assetread-and-assetwrite-missing-from-mcp-permission/5037321.rss",
       "id": "9b3926fe9fede0a0dc8d4ebf"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "First DevEx Cashout as a Corporation – What Should I Enter for First Name and Last Name?",
+      "url": "https://devforum.roblox.com/t/first-devex-cashout-as-a-corporation-%E2%80%93-what-should-i-enter-for-first-name-and-last-name/5037632",
+      "published": "2026-12-18",
+      "excerpt": "I’m preparing to submit my first DevEx cashout using a registered company rather than an individual tax profile. I’ve already completed the tax information setup on Roblox, selecting: Account Type: Corporation Company legal name and Foreign TIN (PAN) provided. However, before submitting my first Dev",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/first-devex-cashout-as-a-corporation-%E2%80%93-what-should-i-enter-for-first-name-and-last-name/5037632.rss",
+      "id": "939000339175b4ce0eb45860"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4145,6 +4169,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/preset-questions-with-yes-and-no-answer-system-would-this-be-allowed/5037184.rss",
       "id": "74ec646c59017145b0231fa1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experience-only free Limited UGC sold out in 3 minutes outside the experience, Marketplace setting re-enabled itself",
+      "url": "https://devforum.roblox.com/t/experience-only-free-limited-ugc-sold-out-in-3-minutes-outside-the-experience-marketplace-setting-re-enabled-itself/5037642",
+      "published": "2026-12-18",
+      "excerpt": "I’m a developer at Playoffnations Studio (group 34380024), the owner of the affected items. On December 16, 2026, our group published two free Limited UGC items: Santa Torito - Roblox Tie-Dye Torito - Roblox Setup: 100 units each, 1 per user, sale location “Experiences by place ID” set only to our e",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-only-free-limited-ugc-sold-out-in-3-minutes-outside-the-experience-marketplace-setting-re-enabled-itself/5037642.rss",
+      "id": "6365eb49c6f6442772c334fe"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11149,42 +11185,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/projectile-handler-decision-help/5023265.rss",
       "id": "a4c167f091e036e6b55e4a4c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feedback on Cyberpunk(ish) City",
-      "url": "https://devforum.roblox.com/t/feedback-on-cyberpunkish-city/5023862",
-      "published": "2026-12-08",
-      "excerpt": "Oh me oh my it has been over a year since I last posted about this as I have been quite busy with college and training for the nyc marathon. However, especially from the last posts, I took A LOT of the advice that I was given and pretty much started from scratch aside from a few buildings that I cou",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-on-cyberpunkish-city/5023862.rss",
-      "id": "a27dd01b7549ff53a12d9517"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "ROBLOX Paris Showcase",
-      "url": "https://devforum.roblox.com/t/roblox-paris-showcase/5023061",
-      "published": "2026-12-08",
-      "excerpt": "This is a showcase I’ve created entirely in Blender and imported into ROBLOX All of the 3d assets were made by me using real Parisian and Haussmannian architecture as a reference. The screenshots shown here are screenshots from ROBLOX with no 3rd party modifications such as photoshop, generative AI ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-paris-showcase/5023061.rss",
-      "id": "9f65984b1fe3ba3f21cffa42"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Camera Controls acting weird",
-      "url": "https://devforum.roblox.com/t/camera-controls-acting-weird/5023798",
-      "published": "2026-12-08",
-      "excerpt": "With the new camera controls: After updating studio, if I select an object and then press F to ‘zoom to’ my camera becomes insanely slow or insanely fast afterwards. Meaning I need to adjust my camera speed via alt + scroll EVERY TIME I use F to move my camera somewhere which is super frusterating. ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/camera-controls-acting-weird/5023798.rss",
-      "id": "9b84cded8091d0af1c721cf6"
     }
   ]
 }
