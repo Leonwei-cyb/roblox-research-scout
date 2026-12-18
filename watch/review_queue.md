@@ -6,7 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[I made a pet collecting game where you can transform ınto your pets feedback wanted](https://devforum.roblox.com/t/i-made-a-pet-collecting-game-where-you-can-transform-%C4%B1nto-your-pets-feedback-wanted/5034471)** — Public text/page, video not confirmed
+- **[\[Plugin + Free Tool\] Economy Lab — Balancing Roblox upgrade prices with 7,000 simulated players](https://devforum.roblox.com/t/plugin-free-tool-economy-lab-%E2%80%94-balancing-roblox-upgrade-prices-with-7000-simulated-players/5037597)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 
@@ -21,4 +21,4 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 ## Claude / automation / testing
 
 - **[\[Full Release\] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud](https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325)** — Public text/page, video not confirmed
-- **[Roblox studio core plugin scripts throws an error when i'm playtesting](https://devforum.roblox.com/t/roblox-studio-core-plugin-scripts-throws-an-error-when-im-playtesting/5036297)** — Public text/page, video not confirmed
+- **[\[Plugin + Free Tool\] Economy Lab — Balancing Roblox upgrade prices with 7,000 simulated players](https://devforum.roblox.com/t/plugin-free-tool-economy-lab-%E2%80%94-balancing-roblox-upgrade-prices-with-7000-simulated-players/5037597)** — Public text/page, video not confirmed

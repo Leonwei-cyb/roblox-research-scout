@@ -1,7 +1,5 @@
 {
   "seen": [
-    "14e3c89ffaba15a030750c68",
-    "3b7fef5f4050d93bb09e96de",
     "220793b95793f528eca2c969",
     "2bb99db2537a33731e14fa3d",
     "4fe8b508d67f9b1e8009eb8c",
@@ -3999,7 +3997,9 @@
     "79d63482acced24dd9b074f4",
     "558b1f129af4a175f07294dc",
     "9fd86ecdde9a9bcd4b484f40",
-    "a15e5f067dc6b54c645e6794"
+    "a15e5f067dc6b54c645e6794",
+    "88425e87b2e6ac8419a86dff",
+    "15cc7ccdc0b003ec68a2e056"
   ],
   "items": [
     {
@@ -4102,6 +4102,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "[Plugin + Free Tool] Economy Lab — Balancing Roblox upgrade prices with 7,000 simulated players",
+      "url": "https://devforum.roblox.com/t/plugin-free-tool-economy-lab-%E2%80%94-balancing-roblox-upgrade-prices-with-7000-simulated-players/5037597",
+      "published": "2026-12-18",
+      "excerpt": "Hi, I’m jakefiv5. I built Economy Lab because I wanted to know where players might get stuck before I spent a playtest watching them save for one upgrade. In my Orchard Clicker demo, the first juice press costs 3,000 apples and requires five pickers. I wanted players to get it within two minutes. Wo",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/plugin-free-tool-economy-lab-%E2%80%94-balancing-roblox-upgrade-prices-with-7000-simulated-players/5037597.rss",
+      "id": "88425e87b2e6ac8419a86dff"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "New Roblox Humanoid icon Overrides custom icons",
       "url": "https://devforum.roblox.com/t/new-roblox-humanoid-icon-overrides-custom-icons/5037436",
       "published": "2026-12-18",
@@ -4181,6 +4193,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/video-previews-repeatedly-rejected-despite-following-the-video-quality-guidelines/5037490.rss",
       "id": "1c8c31c2b5dea6af933f1619"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "I saw Avengers Doomday Movie it revived negative reviews from critics!",
+      "url": "https://devforum.roblox.com/t/i-saw-avengers-doomday-movie-it-revived-negative-reviews-from-critics/5037583",
+      "published": "2026-12-18",
+      "excerpt": "Before i woke up saw movie doomday it had Revived very critical reviews and rotten has 44 percentage The Doomday its not look it good It Had Too Many Superheroes and characters And Had It Messy Storyline And The Reviews not good i dont why had criticism and review and it had rotten 44 percent from b",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/i-saw-avengers-doomday-movie-it-revived-negative-reviews-from-critics/5037583.rss",
+      "id": "15cc7ccdc0b003ec68a2e056"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11161,30 +11185,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/camera-controls-acting-weird/5023798.rss",
       "id": "9b84cded8091d0af1c721cf6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Experience restricted to 16+ and moderation warning despite TextChatService compliance changes",
-      "url": "https://devforum.roblox.com/t/experience-restricted-to-16-and-moderation-warning-despite-textchatservice-compliance-changes/5023867",
-      "published": "2026-12-08",
-      "excerpt": "What do you want to achieve? We want to ensure that our experience, RCPD:FR , is fully compliant with Roblox’s TextChatService requirements, restore its previous age rating, and prevent further moderation actions against our group holder. What is the issue? Our group holder received an email from Ro",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/experience-restricted-to-16-and-moderation-warning-despite-textchatservice-compliance-changes/5023867.rss",
-      "id": "96d5ff33c0df98de689e8408"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Ro_Bin - pooling, caching and cleanup for Roblox, with benchmarks",
-      "url": "https://devforum.roblox.com/t/robin-pooling-caching-and-cleanup-for-roblox-with-benchmarks/5022630",
-      "published": "2026-12-08",
-      "excerpt": "Ro_Bin by saltiissm Find it on GitHub About Ro-Bin is a Resource management framework for Roblox. It manages everything your game creates, recycles, and throws away: instances, tables, buffers, computed results, connections, and threads. Ro-Bin has three jobs: Pooling: Recycle objects instead of con",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/robin-pooling-caching-and-cleanup-for-roblox-with-benchmarks/5022630.rss",
-      "id": "941380c0791935102e30b3e9"
     }
   ]
 }
