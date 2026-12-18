@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-18T11:19:13Z (local, partial)
+- Last run: 2026-12-18T13:24:21Z (schedule, partial)
 - Repos tracked: 384; adopt 0, needs-test 250, reject 134
 - Actionable backlog: 233
-- Feed health: deferred 4, ok 34
+- Feed health: deferred 6, ok 30
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,38 +35,5 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​02ee148, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [IAPro-Community/Orquestrador-Maestro](https://github.com/IAPro-Community/Orquestrador-Maestro/tree/840fce2ae72d5d78083e5ca30dfe90cf2037fbe9)
   - Pin IAPro-Community/Orquestrador-Maestro@​840fce2, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-
-## Changes this run
-
-- Issue updated: open-mercato/cezar #2933 Start now disappears when a queued task already has a transcript note
-- Issue updated: open-mercato/cezar #2226 Release line release/v0.20.x is red
-- Issue updated: open-mercato/cezar #2930 Release line release/v0.21.x is red
-- Issue updated: obra/superpowers #2815 Plan checkbox tracking not updated during task execution
-- New candidate: steipete/pi-mono (reject)
-- Issue updated: earendil-works/pi #12770 Disposing a session that shares a ModelRuntime breaks virtual models it re-registered \("extension ct
-- Issue updated: ComposioHQ/awesome-claude-skills #2592 Skill submission: aura-design \(Creative & Media\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2591 Skill submission: legal-platform \(Development & Code Tools\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2590 Skill submission: app-store-release \(Development & Code Tools\)
-- Issue updated: ComposioHQ/awesome-claude-skills #2589 Skill submission: Egbe Marketing Skills \(Business & Marketing\)
-- New candidate: OpenHands/OpenHands (reject)
-- New candidate: modelcontextprotocol/servers (reject)
-- New candidate: anthropics/claude-code (reject)
-- New candidate: openai/codex (reject)
-- New candidate: creosB/AI-Side-Panel-Extension (reject)
-- New candidate: Robbings/chatgpt-graph-navigator (reject)
-- New candidate: keyonzeng/prompt\_ark (reject)
-- New candidate: ollama/ollama (reject)
-- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
-- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
-- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
-- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
-- Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
-- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
-- Release: midasmatterhorn/artcraft-skills v1.0.6 to v3.3.0
-- Release: oil-oil/oil-ui v0.33.4 to v0.37.0
-- Issue updated: oil-oil/oil-ui #51 \[Oil UI Pro\] 明确要求三方向设计稿时，Codex 和 Gemini 都自行编写了对比页，未采用标准 Style Explorer
-- Issue updated: oil-oil/oil-ui #43 python PySide6 设计界面支持
-- Release: openartifactsai/open-artifacts v0.31.0 to v0.31.1
-- Issue updated: openartifactsai/open-artifacts #194 \[Bug\] Antigravity: multi-conversation MCP calls misbind to another workspace's session via shared PP
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
