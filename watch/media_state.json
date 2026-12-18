@@ -1,8 +1,5 @@
 {
   "seen": [
-    "da7044527857372de3d7d8ce",
-    "2509ade311b9660150b2653d",
-    "d6c4915c3184d3594eac6f85",
     "b123e579e7c0bf80bd132db1",
     "27367c45e33d8dcb6581396f",
     "f41dcbae85b9b8d700346704",
@@ -3999,7 +3996,10 @@
     "a920e57b1c799e68eea41b33",
     "e8dc38ed371107529e3a66cd",
     "49d73edadf930fdde0f940d6",
-    "b945e9bb93ff0a38a05a775e"
+    "b945e9bb93ff0a38a05a775e",
+    "9b3926fe9fede0a0dc8d4ebf",
+    "0f7d72fad077c56e94976ae6",
+    "e22bb7cfe90b039012444a19"
   ],
   "items": [
     {
@@ -4013,6 +4013,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/verified-badge-does-not-display-on-most-pages/5037275.rss",
       "id": "e8dc38ed371107529e3a66cd"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback on my game (4CAST)",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-game-4cast/5037308",
+      "published": "2026-12-18",
+      "excerpt": "Hi! I made a code-guessing game called 4CAST. Scan players to find clues Collect Bits and hack their 4-digit code Needs 2+ players And your age must be 16+ to play It’s still WIP, so you might find bugs. The map is still a temporary version. I’d love to hear if anything was confusing! Game link: 4CA",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-my-game-4cast/5037308.rss",
+      "id": "e22bb7cfe90b039012444a19"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "`asset:read` and `asset:write` missing from MCP permission",
+      "url": "https://devforum.roblox.com/t/assetread-and-assetwrite-missing-from-mcp-permission/5037321",
+      "published": "2026-12-18",
+      "excerpt": "At studio version 0.751.0.7511587, MCP skills list under “Assistant” is missing asset:read and asset:write . Instead, under “Publish and Manage Assets”, I see the list attached below only. Expected behavior I expect to see and turn on/off asset read and write permission for my MCP server under “Publ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/assetread-and-assetwrite-missing-from-mcp-permission/5037321.rss",
+      "id": "9b3926fe9fede0a0dc8d4ebf"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4037,6 +4061,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/blenders-preserve-volume-in-the-armeture-modifier-doesnt-work-in-roblox/5037261.rss",
       "id": "49d73edadf930fdde0f940d6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Allow custom character cleanup when a player leaves the game",
+      "url": "https://devforum.roblox.com/t/allow-custom-character-cleanup-when-a-player-leaves-the-game/5037319",
+      "published": "2026-12-18",
+      "excerpt": "As a Roblox developer, it is currently too hard (and soon going to be impossible) to allow custom handling for character deletion after a player leaves. In my game I’m trying to make it so after someone leaves, their character is left behind and goes through the normal resetting behavior before its ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/allow-custom-character-cleanup-when-a-player-leaves-the-game/5037319.rss",
+      "id": "0f7d72fad077c56e94976ae6"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11148,42 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/experience-stuck-at-16-after-being-brought-back/5023494.rss",
       "id": "67f5de19b33292f971e9410c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Is support@roblox.com still monitored?",
-      "url": "https://devforum.roblox.com/t/is-supportrobloxcom-still-monitored/5023215",
-      "published": "2026-12-08",
-      "excerpt": "Hello, I noticed that Roblox’s Terms of Use Europe mention “ support@roblox.com ” as a contact email address related refund request. However, I’m unsure whether this email address is still actively monitored, as I haven’t received a response after contacting it. Could someone clarify whether this ad",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/is-supportrobloxcom-still-monitored/5023215.rss",
-      "id": "6780ebb050a34a73996db817"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Games on Roblox no longer show any recommendations",
-      "url": "https://devforum.roblox.com/t/games-on-roblox-no-longer-show-any-recommendations/5023030",
-      "published": "2026-12-08",
-      "excerpt": "On every single Roblox game details page that I have been on for the past few days, no game recommendations at the bottom (“People Also Join” section) show up any more. Additionally, the API listed in the Creator Hub Documentation for game recommendations always returns an empty array, which doesn’t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/games-on-roblox-no-longer-show-any-recommendations/5023030.rss",
-      "id": "672bf9e0bae94d13ca546f46"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Does anyone know how Voxel Terrain's Terrain:Autowedge() worked?",
-      "url": "https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574",
-      "published": "2026-12-08",
-      "excerpt": "I’m working on an implementation of voxel terrain via editable meshes and I’ve finished the important stuff but I can’t find anything on what script was used to determine the shape of the voxel. Here’s my function so far: local function DetermineShapeFunc(x, y, z) local WorldPosition = RegionMin + V",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574.rss",
-      "id": "64ae7f924d582f294238c702"
     }
   ]
 }

@@ -654,6 +654,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5037319:1",
+      "url": "https://devforum.roblox.com/t/allow-custom-character-cleanup-when-a-player-leaves-the-game/5037319",
+      "title": "Allow custom character cleanup when a player leaves the game",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-18",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "player feedback and marketing"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5025072:1",
       "url": "https://devforum.roblox.com/t/studio-beta-uiblur/5025072",
       "title": "[Studio Beta] UIBlur",
@@ -857,20 +871,6 @@
         "first-session and mobile"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5022574:1",
-      "url": "https://devforum.roblox.com/t/does-anyone-know-how-voxel-terrains-terrainautowedge-worked/5022574",
-      "title": "Does anyone know how Voxel Terrain's Terrain:Autowedge() worked?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design",
-        "tools and performance"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3423,6 +3423,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5037308:1",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-game-4cast/5037308",
+      "title": "Feedback on my game (4CAST)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-18",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5023240:1",
       "url": "https://devforum.roblox.com/t/include-14-from-your-first-header-to-nested-macro-calls/5023240",
       "title": "#Include 1.4 from your first header to nested macro calls",
@@ -4105,19 +4118,6 @@
       "key": "devforum:5023155:1",
       "url": "https://devforum.roblox.com/t/our-game-reached-the-top-40-on-roblox-and-was-taken-down-how-do-we-get-it-back-up/5023155",
       "title": "Our game reached the Top 40 on Roblox and was taken down. How do we get it back up?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5023215:1",
-      "url": "https://devforum.roblox.com/t/is-supportrobloxcom-still-monitored/5023215",
-      "title": "Is support@roblox.com still monitored?",
       "source": "roblox-devforum-latest",
       "published": "2026-12-08",
       "kind": "devforum",
@@ -5207,6 +5207,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5037321:1",
+      "url": "https://devforum.roblox.com/t/assetread-and-assetwrite-missing-from-mcp-permission/5037321",
+      "title": "`asset:read` and `asset:write` missing from MCP permission",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-18",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5022630:1",
       "url": "https://devforum.roblox.com/t/robin-pooling-caching-and-cleanup-for-roblox-with-benchmarks/5022630",
       "title": "Ro_Bin - pooling, caching and cleanup for Roblox, with benchmarks",
@@ -5243,17 +5256,6 @@
       "key": "devforum:5022985:1",
       "url": "https://devforum.roblox.com/t/why-do-we-have-to-manually-rate-limit-text-filtering/5022985",
       "title": "Why do we have to manually rate-limit text filtering?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5023030:1",
-      "url": "https://devforum.roblox.com/t/games-on-roblox-no-longer-show-any-recommendations/5023030",
-      "title": "Games on Roblox no longer show any recommendations",
       "source": "roblox-devforum-latest",
       "published": "2026-12-08",
       "kind": "devforum",
