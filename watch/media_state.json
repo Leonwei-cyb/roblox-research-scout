@@ -1,10 +1,5 @@
 {
   "seen": [
-    "81c1d4480c38b7e0a369e23b",
-    "35fc80b630cdaed9faa3c82c",
-    "d4cbe042e9c7c575a2ad02ec",
-    "e5c072cb1b90fbd23e76f6e5",
-    "7b506c369b0ef27e18b8b983",
     "9fb51167c79fa57427f0ec02",
     "e9f3a8d4111a890bd17dbb50",
     "75a0c43860eb75f1950b7a56",
@@ -3999,7 +3994,12 @@
     "e5395dc4c336560258fcdb46",
     "86f430f277b133e7207ad0c6",
     "28c7adbc795dc2f8e42c53c3",
-    "3219bac8e904ab9ac3e03e69"
+    "3219bac8e904ab9ac3e03e69",
+    "f56037d0a1c4a5c65a01eb61",
+    "cbdbe31cca44bbb4ba4338c9",
+    "3e2b3d5d39a0a7adc340b4c2",
+    "db0a88c906763fc6f89b6ab9",
+    "21b48d3f7120ee69b31cf961"
   ],
   "items": [
     {
@@ -4037,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/network-simulation-animation-jitter-bug/5036604.rss",
       "id": "f58110f468b879c03bce5846"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "AI Moderation False Flag for \"Sexual Content\" on a Roleplay Game, Appeal Denied With No Explanation",
+      "url": "https://devforum.roblox.com/t/ai-moderation-false-flag-for-sexual-content-on-a-roleplay-game-appeal-denied-with-no-explanation/5037089",
+      "published": "2026-12-17",
+      "excerpt": "Hey everyone, My game was flagged for “Sexual Content” and I’m posting because the appeal process has given me nothing to work with. I got no evidence and no explanation of what was flagged, and the appeal was denied anyway. The game Kingdom Tales is a fantasy roleplay game. Players make characters,",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ai-moderation-false-flag-for-sexual-content-on-a-roleplay-game-appeal-denied-with-no-explanation/5037089.rss",
+      "id": "f56037d0a1c4a5c65a01eb61"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4093,7 +4105,7 @@
       "title": "Questionnaire Stuck 16+ pending",
       "url": "https://devforum.roblox.com/t/questionnaire-stuck-16-pending/5036992",
       "published": "2026-12-17",
-      "excerpt": "Hello, The game meets all the requirements to be all ages and has been stuck on 48 hour pending. Page URL: https://www.roblox.com/games/7422332971/Middle-School 1 post - 1 participant Read full topic",
+      "excerpt": "Hello, The game meets all the requirements to be all ages and has been stuck on 48 hour pending. Page URL: https://www.roblox.com/games/7422332971/Middle-School 2 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/questionnaire-stuck-16-pending/5036992.rss",
       "id": "e5395dc4c336560258fcdb46"
@@ -4169,6 +4181,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/community-locked-since-dec-2-with-no-violation-listed-how-can-i-get-it-reviewed/5036469.rss",
       "id": "d166b4fa6fb92a0241081dba"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "SerializationService:SerializeValue fails in Open Cloud Luau Execution Sessions",
+      "url": "https://devforum.roblox.com/t/serializationserviceserializevalue-fails-in-open-cloud-luau-execution-sessions/5037082",
+      "published": "2026-12-17",
+      "excerpt": "SerializationService:SerializeValue() appears to fail when called within an Open Cloud Luau Execution Session, despite functioning correctly in Roblox Studio on the same engine version ( 0.751.0.7511587 ). While benchmarking the newly released serialization API, I encountered consistent failures acr",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/serializationserviceserializevalue-fails-in-open-cloud-luau-execution-sessions/5037082.rss",
+      "id": "cbdbe31cca44bbb4ba4338c9"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4486,6 +4510,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Add an option to disable the \"I trust this code\" command bar prompt",
+      "url": "https://devforum.roblox.com/t/add-an-option-to-disable-the-i-trust-this-code-command-bar-prompt/5037054",
+      "published": "2026-12-17",
+      "excerpt": "As a Roblox developer who is an adult and has been using Roblox for over 15 years, I do not need to be warned against copying code from strangers and running it. I understand that some people do need to be warned so I appreciate the prompt and understand why it exists, but I do not need it. The inci",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/add-an-option-to-disable-the-i-trust-this-code-command-bar-prompt/5037054.rss",
+      "id": "3e2b3d5d39a0a7adc340b4c2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Island Cleaner -- The Story of Kai --",
       "url": "https://devforum.roblox.com/t/island-cleaner-the-story-of-kai/5036133",
       "published": "2026-12-17",
@@ -4565,6 +4601,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/not-connecting-to-localhost/5036125.rss",
       "id": "23726bdd541dfb294502c5cf"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "I leaked The krampus Castle in Steal An Egg #roblox #stealanegg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBReFFhcW1kWjZibm5tOXkwYVA3eUZpcTg2SE45dm56WWh4c1JuUGxUQjJLV2Ftd1gyY1pfV2dkOS1DQ0s5c0tXV1A0ZE1KNlowVHh2dUJ3?oc=5",
+      "published": "2026-12-17",
+      "excerpt": "I leaked The krampus Castle in Steal An Egg #roblox #stealanegg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "21b48d3f7120ee69b31cf961"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4684,6 +4732,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/nesquicks-fast-optimized-nes-emulator-with-real-apu-emulation/5034707.rss",
       "id": "dcec1a4685e4fe2812842a07"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "BEN HELPED BACON IN DISGUISE🥹🥚 #stealaneggroblox #stealanegg #roblox - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIWTNlMTd0S0UzMS14ZHV3bzl3OFJLLW1leEJqM2JZaC1sMEtYRlV5bnRVSG8tSG9mMUJ5MDdETVpLNWRUVHFkTWxwY0dST2EyRUtpaFRn?oc=5",
+      "published": "2026-12-16",
+      "excerpt": "BEN HELPED BACON IN DISGUISE🥹🥚 #stealaneggroblox #stealanegg #roblox Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "db0a88c906763fc6f89b6ab9"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11124,66 +11184,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/r6-custom-animations-are-not-playing/5023926.rss",
       "id": "5a82b0d1d0e43fc30d8bf50c"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Yoo guys today with ben and sammy in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85TjRjSmZWdE1QTkliNm1pZzNHVlZYMFl6TVlxQUt2NjMzQ0pRZnl0RTFSNk9lb0RJZURlRmpPZ3BnNS1WMlc2REd0RmRRcndSNjFTUkd3?oc=5",
-      "published": "2026-12-08",
-      "excerpt": "Yoo guys today with ben and sammy in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "5a0251a557f9697be030b280"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Save as Local Plugin always fails with garbled \"Failed to save plugin to directory\" error",
-      "url": "https://devforum.roblox.com/t/save-as-local-plugin-always-fails-with-garbled-failed-to-save-plugin-to-directory-error/5023005",
-      "published": "2026-12-08",
-      "excerpt": "Right-clicking any instance and choosing Save as Local Plugin always shows the error “Failed to save plugin to directory”, followed by unreadable characters instead of a real error message. No plugin file is created. This also happens when exporting as .rbxm, and it has not worked for me since aroun",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/save-as-local-plugin-always-fails-with-garbled-failed-to-save-plugin-to-directory-error/5023005.rss",
-      "id": "58436f1d41011a96e54741af"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Server Management Tab Has Vanished",
-      "url": "https://devforum.roblox.com/t/server-management-tab-has-vanished/5022823",
-      "published": "2026-12-08",
-      "excerpt": "I can’t see the “Server Management” tab in the create hub anymore. This means I can’t restart my servers for updates or check for errors This happens on all browsers and devices for me Is this a bug or am I just missing something Page URL: < create.roblox.com > 3 posts - 2 participants Read full top",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/server-management-tab-has-vanished/5022823.rss",
-      "id": "57a34b404c7b69201272bc85"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Asset Manager uploads not appearing + general search issues",
-      "url": "https://devforum.roblox.com/t/asset-manager-uploads-not-appearing-general-search-issues/5023566",
-      "published": "2026-12-08",
-      "excerpt": "Here are some examples of the bugs I’ve been facing as of late with the Asset Manager. 1.) Uploading an animation can sometimes take a few minutes or longer to appear. I just uploaded “s39_workout_curls” and “s39_workout_squats” to my group Flashstorm about 30 minutes ago. Searching either name in t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/asset-manager-uploads-not-appearing-general-search-issues/5023566.rss",
-      "id": "5614c7783e1fd41f7d2d78c1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Massive bot armys hurting visibility for organic grown games",
-      "url": "https://devforum.roblox.com/t/massive-bot-armys-hurting-visibility-for-organic-grown-games/5022706",
-      "published": "2026-12-08",
-      "excerpt": "YOU GUYS NEED A SOLUTION I HIGHLY recommend you introduce “ Qualified CCU ” or “ Real CCU ” or “ Genuine CCU ” and stop showing bots at all in the CCU numbers. I think this would help a lot. STOP rewarding devs for botting their games. STOP giving them visibility. STOP Giving them engagement data ba",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/massive-bot-armys-hurting-visibility-for-organic-grown-games/5022706.rss",
-      "id": "5194131ab3af106dc80d8f7c"
     }
   ]
 }

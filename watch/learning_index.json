@@ -1517,35 +1517,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5022823:1",
-      "url": "https://devforum.roblox.com/t/server-management-tab-has-vanished/5022823",
-      "title": "Server Management Tab Has Vanished",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5022895:1",
       "url": "https://devforum.roblox.com/t/studio-fps-cap-decreases-as-panels-are-opened/5022895",
       "title": "Studio FPS Cap Decreases as Panels are Opened",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5023005:1",
-      "url": "https://devforum.roblox.com/t/save-as-local-plugin-always-fails-with-garbled-failed-to-save-plugin-to-directory-error/5023005",
-      "title": "Save as Local Plugin always fails with garbled \"Failed to save plugin to directory\" error",
       "source": "roblox-devforum-latest",
       "published": "2026-12-08",
       "kind": "devforum",
@@ -3462,6 +3436,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5037082:1",
+      "url": "https://devforum.roblox.com/t/serializationserviceserializevalue-fails-in-open-cloud-luau-execution-sessions/5037082",
+      "title": "SerializationService:SerializeValue fails in Open Cloud Luau Execution Sessions",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5023240:1",
       "url": "https://devforum.roblox.com/t/include-14-from-your-first-header-to-nested-macro-calls/5023240",
       "title": "#Include 1.4 from your first header to nested macro calls",
@@ -4174,19 +4161,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5023566:1",
-      "url": "https://devforum.roblox.com/t/asset-manager-uploads-not-appearing-general-search-issues/5023566",
-      "title": "Asset Manager uploads not appearing + general search issues",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -5232,20 +5206,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5022630:1",
-      "url": "https://devforum.roblox.com/t/robin-pooling-caching-and-cleanup-for-roblox-with-benchmarks/5022630",
-      "title": "Ro_Bin - pooling, caching and cleanup for Roblox, with benchmarks",
+      "key": "devforum:5037089:1",
+      "url": "https://devforum.roblox.com/t/ai-moderation-false-flag-for-sexual-content-on-a-roleplay-game-appeal-denied-with-no-explanation/5037089",
+      "title": "AI Moderation False Flag for \"Sexual Content\" on a Roleplay Game, Appeal Denied With No Explanation",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-08",
+      "published": "2026-12-17",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5022706:1",
-      "url": "https://devforum.roblox.com/t/massive-bot-armys-hurting-visibility-for-organic-grown-games/5022706",
-      "title": "Massive bot armys hurting visibility for organic grown games",
+      "key": "devforum:5022630:1",
+      "url": "https://devforum.roblox.com/t/robin-pooling-caching-and-cleanup-for-roblox-with-benchmarks/5022630",
+      "title": "Ro_Bin - pooling, caching and cleanup for Roblox, with benchmarks",
       "source": "roblox-devforum-latest",
       "published": "2026-12-08",
       "kind": "devforum",
@@ -7036,6 +7012,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5037054:1",
+      "url": "https://devforum.roblox.com/t/add-an-option-to-disable-the-i-trust-this-code-command-bar-prompt/5037054",
+      "title": "Add an option to disable the \"I trust this code\" command bar prompt",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-17",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOamRYeUVod19HV0xnR3JHOTQtUjB3dENUQmtLUWJoX2xTX0ZyRnlyZG5WNmFVYllzOXZrRHdBY1VMeS05V2VhWUtTZm5KdlJyR09rM3UyYWMwLVZOV1lkNF8xdnBRZnR4MEVXMXR1Z0VQQ0Ywb245YzBGZDZtdWVSM1BCNjc4MVpHTWtoSXFJVHBwQk41X1Y1VlBrRHlkNUl2NXAtMUg3bnFGWUwzSmFick9BcWVSX0RqM1R5RnRXQ3p6OHFhdW12eThYcmx1a29WWGJGYmFBWTFqNWJMdW9zVm9McUhvanBlTXZN?oc=",
       "title": "Viral video shows xQc playing his first AI-built Roblox game featuring a massive GTA-inspired city created with Claude Code - primetimer.com",
@@ -7227,19 +7214,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE85TjRjSmZWdE1QTkliNm1pZzNHVlZYMFl6TVlxQUt2NjMzQ0pRZnl0RTFSNk9lb0RJZURlRmpPZ3BnNS1WMlc2REd0RmRRcndSNjFTUkd3",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85TjRjSmZWdE1QTkliNm1pZzNHVlZYMFl6TVlxQUt2NjMzQ0pRZnl0RTFSNk9lb0RJZURlRmpPZ3BnNS1WMlc2REd0RmRRcndSNjFTUkd3?oc=5",
-      "title": "Yoo guys today with ben and sammy in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-08",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE8zUXFSQmEycG5jbDVVUnpOWkpyUm9BOHNnbEhpU25LU3JoaXZ3TUpoTU9lZkNqa242bDNiVEF1SE5iRU45WGRtakN3LVhvY21QRzVvMjlB",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zUXFSQmEycG5jbDVVUnpOWkpyUm9BOHNnbEhpU25LU3JoaXZ3TUpoTU9lZkNqa242bDNiVEF1SE5iRU45WGRtakN3LVhvY21QRzVvMjlB?oc=5",
       "title": "Christmas World in Steal an Egg❄️🎄🌲 #roblox #robloxfyp #reel - Instagram",
@@ -7395,6 +7369,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBIWTNlMTd0S0UzMS14ZHV3bzl3OFJLLW1leEJqM2JZaC1sMEtYRlV5bnRVSG8tSG9mMUJ5MDdETVpLNWRUVHFkTWxwY0dST2EyRUtpaFRn",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIWTNlMTd0S0UzMS14ZHV3bzl3OFJLLW1leEJqM2JZaC1sMEtYRlV5bnRVSG8tSG9mMUJ5MDdETVpLNWRUVHFkTWxwY0dST2EyRUtpaFRn?oc=5",
+      "title": "BEN HELPED BACON IN DISGUISE🥹🥚 #stealaneggroblox #stealanegg #roblox - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-16",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBKd0dvOW5lREh1TmRXYnV5QlRDVmV5a1ZGRktZa25ya0YxUHJOVlc4MHVUUW8yR204X3FiNFBNSzdhTkNZQzR5RUxYQk9mZzRrRnpOUnd3",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKd0dvOW5lREh1TmRXYnV5QlRDVmV5a1ZGRktZa25ya0YxUHJOVlc4MHVUUW8yR204X3FiNFBNSzdhTkNZQzR5RUxYQk9mZzRrRnpOUnd3?oc=5",
       "title": "How to Make Roblox Game Thumbnails With AI (Free Skill) - YouTube",
@@ -7413,6 +7398,19 @@
       "published": "2026-12-11",
       "kind": "index-only",
       "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBReFFhcW1kWjZibm5tOXkwYVA3eUZpcTg2SE45dm56WWh4c1JuUGxUQjJLV2Ftd1gyY1pfV2dkOS1DQ0s5c0tXV1A0ZE1KNlowVHh2dUJ3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBReFFhcW1kWjZibm5tOXkwYVA3eUZpcTg2SE45dm56WWh4c1JuUGxUQjJLV2Ftd1gyY1pfV2dkOS1DQ0s5c0tXV1A0ZE1KNlowVHh2dUJ3?oc=5",
+      "title": "I leaked The krampus Castle in Steal An Egg #roblox #stealanegg - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-17",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

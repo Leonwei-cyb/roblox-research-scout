@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "4b56327a5e07b406235e0062b67c9d20dd0e5269",
-      "head_subject": "Reset the endless-mode state after a failed load-more request (#9816)",
+      "head": "3bb93fcfcc0f39a2d777d3d47145529865780d66",
+      "head_subject": "Changelog: Alpine PHP 8.5.14",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "c1620c866d3cc4c4e7d695d6125f55baa620afd8",
+      "head": "dc2e70de4650595249c843864e907b77c6a63682",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.352",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "b3273fd69038a869b0338618a767e3ab3f3eb001",
-      "head_subject": "fix: follow-ups from the saved webhooks review (#235) (#236)",
+      "head": "d689bc7251c2998f091701215b8f4cfa6cab1bef",
+      "head_subject": "refactor: whole-watch edit in one scope; serializers, views and urls as packages (#237)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "2c71c15f6d14a8e7ad84f670b1f5699b05bfe0cd",
-      "head_subject": "docs: document openai audio endpoints in openapi (#20390)",
+      "head": "51c2b71db54538a2d806e826d1e0b33c9caee93a",
+      "head_subject": "mlxrunner: Qwen4 and 3.8 flash next MXFP8 projection, connection and shared expert kernels (#20339)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.23",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",

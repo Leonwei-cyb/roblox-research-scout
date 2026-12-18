@@ -5,22 +5,21 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[Best Claude Skills for Roblox Studio (Top 10) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqNmJJMXNLNkVwSlFoZ3JZck95eGY2QlVnVjNOZTJPT0hWNU45a081WFY0YnR1NE5wZWdrZGlWa3JDSXBqYTRIczFNSVVaQVltbFV4ZjVB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-15
-  - Feed excerpt: Best Claude Skills for Roblox Studio (Top 10) YouTube
-
 ## Roblox Creator / Steal An Egg
 
-- **[steal an egg #stealanegg #roblox #robloxgames - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iM2E3MmRzUGRURy1jWFp4cURlVTY5S3d0Q2tBb0ZSN3h6SDltbDFoNXUtNVUzazh4ODUtdzUyV1RDcmhhUUx4RTNOYXhSd3F5Qm9DLTNB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-17
-  - Feed excerpt: steal an egg #stealanegg #roblox #robloxgames Instagram
+- **[BEN HELPED BACON IN DISGUISE🥹🥚 #stealaneggroblox #stealanegg #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIWTNlMTd0S0UzMS14ZHV3bzl3OFJLLW1leEJqM2JZaC1sMEtYRlV5bnRVSG8tSG9mMUJ5MDdETVpLNWRUVHFkTWxwY0dST2EyRUtpaFRn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-16
+  - Feed excerpt: BEN HELPED BACON IN DISGUISE🥹🥚 #stealaneggroblox #stealanegg #roblox Instagram
+- **[I leaked The krampus Castle in Steal An Egg #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBReFFhcW1kWjZibm5tOXkwYVA3eUZpcTg2SE45dm56WWh4c1JuUGxUQjJLV2Ftd1gyY1pfV2dkOS1DQ0s5c0tXV1A0ZE1KNlowVHh2dUJ3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-17
+  - Feed excerpt: I leaked The krampus Castle in Steal An Egg #roblox #stealanegg Instagram
 
 ## Roblox Updates
 
-- **[Cant reset 2FA due to it needing a 2 factor authentication code and i lost my phone](https://devforum.roblox.com/t/cant-reset-2fa-due-to-it-needing-a-2-factor-authentication-code-and-i-lost-my-phone/5036974)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: Hi, I’m having a problem right now: I cant transfer my 2fa app to my new phone after losing my old one, Roblox’s AI keeps giving the same answer “Reset your account” which itself needs a 2fa code to finish, which i obviously cant provide I’
-- **[Questionnaire Stuck 16+ pending](https://devforum.roblox.com/t/questionnaire-stuck-16-pending/5036992)** · Roblox Developer Forum latest · 2026-12-17
-  - Feed excerpt: Hello, The game meets all the requirements to be all ages and has been stuck on 48 hour pending. Page URL: https://www.roblox.com/games/7422332971/Middle-School 1 post - 1 participant Read full topic
+- **[SerializationService:SerializeValue fails in Open Cloud Luau Execution Sessions](https://devforum.roblox.com/t/serializationserviceserializevalue-fails-in-open-cloud-luau-execution-sessions/5037082)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: SerializationService:SerializeValue() appears to fail when called within an Open Cloud Luau Execution Session, despite functioning correctly in Roblox Studio on the same engine version ( 0.751.0.7511587 ). While benchmarking the newly relea
+- **[AI Moderation False Flag for "Sexual Content" on a Roleplay Game, Appeal Denied With No Explanation](https://devforum.roblox.com/t/ai-moderation-false-flag-for-sexual-content-on-a-roleplay-game-appeal-denied-with-no-explanation/5037089)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: Hey everyone, My game was flagged for “Sexual Content” and I’m posting because the appeal process has given me nothing to work with. I got no evidence and no explanation of what was flagged, and the appeal was denied anyway. The game Kingdo
+- **[Add an option to disable the "I trust this code" command bar prompt](https://devforum.roblox.com/t/add-an-option-to-disable-the-i-trust-this-code-command-bar-prompt/5037054)** · Roblox Developer Forum latest · 2026-12-17
+  - Feed excerpt: As a Roblox developer who is an adult and has been using Roblox for over 15 years, I do not need to be warned against copying code from strangers and running it. I understand that some people do need to be warned so I appreciate the prompt 
 
 ---
 
