@@ -1,11 +1,5 @@
 {
   "seen": [
-    "2a37e3bc333b4119b977e43a",
-    "0714d39c02763e32ba1e1fa1",
-    "e63604ad1c2596311fb93e53",
-    "806d7d5694bb9c2db56e7f2e",
-    "6ed199d0e87c9f592fbb94d3",
-    "22de51cfa4f149f38dbcc81b",
     "4f6ff0b6eef6ebbe46e9a097",
     "bcdc7d777a733985aef32361",
     "018640430fa1fd7cf052d8fa",
@@ -3999,7 +3993,13 @@
     "60ff32f6e37b2fbcdb0eeec5",
     "fe359bd0c0745d210b4241f3",
     "37992676c8c9483c56d5abc1",
-    "a258750d72597980996bd130"
+    "a258750d72597980996bd130",
+    "73e124a622137c22fe5c6403",
+    "c0dbae5c24fe09c7f361c027",
+    "ea225de01dca7e0862750bcd",
+    "50154093096441158f7c6a14",
+    "c29c1fe603ff27bd90243a49",
+    "5114f186891a731144a211ec"
   ],
   "items": [
     {
@@ -4049,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/hiring-road-builder-builder-position-available/5037409.rss",
       "id": "f005e4f6bebf7b844f3882f9"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "Weekly Recap: December 14 – 18, 2026",
+      "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
+      "published": "2026-12-18",
+      "excerpt": "Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longer plays, to help you playtest new games with players who stay longer. Check the f",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569.rss",
+      "id": "ea225de01dca7e0862750bcd"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4145,6 +4157,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-mcp-cant-upload-assets-to-a-group-even-with-assetwrite-allowed/5038104.rss",
       "id": "c32e6c1fe13200787bff0316"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Gleam-luau: write Roblox games in Gleam, a typed option besides TypeScript",
+      "url": "https://devforum.roblox.com/t/gleam-luau-write-roblox-games-in-gleam-a-typed-option-besides-typescript/5038532",
+      "published": "2026-12-18",
+      "excerpt": "Hi everyone. I built gleam-luau , a compiler from Gleam to Luau. If you use Roblox TypeScript, you know the exact flow. I tried to make it as familiar as possible..Even if you haven’t used Roblox TypeScript, I believe you might want to try this out. GitHub: GitHub - CheckPickerUpper/gleam-luau: Glea",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/gleam-luau-write-roblox-games-in-gleam-a-typed-option-besides-typescript/5038532.rss",
+      "id": "c29c1fe603ff27bd90243a49"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Does HttpService support IPv6 destinations? Getting HTTP 503 (Squid error) on live servers",
+      "url": "https://devforum.roblox.com/t/does-httpservice-support-ipv6-destinations-getting-http-503-squid-error-on-live-servers/5038573",
+      "published": "2026-12-18",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/does-httpservice-support-ipv6-destinations-getting-http-503-squid-error-on-live-servers/5038573.rss",
+      "id": "c0dbae5c24fe09c7f361c027"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4378,6 +4414,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Does HttpService support IPv6 destinations? Getting HTTP 503 (Squid error) on live servers",
+      "url": "https://devforum.roblox.com/t/does-httpservice-support-ipv6-destinations-getting-http-503-squid-error-on-live-servers/5038576",
+      "published": "2026-12-18",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/does-httpservice-support-ipv6-destinations-getting-http-503-squid-error-on-live-servers/5038576.rss",
+      "id": "73e124a622137c22fe5c6403"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Script analysis is broken in team create with drafts",
       "url": "https://devforum.roblox.com/t/script-analysis-is-broken-in-team-create-with-drafts/5037637",
       "published": "2026-12-18",
@@ -4469,6 +4517,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/server-authority-a-uibutton-inputbinding-in-an-inputcontext-under-the-player-drops-clicks-pressed-and-released-within-one-frame/5038192.rss",
       "id": "53ca620fe0219d6fb664c297"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "😱🥶 JUMP 67 VS HUGE GUARDS EGG! #stealaneggroblox #stealanegg #roblox - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VR0JTTmoydUx0UmxETkk0R2pOM0Z3cEhVVmd3amdCYkhPR3IzcjByZldIOEl5bGpKay03MlZGOG9ySTBDX1B0a2lFazJJa0xuYmNOQXF3?oc=5",
+      "published": "2026-12-18",
+      "excerpt": "😱🥶 JUMP 67 VS HUGE GUARDS EGG! #stealaneggroblox #stealanegg #roblox Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "5114f186891a731144a211ec"
+    },
+    {
+      "source": "roblox-devforum-updates",
+      "label": "Roblox updates category (availability may vary)",
+      "category": "roblox_updates",
+      "title": "[Early Access Program] Headless Roblox Studio MCP",
+      "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
+      "published": "2026-12-18",
+      "excerpt": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep working without interruption. This is a very early preview, so you may run into issues",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555.rss",
+      "id": "50154093096441158f7c6a14"
     },
     {
       "source": "roblox-devforum-latest",
@@ -6130,7 +6202,7 @@
       "title": "Flag Editor Now Available in Studio",
       "url": "https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650",
       "published": "2026-12-16",
-      "excerpt": "Key Takeaways You can now use Roblox’s newly redesigned, formerly internal Flag Editor plugin directly inside Studio. Easily toggle and inspect Fast Flags to troubleshoot bugs and test engine behavior without manually editing configuration files. In Studio, go to File > Studio Settings and check Ena",
+      "excerpt": "Key Takeaways You can now use Roblox’s newly redesigned, formerly internal Flag Editor plugin directly inside Studio. Easily toggle and inspect Fast Flags without manually editing configuration files. In Studio, go to File > Studio Settings and check Enable Flag Editor to enable use of the Flag Edit",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650.rss",
       "id": "03b7e8bcd97ebf9f387e0639"
@@ -11115,78 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/rate-and-playtest-my-game/5025013.rss",
       "id": "5537da70dd3d0ef2125d0741"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Final review in progress for several days instead of the 48 hours stated — Game is forced to be restricted to 16+",
-      "url": "https://devforum.roblox.com/t/final-review-in-progress-for-several-days-instead-of-the-48-hours-stated-%E2%80%94-game-is-forced-to-be-restricted-to-16/5023992",
-      "published": "2026-12-09",
-      "excerpt": "Hello, It has come to my attention that after waiting several days, the experience Ragdoll an Avatar has not been unlocked for players under 16. Before this, the game went through many rejections because of the maturity label but now that it’s been properly assigned, it’s been stuck on age 16+ playe",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/final-review-in-progress-for-several-days-instead-of-the-48-hours-stated-%E2%80%94-game-is-forced-to-be-restricted-to-16/5023992.rss",
-      "id": "50fb5b061c61f06c8bc8b8db"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Player Counter Not Having Any Debounce",
-      "url": "https://devforum.roblox.com/t/player-counter-not-having-any-debounce/5025195",
-      "published": "2026-12-09",
-      "excerpt": "So I’m working on a boss fight for my game, I want to add something to the fight that is dependent on the amount of players currently present within the fight. I have this giant brick that tags every player inside of it and is supposed to keep a count of how many players are currently present inside",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/player-counter-not-having-any-debounce/5025195.rss",
-      "id": "4b28fb85f9cf8ddec40603d4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Group payouts are currently restricted",
-      "url": "https://devforum.roblox.com/t/group-payouts-are-currently-restricted/5024603",
-      "published": "2026-12-09",
-      "excerpt": "Hello everyone, I’m having an issue with my Roblox group Switch-Games - Roblox I’m trying to distribute Robux from my group funds but I’m unable to do so. Whenever I try I get the following error message: I’ve tried again but the issue is still happening. I would like to know why my group has this r",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/group-payouts-are-currently-restricted/5024603.rss",
-      "id": "487771bb5ab409f6fa13bc43"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Release Notes for 750",
-      "url": "https://devforum.roblox.com/t/release-notes-for-750/5025242",
-      "published": "2026-12-09",
-      "excerpt": "Hey everyone, 750 is out the door. As far as I know, this is the second-to-last release of the year, but don’t quote me on that. Any holiday traditions you’re particularly looking forward to? I’m excited to eat anywhere from 6–26 cookies, dunk some fresh bread into a bisque, and maybe even put a few",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/release-notes-for-750/5025242.rss",
-      "id": "472991c74c5821aa2abd02f3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Add Genre & Tag Filtering for Audio in the Toolbox",
-      "url": "https://devforum.roblox.com/t/add-genre-tag-filtering-for-audio-in-the-toolbox/5024002",
-      "published": "2026-12-09",
-      "excerpt": "As a Roblox developer, it is currently difficult to find specific audio assets within the toolbox due to the lack of genre and tag based filtering. Currently, developers are primarily reliant on search queries to discover audio, which can often return irrelevant results and make finding suitable mus",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/add-genre-tag-filtering-for-audio-in-the-toolbox/5024002.rss",
-      "id": "459a3813b8a8492d9bbfea6e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[OPEN] Pet customization game, looking for programming partner! $25/hr",
-      "url": "https://devforum.roblox.com/t/open-pet-customization-game-looking-for-programming-partner-25hr/5024151",
-      "published": "2026-12-09",
-      "excerpt": "About Us Hello all! Longtime lurker, but first-time poster here on the devforums!! And I’m here with a job listing for anyone who may be interested! I’m independently funding a game called Stitchkins! A pet dress-up game based on old 2000-2010s pet media/games like Animal Jam, Neopets, Littlest Pet ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/open-pet-customization-game-looking-for-programming-partner-25hr/5024151.rss",
-      "id": "42cd32465cabffd5e20e9b30"
     }
   ]
 }

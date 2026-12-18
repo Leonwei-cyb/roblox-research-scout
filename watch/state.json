@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "372dbddf647c02753c20744bb1533fd8016562cf",
-      "head_subject": "i18n: it (#9820)",
+      "head": "da2c31c34ad178ff3038b3f2212a9c78fd0a3149",
+      "head_subject": "Fix search unmatched user-queries (#9826)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "b8451f6802d909388562865b750d0fc6f01fa72e",
+      "head": "d06060c312d29167abc8e243f977f23f70ef21dd",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.352",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "release_tag": "v2.1.353",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "0b7c183e4ba25e2fd76ea258e03a0595d8096f3c",
-      "head_subject": "i18n: add Swedish (sv) translation (#5014)",
+      "head": "61d81f96e2fadaffd67410299e95aef5c12eb6e8",
+      "head_subject": "Tests - A check still running when a test ended could save its watch after cleanup and leak into the next test, the end of a test now waits for it (#5011)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "c19fc51ca471ee26db115a89ef280ff0db965857",
-      "head_subject": "feat: connections and a vault for account secrets (#239)",
+      "head": "ef7c4f6a9677b8c4b833d4b9e150d91b5362306f",
+      "head_subject": "refactor: integrations owns connections and everything OpenBower (#241)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "3ff49771672c37a6fb897adfd882c0d5961f82a1",
-      "head_subject": "mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import (#20649)",
+      "head": "8fa7b2dc687c13dcf6a0dfe5fd190ca1636a8dd9",
+      "head_subject": "cmd: skip opening a browser for signin on headless Linux (#20662)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.24",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
