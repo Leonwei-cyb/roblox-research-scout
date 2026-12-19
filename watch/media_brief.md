@@ -5,15 +5,12 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[How To Connect Claude Code To Roblox Studio (New) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hUzhGdnFKWTdDTTVGVTR6ZXVwYTFXcF9aZ3J2STFtWE5IaWNjUHZhdXFSeGdWSUo1WjY3WkR2NWZfeE5pRHVCUzRmVXVibktNWGNQbmZR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-06
-  - Feed excerpt: How To Connect Claude Code To Roblox Studio (New) YouTube
-
 ## Roblox Updates
 
-- **[Feedback on my version of Krampus](https://devforum.roblox.com/t/feedback-on-my-version-of-krampus/5039098)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: this is a model for a boss i’m making in my game. i went for a blocky / voxel style. let me know your thoughts on it! 1 post - 1 participant Read full topic
+- **[CFrame.angles makes rotation weird](https://devforum.roblox.com/t/cframeangles-makes-rotation-weird/5039155)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Hey everyone, I am making a fake billboard using parts (don’t ask why its a long story), and it works great but its not rotating on its pivot point, I tried using PivotTo, but when using cframe.angles its really weird here: here’s my code: 
+- **[Can Roblox staff check why my game's Home reach is still low?](https://devforum.roblox.com/t/can-roblox-staff-check-why-my-games-home-reach-is-still-low/5039167)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Could someone from the Discovery team check the Home recommendation status for The Frog Reads Your Mind (universe ID 7444995913 )? My Home recommendation impressions were at zero for weeks and started coming back on November 10. Roblox Supp
 
 ---
 
