@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "da2c31c34ad178ff3038b3f2212a9c78fd0a3149",
-      "head_subject": "Fix search unmatched user-queries (#9826)",
+      "head": "8d91fc9fd6feb8456ce8a92e128575e7833b9cf1",
+      "head_subject": "Contributions: send PR without issue (#9829)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "61d81f96e2fadaffd67410299e95aef5c12eb6e8",
-      "head_subject": "Tests - A check still running when a test ended could save its watch after cleanup and leak into the next test, the end of a test now waits for it (#5011)",
+      "head": "2c15b77c977d2a5ea82737c719aea99d5a8ee4a4",
+      "head_subject": "UI - A page answering 410 was reported as \"Access denied or blocked\", it now says \"Page is gone\" (#5016)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",

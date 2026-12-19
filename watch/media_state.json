@@ -1,12 +1,5 @@
 {
   "seen": [
-    "4f6ff0b6eef6ebbe46e9a097",
-    "bcdc7d777a733985aef32361",
-    "018640430fa1fd7cf052d8fa",
-    "be75d2b799234651010b3ad7",
-    "3c7cbd026d4f86305330be3c",
-    "070066d9c5997fcba6788444",
-    "510b76e4ac97d12f75ceca41",
     "7a2e745e40d9bde493f90918",
     "ad1e1b6ff89cdd3824aa3cad",
     "ee33d631d24e7fbf92d4064a",
@@ -3999,7 +3992,14 @@
     "ea225de01dca7e0862750bcd",
     "50154093096441158f7c6a14",
     "c29c1fe603ff27bd90243a49",
-    "5114f186891a731144a211ec"
+    "5114f186891a731144a211ec",
+    "df5fbb22d996f0c79ad07e16",
+    "7c9da69a862d8ae091fbc31b",
+    "955ff0a0607dcb6aec782656",
+    "dce53fc3f46635296e8dcda2",
+    "ef1f7dc0aaa90db4b3766488",
+    "11b933aaf2cda0c83f5e5c57",
+    "8e5838f5d8a729d78a16f5db"
   ],
   "items": [
     {
@@ -4051,6 +4051,18 @@
       "id": "f005e4f6bebf7b844f3882f9"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Does HttpService support IPv6 destinations? Getting HTTP 503 (Squid error) on live servers",
+      "url": "https://devforum.roblox.com/t/does-httpservice-support-ipv6-destinations-getting-http-503-squid-error-on-live-servers/5038580",
+      "published": "2026-12-18",
+      "excerpt": "Hi, I’m trying to call a self-hosted backend from a live game server with HttpService. The backend is only reachable over a public IPv6 address. The problem On a live server (not Studio), the request fails with HTTP 503. The body is a Squid error page (“ERROR: The requested URL could not be retrieve",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/does-httpservice-support-ipv6-destinations-getting-http-503-squid-error-on-live-servers/5038580.rss",
+      "id": "ef1f7dc0aaa90db4b3766488"
+    },
+    {
       "source": "roblox-devforum-updates",
       "label": "Roblox updates category (availability may vary)",
       "category": "roblox_updates",
@@ -4097,6 +4109,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-on-my-game-4cast/5037308.rss",
       "id": "e22bb7cfe90b039012444a19"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "World Zero Platform Server Crash Spike",
+      "url": "https://devforum.roblox.com/t/world-zero-platform-server-crash-spike/5038644",
+      "published": "2026-12-18",
+      "excerpt": "Hi there, World Zero is experiencing sudden Platform Server Crashes, starting from the 16th to today. We didn’t do any major code changes during this time. Please let us know how to move forward, thanks! A private message is associated with this bug report 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/world-zero-platform-server-crash-spike/5038644.rss",
+      "id": "df5fbb22d996f0c79ad07e16"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Conflicting maturity review & \"Game unplayable\" status with empty Issues & Appeals tab",
+      "url": "https://devforum.roblox.com/t/conflicting-maturity-review-game-unplayable-status-with-empty-issues-appeals-tab/5038583",
+      "published": "2026-12-18",
+      "excerpt": "My experience is stuck in a conflicting state across the Creator Dashboard and game page. It currently displays a “Game unplayable” notice alongside an under-16 maturity review status, while my Issues & Appeals tab is completely empty and shows no active violation or takedown reason. On December 12,",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/conflicting-maturity-review-game-unplayable-status-with-empty-issues-appeals-tab/5038583.rss",
+      "id": "dce53fc3f46635296e8dcda2"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4330,6 +4366,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "[RELEASE] Universal Performance Engine (UPE) v3.1.0 | Graphics & Optimization",
+      "url": "https://devforum.roblox.com/t/release-universal-performance-engine-upe-v310-graphics-optimization/5038613",
+      "published": "2026-12-18",
+      "excerpt": "Hey everyone, I’ve been working on a project called Universal Performance Engine (UPE) , a Roblox graphics and optimization framework designed to improve rendering efficiency while giving developers more control over their game’s appearance. My main goal was to create something that could work with ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/release-universal-performance-engine-upe-v310-graphics-optimization/5038613.rss",
+      "id": "955ff0a0607dcb6aec782656"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "First DevEx Cashout as a Corporation – What Should I Enter for First Name and Last Name?",
       "url": "https://devforum.roblox.com/t/first-devex-cashout-as-a-corporation-%E2%80%93-what-should-i-enter-for-first-name-and-last-name/5037632",
       "published": "2026-12-18",
@@ -4349,6 +4397,17 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/play-in-browser-is-forced-by-default/5038360.rss",
       "id": "8f0a3125ca75d1bea3223eea"
+    },
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "your roblox replay is live! which player type did you get?",
+      "url": "https://www.youtube.com/shorts/NYO4RqJLucc",
+      "published": "2026-12-18",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "8e5838f5d8a729d78a16f5db"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4373,6 +4432,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/plugin-free-tool-economy-lab-%E2%80%94-balancing-roblox-upgrade-prices-with-7000-simulated-players/5037597.rss",
       "id": "88425e87b2e6ac8419a86dff"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "API Disabled in RDC Channel bug that persisted for over a Month",
+      "url": "https://devforum.roblox.com/t/api-disabled-in-rdc-channel-bug-that-persisted-for-over-a-month/5038636",
+      "published": "2026-12-18",
+      "excerpt": "i have been getting this error for over a month now, i tried everything, logging out and back in, reintalling studio completely etc and none of it worked, this error is happening on my main account @Nocturnalyse it blocks me from using HTTP service, DataStoreService, and MessagingService. i’d love t",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/api-disabled-in-rdc-channel-bug-that-persisted-for-over-a-month/5038636.rss",
+      "id": "7c9da69a862d8ae091fbc31b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4745,6 +4816,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/i-saw-avengers-doomday-movie-it-revived-negative-reviews-from-critics/5037583.rss",
       "id": "15cc7ccdc0b003ec68a2e056"
+    },
+    {
+      "source": "x-ui",
+      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
+      "category": "UI showcases",
+      "title": "Replies by Bylocks (@Bylocks52) - X",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tUEJpODhyVVVEeFYwMzhPUi02MGhZdi1LZzgtYmkwekV3Zm1TUkFqcFZwd1pHcG9UMTNoUURxZzh5SDNfZ0kyZ2ZDaV8?oc=5",
+      "published": "2026-12-18",
+      "excerpt": "Replies by Bylocks (@Bylocks52) X",
+      "creator": "",
+      "publisher": "https://x.com",
+      "id": "11b933aaf2cda0c83f5e5c57"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11104,89 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/volunteer-testers-wanted-for-build-a-scoop-shop/5024097.rss",
       "id": "6c3a90f58cdb48e9e6b13d08"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Privacy issue that glitches the whole system",
-      "url": "https://devforum.roblox.com/t/privacy-issue-that-glitches-the-whole-system/5025144",
-      "published": "2026-12-09",
-      "excerpt": "ROBLOX recently added new visibility settings for your friends list, usernames and bio, which all include the option to only be visible for trusted friends. This reminded me that even though setting your online visibility and game visibility have had the option to only show to trusted friends for mo",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/privacy-issue-that-glitches-the-whole-system/5025144.rss",
-      "id": "6b2995ab14a182e7e30f39ec"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "the teams have arrived. only one will leave with the crown.",
-      "url": "https://www.youtube.com/shorts/kET3z-P3aQE",
-      "published": "2026-12-09",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "67a31ae1d32d158140275efa"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Percentiles bars on game's overview not being accurate",
-      "url": "https://devforum.roblox.com/t/percentiles-bars-on-games-overview-not-being-accurate/5024741",
-      "published": "2026-12-09",
-      "excerpt": "On my Roblox game’s overview, on the area where it shows “Benchmarks based on xxxx genre” some of the percentile bars stay at the 1st or 0th percentile while the actual number above it shows something above average, see image attached Page URL: https://create.roblox.com/dashboard/creations/experienc",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/percentiles-bars-on-games-overview-not-being-accurate/5024741.rss",
-      "id": "63cdaf87126388dbc1de549c"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "[Studio Beta] UIBlur",
-      "url": "https://devforum.roblox.com/t/studio-beta-uiblur/5025072",
-      "published": "2026-12-09",
-      "excerpt": "Key Takeaways UIBlur is a new UI component that blurs everything behind its parent GuiObject , so you can build frosted-glass panels, focused menus, and button effects without workarounds. Enable it via File > Beta Features > UIBlur . Hi Creators! If you’ve asked for some form of UI blurring over th",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-beta-uiblur/5025072.rss",
-      "id": "5ff967342d411ca2cbd9c7cf"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How to force Rthro avatar type on join?",
-      "url": "https://devforum.roblox.com/t/how-to-force-rthro-avatar-type-on-join/5024531",
-      "published": "2026-12-09",
-      "excerpt": "Yo devs, quick question. How do I force every player’s avatar to spawn as Rthro right when they join the game? I’m trying to override their default blocky/R15 proportions so everyone has the Rthro rig on start. Do I just tweak the Game Settings, or do I gotta use a script with HumanoidDescription on",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-force-rthro-avatar-type-on-join/5024531.rss",
-      "id": "5c25ed287ef0a7149f840eb9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?",
-      "url": "https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351",
-      "published": "2026-12-09",
-      "excerpt": "Play Wall Smashers (free; rated 16+ for now) Hi! Wall Smashers is a small punching game with a prison-escape theme. You punch through 100 walls, from the Cell Block through the Yard and the Outer Wall to the road to Freedom. Every wall pays coins, and you spend them on 7 gloves, from Hand Wraps to C",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351.rss",
-      "id": "5775d9a105d0edb63eda2010"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Rate and playtest my game",
-      "url": "https://devforum.roblox.com/t/rate-and-playtest-my-game/5025013",
-      "published": "2026-12-09",
-      "excerpt": "Watch Out For Zombies! is a PvPvE zombie infection shooter I’ve been working on for around a year. It’s in an early beta, with 5 modes and 7 maps. I’d love honest feedback on gun feel, balance, maps etc. A rating out of 10 helps too. Thanks! Roblox [BETA] Watch Out For Zombies! 🧟 GET BITTEN, YOU'RE ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/rate-and-playtest-my-game/5025013.rss",
-      "id": "5537da70dd3d0ef2125d0741"
     }
   ]
 }

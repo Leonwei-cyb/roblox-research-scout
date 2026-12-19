@@ -5,27 +5,27 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Steal An Egg
+## Ui Showcases
 
-- **[😱🥶 JUMP 67 VS HUGE GUARDS EGG! #stealaneggroblox #stealanegg #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VR0JTTmoydUx0UmxETkk0R2pOM0Z3cEhVVmd3amdCYkhPR3IzcjByZldIOEl5bGpKay03MlZGOG9ySTBDX1B0a2lFazJJa0xuYmNOQXF3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-18
-  - Feed excerpt: 😱🥶 JUMP 67 VS HUGE GUARDS EGG! #stealaneggroblox #stealanegg #roblox Instagram
+- **[Replies by Bylocks (@Bylocks52) - X](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tUEJpODhyVVVEeFYwMzhPUi02MGhZdi1LZzgtYmkwekV3Zm1TUkFqcFZwd1pHcG9UMTNoUURxZzh5SDNfZ0kyZ2ZDaV8?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2026-12-18
+  - Feed excerpt: Replies by Bylocks (@Bylocks52) X
 
 ## Roblox Updates
 
-- **[Gleam-luau: write Roblox games in Gleam, a typed option besides TypeScript](https://devforum.roblox.com/t/gleam-luau-write-roblox-games-in-gleam-a-typed-option-besides-typescript/5038532)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Hi everyone. I built gleam-luau , a compiler from Gleam to Luau. If you use Roblox TypeScript, you know the exact flow. I tried to make it as familiar as possible..Even if you haven’t used Roblox TypeScript, I believe you might want to try 
-- **[Weekly Recap: December 14 – 18, 2026](https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longer plays, to help you 
-- **[Weekly Recap: December 14 – 18, 2026](https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569)** · Roblox updates category (availability may vary) · 2026-12-18
-  - Feed excerpt: Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longer plays, to help you 
-- **[\[Early Access Program\] Headless Roblox Studio MCP](https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep working without interrupti
-- **[\[Early Access Program\] Headless Roblox Studio MCP](https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555)** · Roblox updates category (availability may vary) · 2026-12-18
-  - Feed excerpt: Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep working without interrupti
-- **[Does HttpService support IPv6 destinations? Getting HTTP 503 (Squid error) on live servers](https://devforum.roblox.com/t/does-httpservice-support-ipv6-destinations-getting-http-503-squid-error-on-live-servers/5038576)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: (topic deleted by author) 1 post - 1 participant Read full topic
-- **[Does HttpService support IPv6 destinations? Getting HTTP 503 (Squid error) on live servers](https://devforum.roblox.com/t/does-httpservice-support-ipv6-destinations-getting-http-503-squid-error-on-live-servers/5038573)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: (topic deleted by author) 1 post - 1 participant Read full topic
+- **[\[RELEASE\] Universal Performance Engine (UPE) v3.1.0 \| Graphics & Optimization](https://devforum.roblox.com/t/release-universal-performance-engine-upe-v310-graphics-optimization/5038613)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Hey everyone, I’ve been working on a project called Universal Performance Engine (UPE) , a Roblox graphics and optimization framework designed to improve rendering efficiency while giving developers more control over their game’s appearance
+- **[API Disabled in RDC Channel bug that persisted for over a Month](https://devforum.roblox.com/t/api-disabled-in-rdc-channel-bug-that-persisted-for-over-a-month/5038636)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: i have been getting this error for over a month now, i tried everything, logging out and back in, reintalling studio completely etc and none of it worked, this error is happening on my main account @Nocturnalyse it blocks me from using HTTP
+- **[Conflicting maturity review & "Game unplayable" status with empty Issues & Appeals tab](https://devforum.roblox.com/t/conflicting-maturity-review-game-unplayable-status-with-empty-issues-appeals-tab/5038583)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: My experience is stuck in a conflicting state across the Creator Dashboard and game page. It currently displays a “Game unplayable” notice alongside an under-16 maturity review status, while my Issues & Appeals tab is completely empty and s
+- **[Does HttpService support IPv6 destinations? Getting HTTP 503 (Squid error) on live servers](https://devforum.roblox.com/t/does-httpservice-support-ipv6-destinations-getting-http-503-squid-error-on-live-servers/5038580)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Hi, I’m trying to call a self-hosted backend from a live game server with HttpService. The backend is only reachable over a public IPv6 address. The problem On a live server (not Studio), the request fails with HTTP 503. The body is a Squid
+- **[World Zero Platform Server Crash Spike](https://devforum.roblox.com/t/world-zero-platform-server-crash-spike/5038644)** · Roblox Developer Forum latest · 2026-12-18
+  - Feed excerpt: Hi there, World Zero is experiencing sudden Platform Server Crashes, starting from the 16th to today. We didn’t do any major code changes during this time. Please let us know how to move forward, thanks! A private message is associated with
+
+## Youtube
+
+- **[your roblox replay is live! which player type did you get?](https://www.youtube.com/shorts/NYO4RqJLucc)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-18
 
 ---
 

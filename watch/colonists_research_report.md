@@ -3,23 +3,22 @@
 **Current stage: metadata triage only. No video watched, game tested, model inspected, or verified design finding.**
 This is a bounded reading queue, not an instruction to copy assets or automatically edit a Roblox game.
 
-Indexed entries: 594; direct candidates: 553;
+Indexed entries: 594; direct candidates: 551;
 Inspected videos: **0**; verified gameplay findings: **0**.
 
 On hold, NOT current work: Cat Magic. Their older report files are historical only.
 
 ## Highest-value source checks
 
-- **P0 · first-session and mobile:** [the teams have arrived. only one will leave with the crown.](https://www.youtube.com/shorts/kET3z-P3aQE)
-  - youtube · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
+- **P0 · first-session and mobile:** [Can’t scroll far enough in the mobile Avatar Editor to select R6./R15](https://devforum.roblox.com/t/can%E2%80%99t-scroll-far-enough-in-the-mobile-avatar-editor-to-select-r6r15/5026890)
+  - devforum · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
 - **P1 · UI and menus:** [\[FREE\] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace](https://devforum.roblox.com/t/free-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684)
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?
-- **P1 · world and visual design:** [Voxel terrain in old places is not auto-converted to smooth terrain and fails to load when terrain data uses ClusterGrid or Cluste](https://devforum.roblox.com/t/voxel-terrain-in-old-places-is-not-auto-converted-to-smooth-terrain-and-fails-to-load-when-terrain-data-uses-clustergrid-or-clustergridv2/5033043)
-  - devforum · **UNVIEWED_METADATA** · Check: Does the board read as one restrained 2D Colonist-style board (tiles, numbers, ports, pieces), not an asset collage?
 
 ## Research gaps
 
 - board game and turn flow: no qualifying original/source-linked candidate
+- world and visual design: no qualifying original/source-linked candidate
 - animation and audio: no qualifying original/source-linked candidate
 
 ## Required before a verified improvement
