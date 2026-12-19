@@ -4,7 +4,7 @@
 
 Only direct YouTube videos or original social posts (plus labeled Reddit community posts) qualify. Indexed Google News redirects do **not** qualify as watchable videos.
 
-- **[Introducing Roblox Build](https://www.youtube.com/watch?v=VECEsp73-p8)** — YouTube video · 2026-12-10
+No source-confirmed media links passed the filters.
 
 ## Coverage gap
 

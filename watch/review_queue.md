@@ -14,7 +14,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## 3D / models / environments
 
-- **[Realistic Map For My Game (AI 3D models)](https://devforum.roblox.com/t/realistic-map-for-my-game-ai-3d-models/5034713)** — Public text/page, video not confirmed
+- **[Starxy \| Building & 3D Modeling Portfolio](https://devforum.roblox.com/t/starxy-building-3d-modeling-portfolio/5039759)** — Public text/page, video not confirmed
 
 ## Claude / automation / testing
 

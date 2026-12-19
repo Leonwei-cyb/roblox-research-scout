@@ -5,18 +5,20 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Build / 3D Examples
+
+- **[Can I Make a Viral Roblox Horror Game With AI?](https://www.youtube.com/watch?v=oJdSOlWgrl8)** · YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade · 2026-10-29
+
 ## Roblox Updates
 
-- **[CollisionGroupEditor Triggering a Rodux Reducer Error](https://devforum.roblox.com/t/collisiongroupeditor-triggering-a-rodux-reducer-error/5039629)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: I have genuinely no idea what causes this issue to appear(ASSUMING IT’S COMING FROM COLLISIONGROUPEDITOR), but this error keeps flooding my output every second. Happens during playtesting in Studio. 2 posts - 2 participants Read full topic
-- **[Joins to 107.180.201.x game servers fail to connect normally, then disconnect with error 277](https://devforum.roblox.com/t/joins-to-107180201x-game-servers-fail-to-connect-normally-then-disconnect-with-error-277/5039646)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Since today (Dec 19, 2026), joining my experience HG very often fails. Players see “Waiting for an available server. Retrying…” for 10-15 seconds, then “Joining server” for about 30 seconds, and are then disconnected with Error 277. My frie
-- **[My Roblox Account Was Terminated After I Reported an Experience Through the EU Digital Services Act Reporting System](https://devforum.roblox.com/t/my-roblox-account-was-terminated-after-i-reported-an-experience-through-the-eu-digital-services-act-reporting-system/5039641)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Hello everyone, I’m looking for help understanding and resolving a rather unusual moderation situation involving my Roblox account. What do I want to achieve? I want my account termination to be reviewed and, if possible, reversed. I also w
-- **[Suggestion: Paste Instances Into the Selected Instance in Explorer](https://devforum.roblox.com/t/suggestion-paste-instances-into-the-selected-instance-in-explorer/5039675)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: As a Roblox developer, it is currently inconvenient to paste instances into the Explorer, as they get pasted directly into Workspace regardless of the selected instance. Instead, they should be pasted into the selected instance, or into Wor
-- **[Worried about shadow banning](https://devforum.roblox.com/t/worried-about-shadow-banning/5039645)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Roblox shadow bans games that are similar to other games. Im using a free game template as the base for a game Im making and Im worried it will get shadow banned since there are released games of the template. What should I do? I already sw
+- **[Explorer breaks, only showing 8 random services](https://devforum.roblox.com/t/explorer-breaks-only-showing-8-random-services/5039780)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: workspace, replicatedstorage and everything that i actually need to access do not appear. selecting an object yields this error message: attempting to close and reopen studio does not work and disabling/enabling different beta features does
+- **[Stand On Me: you are the scaffolding (multiplayer climbing, feedback wanted)](https://devforum.roblox.com/t/stand-on-me-you-are-the-scaffolding-multiplayer-climbing-feedback-wanted/5039793)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: How many players does it take to change a light bulb? A colossal bulb has burnt out over a dark vertical archipelago, and everyone is climbing up to change it. There’s no scaffolding to place, because you are the scaffolding. Press F and yo
+- **[Starxy \| Building & 3D Modeling Portfolio](https://devforum.roblox.com/t/starxy-building-3d-modeling-portfolio/5039759)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: About Me Hello, I’m Starxy! I’m a 3D Modeler and Builder with 4 years of experience creating custom assets and builds including houses, stores and more. I’m also a UGC Creator and Content Creator ! Mediterranean House (2026) (click for more
+- **[Starxy \| Building & 3D Modeling Portfolio](https://devforum.roblox.com/t/starxy-building-3d-modeling-portfolio/5039757)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: (topic deleted by author) 1 post - 1 participant Read full topic
 
 ---
 
