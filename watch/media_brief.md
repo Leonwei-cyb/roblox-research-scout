@@ -7,14 +7,10 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Tree & Grass Painter - paint forests, meadows, deserts and snow with one brush (17 items, 7 biomes)](https://devforum.roblox.com/t/tree-grass-painter-paint-forests-meadows-deserts-and-snow-with-one-brush-17-items-7-biomes/5038915)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Hi everyone, I made a Studio plugin for the part of map building I always found slow: placing hundreds of trees, bushes, grass and rocks by hand. Demo (40 s): How to Paint Trees, Grass & Forests in Roblox Studio (Biome Brush Plugin) How it 
-- **[Add a better way for TextChatService customization](https://devforum.roblox.com/t/add-a-better-way-for-textchatservice-customization/5038939)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: As a Roblox developer, I cannot understand why Roblox has not implemented additional instances which it uses to expand the customization for TextChannelWindow and the native text chat window. We have some already existing instances that all
-- **[Best way to tackle dynamic dialogue box?](https://devforum.roblox.com/t/best-way-to-tackle-dynamic-dialogue-box/5038928)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Im trying to start building a system for dynamic dialogue boxes that is gui but adheres to world position, and stays in a bounding box that can be modified ofc bc of dialogue options. When a player turns away from a dialogue the dialogue st
-- **[Escape Menu Fails To Load Player List](https://devforum.roblox.com/t/escape-menu-fails-to-load-player-list/5038952)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Every once in a while, my client will fail to load the player list in the Escape Menu, but everything else loads fine. Expected behavior I expect the player list to load and…List…The players. 1 post - 1 participant Read full topic
+- **[Studio not responding/crashes when opening any place](https://devforum.roblox.com/t/studio-not-respondingcrashes-when-opening-any-place/5039049)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Opening any place in roblox studio causes it to not load the place and not respond. I can open the studio menu but opening places causes the crash. I don’t know if it’s a plugin or virus or an issue with roblox itself. I tried reinstalling 
+- **[Help & Feedback on new game](https://devforum.roblox.com/t/help-feedback-on-new-game/5039014)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: I recently released my game Overdraw in beta which is a balatro inspired deck builder roguelike. I’v had some problems attracting players to my game and converting clicks to plays. I put about ~15 usd into 2 ad campains, which I know isn’t 
 
 ---
 

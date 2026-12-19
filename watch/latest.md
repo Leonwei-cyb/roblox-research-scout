@@ -2,7 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — llama.cpp: version bump b13494 (#20676).
+- **Unreviewed lead:** [JackChen-me/awesome-gpt-6.3-astra-games](https://github.com/JackChen-me/awesome-gpt-6.3-astra-games) (24 stars). Games made with GPT-6.3 Astra: play them in your browser and copy the prompts.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

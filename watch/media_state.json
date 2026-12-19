@@ -1,7 +1,5 @@
 {
   "seen": [
-    "cb98e4bea5f4dda7a866ca36",
-    "721cbd715fe0c6ca304f58e7",
     "aff4be2b9686a6a6e1e8b51d",
     "b0cdb38d023f343827559364",
     "9e2a6a4eac8376379f8ba733",
@@ -3999,7 +3997,9 @@
     "4cb209625097b4ebdecad91b",
     "f7fc387625e5cfc02d44f05a",
     "ebcfe6cf5dff13757ae32888",
-    "6128b5dc04888d80022e4ac4"
+    "6128b5dc04888d80022e4ac4",
+    "985385fdb34203489495ce48",
+    "ba094fdeca7eb514ba708a31"
   ],
   "items": [
     {
@@ -4097,6 +4097,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-assistant-simply-will-not-view-images-sent-to-it-using-studios-own-compatability-for-sending-images-to-it/5038721.rss",
       "id": "bb7e6d76164cd3a0c2213f34"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Help & Feedback on new game",
+      "url": "https://devforum.roblox.com/t/help-feedback-on-new-game/5039014",
+      "published": "2026-12-19",
+      "excerpt": "I recently released my game Overdraw in beta which is a balatro inspired deck builder roguelike. I’v had some problems attracting players to my game and converting clicks to plays. I put about ~15 usd into 2 ad campains, which I know isn’t a ton but I was hoping for more than 2 or 3 ccu. I know the ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/help-feedback-on-new-game/5039014.rss",
+      "id": "ba094fdeca7eb514ba708a31"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio not responding/crashes when opening any place",
+      "url": "https://devforum.roblox.com/t/studio-not-respondingcrashes-when-opening-any-place/5039049",
+      "published": "2026-12-19",
+      "excerpt": "Opening any place in roblox studio causes it to not load the place and not respond. I can open the studio menu but opening places causes the crash. I don’t know if it’s a plugin or virus or an issue with roblox itself. I tried reinstalling studio, disabling all beta features and checking local plugi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-not-respondingcrashes-when-opening-any-place/5039049.rss",
+      "id": "985385fdb34203489495ce48"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11163,30 +11187,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/closed-literally-just-sand-is-looking-for-a-game-designer/5024180.rss",
       "id": "a146fce69957f94f76cf4152"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox's Moderations Systems Incorrectly Banning Users",
-      "url": "https://devforum.roblox.com/t/robloxs-moderations-systems-incorrectly-banning-users/5024811",
-      "published": "2026-12-09",
-      "excerpt": "*My roblox account “maximotjuhhhhh” was falsely terminated on october 5th by AI systems after using Trusted Chat i believe this is an error because my ban screen has a bug where it doesn’t show any evidence and even after checking my Chat Data i didn’t found any messages breaking roblox’s TOS * I wa",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/robloxs-moderations-systems-incorrectly-banning-users/5024811.rss",
-      "id": "9abda4eebf5500d10cf6aa97"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Why did my game's Home impressions drop off?",
-      "url": "https://devforum.roblox.com/t/why-did-my-games-home-impressions-drop-off/5025014",
-      "published": "2026-12-09",
-      "excerpt": "Does somebody know what I should look at when Home impressions drop like this? My thumbnail got 2,980 impressions and 95 qualified plays from Dec 2 to 9, which comes out to a 3.19% qualified play-through rate. Impressions were up for the week overall, but they dropped pretty hard after Dec 6. My ave",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/why-did-my-games-home-impressions-drop-off/5025014.rss",
-      "id": "9a87d31fdcda0851b4eca816"
     }
   ]
 }
