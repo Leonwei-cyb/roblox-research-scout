@@ -5,12 +5,15 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Steal An Egg
+
+- **[Christmas is coming to Steal an Egg 🌲 #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzSjVyb204VVA5QUZhU0dVUGhOMDhEckJVaTE0dVExenRFLTJrUzB3Qll6SU1SdzUtaHowUFQzaVFsX21WOUY4bXZUNTAtNlVkYUdtY1lB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-07
+  - Feed excerpt: Christmas is coming to Steal an Egg 🌲 #roblox #stealanegg Instagram
+
 ## Roblox Updates
 
-- **[CFrame.angles makes rotation weird](https://devforum.roblox.com/t/cframeangles-makes-rotation-weird/5039155)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Hey everyone, I am making a fake billboard using parts (don’t ask why its a long story), and it works great but its not rotating on its pivot point, I tried using PivotTo, but when using cframe.angles its really weird here: here’s my code: 
-- **[Can Roblox staff check why my game's Home reach is still low?](https://devforum.roblox.com/t/can-roblox-staff-check-why-my-games-home-reach-is-still-low/5039167)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Could someone from the Discovery team check the Home recommendation status for The Frog Reads Your Mind (universe ID 7444995913 )? My Home recommendation impressions were at zero for weeks and started coming back on November 10. Roblox Supp
+- **[Only the Content Maturity Ratings language is affected by Chrome's language setting](https://devforum.roblox.com/t/only-the-content-maturity-ratings-language-is-affected-by-chromes-language-setting/5039232)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Hello, I noticed something while adjusting my Chrome language settings. Even though my Roblox language is set to English, changing Chrome’s language to another language causes only the Content Maturity Ratings section to switch to that lang
 
 ---
 

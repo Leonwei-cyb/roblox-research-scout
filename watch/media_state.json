@@ -1,7 +1,5 @@
 {
   "seen": [
-    "909b70c60d79deeee0f67100",
-    "750d2b5c9a5efa4fbf6271d0",
     "431b2aae151228bc9823084d",
     "5adbb063520ab4412e60b26d",
     "012c3147851199ba21702014",
@@ -3999,7 +3997,9 @@
     "6d9d553575924474b6799d2b",
     "d0c1df0f857aa42b7d44cf66",
     "4fbc4b6c141b96433938406f",
-    "c1a96e4dd3af3cd8f34e97d4"
+    "c1a96e4dd3af3cd8f34e97d4",
+    "75700268ce491c08f9f1b94b",
+    "4504f127eb3a5aeb3a6b924e"
   ],
   "items": [
     {
@@ -4133,6 +4133,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-not-respondingcrashes-when-opening-any-place/5039049.rss",
       "id": "985385fdb34203489495ce48"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Only the Content Maturity Ratings language is affected by Chrome's language setting",
+      "url": "https://devforum.roblox.com/t/only-the-content-maturity-ratings-language-is-affected-by-chromes-language-setting/5039232",
+      "published": "2026-12-19",
+      "excerpt": "Hello, I noticed something while adjusting my Chrome language settings. Even though my Roblox language is set to English, changing Chrome’s language to another language causes only the Content Maturity Ratings section to switch to that language. Previously, the Roblox language setting seemed to appl",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/only-the-content-maturity-ratings-language-is-affected-by-chromes-language-setting/5039232.rss",
+      "id": "75700268ce491c08f9f1b94b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11176,17 +11188,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/new-animations-not-saving-to-my-inventory/5024204.rss",
       "id": "b090201e332b741e1ca92f90"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "surprise! one final drop to close out plus days. you have 24 hours.",
-      "url": "https://www.youtube.com/shorts/X4dmFhLKIMw",
-      "published": "2026-12-09",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "af612087582f9ec69ee891fb"
     }
   ]
 }
