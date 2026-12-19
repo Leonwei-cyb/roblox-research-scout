@@ -28,8 +28,8 @@ Google News redirect links are not resolved: the current article format needs Go
 
 | Publisher | Redirects |
 |---|---:|
-| www.instagram.com | 23 |
-| www.youtube.com | 11 |
+| www.instagram.com | 24 |
+| www.youtube.com | 10 |
 | www.tiktok.com | 4 |
 | x.com | 3 |
 | www.invenglobal.com | 1 |
