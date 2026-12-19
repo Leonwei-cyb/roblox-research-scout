@@ -41,7 +41,7 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 ## Animation And Audio
 
 - [I made a pet collecting game where you can transform ınto your pets feedback wanted](https://devforum.roblox.com/t/i-made-a-pet-collecting-game-where-you-can-transform-%C4%B1nto-your-pets-feedback-wanted/5034471) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
-- [New Animations not saving to my inventory](https://devforum.roblox.com/t/new-animations-not-saving-to-my-inventory/5024204) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
+- [How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206) — devforum; **unviewed metadata**. Proposed test: Is every motion or sound tied to a real roll, gain, build or robber action?
 
 ## World And Visual Design
 
@@ -60,14 +60,14 @@ Records processed: 600; unique posts: 594; fully reviewed: 0.
 
 ## Tools And Performance
 
-- [How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 - [Severe UI freeze, unresponsive File menu, and GPU driver crash when opening 2 Studio tabs/sessions (Acer Aspire A315-41 / AMD Radeon Vega)](https://devforum.roblox.com/t/severe-ui-freeze-unresponsive-file-menu-and-gpu-driver-crash-when-opening-2-studio-tabssessions-acer-aspire-a315-41-amd-radeon-vega/5027304) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
+- [\[FREE\] Bloxma - Roblox UI Editor | Design, Prototype & Animate Roblox GUIs](https://devforum.roblox.com/t/free-bloxma-roblox-ui-editor-design-prototype-animate-roblox-guis/5029164) — devforum; **unviewed metadata**. Proposed test: Name one existing player-visible defect in the active game this could test before acting.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one Severe UI freeze, unresponsive File menu, and GPU driver crash when opening 2 Studio tabs/sessions (Acer Aspire A315-41 / AMD Radeon Vega) test with measurable pass/fail.
+3. Explain WHY it matters and propose one \[FREE\] Bloxma - Roblox UI Editor | Design, Prototype & Animate Roblox GUIs test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 
