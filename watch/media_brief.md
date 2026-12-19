@@ -7,10 +7,16 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Kanır RBX Face Animator — 2D Face Animation Tool for Blender & Roblox Studio (R6 & R15)](https://devforum.roblox.com/t/kan%C4%B1r-rbx-face-animator-%E2%80%94-2d-face-animation-tool-for-blender-roblox-studio-r6-r15/5039580)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Kanır RBX Face Animator & Importer Blender Add-on v3.18.4 (Blender 4.2+ & 5.x) • Roblox Studio Plugin v5.16 • Runtime RBXFacePlayer v4.13 Roblox Creator Store (1-Click Plugin) \| GitHub Releases ( v3.18.4 ) \| Visual Button Guide (9 Slides / 
-- **[If a Model has a Humanoid parented the icon changes into the one of a Humanoid](https://devforum.roblox.com/t/if-a-model-has-a-humanoid-parented-the-icon-changes-into-the-one-of-a-humanoid/5039572)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Description Re-production Steps Create a Model Parent a Humanoid under it Expected Result Model icon stays original Model icon Actual Result “Hallucination effect” Explorer is now doing this thing where, if you have a Humanoid parented unde
+- **[CollisionGroupEditor Triggering a Rodux Reducer Error](https://devforum.roblox.com/t/collisiongroupeditor-triggering-a-rodux-reducer-error/5039629)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: I have genuinely no idea what causes this issue to appear(ASSUMING IT’S COMING FROM COLLISIONGROUPEDITOR), but this error keeps flooding my output every second. Happens during playtesting in Studio. 2 posts - 2 participants Read full topic
+- **[Joins to 107.180.201.x game servers fail to connect normally, then disconnect with error 277](https://devforum.roblox.com/t/joins-to-107180201x-game-servers-fail-to-connect-normally-then-disconnect-with-error-277/5039646)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Since today (Dec 19, 2026), joining my experience HG very often fails. Players see “Waiting for an available server. Retrying…” for 10-15 seconds, then “Joining server” for about 30 seconds, and are then disconnected with Error 277. My frie
+- **[My Roblox Account Was Terminated After I Reported an Experience Through the EU Digital Services Act Reporting System](https://devforum.roblox.com/t/my-roblox-account-was-terminated-after-i-reported-an-experience-through-the-eu-digital-services-act-reporting-system/5039641)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Hello everyone, I’m looking for help understanding and resolving a rather unusual moderation situation involving my Roblox account. What do I want to achieve? I want my account termination to be reviewed and, if possible, reversed. I also w
+- **[Suggestion: Paste Instances Into the Selected Instance in Explorer](https://devforum.roblox.com/t/suggestion-paste-instances-into-the-selected-instance-in-explorer/5039675)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: As a Roblox developer, it is currently inconvenient to paste instances into the Explorer, as they get pasted directly into Workspace regardless of the selected instance. Instead, they should be pasted into the selected instance, or into Wor
+- **[Worried about shadow banning](https://devforum.roblox.com/t/worried-about-shadow-banning/5039645)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Roblox shadow bans games that are similar to other games. Im using a free game template as the base for a game Im making and Im worried it will get shadow banned since there are released games of the template. What should I do? I already sw
 
 ---
 

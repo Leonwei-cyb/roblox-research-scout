@@ -1,10 +1,5 @@
 {
   "seen": [
-    "cec42c76e0ff95d5693f0f9c",
-    "5e9921dd6f51b6382775d10f",
-    "bd50d8c98482cdb47ef00d49",
-    "e31b4d0b867967aea0863025",
-    "232ef37aab914a3a91fadd25",
     "c4e2f7104a4d3d33cf917880",
     "fa065ebf71243ce4fbd3cee5",
     "fd153ccc764b4efa498d52d4",
@@ -3999,7 +3994,12 @@
     "d860497d702c5e89f4d2fce2",
     "9846ccc3f5e2d00dfa40ce71",
     "c492d627fb328a67d839b646",
-    "34e7643c7a044b1638ff759a"
+    "34e7643c7a044b1638ff759a",
+    "ab2b8ccf2710f7ff772bca24",
+    "06cea5921514cc254cde2871",
+    "e230266b780eb4a129f795c6",
+    "c37131125554ba5d925c8fd7",
+    "69e94a1e7ea93e2395025f4b"
   ],
   "items": [
     {
@@ -4049,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/best-way-to-tackle-dynamic-dialogue-box/5038928.rss",
       "id": "ebcfe6cf5dff13757ae32888"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Worried about shadow banning",
+      "url": "https://devforum.roblox.com/t/worried-about-shadow-banning/5039645",
+      "published": "2026-12-19",
+      "excerpt": "Roblox shadow bans games that are similar to other games. Im using a free game template as the base for a game Im making and Im worried it will get shadow banned since there are released games of the template. What should I do? I already switched out the UI and map + Im planning to rewrite it using ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/worried-about-shadow-banning/5039645.rss",
+      "id": "e230266b780eb4a129f795c6"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4174,6 +4186,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "My Roblox Account Was Terminated After I Reported an Experience Through the EU Digital Services Act Reporting System",
+      "url": "https://devforum.roblox.com/t/my-roblox-account-was-terminated-after-i-reported-an-experience-through-the-eu-digital-services-act-reporting-system/5039641",
+      "published": "2026-12-19",
+      "excerpt": "Hello everyone, I’m looking for help understanding and resolving a rather unusual moderation situation involving my Roblox account. What do I want to achieve? I want my account termination to be reviewed and, if possible, reversed. I also want to understand why my account was terminated for an exper",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/my-roblox-account-was-terminated-after-i-reported-an-experience-through-the-eu-digital-services-act-reporting-system/5039641.rss",
+      "id": "c37131125554ba5d925c8fd7"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "CFrame.angles makes rotation weird",
       "url": "https://devforum.roblox.com/t/cframeangles-makes-rotation-weird/5039155",
       "published": "2026-12-19",
@@ -4189,7 +4213,7 @@
       "title": "Some sword and bow",
       "url": "https://devforum.roblox.com/t/some-sword-and-bow/5039543",
       "published": "2026-12-19",
-      "excerpt": "ordinary weapons (bottom) and their rare variant (top) 1 post - 1 participant Read full topic",
+      "excerpt": "ordinary weapons (bottom) and their rare variant (top) 2 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/some-sword-and-bow/5039543.rss",
       "id": "bd84f536ab03b16c7ebb2daa"
@@ -4217,6 +4241,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/help-feedback-on-new-game/5039014.rss",
       "id": "ba094fdeca7eb514ba708a31"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Suggestion: Paste Instances Into the Selected Instance in Explorer",
+      "url": "https://devforum.roblox.com/t/suggestion-paste-instances-into-the-selected-instance-in-explorer/5039675",
+      "published": "2026-12-19",
+      "excerpt": "As a Roblox developer, it is currently inconvenient to paste instances into the Explorer, as they get pasted directly into Workspace regardless of the selected instance. Instead, they should be pasted into the selected instance, or into Workspace if nothing is selected. If Roblox is able to address ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/suggestion-paste-instances-into-the-selected-instance-in-explorer/5039675.rss",
+      "id": "ab2b8ccf2710f7ff772bca24"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4354,6 +4390,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "CollisionGroupEditor Triggering a Rodux Reducer Error",
+      "url": "https://devforum.roblox.com/t/collisiongroupeditor-triggering-a-rodux-reducer-error/5039629",
+      "published": "2026-12-19",
+      "excerpt": "I have genuinely no idea what causes this issue to appear(ASSUMING IT’S COMING FROM COLLISIONGROUPEDITOR), but this error keeps flooding my output every second. Happens during playtesting in Studio. 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/collisiongroupeditor-triggering-a-rodux-reducer-error/5039629.rss",
+      "id": "69e94a1e7ea93e2395025f4b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Tree & Grass Painter - paint forests, meadows, deserts and snow with one brush (17 items, 7 biomes)",
       "url": "https://devforum.roblox.com/t/tree-grass-painter-paint-forests-meadows-deserts-and-snow-with-one-brush-17-items-7-biomes/5038915",
       "published": "2026-12-19",
@@ -4445,6 +4493,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/damage-brick-still-damages-despite-not-being-anywhere-near-target/5039445.rss",
       "id": "0938191a7192fa65c278dd99"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Joins to 107.180.201.x game servers fail to connect normally, then disconnect with error 277",
+      "url": "https://devforum.roblox.com/t/joins-to-107180201x-game-servers-fail-to-connect-normally-then-disconnect-with-error-277/5039646",
+      "published": "2026-12-19",
+      "excerpt": "Since today (Dec 19, 2026), joining my experience HG very often fails. Players see “Waiting for an available server. Retrying…” for 10-15 seconds, then “Joining server” for about 30 seconds, and are then disconnected with Error 277. My friends in other countries get the same thing. Other experiences",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/joins-to-107180201x-game-servers-fail-to-connect-normally-then-disconnect-with-error-277/5039646.rss",
+      "id": "06cea5921514cc254cde2871"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11129,66 +11189,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/team-create-terrain-desync/5025825.rss",
       "id": "478c2188a216d049bf3f5ad4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Would you keep playing Player Danger after the first five minutes?",
-      "url": "https://devforum.roblox.com/t/would-you-keep-playing-player-danger-after-the-first-five-minutes/5026589",
-      "published": "2026-12-10",
-      "excerpt": "Hey, I’m trying to figure out why people leave Player Danger before they finish the tutorial. I’ve played it so many times myself that I already know what to do, so I’d really like to hear from someone going in blind. If you’ve never played it, could you give it up to five minutes? If you’d normally",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/would-you-keep-playing-player-danger-after-the-first-five-minutes/5026589.rss",
-      "id": "3fd6068cd6b6e9ae194fc778"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Experience stuck in \"Final review in progress\" (locked to Ages 16+) past 48 hours after TextChatService appeal approval (2,000 CCU affected)",
-      "url": "https://devforum.roblox.com/t/experience-stuck-in-final-review-in-progress-locked-to-ages-16-past-48-hours-after-textchatservice-appeal-approval-2000-ccu-affected/5026220",
-      "published": "2026-12-10",
-      "excerpt": "Experience Name: Oakland Psychiatric Facility: Realistic Asylum RP Universe ID: 10774115938 Place ID: 116290597432314 Existing Discussion Thread (with multiple affected devs): Oakland Psychiatric Facility (2K CCU) remains down due to Roblox's delayed <16 review, despite appeal approval. Affects many",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/experience-stuck-in-final-review-in-progress-locked-to-ages-16-past-48-hours-after-textchatservice-appeal-approval-2000-ccu-affected/5026220.rss",
-      "id": "38c10f75562dc433908e99da"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Why can't I use my animation?",
-      "url": "https://devforum.roblox.com/t/why-cant-i-use-my-animation/5025658",
-      "published": "2026-12-10",
-      "excerpt": "Hi, I am new to animation and am using moon animator for my first proper animation. All I want is to use my animation in my game and have figured out that I need to publish it to Roblox and copy the asset id into my script. However, when I test in game, I get an error thrown saying: This is my scrip",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/why-cant-i-use-my-animation/5025658.rss",
-      "id": "340dd0a088dc9e0010e8733f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Is there a better way to do this",
-      "url": "https://devforum.roblox.com/t/is-there-a-better-way-to-do-this/5026478",
-      "published": "2026-12-10",
-      "excerpt": "i was playing around with math since i want to know more about it and came up with this local RunService = game:GetService(\"RunService\") local Players = game:GetService(\"Players\") local Player = Players.LocalPlayer local Character = Player.Character or Player.CharacterAdded:Wait() local AnchorPart =",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/is-there-a-better-way-to-do-this/5026478.rss",
-      "id": "32ff4521579788cc34cc0619"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "3D Modeler needed for gorilla tag inspired monkeys",
-      "url": "https://devforum.roblox.com/t/3d-modeler-needed-for-gorilla-tag-inspired-monkeys/5025630",
-      "published": "2026-12-10",
-      "excerpt": "Hello there! Looking for a modeler who can model a few different evil monkeys in the gorilla tag style. (Torso, 2 arms, etc) Games that feature evil looking monkeys are ‘Gilla’, ‘Scary Baboon’ and ‘Lethal Ape’ Models do not need to be unwrapped, textured or rigged. Concepts will be given per monkey ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/3d-modeler-needed-for-gorilla-tag-inspired-monkeys/5025630.rss",
-      "id": "2d0c32deffa7a21c7e82fe05"
     }
   ]
 }
