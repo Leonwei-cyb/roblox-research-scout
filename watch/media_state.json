@@ -1,13 +1,5 @@
 {
   "seen": [
-    "a107930802ed79a212f57296",
-    "0cd6420dd2edcb2b574db5fd",
-    "9ca2c3e51c7d12752a1b3c65",
-    "b6134bd09de11c50ec0af323",
-    "437d07922d06b4415f2a12f4",
-    "a4f55e91f8c2b5ef686cc724",
-    "9cbb8845c75669678c5fff46",
-    "f616a71ba01bb1ee394d4776",
     "2c7637aaddd1b2679562558f",
     "3fe3c555fba95e3df9a6490c",
     "c46e0bcd8f1cf3af5238e9ac",
@@ -3999,7 +3991,15 @@
     "5a271cc42d51ae17ce0f8b53",
     "fc76806a6d6f05b73b87cb3f",
     "ccac060bc561663907b86dc7",
-    "e31b4d0b867967aea0863025"
+    "e31b4d0b867967aea0863025",
+    "00fa3ab2c2c215a2d25682f4",
+    "eb8ab22f40934b4d8f878d08",
+    "a9681f2bf66179a6868810f1",
+    "2c869de9ae3749d660421aa8",
+    "6708bdd6f538d29c06a5bf16",
+    "ec9642e35da735fa6685aa10",
+    "00c2365aae8b9afea5e45494",
+    "87c200f1222b68ddebf39f04"
   ],
   "items": [
     {
@@ -4054,6 +4054,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roblox Game Animator [5y+ Experience]",
+      "url": "https://devforum.roblox.com/t/roblox-game-animator-5y-experience/5039798",
+      "published": "2026-12-19",
+      "excerpt": "About Me Hey! I’m Psycho (Called me delirious) I’m a Passionate 3D Animator on Roblox studio & Blender for the 5+ Years of experience, I grew up making scraped projects as a learning habits and ideas, which influenced me from the game called little big planet. I have a YouTube channel which is my fu",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-game-animator-5y-experience/5039798.rss",
+      "id": "ec9642e35da735fa6685aa10"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Best way to tackle dynamic dialogue box?",
       "url": "https://devforum.roblox.com/t/best-way-to-tackle-dynamic-dialogue-box/5038928",
       "published": "2026-12-19",
@@ -4061,6 +4073,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/best-way-to-tackle-dynamic-dialogue-box/5038928.rss",
       "id": "ebcfe6cf5dff13757ae32888"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox Studio - Publish Failed (50K CCU game can't update)",
+      "url": "https://devforum.roblox.com/t/roblox-studio-publish-failed-50k-ccu-game-cant-update/5039850",
+      "published": "2026-12-19",
+      "excerpt": "I can’t publish game through publish to Roblox as. We work on a dev experience place, and trying to hit publish to Roblox to and send it to the live place. (Huss Valley, Huss Valley | Play on Roblox ) We are currently at 50K CCU waiting for a HUGE update that we teased but people can’t play it becau",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-studio-publish-failed-50k-ccu-game-cant-update/5039850.rss",
+      "id": "eb8ab22f40934b4d8f878d08"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4294,6 +4318,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Accord: player data with autosaving, session locking and crash-safe cross-server trades [Beta]",
+      "url": "https://devforum.roblox.com/t/accord-player-data-with-autosaving-session-locking-and-crash-safe-cross-server-trades-beta/5039803",
+      "published": "2026-12-19",
+      "excerpt": "Accord A DataStore library where trades can’t dupe. Docs · GitHub · Wally: frrazer/accord@0.1.0 · MIT Picture a trade between two players on different servers. Server A saves, then Server B crashes before it can. One player now has both items, or neither. Accord fixes that. Every trade gets a single",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/accord-player-data-with-autosaving-session-locking-and-crash-safe-cross-server-trades-beta/5039803.rss",
+      "id": "a9681f2bf66179a6868810f1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Help recreating a 2d effect while keeping it 3d",
       "url": "https://devforum.roblox.com/t/help-recreating-a-2d-effect-while-keeping-it-3d/5039513",
       "published": "2026-12-19",
@@ -4438,6 +4474,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "What's the difference between this?",
+      "url": "https://devforum.roblox.com/t/whats-the-difference-between-this/5039799",
+      "published": "2026-12-19",
+      "excerpt": "For example, in a rig, when would you use rig:FindFirstChild(“Humanoid”) and rig.Humanoid? It kind of feels like they’re the same. 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/whats-the-difference-between-this/5039799.rss",
+      "id": "6708bdd6f538d29c06a5bf16"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Tree & Grass Painter - paint forests, meadows, deserts and snow with one brush (17 items, 7 biomes)",
       "url": "https://devforum.roblox.com/t/tree-grass-painter-paint-forests-meadows-deserts-and-snow-with-one-brush-17-items-7-biomes/5038915",
       "published": "2026-12-19",
@@ -4534,6 +4582,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "DevEx Portal (Tipalti) says I reached the maximum verification attempts on my first try, so I can't finish registration",
+      "url": "https://devforum.roblox.com/t/devex-portal-tipalti-says-i-reached-the-maximum-verification-attempts-on-my-first-try-so-i-cant-finish-registration/5039801",
+      "published": "2026-12-19",
+      "excerpt": "I can’t finish registering on the DevEx Portal because 2-Step Verification is locked, and I never received a code. My first DevEx request was approved and I was setting up 2-Step Verification for the first time. I entered my mobile number and pressed “Send code”. No code came, and the page said: “Yo",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/devex-portal-tipalti-says-i-reached-the-maximum-verification-attempts-on-my-first-try-so-i-cant-finish-registration/5039801.rss",
+      "id": "2c869de9ae3749d660421aa8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Damage brick still damages despite not being anywhere near target",
       "url": "https://devforum.roblox.com/t/damage-brick-still-damages-despite-not-being-anywhere-near-target/5039445",
       "published": "2026-12-19",
@@ -4565,6 +4625,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/violations-appeals-page-fails-to-display-activity-we-reviewed-violation-reason/5039427.rss",
       "id": "0505b7689aa52cb9f30efc16"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experience continuing to be restricted following successful appeal",
+      "url": "https://devforum.roblox.com/t/experience-continuing-to-be-restricted-following-successful-appeal/5039857",
+      "published": "2026-12-19",
+      "excerpt": "On December 14th, my experience was moderated for “Misusing Roblox Systems” (TextChatService compliance) and was subsequently restricted. After publishing an update that corrected all of the existing features which included text-based input to follow the chat system guidelines , we submitted an appe",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-continuing-to-be-restricted-following-successful-appeal/5039857.rss",
+      "id": "00fa3ab2c2c215a2d25682f4"
+    },
+    {
+      "source": "brock-tiktok",
+      "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "How to unlock the Krampus Castle in Steal an Egg #Roblox #StealanEgg - TikTok",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZTHZsXzJGbkcwVk9LZFJma01zY0tDM2VmMmV3R24wUjVUQ3NaVDBnVnB1YkdRQkFjc0Q4T2QzNDBIaF85dWNCNDM1MWZoWVhuTVVzMmJWVW5qa2NZMVlBc3R0STVOeEhTN2RiXw?oc=5",
+      "published": "2026-12-19",
+      "excerpt": "How to unlock the Krampus Castle in Steal an Egg #Roblox #StealanEgg TikTok",
+      "creator": "",
+      "publisher": "https://www.tiktok.com",
+      "id": "00c2365aae8b9afea5e45494"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11106,90 +11190,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-studio-quality-about-certain-changed-updates-in-general/5026217.rss",
       "id": "610cd73e738203f1494cc4b8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "No 2-Step Verification Codes for account made with Apple Login",
-      "url": "https://devforum.roblox.com/t/no-2-step-verification-codes-for-account-made-with-apple-login/5025986",
-      "published": "2026-12-10",
-      "excerpt": "I am trying to change the email address of an account I created using Login with Apple , and despite it saying a code was sent, it is not arriving in my inbox. The Roblox account was linked with a Private Relay address, which forwards it to the real iCloud address. Browser Information Brave 1.101.63",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/no-2-step-verification-codes-for-account-made-with-apple-login/5025986.rss",
-      "id": "5f89e2333e568a8bb1fdf793"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FOR HIRE] Angi_Bro's Luau Scripter Portfolio",
-      "url": "https://devforum.roblox.com/t/for-hire-angibros-luau-scripter-portfolio/5026253",
-      "published": "2026-12-10",
-      "excerpt": "About Me Hey! I’m Angi_Bro. I’ve been playing Roblox since 2017, and I’ve been learning and developing my scripting skills since 2024. Alongside game development, I’m also a QA Tester ( Portfolio ), with experience playtesting games, identifying bugs, reporting issues, and providing constructive fee",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/for-hire-angibros-luau-scripter-portfolio/5026253.rss",
-      "id": "5e00c9547cfeccb15539525b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "ItzFireDeveloper - portfolio",
-      "url": "https://devforum.roblox.com/t/itzfiredeveloper-portfolio/5026163",
-      "published": "2026-12-10",
-      "excerpt": "About Me Hello! I am a Roblox-specialized programmer with over 5 years of experience developing games and efficient systems using Lua and Roblox Studio. I have collaborated on multiple projects and my main focus is on completing custom commissions tailored to each client’s needs. In addition, I exce",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/itzfiredeveloper-portfolio/5026163.rss",
-      "id": "5be6e0e975def5aae8b7ed75"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Import Queue failing to show",
-      "url": "https://devforum.roblox.com/t/import-queue-failing-to-show/5026500",
-      "published": "2026-12-10",
-      "excerpt": "Import queue is failing to pop up/show (after being closed) when importing assets from the assests menu - basically means i can’t import anything into studio… 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/import-queue-failing-to-show/5026500.rss",
-      "id": "5bcc8d3f06fea678a160f51e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Experience translating to Russian for Non-Russian Users",
-      "url": "https://devforum.roblox.com/t/experience-translating-to-russian-for-non-russian-users/5025717",
-      "published": "2026-12-10",
-      "excerpt": "A large number of users have reported the games language switching to Russian, despite the primary language of the game being English, Auto Translation being enabled, and the users location not being set to a Russian Speaking country. This translation is also not universally applied, some elements w",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/experience-translating-to-russian-for-non-russian-users/5025717.rss",
-      "id": "5b84aa95bdcf2ff2c6b70cd0"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Titlebar caption buttons have inconsistant stroke width",
-      "url": "https://devforum.roblox.com/t/titlebar-caption-buttons-have-inconsistant-stroke-width/5025284",
-      "published": "2026-12-10",
-      "excerpt": "This isn’t much of a bug report other then just feedback, but the stroke width on the close, minimize and maxamize buttons (also known as the caption buttons) on Windows have inconsistant stroke width, which looks weird. Windowed: Maximized: This might just be my display or display settings, but I t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/titlebar-caption-buttons-have-inconsistant-stroke-width/5025284.rss",
-      "id": "53142a1b5f2904875729185d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "SLIM far copies never show up for new models",
-      "url": "https://devforum.roblox.com/t/slim-far-copies-never-show-up-for-new-models/5025415",
-      "published": "2026-12-10",
-      "excerpt": "New SLIM models in my place never get a far copy. Older SLIM models in the same place still have theirs, so past the streaming radius all the new stuff is just gone. What I did: Created a Model, put some anchored parts in it, set LevelOfDetail to SLIM Published, waited 10+ min, joined and walked out",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/slim-far-copies-never-show-up-for-new-models/5025415.rss",
-      "id": "5197dab684d8e2b9ebde1d29"
     }
   ]
 }
