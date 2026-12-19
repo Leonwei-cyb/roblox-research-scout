@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 594,
+  "unique_posts": 595,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -343,20 +343,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5026459:1",
-      "url": "https://devforum.roblox.com/t/bmunop-%E2%80%94-luau-programming-building/5026459",
-      "title": "Bmunop — Luau Programming & Building",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-10",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "tools and performance"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5026671:1",
       "url": "https://devforum.roblox.com/t/new-hud-system-seeking-feedback/5026671",
       "title": "New HUD system - seeking feedback",
@@ -667,6 +653,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5039953:1",
+      "url": "https://devforum.roblox.com/t/feedback-wanted-on-my-obby-clone-obby/5039953",
+      "title": "Feedback Wanted On My Obby - Clone Obby",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "building and purchases",
+        "UI and menus",
+        "player feedback and marketing"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5025583:1",
       "url": "https://devforum.roblox.com/t/slim-doesnt-work-on-models-inserted-at-runtime-only-ones-saved-in-the-place/5025583",
       "title": "SLIM doesn't work on models inserted at runtime, only ones saved in the place",
@@ -897,34 +899,6 @@
       "kind": "devforum",
       "signals": [
         "UI and menus",
-        "world and visual design"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5026349:1",
-      "url": "https://devforum.roblox.com/t/roblox-player-v750-extreme-gpu-utilization-94%E2%80%93100-forced-drs-regression/5026349",
-      "title": "Roblox Player (v750) Extreme GPU Utilization (94–100%) & Forced DRS Regression",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-10",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5026437:1",
-      "url": "https://devforum.roblox.com/t/support-for-noisy-terrain/5026437",
-      "title": "Support for \"noisy\" terrain",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-10",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
         "world and visual design"
       ],
       "score": 6,
@@ -1526,19 +1500,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5025887:1",
-      "url": "https://devforum.roblox.com/t/limitations-to-roblox-sounds-changes-suggestion/5025887",
-      "title": "Limitations to roblox sounds, Changes Suggestion",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-10",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3424,6 +3385,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5039951:1",
+      "url": "https://devforum.roblox.com/t/experience-stuck-in-final-review-for-2-weeks/5039951",
+      "title": "Experience stuck in final review for 2 weeks",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5025988:1",
       "url": "https://devforum.roblox.com/t/rtbf-deletion-doesn%E2%80%99t-work/5025988",
       "title": "RTBF Deletion doesn’t work",
@@ -5232,6 +5206,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5040006:1",
+      "url": "https://devforum.roblox.com/t/swapping-a-makeup-decal-with-wraptexturetransfer-hides-the-body-and-all-layered-clothing/5040006",
+      "title": "Swapping a makeup Decal with WrapTextureTransfer hides the body and all layered clothing",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5040018:1",
+      "url": "https://devforum.roblox.com/t/torso-collides-despite-having-cancollide-off/5040018",
+      "title": "Torso collides despite having CanCollide off",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5025426:1",
       "url": "https://devforum.roblox.com/t/experience-configs-break-past-500-keys-docs-say-1000/5025426",
       "title": "Experience configs break past 500 keys (docs say 1,000)",
@@ -7014,6 +7014,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiT0FVX3lxTE96VXdMblBlVWNvbkFXNWVZbENuZEd0Q0NOZGNtaHc0cnVBZERlRkNZNTl6VjF2M1FoeFhCWXI0aERVM2dLMldpY29HdG54Qk0",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96VXdMblBlVWNvbkFXNWVZbENuZEd0Q0NOZGNtaHc0cnVBZERlRkNZNTl6VjF2M1FoeFhCWXI0aERVM2dLMldpY29HdG54Qk0?oc=5",
+      "title": "Replies by Preston (@metapreston) - X",
+      "source": "x-ui",
+      "published": "2026-12-19",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiTEFVX3lxTE4tUEJpODhyVVVEeFYwMzhPUi02MGhZdi1LZzgtYmkwekV3Zm1TUkFqcFZwd1pHcG9UMTNoUURxZzh5SDNfZ0kyZ2ZDaV8",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tUEJpODhyVVVEeFYwMzhPUi02MGhZdi1LZzgtYmkwekV3Zm1TUkFqcFZwd1pHcG9UMTNoUURxZzh5SDNfZ0kyZ2ZDaV8?oc=5",
       "title": "Replies by Bylocks (@Bylocks52) - X",
@@ -7527,7 +7538,7 @@
     {
       "key": "news.google.com/rss/articles/CBMibEFVX3lxTFBZTHZsXzJGbkcwVk9LZFJma01zY0tDM2VmMmV3R24wUjVUQ3NaVDBnVnB1YkdRQkFjc0Q4T2QzNDBIaF85dWNCNDM1MWZoWVhuTVVzMmJWVW5qa2NZMVlBc3R0STVOeEhTN2RiXw",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZTHZsXzJGbkcwVk9LZFJma01zY0tDM2VmMmV3R24wUjVUQ3NaVDBnVnB1YkdRQkFjc0Q4T2QzNDBIaF85dWNCNDM1MWZoWVhuTVVzMmJWVW5qa2NZMVlBc3R0STVOeEhTN2RiXw?oc=5",
-      "title": "How to unlock the Krampus Castle in Steal an Egg #Roblox #StealanEgg - TikTok",
+      "title": "How to unlock the Krampus Castle in Steal an Egg #Roblox #StealanEgg | krampus - TikTok",
       "source": "brock-tiktok",
       "published": "2026-12-19",
       "kind": "index-only",
