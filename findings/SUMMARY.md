@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-19T12:47:48Z (schedule, partial)
-- Repos tracked: 382; adopt 0, needs-test 251, reject 131
-- Actionable backlog: 233
-- Feed health: deferred 6, ok 30
+- Last run: 2026-12-19T19:07:18Z (local, ok)
+- Repos tracked: 382; adopt 0, needs-test 253, reject 129
+- Actionable backlog: 234
+- Feed health: ok 38
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -35,5 +35,38 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​02ee148, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain/tree/793b3268c8c9f8bf7bdd5f06e31465c48c5fe8f3)
   - Pin huytieu/COG-second-brain@​793b326, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+
+## Changes this run
+
+- Issue updated: open-mercato/cezar #2226 Release line release/v0.20.x is red
+- Issue updated: open-mercato/cezar #2930 Release line release/v0.21.x is red
+- Issue updated: open-mercato/cezar #2964 Fix: upgrade desktop Tauri dependencies to patch glib
+- Issue updated: open-mercato/cezar #1019 Split library-filing side effect out of toPastedContent to stop orphan copies on refused requests
+- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
+- New candidate: steipete/pi-mono (reject)
+- Issue updated: earendil-works/pi #13376 coding-agent: export resolveProjectTrusted and getProjectTrustOptions, because every headless host r
+- Issue updated: earendil-works/pi #12483 Failed auto-compaction resumes work and retries indefinitely
+- Issue updated: earendil-works/pi #12242 Compaction summary grows on every update \(17k to 164k chars over nine compactions\)
+- New candidate: OpenHands/OpenHands (reject)
+- New candidate: modelcontextprotocol/servers (reject)
+- New candidate: anthropics/claude-code (reject)
+- New candidate: openai/codex (reject)
+- Issue updated: rojo-rbx/rojo #1393 'rojo upload' options for changing asset display name and description
+- New candidate: creosB/AI-Side-Panel-Extension (reject)
+- New candidate: Robbings/chatgpt-graph-navigator (reject)
+- New candidate: keyonzeng/prompt\_ark (reject)
+- New candidate: ollama/ollama (reject)
+- New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
+- Issue updated: totec448-spec/chat-on-steroids #2626 \[2.1.61\]\[Windows\] Desktop list\_windows loses chat attribution in Edge and built-in browser
+- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
+- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
+- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
+- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
+- Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
+- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
+- Release: gokalpgecekusu/artcraft-skills v1.0.6 to v3.3.1
+- Release: oil-oil/oil-ui v0.33.4 to v0.37.0
+- Issue updated: oil-oil/oil-ui #51 \[Oil UI Pro\] 明确要求三方向设计稿时，Codex 和 Gemini 都自行编写了对比页，未采用标准 Style Explorer
+- Issue updated: oil-oil/oil-ui #43 python PySide6 设计界面支持
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
