@@ -5,12 +5,15 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Ai Development
+
+- **[How To Connect Claude Code To Roblox Studio (New) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hUzhGdnFKWTdDTTVGVTR6ZXVwYTFXcF9aZ3J2STFtWE5IaWNjUHZhdXFSeGdWSUo1WjY3WkR2NWZfeE5pRHVCUzRmVXVibktNWGNQbmZR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-06
+  - Feed excerpt: How To Connect Claude Code To Roblox Studio (New) YouTube
+
 ## Roblox Updates
 
-- **[Studio not responding/crashes when opening any place](https://devforum.roblox.com/t/studio-not-respondingcrashes-when-opening-any-place/5039049)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Opening any place in roblox studio causes it to not load the place and not respond. I can open the studio menu but opening places causes the crash. I don’t know if it’s a plugin or virus or an issue with roblox itself. I tried reinstalling 
-- **[Help & Feedback on new game](https://devforum.roblox.com/t/help-feedback-on-new-game/5039014)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: I recently released my game Overdraw in beta which is a balatro inspired deck builder roguelike. I’v had some problems attracting players to my game and converting clicks to plays. I put about ~15 usd into 2 ad campains, which I know isn’t 
+- **[Feedback on my version of Krampus](https://devforum.roblox.com/t/feedback-on-my-version-of-krampus/5039098)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: this is a model for a boss i’m making in my game. i went for a blocky / voxel style. let me know your thoughts on it! 1 post - 1 participant Read full topic
 
 ---
 
