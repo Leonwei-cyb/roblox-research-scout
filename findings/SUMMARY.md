@@ -3,10 +3,10 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-19T05:44:49Z (schedule, partial)
+- Last run: 2026-12-19T10:54:49Z (local, ok)
 - Repos tracked: 382; adopt 0, needs-test 251, reject 131
-- Actionable backlog: 234
-- Feed health: deferred 6, ok 30
+- Actionable backlog: 233
+- Feed health: ok 38
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
@@ -19,8 +19,8 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin 777genius/universal-agent-plugins@​bc7537d, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [agent-sh/agentsys](https://github.com/agent-sh/agentsys/tree/523854f14149d98245ec4f67f91824a19957c498)
   - Pin agent-sh/agentsys@​523854f, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-- **Wheel** · score 100 · [alamops/agetor](https://github.com/alamops/agetor/tree/2bc3fe64314c171682fc9c1dea6e126b318839a9)
-  - Pin alamops/agetor@​2bc3fe6, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+- **Wheel** · score 100 · [alamops/agetor](https://github.com/alamops/agetor/tree/7107bbdb77c53ec220cb5d1b16878ec9ef9828c2)
+  - Pin alamops/agetor@​7107bbd, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [AmethystLuna/embedded-workbench](https://github.com/AmethystLuna/embedded-workbench/tree/bcd53e6f4524c8ca5760554c846d4a1f2dba1010)
   - Pin AmethystLuna/embedded-workbench@​bcd53e6, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Work/dashboard** · score 100 · [antropos17/Aegis](https://github.com/antropos17/Aegis/tree/9df908d2cef5a5c34c5594da885f8f705217c42b)
@@ -35,5 +35,38 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​02ee148, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain/tree/793b3268c8c9f8bf7bdd5f06e31465c48c5fe8f3)
   - Pin huytieu/COG-second-brain@​793b326, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+
+## Changes this run
+
+- Issue updated: open-mercato/cezar #2226 Release line release/v0.20.x is red
+- Issue updated: open-mercato/cezar #2930 Release line release/v0.21.x is red
+- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
+- New candidate: steipete/pi-mono (reject)
+- Issue updated: earendil-works/pi #10956 cacheWarming "idle" stops silently once an extension handles turn\_end and the context holds a custom
+- Issue updated: earendil-works/pi #12965 google-ai-ultra \(google-interactions\): frequent 0% prompt cache misses \(\~46% overall hit rate\) on si
+- Issue updated: earendil-works/pi #12242 Compaction summary grows on every update \(17k to 164k chars over nine compactions\)
+- Issue updated: ComposioHQ/awesome-claude-skills #2594 Skill suggestion: claude-migration \(migrate projects between claude.ai and Claude Code\)
+- Issue updated: ComposioHQ/awesome-claude-skills #2595 Skill submission: traxy \(Business & Marketing\)
+- New candidate: OpenHands/OpenHands (reject)
+- New candidate: modelcontextprotocol/servers (reject)
+- New candidate: anthropics/claude-code (reject)
+- New candidate: openai/codex (reject)
+- New candidate: creosB/AI-Side-Panel-Extension (reject)
+- New candidate: Robbings/chatgpt-graph-navigator (reject)
+- New candidate: keyonzeng/prompt\_ark (reject)
+- New candidate: ollama/ollama (reject)
+- New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
+- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
+- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
+- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
+- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
+- Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
+- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
+- Release: midasmatterhorn/artcraft-skills v1.0.6 to v3.3.0
+- Release: oil-oil/oil-ui v0.33.4 to v0.37.0
+- Issue updated: oil-oil/oil-ui #51 \[Oil UI Pro\] 明确要求三方向设计稿时，Codex 和 Gemini 都自行编写了对比页，未采用标准 Style Explorer
+- Issue updated: oil-oil/oil-ui #43 python PySide6 设计界面支持
+- Release: arifszn/slide-wright v1.10.0 to v1.14.0
+- Release: openartifactsai/open-artifacts v0.31.3 to v0.31.4
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).

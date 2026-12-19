@@ -2,18 +2,26 @@
   "adopted": [],
   "api": {
     "calls": {
-      "graphql": 0,
-      "rest": 30,
-      "rest_not_modified": 0
+      "graphql": 7,
+      "rest": 44,
+      "rest_not_modified": 11
     },
     "rate": {
       "code_search": {
-        "remaining": 10,
-        "reset_at": "2026-12-19T05:45:48Z"
+        "remaining": 7,
+        "reset_at": "2026-12-19T10:54:38Z"
+      },
+      "core": {
+        "remaining": 4961,
+        "reset_at": "2026-12-19T11:51:43Z"
+      },
+      "graphql": {
+        "remaining": 4993,
+        "reset_at": "2026-12-19T11:53:46Z"
       },
       "search": {
-        "remaining": 1,
-        "reset_at": "2026-12-19T05:45:34Z"
+        "remaining": 19,
+        "reset_at": "2026-12-19T10:54:24Z"
       }
     }
   },
@@ -49,9 +57,9 @@
     {
       "repo": "alamops/agetor",
       "score": 100,
-      "sha": "2bc3fe64314c171682fc9c1dea6e126b318839a9",
+      "sha": "7107bbdb77c53ec220cb5d1b16878ec9ef9828c2",
       "suggested_owner": "Wheel",
-      "task": "Pin alamops/agetor@2bc3fe6, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir (no installs on the Mac), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs (Hub PR #74 Bridge, #75 Wheel)."
+      "task": "Pin alamops/agetor@7107bbd, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir (no installs on the Mac), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs (Hub PR #74 Bridge, #75 Wheel)."
     },
     {
       "repo": "AmethystLuna/embedded-workbench",
@@ -104,20 +112,19 @@
     }
   ],
   "counts": {
-    "actionable_backlog": 234,
+    "actionable_backlog": 233,
     "adopt": 0,
-    "events_this_run": 0,
+    "events_this_run": 70,
     "needs_test": 251,
-    "new_candidates_this_run": 0,
-    "new_releases_this_run": 0,
+    "new_candidates_this_run": 30,
+    "new_releases_this_run": 13,
     "records": 600,
     "reject": 131,
     "repos_tracked": 382,
-    "updated_issues_this_run": 0
+    "updated_issues_this_run": 27
   },
   "feed_health": {
-    "deferred": 6,
-    "ok": 30
+    "ok": 38
   },
   "feeds": [
     {
@@ -309,45 +316,61 @@
       "status": "ok"
     },
     {
-      "detail": "GitHub rate limit for /search/code",
       "id": "pack:multi-chatgpt-web-workers:s1:source",
+      "items": 50,
       "kind": "code_search",
-      "status": "deferred"
+      "query": "\"chatgpt.com\" content_scripts sidePanel filename:manifest.json",
+      "status": "ok"
     },
     {
-      "detail": "GitHub rate limit for /search/code",
+      "id": "pack:multi-chatgpt-web-workers:s2:source",
+      "items": 50,
+      "kind": "code_search",
+      "query": "\"chat.openai.com\" tabs scripting filename:manifest.json",
+      "status": "ok"
+    },
+    {
+      "id": "pack:multi-chatgpt-web-workers:s3:source",
+      "items": 50,
+      "kind": "code_search",
+      "query": "\"chatgpt.com\" launchPersistentContext",
+      "status": "ok"
+    },
+    {
       "id": "graphql:batch0",
       "kind": "graphql",
       "repos": 15,
-      "status": "deferred"
+      "resolved": 15,
+      "status": "ok"
     },
     {
-      "detail": "GitHub rate limit for /search/code",
       "id": "graphql:batch1",
       "kind": "graphql",
       "repos": 15,
-      "status": "deferred"
+      "resolved": 15,
+      "status": "ok"
     },
     {
-      "detail": "GitHub rate limit for /search/code",
+      "detail": "5 repo(s) not found or not visible; 0 deferred after GraphQL field errors (prior record kept)",
       "id": "graphql:batch2",
       "kind": "graphql",
       "repos": 15,
-      "status": "deferred"
+      "resolved": 10,
+      "status": "ok"
     },
     {
-      "detail": "GitHub rate limit for /search/code",
       "id": "graphql:batch3",
       "kind": "graphql",
       "repos": 15,
-      "status": "deferred"
+      "resolved": 15,
+      "status": "ok"
     },
     {
-      "detail": "GitHub rate limit for /search/code",
       "id": "graphql:batch4",
       "kind": "graphql",
       "repos": 15,
-      "status": "deferred"
+      "resolved": 15,
+      "status": "ok"
     },
     {
       "id": "pack-inspect:multi-chatgpt-web-workers",
@@ -362,11 +385,11 @@
     "stale_after_hours": 13
   },
   "last_run": {
-    "finished_at": "2026-12-19T05:44:49Z",
-    "outcome": "partial",
-    "run_url": "https://github.com/Leonwei-cyb/roblox-research-scout/actions/runs/50450456459",
-    "started_at": "2026-12-19T05:44:34Z",
-    "trigger": "schedule"
+    "finished_at": "2026-12-19T10:54:49Z",
+    "outcome": "ok",
+    "run_url": "",
+    "started_at": "2026-12-19T10:53:03Z",
+    "trigger": "local"
   },
   "schema": 1
 }
