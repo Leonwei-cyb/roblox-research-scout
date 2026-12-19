@@ -669,6 +669,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5040103:1",
+      "url": "https://devforum.roblox.com/t/penui-make-your-ai-good-at-roblox-ui/5040103",
+      "title": "Penui | Make your AI good at Roblox UI",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "UI and menus",
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5025583:1",
       "url": "https://devforum.roblox.com/t/slim-doesnt-work-on-models-inserted-at-runtime-only-ones-saved-in-the-place/5025583",
       "title": "SLIM doesn't work on models inserted at runtime, only ones saved in the place",
@@ -886,20 +902,6 @@
       "signals": [
         "animation and audio",
         "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5026201:1",
-      "url": "https://devforum.roblox.com/t/3d-importer-dropdown-menus-fail-to-open-in-import-preview/5026201",
-      "title": "3D Importer - Dropdown Menus Fail to Open in Import Preview",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-10",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "world and visual design"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -1479,16 +1481,31 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5025323:1",
-      "url": "https://devforum.roblox.com/t/how-do-i-blend-animations-with-walk-animations/5025323",
-      "title": "How do I blend animations with walk animations?",
+      "key": "devforum:5040048:1",
+      "url": "https://devforum.roblox.com/t/feedback-for-a-new-game-getting-little-traction/5040048",
+      "title": "Feedback for a new game getting little traction",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-10",
+      "published": "2026-12-19",
       "kind": "devforum",
       "signals": [
-        "animation and audio"
+        "first-session and mobile",
+        "player feedback and marketing"
       ],
-      "score": 5,
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5040087:1",
+      "url": "https://devforum.roblox.com/t/team-create-server-fails-to-start-preventing-compliance-with-moderation-notice/5040087",
+      "title": "Team Create server fails to start, preventing compliance with moderation notice",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "tools and performance"
+      ],
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4062,32 +4079,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5026188:1",
-      "url": "https://devforum.roblox.com/t/how-to-handle-a-tool-that-interacts-with-different-types-of-objects/5026188",
-      "title": "How to Handle a Tool That Interacts with Different Types of Objects?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-10",
-      "kind": "devforum",
-      "signals": [
-        "economy and income"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5026247:1",
-      "url": "https://devforum.roblox.com/t/9kilo99-9-10-year-programmer/5026247",
-      "title": "9kilo99 - 9-10 year Programmer",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-10",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5026338:1",
       "url": "https://devforum.roblox.com/t/using-union-on-2-meshes-does-not-save-correctly/5026338",
       "title": "Using \"Union\" On 2 Meshes Does Not Save Correctly",
@@ -4096,19 +4087,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5026424:1",
-      "url": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424",
-      "title": "[Full Release] Badges Updates: Awarded Dates, Rarity Stats, Badges Insights, and More",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-10",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -6995,6 +6973,28 @@
       "key": "devforum:5039896:1",
       "url": "https://devforum.roblox.com/t/deform-cars-upon-collision/5039896",
       "title": "Deform cars upon collision",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5040074:1",
+      "url": "https://devforum.roblox.com/t/reflectedmethods-missing-the-documented-field-canyield/5040074",
+      "title": "ReflectedMethods missing the documented field \"CanYield\"",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5040152:1",
+      "url": "https://devforum.roblox.com/t/free-modular-horror-bunker-sample-4-assets-%E2%80%94-rigged-lever-emissive-exit-4x4m-grid/5040152",
+      "title": "[FREE] Modular Horror Bunker Sample (4 Assets — Rigged Lever, Emissive EXIT, 4x4m Grid)",
       "source": "roblox-devforum-latest",
       "published": "2026-12-19",
       "kind": "devforum",

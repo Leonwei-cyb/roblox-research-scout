@@ -5,21 +5,18 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Ui Showcases
-
-- **[Replies by Preston (@metapreston) - X](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96VXdMblBlVWNvbkFXNWVZbENuZEd0Q0NOZGNtaHc0cnVBZERlRkNZNTl6VjF2M1FoeFhCWXI0aERVM2dLMldpY29HdG54Qk0?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2026-12-19
-  - Feed excerpt: Replies by Preston (@metapreston) X
-
 ## Roblox Updates
 
-- **[Experience stuck in final review for 2 weeks](https://devforum.roblox.com/t/experience-stuck-in-final-review-for-2-weeks/5039951)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Game Link: School 102 RP \| Play on Roblox Game ID: 73413968610508 Universe ID: 9065022692 On December 5th, my game was restricted to 16+ due to an issue with TextChatService. I have made several changes to the game, published the update, an
-- **[Feedback Wanted On My Obby - Clone Obby](https://devforum.roblox.com/t/feedback-wanted-on-my-obby-clone-obby/5039953)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Hello, I’m in the final stages before releasing my game and purchasing ads and would like your honest opinion before publishing. Game link: Clone Obby \| Play on Roblox It works on both pc and mobile (yet to test it on ipad so if anyone coul
-- **[Swapping a makeup Decal with WrapTextureTransfer hides the body and all layered clothing](https://devforum.roblox.com/t/swapping-a-makeup-decal-with-wraptexturetransfer-hides-the-body-and-all-layered-clothing/5040006)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Swapping a makeup Decal with WrapTextureTransfer hides the body and all layered clothing Description A character model has a Humanoid, body MeshParts with WrapTarget and layered accessories with WrapLayer : hair, brows, lashes and clothing.
-- **[Torso collides despite having CanCollide off](https://devforum.roblox.com/t/torso-collides-despite-having-cancollide-off/5040018)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Hello everyone! Today I’ve been trying to implement crouching into my game, and as such, I need to shorten the hitboxes of the player’s character. Here’s a video demonstration, without it it’ll probably be hard to understand the context of 
+- **[Penui \| Make your AI good at Roblox UI](https://devforum.roblox.com/t/penui-make-your-ai-good-at-roblox-ui/5040103)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Hey everyone, For a couple of months I’ve been working on penui , an MCP server that lets your AI build Roblox UI by browsing through a library of real, hand-made UI packs. I’d like some honest feedback. Harsh feedback and feature requests 
+- **[Team Create server fails to start, preventing compliance with moderation notice](https://devforum.roblox.com/t/team-create-server-fails-to-start-preventing-compliance-with-moderation-notice/5040087)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: I recently received a moderation notice requiring me to remove a model from my experience, FORGOT MY EXAM. However, when attempting to open the experience in Roblox Studio, it remains stuck on “Setting up server…” before returning the follo
+- **[Feedback for a new game getting little traction](https://devforum.roblox.com/t/feedback-for-a-new-game-getting-little-traction/5040048)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: I’ve released a new game called League Fighters and have been monitoring and making changes for 2 weeks now, and seemingly the game doesn’t seem to be taking off and noticing some early players disliking the game without leaving feedback. I
+- **[ReflectedMethods missing the documented field "CanYield"](https://devforum.roblox.com/t/reflectedmethods-missing-the-documented-field-canyield/5040074)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Any methods returned by ReflectionService:GetMethodsOfClass() will not contain any info on their yielding behaviour. Repro: for _, method in game:GetService("ReflectionService"):GetMethodsOfClass("HttpService") do if method.Name == "GetAsyn
+- **[\[FREE\] Modular Horror Bunker Sample (4 Assets — Rigged Lever, Emissive EXIT, 4x4m Grid)](https://devforum.roblox.com/t/free-modular-horror-bunker-sample-4-assets-%E2%80%94-rigged-lever-emissive-exit-4x4m-grid/5040152)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Hey devs! Sharing a FREE 4-asset modular horror bunker sample right on the Roblox Creator Store — 0% blood, 0% gore , completely moderation-safe and ready for R15 ( 1m = 4 studs ). Grab It Free on Creator Store https://create.roblox.com/sto
 
 ---
 

@@ -1,10 +1,5 @@
 {
   "seen": [
-    "cf29af8264589a1b74bc9a24",
-    "25f362f93ba8a616f58499ea",
-    "077681418c5dd51185b1aadd",
-    "9d992747db59d785fc1c7ed1",
-    "828e28d6dda9cd99d1da82f7",
     "461e69c02ba74bbb041e35a1",
     "131b68226441b4399362f7ad",
     "fe0b28388b16e7d87c6c8b19",
@@ -3999,9 +3994,26 @@
     "7e57611ce94f85c34c9ec885",
     "ca9597493854547bc26429ac",
     "fd55f6396a789db9fc277ca1",
-    "9f2e3e4afdfd6236279a631d"
+    "9f2e3e4afdfd6236279a631d",
+    "a0d46acfdbb0815c28e7eafb",
+    "16d9eca6c063d5885ccd7d47",
+    "fe14fa60d0338bf84dac0e8f",
+    "10144efc06a9a690425c59fc",
+    "46e22d067b2641fd37614bb1"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Team Create server fails to start, preventing compliance with moderation notice",
+      "url": "https://devforum.roblox.com/t/team-create-server-fails-to-start-preventing-compliance-with-moderation-notice/5040087",
+      "published": "2026-12-19",
+      "excerpt": "I recently received a moderation notice requiring me to remove a model from my experience, FORGOT MY EXAM. However, when attempting to open the experience in Roblox Studio, it remains stuck on “Setting up server…” before returning the following error: “We could not join the Team Create session for p",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/team-create-server-fails-to-start-preventing-compliance-with-moderation-notice/5040087.rss",
+      "id": "fe14fa60d0338bf84dac0e8f"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4390,6 +4402,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "[FREE] Modular Horror Bunker Sample (4 Assets — Rigged Lever, Emissive EXIT, 4x4m Grid)",
+      "url": "https://devforum.roblox.com/t/free-modular-horror-bunker-sample-4-assets-%E2%80%94-rigged-lever-emissive-exit-4x4m-grid/5040152",
+      "published": "2026-12-19",
+      "excerpt": "Hey devs! Sharing a FREE 4-asset modular horror bunker sample right on the Roblox Creator Store — 0% blood, 0% gore , completely moderation-safe and ready for R15 ( 1m = 4 studs ). Grab It Free on Creator Store https://create.roblox.com/store/asset/123998188774419 What’s Included (4 Assets | 11,520 ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/free-modular-horror-bunker-sample-4-assets-%E2%80%94-rigged-lever-emissive-exit-4x4m-grid/5040152.rss",
+      "id": "a0d46acfdbb0815c28e7eafb"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Help recreating a 2d effect while keeping it 3d",
       "url": "https://devforum.roblox.com/t/help-recreating-a-2d-effect-while-keeping-it-3d/5039513",
       "published": "2026-12-19",
@@ -4477,7 +4501,7 @@
       "title": "Deform cars upon collision",
       "url": "https://devforum.roblox.com/t/deform-cars-upon-collision/5039896",
       "published": "2026-12-19",
-      "excerpt": "Hi, I’m toemax, and I’ve wanted to make a car game for a while now, where the cars deform when they crash. Since I don’t know how to make them deform when they crash, I wanted to ask you guys if you know. an example 2 posts - 2 participants Read full topic",
+      "excerpt": "Hi, I’m toemax, and I’ve wanted to make a car game for a while now, where the cars deform when they crash. Since I don’t know how to make them deform when they crash, I wanted to ask you guys if you know. an example 3 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/deform-cars-upon-collision/5039896.rss",
       "id": "7d2089b30c22460e0154f0b4"
@@ -4666,6 +4690,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Feedback for a new game getting little traction",
+      "url": "https://devforum.roblox.com/t/feedback-for-a-new-game-getting-little-traction/5040048",
+      "published": "2026-12-19",
+      "excerpt": "I’ve released a new game called League Fighters and have been monitoring and making changes for 2 weeks now, and seemingly the game doesn’t seem to be taking off and noticing some early players disliking the game without leaving feedback. I am struggling to figure out what are the issues specificall",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-for-a-new-game-getting-little-traction/5040048.rss",
+      "id": "46e22d067b2641fd37614bb1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Ads can introduce lag every frame even when no ads are available",
       "url": "https://devforum.roblox.com/t/ads-can-introduce-lag-every-frame-even-when-no-ads-are-available/5038770",
       "published": "2026-12-19",
@@ -4697,6 +4733,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/devex-portal-tipalti-says-i-reached-the-maximum-verification-attempts-on-my-first-try-so-i-cant-finish-registration/5039801.rss",
       "id": "2c869de9ae3749d660421aa8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Penui | Make your AI good at Roblox UI",
+      "url": "https://devforum.roblox.com/t/penui-make-your-ai-good-at-roblox-ui/5040103",
+      "published": "2026-12-19",
+      "excerpt": "Hey everyone, For a couple of months I’ve been working on penui , an MCP server that lets your AI build Roblox UI by browsing through a library of real, hand-made UI packs. I’d like some honest feedback. Harsh feedback and feature requests are welcome too. What’s penui? I use AI quite a lot and it’s",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/penui-make-your-ai-good-at-roblox-ui/5040103.rss",
+      "id": "16d9eca6c063d5885ccd7d47"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "ReflectedMethods missing the documented field \"CanYield\"",
+      "url": "https://devforum.roblox.com/t/reflectedmethods-missing-the-documented-field-canyield/5040074",
+      "published": "2026-12-19",
+      "excerpt": "Any methods returned by ReflectionService:GetMethodsOfClass() will not contain any info on their yielding behaviour. Repro: for _, method in game:GetService(\"ReflectionService\"):GetMethodsOfClass(\"HttpService\") do if method.Name == \"GetAsync\" then print(method.CanYield) -- prints \"nil\" break end end",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/reflectedmethods-missing-the-documented-field-canyield/5040074.rss",
+      "id": "10144efc06a9a690425c59fc"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11130,66 +11190,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/lf-investor-pizza-panic-%E2%80%94-playable-arcade-restaurant-tycoon-ragequit-softworks/5026576.rss",
       "id": "8120e40604c1a2ae0d0edd83"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "[Full Release] Badges Updates: Awarded Dates, Rarity Stats, Badges Insights, and More",
-      "url": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424",
-      "published": "2026-12-10",
-      "excerpt": "Key Takeaways Badges now support 100-badge batch checks, awarded dates, rarity stats, API insights, and badge creation without uploading an icon. This helps you build richer badge showcases and spot failing badge calls in your game. Find badge insights on Creator Hub under Monitoring > Badges . Hell",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424.rss",
-      "id": "804ef0bfbea4eaf1720dca8e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "3D Importer - Dropdown Menus Fail to Open in Import Preview",
-      "url": "https://devforum.roblox.com/t/3d-importer-dropdown-menus-fail-to-open-in-import-preview/5026201",
-      "published": "2026-12-10",
-      "excerpt": "Dropdown menus within the 3D Importer’s Import Preview window are unresponsive. Clicking a dropdown causes it to receive focus indicated by a blue highlight, but the corresponding menu does not open. Other options within the window function as expected. All dropdowns within this window are affected,",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/3d-importer-dropdown-menus-fail-to-open-in-import-preview/5026201.rss",
-      "id": "80202b4853584569dc6c86ac"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How do I blend animations with walk animations?",
-      "url": "https://devforum.roblox.com/t/how-do-i-blend-animations-with-walk-animations/5025323",
-      "published": "2026-12-10",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-do-i-blend-animations-with-walk-animations/5025323.rss",
-      "id": "7cbc33fd1cf14261e06c6f98"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How to Handle a Tool That Interacts with Different Types of Objects?",
-      "url": "https://devforum.roblox.com/t/how-to-handle-a-tool-that-interacts-with-different-types-of-objects/5026188",
-      "published": "2026-12-10",
-      "excerpt": "Hello! I have one tool that serves multiple purposes: Damaging bosses. Hitting certain objects in the world to earn currencies. I’m wondering what would be the best way to handle these interactions. Should I create separate zones for bosses and those objects, where the tool’s Activated event is hand",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-to-handle-a-tool-that-interacts-with-different-types-of-objects/5026188.rss",
-      "id": "76c42efa528734383bb1355a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "9kilo99 - 9-10 year Programmer",
-      "url": "https://devforum.roblox.com/t/9kilo99-9-10-year-programmer/5026247",
-      "published": "2026-12-10",
-      "excerpt": "About Me Hi there! My name is Kilo, and I have been developing on Roblox since 2016. In particular, I specialize in programming in Luau. I’ve been involved in various amateur and professional projects over time, and I don’t mind looking at offers on a case-by-case basis; although I hardly have the a",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/9kilo99-9-10-year-programmer/5026247.rss",
-      "id": "763c6eb15bb3ed21da362474"
     }
   ]
 }
