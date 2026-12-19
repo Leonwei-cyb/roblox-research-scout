@@ -5,30 +5,16 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[How I Use ChatGPT + Claude for Roblox Development (AI Stack Tutorial) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmdGkwNjJyU01nVkxsYmhIZW5tQVJaSUpYVmxEUU9QWHdtakxCRFJmQkx4amtBanRBc1ZmdG5DWkMwSnVkUXBYR1hsNkNqZ0lOOHJOQmJ3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-01
-  - Feed excerpt: How I Use ChatGPT + Claude for Roblox Development (AI Stack Tutorial) YouTube
-
-## Roblox Creator / Steal An Egg
-
-- **[How to unlock the Krampus Castle in Steal an Egg #Roblox #StealanEgg - TikTok](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZTHZsXzJGbkcwVk9LZFJma01zY0tDM2VmMmV3R24wUjVUQ3NaVDBnVnB1YkdRQkFjc0Q4T2QzNDBIaF85dWNCNDM1MWZoWVhuTVVzMmJWVW5qa2NZMVlBc3R0STVOeEhTN2RiXw?oc=5)** · Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d · 2026-12-19
-  - Feed excerpt: How to unlock the Krampus Castle in Steal an Egg #Roblox #StealanEgg TikTok
-
 ## Roblox Updates
 
-- **[Accord: player data with autosaving, session locking and crash-safe cross-server trades \[Beta\]](https://devforum.roblox.com/t/accord-player-data-with-autosaving-session-locking-and-crash-safe-cross-server-trades-beta/5039803)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Accord A DataStore library where trades can’t dupe. Docs · GitHub · Wally: frrazer/accord@0.1.0 · MIT Picture a trade between two players on different servers. Server A saves, then Server B crashes before it can. One player now has both ite
-- **[Roblox Studio - Publish Failed (50K CCU game can't update)](https://devforum.roblox.com/t/roblox-studio-publish-failed-50k-ccu-game-cant-update/5039850)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: I can’t publish game through publish to Roblox as. We work on a dev experience place, and trying to hit publish to Roblox to and send it to the live place. (Huss Valley, Huss Valley \| Play on Roblox ) We are currently at 50K CCU waiting for
-- **[Experience continuing to be restricted following successful appeal](https://devforum.roblox.com/t/experience-continuing-to-be-restricted-following-successful-appeal/5039857)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: On December 14th, my experience was moderated for “Misusing Roblox Systems” (TextChatService compliance) and was subsequently restricted. After publishing an update that corrected all of the existing features which included text-based input
-- **[Roblox Game Animator \[5y+ Experience\]](https://devforum.roblox.com/t/roblox-game-animator-5y-experience/5039798)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: About Me Hey! I’m Psycho (Called me delirious) I’m a Passionate 3D Animator on Roblox studio & Blender for the 5+ Years of experience, I grew up making scraped projects as a learning habits and ideas, which influenced me from the game calle
-- **[DevEx Portal (Tipalti) says I reached the maximum verification attempts on my first try, so I can't finish registration](https://devforum.roblox.com/t/devex-portal-tipalti-says-i-reached-the-maximum-verification-attempts-on-my-first-try-so-i-cant-finish-registration/5039801)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: I can’t finish registering on the DevEx Portal because 2-Step Verification is locked, and I never received a code. My first DevEx request was approved and I was setting up 2-Step Verification for the first time. I entered my mobile number a
-- **[What's the difference between this?](https://devforum.roblox.com/t/whats-the-difference-between-this/5039799)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: For example, in a rig, when would you use rig:FindFirstChild(“Humanoid”) and rig.Humanoid? It kind of feels like they’re the same. 2 posts - 2 participants Read full topic
+- **[Experience stuck in final review for 2 weeks](https://devforum.roblox.com/t/experience-stuck-in-final-review-for-2-weeks/5039930)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Game Link: School 102 RP \| Play on Roblox Game ID: 73413968610508 Universe ID: 9065022692 In 5th December, my game was restricted to 16+ due to an issue with TextChatService. I have made several changes to the game, published the update, an
+- **[My attempt to uhh emulate ROBLOX Plugin in ROBLOX](https://devforum.roblox.com/t/my-attempt-to-uhh-emulate-roblox-plugin-in-roblox/5039907)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: hi robloxians, i just finished prototype #1 my new project. it allow to emulate ROBLOX Plugin enviroment, thanks to @Humanagon (again) with his RBXLuaJailer tool, also with vLuau working stuff: plugin plugin:CreateToolbar() toolbar:CreateBu
+- **[Deform cars upon collision](https://devforum.roblox.com/t/deform-cars-upon-collision/5039896)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Hi, I’m toemax, and I’ve wanted to make a car game for a while now, where the cars deform when they crash. Since I don’t know how to make them deform when they crash, I wanted to ask you guys if you know. an example 1 post - 1 participant R
+- **[How do i handle text filtering for coding](https://devforum.roblox.com/t/how-do-i-handle-text-filtering-for-coding/5039915)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: players can code i want others to be able to view that code i can’t just filter the whole string, roblox’s filter isn’t designed for code and could mess up i cant put non-keyword identifiers and strings through a filter because of the 1 min
 
 ---
 

@@ -1,9 +1,5 @@
 {
   "seen": [
-    "2c7637aaddd1b2679562558f",
-    "3fe3c555fba95e3df9a6490c",
-    "c46e0bcd8f1cf3af5238e9ac",
-    "b1c4bdd64eb77d050d5f6b4a",
     "8bc051d397f5d8bf1adba568",
     "5ff1fb935af5212b7b09dca5",
     "0734be9b99944d0874e03581",
@@ -3999,7 +3995,11 @@
     "6708bdd6f538d29c06a5bf16",
     "ec9642e35da735fa6685aa10",
     "00c2365aae8b9afea5e45494",
-    "87c200f1222b68ddebf39f04"
+    "87c200f1222b68ddebf39f04",
+    "fa3625065b53b022ff62af92",
+    "b575024db9e5bba3fa946a39",
+    "bbed179ef9783c098a0c9635",
+    "7d2089b30c22460e0154f0b4"
   ],
   "items": [
     {
@@ -4037,6 +4037,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/color-weird-in-roblox-studio-import-problem/5039451.rss",
       "id": "fafedaaec92bd0206808c0d5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experience stuck in final review for 2 weeks",
+      "url": "https://devforum.roblox.com/t/experience-stuck-in-final-review-for-2-weeks/5039930",
+      "published": "2026-12-19",
+      "excerpt": "Game Link: School 102 RP | Play on Roblox Game ID: 73413968610508 Universe ID: 9065022692 In 5th December, my game was restricted to 16+ due to an issue with TextChatService. I have made several changes to the game, published the update, and resubmitted the content questionnaire on December 17th. Th",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-stuck-in-final-review-for-2-weeks/5039930.rss",
+      "id": "fa3625065b53b022ff62af92"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4282,6 +4294,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "My attempt to uhh emulate ROBLOX Plugin in ROBLOX",
+      "url": "https://devforum.roblox.com/t/my-attempt-to-uhh-emulate-roblox-plugin-in-roblox/5039907",
+      "published": "2026-12-19",
+      "excerpt": "hi robloxians, i just finished prototype #1 my new project. it allow to emulate ROBLOX Plugin enviroment, thanks to @Humanagon (again) with his RBXLuaJailer tool, also with vLuau working stuff: plugin plugin:CreateToolbar() toolbar:CreateButton (buttonId: string, tooltip: string, icon: string, text:",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/my-attempt-to-uhh-emulate-roblox-plugin-in-roblox/5039907.rss",
+      "id": "bbed179ef9783c098a0c9635"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Roblox Assistant simply will not view images sent to it using Studio's own compatability for sending images to it!",
       "url": "https://devforum.roblox.com/t/roblox-assistant-simply-will-not-view-images-sent-to-it-using-studios-own-compatability-for-sending-images-to-it/5038721",
       "published": "2026-12-19",
@@ -4301,6 +4325,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/help-feedback-on-new-game/5039014.rss",
       "id": "ba094fdeca7eb514ba708a31"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How do i handle text filtering for coding",
+      "url": "https://devforum.roblox.com/t/how-do-i-handle-text-filtering-for-coding/5039915",
+      "published": "2026-12-19",
+      "excerpt": "players can code i want others to be able to view that code i can’t just filter the whole string, roblox’s filter isn’t designed for code and could mess up i cant put non-keyword identifiers and strings through a filter because of the 1 minute rate limit like what do i do bro 1 post - 1 participant ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-do-i-handle-text-filtering-for-coding/5039915.rss",
+      "id": "b575024db9e5bba3fa946a39"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4385,6 +4421,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/game-stuck-in-private-mode-after-accepted-appeal/5039384.rss",
       "id": "80703fff63b273b1f08617cc"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Deform cars upon collision",
+      "url": "https://devforum.roblox.com/t/deform-cars-upon-collision/5039896",
+      "published": "2026-12-19",
+      "excerpt": "Hi, I’m toemax, and I’ve wanted to make a car game for a while now, where the cars deform when they crash. Since I don’t know how to make them deform when they crash, I wanted to ask you guys if you know. an example 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/deform-cars-upon-collision/5039896.rss",
+      "id": "7d2089b30c22460e0154f0b4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4477,7 +4525,7 @@
       "title": "What's the difference between this?",
       "url": "https://devforum.roblox.com/t/whats-the-difference-between-this/5039799",
       "published": "2026-12-19",
-      "excerpt": "For example, in a rig, when would you use rig:FindFirstChild(“Humanoid”) and rig.Humanoid? It kind of feels like they’re the same. 2 posts - 2 participants Read full topic",
+      "excerpt": "For example, in a rig, when would you use rig:FindFirstChild(“Humanoid”) and rig.Humanoid? It kind of feels like they’re the same. 4 posts - 4 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/whats-the-difference-between-this/5039799.rss",
       "id": "6708bdd6f538d29c06a5bf16"
@@ -11142,54 +11190,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/the-email-for-w-8ben-form-will-expire-in-x-days-still-sending-after-resubmitting-tax-form-also-uses-out-of-date-information/5026603.rss",
       "id": "6e86ae18608efa8a20372f5b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "According to typechecker the CollectionHandle typeof is invalid",
-      "url": "https://devforum.roblox.com/t/according-to-typechecker-the-collectionhandle-typeof-is-invalid/5025378",
-      "published": "2026-12-10",
-      "excerpt": "The typeof() function’s return type is not defined to include “CollectionHandle”, even though it demonstrably can return “CollectionHandle”: local Collection = game:GetService(\"CollectionService\"):CreateCollection(\"Thing\") print(typeof(Collection)) --> \"CollectionHandle\" As a result: 1 post - 1 part",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/according-to-typechecker-the-collectionhandle-typeof-is-invalid/5025378.rss",
-      "id": "6cdcf85b1619c83d29725102"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "Can AI Make an Entire Roblox Christmas Game? (3D Game Assets with Meshy AI) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KbjJJZ21fd3FDd2VNbjhzM0pGZWxJNlJodXlXcmZPUXVQTkh2U0hYTmQtZE8xQkwxd2cxZnB2bFh4ZFh5djE3dUhTSUZSYW5lMlp5UzFB?oc=5",
-      "published": "2026-12-10",
-      "excerpt": "Can AI Make an Entire Roblox Christmas Game? (3D Game Assets with Meshy AI) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "68ce1f45e4a276cb1050eacc"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Ads Manager: \"Roblox Ads Receipt\" email not sent for some card charges (100 USD threshold charges)",
-      "url": "https://devforum.roblox.com/t/ads-manager-roblox-ads-receipt-email-not-sent-for-some-card-charges-100-usd-threshold-charges/5025817",
-      "published": "2026-12-10",
-      "excerpt": "Our business ad account pays for ads by credit card. The card is charged on the 1st of each month and whenever the outstanding balance reaches the 100 USD threshold. All charges show as “Paid” in Ads Manager > Billing & payments > Payment activity > Credit card . However, some charges never trigger ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ads-manager-roblox-ads-receipt-email-not-sent-for-some-card-charges-100-usd-threshold-charges/5025817.rss",
-      "id": "61d8670eed8d67c4a4a9826d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Studio - Quality about certain changed updates in-general",
-      "url": "https://devforum.roblox.com/t/roblox-studio-quality-about-certain-changed-updates-in-general/5026217",
-      "published": "2026-12-10",
-      "excerpt": "As a Roblox developer, it is currently too hard to … Like, for every small issue someone finds. If it gets out of hand. I don’t really see one always having to go to the DevForum for every single bug, but I mean yeah it’s do-able. But no. Like for example, why was this changed? If you search for a g",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-studio-quality-about-certain-changed-updates-in-general/5026217.rss",
-      "id": "610cd73e738203f1494cc4b8"
     }
   ]
 }
