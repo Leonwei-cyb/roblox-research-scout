@@ -5212,14 +5212,16 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5024063:1",
-      "url": "https://devforum.roblox.com/t/cant-see-friends-list-or-bio/5024063",
-      "title": "Can't see friends list or bio",
+      "key": "devforum:5038842:1",
+      "url": "https://devforum.roblox.com/t/new-developer-looking-for-starting-advice/5038842",
+      "title": "New Developer - Looking for Starting Advice",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-09",
+      "published": "2026-12-19",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5237,17 +5239,6 @@
       "key": "devforum:5024674:1",
       "url": "https://devforum.roblox.com/t/game-suspension-due-to-textchatservice/5024674",
       "title": "Game suspension due to \"TextChatService\"",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-09",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5024680:1",
-      "url": "https://devforum.roblox.com/t/roblox-does-not-update-my-age-despite-successful-verification/5024680",
-      "title": "Roblox does not update my age despite successful verification",
       "source": "roblox-devforum-latest",
       "published": "2026-12-09",
       "kind": "devforum",
@@ -5281,17 +5272,6 @@
       "key": "devforum:5024831:1",
       "url": "https://devforum.roblox.com/t/ed-on-this-project-for-about-5-days-car-repair-map/5024831",
       "title": "Ed on this project for about 5 days Car Repair Map",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-09",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5025200:1",
-      "url": "https://devforum.roblox.com/t/setting-friend-list-visibility-to-everyone-does-not-work-for-uk-users/5025200",
-      "title": "Setting friend list visibility to \"Everyone\" does not work for UK users",
       "source": "roblox-devforum-latest",
       "published": "2026-12-09",
       "kind": "devforum",
@@ -7005,6 +6985,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5038886:1",
+      "url": "https://devforum.roblox.com/t/remove-the-one-time-code-prompt-from-roblox-support-lost-access-to-my-2-step-verification-method/5038886",
+      "title": "Remove the \"One-Time Code\" Prompt from Roblox Support! ('Lost access to my 2-Step verification method')",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiPkFVX3lxTE9xZ1pVR2FsZEMtQWhRMHpYLVNMRmJFUHdxRURyMU85ZUpzWmdtMWs5b2VFV3VfaHB2YnVsNDB3",
       "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9xZ1pVR2FsZEMtQWhRMHpYLVNMRmJFUHdxRURyMU85ZUpzWmdtMWs5b2VFV3VfaHB2YnVsNDB3?oc=5",
       "title": "Plasmanode (@plasma_node) - X",
@@ -7196,6 +7187,19 @@
       "kind": "index-only",
       "signals": [
         "animation and audio"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5wZThpTDMtWTBEbUxQWDFpYXBRdXVPZHl6UzRQMnRTa2JmWlQ5RXlvZF9hQWhBNm9haHZWd1pZbTU5anZnanl4dmQ2d1JrMHlfbHpRZFpB",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wZThpTDMtWTBEbUxQWDFpYXBRdXVPZHl6UzRQMnRTa2JmWlQ5RXlvZF9hQWhBNm9haHZWd1pZbTU5anZnanl4dmQ2d1JrMHlfbHpRZFpB?oc=5",
+      "title": "I’m Adding Secret Mines To Steal An Egg #roblox #stealanegg - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-11",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"

@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "b7a22f4655e45b0b2b721452ffe933f77649a982",
+      "head": "a24ca3c792688417179a09293b08acc3720a322f",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.353",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "8fa7b2dc687c13dcf6a0dfe5fd190ca1636a8dd9",
-      "head_subject": "cmd: skip opening a browser for signin on headless Linux (#20662)",
+      "head": "75d52b1dd944a601bb0b280752dd701ded2a04f8",
+      "head_subject": "llama.cpp: version bump b13494 (#20676)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.24",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
