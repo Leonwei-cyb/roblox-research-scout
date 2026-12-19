@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "d06060c312d29167abc8e243f977f23f70ef21dd",
+      "head": "b7a22f4655e45b0b2b721452ffe933f77649a982",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.353",
@@ -121,8 +121,8 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "ef7c4f6a9677b8c4b833d4b9e150d91b5362306f",
-      "head_subject": "refactor: integrations owns connections and everything OpenBower (#241)",
+      "head": "abe2496a28c913898a330d1e8bd1f2a077fba6a7",
+      "head_subject": "chore: targeted local test runs; CI runs the full suites (#243)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",

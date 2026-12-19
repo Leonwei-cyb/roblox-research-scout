@@ -5,27 +5,25 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Ui Showcases
+## Roblox Creator / Steal An Egg
 
-- **[Replies by Bylocks (@Bylocks52) - X](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tUEJpODhyVVVEeFYwMzhPUi02MGhZdi1LZzgtYmkwekV3Zm1TUkFqcFZwd1pHcG9UMTNoUURxZzh5SDNfZ0kyZ2ZDaV8?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2026-12-18
-  - Feed excerpt: Replies by Bylocks (@Bylocks52) X
+- **[steal an egg new divine egg 😍🔥 #stealanegg #roblox #robloxgames - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yb2tHNHctQktHLWZfbVREU3NEbktjS1V4VGV0b1hWbGxOR3VKQ25qY29WSTRCc1lFU3l5cGNaYUFCZF9UM21DTG5sYi1MNXd6ejJpcWtn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-11-21
+  - Feed excerpt: steal an egg new divine egg 😍🔥 #stealanegg #roblox #robloxgames Instagram
 
 ## Roblox Updates
 
-- **[\[RELEASE\] Universal Performance Engine (UPE) v3.1.0 \| Graphics & Optimization](https://devforum.roblox.com/t/release-universal-performance-engine-upe-v310-graphics-optimization/5038613)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Hey everyone, I’ve been working on a project called Universal Performance Engine (UPE) , a Roblox graphics and optimization framework designed to improve rendering efficiency while giving developers more control over their game’s appearance
-- **[API Disabled in RDC Channel bug that persisted for over a Month](https://devforum.roblox.com/t/api-disabled-in-rdc-channel-bug-that-persisted-for-over-a-month/5038636)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: i have been getting this error for over a month now, i tried everything, logging out and back in, reintalling studio completely etc and none of it worked, this error is happening on my main account @Nocturnalyse it blocks me from using HTTP
-- **[Conflicting maturity review & "Game unplayable" status with empty Issues & Appeals tab](https://devforum.roblox.com/t/conflicting-maturity-review-game-unplayable-status-with-empty-issues-appeals-tab/5038583)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: My experience is stuck in a conflicting state across the Creator Dashboard and game page. It currently displays a “Game unplayable” notice alongside an under-16 maturity review status, while my Issues & Appeals tab is completely empty and s
-- **[Does HttpService support IPv6 destinations? Getting HTTP 503 (Squid error) on live servers](https://devforum.roblox.com/t/does-httpservice-support-ipv6-destinations-getting-http-503-squid-error-on-live-servers/5038580)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Hi, I’m trying to call a self-hosted backend from a live game server with HttpService. The backend is only reachable over a public IPv6 address. The problem On a live server (not Studio), the request fails with HTTP 503. The body is a Squid
-- **[World Zero Platform Server Crash Spike](https://devforum.roblox.com/t/world-zero-platform-server-crash-spike/5038644)** · Roblox Developer Forum latest · 2026-12-18
-  - Feed excerpt: Hi there, World Zero is experiencing sudden Platform Server Crashes, starting from the 16th to today. We didn’t do any major code changes during this time. Please let us know how to move forward, thanks! A private message is associated with
-
-## Youtube
-
-- **[your roblox replay is live! which player type did you get?](https://www.youtube.com/shorts/NYO4RqJLucc)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-18
+- **[LocaleForge AI: free, in-browser Roblox localization CSV validator & fixer (no upload, no account)](https://devforum.roblox.com/t/localeforge-ai-free-in-browser-roblox-localization-csv-validator-fixer-no-upload-no-account/5038745)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Hey everyone! If you’ve ever downloaded your localization table from Creator Hub, edited it in a spreadsheet, and then had the upload fail (or worse, succeed with broken strings in-game), I built something for you. LocaleForge AI is a free 
+- **[Ads can introduce lag every frame even when no ads are available](https://devforum.roblox.com/t/ads-can-introduce-lag-every-frame-even-when-no-ads-are-available/5038770)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: I’ve noticed the AdGui’s run a loop every frame for some reason even when they dont have any ads available which took up about 0.1ms every frame on my extremely performant PC If this were to be optimized better, low end devices would be abl
+- **[I can’t change the thumbnail to Xmas event version](https://devforum.roblox.com/t/i-can%E2%80%99t-change-the-thumbnail-to-xmas-event-version/5038748)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: We have just released the Christmas event to Secret Staycation . While the English thumbnail was successfully published, we were unable to publish the Japanese thumbnail. Since the majority of our players are based in Japan, we would greatl
+- **[I need to know, how's my game?](https://devforum.roblox.com/t/i-need-to-know-hows-my-game/5038702)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Howdy! I’m Nautilus, the developer of Tower Defense Initiative! My game’s just released today, and I’d love to know how I could improve! Roblox Tower Defense Initiative The TDI Experience!!!!!!!!! 2 posts - 2 participants Read full topic
+- **[Klosmith — Record a Game You Play, Get Your Own Version Built in Studio (AI Builder)](https://devforum.roblox.com/t/klosmith-%E2%80%94-record-a-game-you-play-get-your-own-version-built-in-studio-ai-builder/5038772)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: klosmith.com Hey Roblox devs, how’s your day going? I’m here to present… yet another AI tool. Yes, I know. I’ve fully embraced the AI trend, so if that’s not your thing, I respect that. But hear me out, have you ever played a game and thoug
+- **[Roblox Assistant simply will not view images sent to it using Studio's own compatability for sending images to it!](https://devforum.roblox.com/t/roblox-assistant-simply-will-not-view-images-sent-to-it-using-studios-own-compatability-for-sending-images-to-it/5038721)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: I do feel it is self explanatory, but Roblox Assistant will simply not look or even be able to see images sent to it through the Add Image capability for prompts. For graphical issues, this can present a challenge. It always compacts the co
 
 ---
 

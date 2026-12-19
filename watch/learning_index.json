@@ -343,17 +343,18 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5024097:1",
-      "url": "https://devforum.roblox.com/t/volunteer-testers-wanted-for-build-a-scoop-shop/5024097",
-      "title": "[Volunteer] Testers Wanted for Build a Scoop Shop!",
+      "key": "devforum:5038772:1",
+      "url": "https://devforum.roblox.com/t/klosmith-%E2%80%94-record-a-game-you-play-get-your-own-version-built-in-studio-ai-builder/5038772",
+      "title": "Klosmith — Record a Game You Play, Get Your Own Version Built in Studio (AI Builder)",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-09",
+      "published": "2026-12-19",
       "kind": "devforum",
       "signals": [
         "building and purchases",
-        "UI and menus"
+        "genres and successful loops",
+        "tools and performance"
       ],
-      "score": 8,
+      "score": 9,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1460,19 +1461,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5024114:1",
-      "url": "https://devforum.roblox.com/t/timeslain-%E2%80%94-a-mystery-where-the-night-rewinds-every-time-the-killer-strikes-feedback-wanted/5024114",
-      "title": "TIMESLAIN — a mystery where the night rewinds every time the Killer strikes (feedback wanted)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-09",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5024177:1",
       "url": "https://devforum.roblox.com/t/friends-account-deleted-bc-of-free-model-virus-and-appeals-denied/5024177",
       "title": "Friend's account deleted bc of Free Model virus, and appeals denied",
@@ -1514,35 +1502,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5024382:1",
-      "url": "https://devforum.roblox.com/t/the-maximum-graphics-vfx-at-lowest-graphic-setting-issue-is-back-again/5024382",
-      "title": "The maximum graphics vfx at lowest graphic setting issue is back again",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-09",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5024456:1",
       "url": "https://devforum.roblox.com/t/why-does-my-games-map-and-gui-look-much-brighter-in-roblox-studio-than-in-roblox-i-want-the-actual-game-to-be-just-as-bright-as-studio/5024456",
       "title": "Why does my game's map and GUI look much brighter in Roblox Studio than in Roblox? I want the actual game to be just as bright as Studio",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-09",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5024592:1",
-      "url": "https://devforum.roblox.com/t/lute-proxy-programmable-luau-api-proxy/5024592",
-      "title": "Lute Proxy | Programmable Luau API Proxy",
       "source": "roblox-devforum-latest",
       "published": "2026-12-09",
       "kind": "devforum",
@@ -3446,6 +3408,45 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5038721:1",
+      "url": "https://devforum.roblox.com/t/roblox-assistant-simply-will-not-view-images-sent-to-it-using-studios-own-compatability-for-sending-images-to-it/5038721",
+      "title": "Roblox Assistant simply will not view images sent to it using Studio's own compatability for sending images to it!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5038748:1",
+      "url": "https://devforum.roblox.com/t/i-can%E2%80%99t-change-the-thumbnail-to-xmas-event-version/5038748",
+      "title": "I can’t change the thumbnail to Xmas event version",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5038770:1",
+      "url": "https://devforum.roblox.com/t/ads-can-introduce-lag-every-frame-even-when-no-ads-are-available/5038770",
+      "title": "Ads can introduce lag every frame even when no ads are available",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5025085:1",
       "url": "https://devforum.roblox.com/t/usd-rev-share-project-place-of-you-is-hiring-a-programmer/5025085",
       "title": "[USD + REV SHARE] Project Place of You is hiring a Programmer",
@@ -4083,19 +4084,6 @@
       "key": "devforum:5024853:1",
       "url": "https://devforum.roblox.com/t/plekka-use-new-type-of-numbers/5024853",
       "title": "Plekka | Use new type of numbers!",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-09",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5025182:1",
-      "url": "https://devforum.roblox.com/t/new-new-type-thingy-solver/5025182",
-      "title": "New new type thingy (solver?)",
       "source": "roblox-devforum-latest",
       "published": "2026-12-09",
       "kind": "devforum",
@@ -5221,17 +5209,6 @@
         "tools and performance"
       ],
       "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5024013:1",
-      "url": "https://devforum.roblox.com/t/humanoidrootpartcantouch-is-set-to-false/5024013",
-      "title": "HumanoidRootPart.CanTouch is set to False",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-09",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -7000,6 +6977,28 @@
       "title": "Does HttpService support IPv6 destinations? Getting HTTP 503 (Squid error) on live servers",
       "source": "roblox-devforum-latest",
       "published": "2026-12-18",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5038702:1",
+      "url": "https://devforum.roblox.com/t/i-need-to-know-hows-my-game/5038702",
+      "title": "I need to know, how's my game?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5038745:1",
+      "url": "https://devforum.roblox.com/t/localeforge-ai-free-in-browser-roblox-localization-csv-validator-fixer-no-upload-no-account/5038745",
+      "title": "LocaleForge AI: free, in-browser Roblox localization CSV validator & fixer (no upload, no account)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-19",
       "kind": "devforum",
       "signals": [],
       "score": 2,
