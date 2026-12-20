@@ -729,6 +729,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5041477:1",
+      "url": "https://devforum.roblox.com/t/server-no-longer-receiving-the-same-animationtrack-in-animationplayed-event-when-playing-the-same-animationtrack-on-the-client/5041477",
+      "title": "Server no longer receiving the same AnimationTrack in AnimationPlayed event when playing the same AnimationTrack on the client",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "tools and performance"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5030011:1",
       "url": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011",
       "title": "[ImprovedPhysicsReplication] NPC with no server Humanoid desyncs to world origin on unanchored platforms (live servers only)",
@@ -1551,19 +1565,6 @@
       "key": "devforum:5027169:1",
       "url": "https://devforum.roblox.com/t/is-it-possible-to-have-a-tool-in-your-backpack-to-enable-disabled-scripts-from-replicatedstorage-serverstorage-etc/5027169",
       "title": "Is it possible to have a Tool in your backpack to enable disabled scripts from ReplicatedStorage, ServerStorage, etc.?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027529:1",
-      "url": "https://devforum.roblox.com/t/two-studio-processes-starting-at-the-same-time-delete-the-saved-login/5027529",
-      "title": "Two Studio processes starting at the same time delete the saved login",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -3493,6 +3494,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5041439:1",
+      "url": "https://devforum.roblox.com/t/unexpected-roblox-process-termination-during-luau-runtime-execution/5041439",
+      "title": "Unexpected Roblox Process Termination During Luau Runtime Execution",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5027434:1",
       "url": "https://devforum.roblox.com/t/uploading-creating-assets-gets-blocked-by-timeout/5027434",
       "title": "Uploading / Creating assets gets blocked by Timeout",
@@ -3511,20 +3525,6 @@
       "url": "https://devforum.roblox.com/t/mouse-movement-is-heavily-delayed-and-camera-movement-does-not-work-over-remote-connections/5027623",
       "title": "Mouse movement is heavily delayed and camera movement does not work over remote connections",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027988:1",
-      "url": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988",
-      "title": "Weekly Recap: December 7 - December 11, 2026",
-      "source": "roblox-devforum-updates",
       "published": "2026-12-11",
       "kind": "devforum",
       "signals": [
@@ -4060,19 +4060,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027426:1",
-      "url": "https://devforum.roblox.com/t/is-it-possible-to-make-different-light-settings-for-day-and-night/5027426",
-      "title": "Is it possible to make different light settings for day and night?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -6993,6 +6980,28 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5041442:1",
+      "url": "https://devforum.roblox.com/t/experience-removed-for-violent-content-and-gore-but-no-violation-shows-up-to-appeal/5041442",
+      "title": "Experience removed for Violent Content and Gore, but no violation shows up to appeal",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5041453:1",
+      "url": "https://devforum.roblox.com/t/cant-publish-rbxl-file-to-roblox/5041453",
+      "title": "Can't Publish .rbxl File to Roblox",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiPkFVX3lxTE9xZ1pVR2FsZEMtQWhRMHpYLVNMRmJFUHdxRURyMU85ZUpzWmdtMWs5b2VFV3VfaHB2YnVsNDB3",
       "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9xZ1pVR2FsZEMtQWhRMHpYLVNMRmJFUHdxRURyMU85ZUpzWmdtMWs5b2VFV3VfaHB2YnVsNDB3?oc=5",
       "title": "Plasmanode (@plasma_node) - X",
@@ -7158,17 +7167,6 @@
       "signals": [
         "tools and performance"
       ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE1mYzEzbkFxSGpZYU1EbUJZdXdHc0tOTE9BQXZDdDV1c2dUTjMtbGxmbm8yOVQtUWtuMkRoZWdDeGxYSXd3YkZsZnVmV01hM0ZLNkhKM2ZB",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mYzEzbkFxSGpZYU1EbUJZdXdHc0tOTE9BQXZDdDV1c2dUTjMtbGxmbm8yOVQtUWtuMkRoZWdDeGxYSXd3YkZsZnVmV01hM0ZLNkhKM2ZB?oc=5",
-      "title": "SUPER JUMP POWER VS GIANT BOSSES!! #stealaneggroblox #stealanegg #roblox #fyp - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-11",
-      "kind": "index-only",
-      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

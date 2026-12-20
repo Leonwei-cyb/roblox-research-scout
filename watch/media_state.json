@@ -1,9 +1,5 @@
 {
   "seen": [
-    "a1fa07f85657f75baccf960b",
-    "52b396d98fed3468835697a7",
-    "ba7ce0474d5cdbf39af28d7e",
-    "9422308f2769843df3920c3d",
     "aac91fdd120e2b8ddc5468c3",
     "bb73fa8b2a4b7290fc291b73",
     "e661417a5895301502c51504",
@@ -3999,9 +3995,25 @@
     "d2e5f2b10347e61dda914c43",
     "f7e26f9a6730d0d6b9bf4c2f",
     "b334ce5e960679537e04f29f",
-    "8ccfd03e80ddfb682461deba"
+    "8ccfd03e80ddfb682461deba",
+    "fcf1d92df045b65f74222fda",
+    "127072b980eb045227eb18c3",
+    "69d1f3e4489cc07a49d39008",
+    "ac735489645b8ce928581cae"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Server no longer receiving the same AnimationTrack in AnimationPlayed event when playing the same AnimationTrack on the client",
+      "url": "https://devforum.roblox.com/t/server-no-longer-receiving-the-same-animationtrack-in-animationplayed-event-when-playing-the-same-animationtrack-on-the-client/5041477",
+      "published": "2026-12-20",
+      "excerpt": "When playing the same AnimationTrack on the client multiple times, the server no longer receives the same AnimationTrack reference across the events received in the AnimationPlayed event. Reproduction steps: Load an animation on the client, so that you get an AnimationTrack Listen to the AnimationPl",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/server-no-longer-receiving-the-same-animationtrack-in-animationplayed-event-when-playing-the-same-animationtrack-on-the-client/5041477.rss",
+      "id": "fcf1d92df045b65f74222fda"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4156,6 +4168,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/crash-when-assigning-instance-to-attribute/5041070.rss",
       "id": "b119839ae7599fd68355f8b4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Unexpected Roblox Process Termination During Luau Runtime Execution",
+      "url": "https://devforum.roblox.com/t/unexpected-roblox-process-termination-during-luau-runtime-execution/5041439",
+      "published": "2026-12-20",
+      "excerpt": "Today I discovered a reproducible Luau runtime issue that can cause native Roblox process termination code only a few lines long I reproduced the issue in Studio, client, and server environments In native game server-side, connected clients were disconnected Error 277 Under certain conditions, malic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unexpected-roblox-process-termination-during-luau-runtime-execution/5041439.rss",
+      "id": "ac735489645b8ce928581cae"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4348,6 +4372,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/regi-roblox-scripter-contributed-to-200m-visits/5040478.rss",
       "id": "6e6750ddc45d50ca7d7bcec2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experience removed for Violent Content and Gore, but no violation shows up to appeal",
+      "url": "https://devforum.roblox.com/t/experience-removed-for-violent-content-and-gore-but-no-violation-shows-up-to-appeal/5041442",
+      "published": "2026-12-20",
+      "excerpt": "Our experience C.H.I.M.P (Place ID 118268875817267, Universe ID 10781088792) was removed and locked for Violent Content and Gore around December 13. The problem is that the violation doesn’t show up anywhere, so we have no way to appeal it. I’ve checked the Violations and Appeals page on Scud_d (464",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-removed-for-violent-content-and-gore-but-no-violation-shows-up-to-appeal/5041442.rss",
+      "id": "69d1f3e4489cc07a49d39008"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4576,6 +4612,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/issues-appeals-page-says-you-can-appeal-by-jun-16-2027-but-the-appeal-limit-is-reached-and-the-button-is-greyed-out/5040259.rss",
       "id": "1d19f7e27af9465438ebfae1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Can't Publish .rbxl File to Roblox",
+      "url": "https://devforum.roblox.com/t/cant-publish-rbxl-file-to-roblox/5041453",
+      "published": "2026-12-20",
+      "excerpt": "Save/Publish options (and several others) no longer appear on .rbxl files. This is inconvenient because I have to manually copy everything in the different services over to the new game. 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/cant-publish-rbxl-file-to-roblox/5041453.rss",
+      "id": "127072b980eb045227eb18c3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11143,54 +11191,6 @@
       "creator": "",
       "publisher": "https://www.youtube.com",
       "id": "76b633a99c34332c77bef82b"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Weekly Recap: December 7 - December 11, 2026",
-      "url": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988",
-      "published": "2026-12-11",
-      "excerpt": "Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls, and richer materials. Creators should also review the updated guidance for third",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988.rss",
-      "id": "74bb6aef87d103b7a9c0aef2"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "SUPER JUMP POWER VS GIANT BOSSES!! #stealaneggroblox #stealanegg #roblox #fyp - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mYzEzbkFxSGpZYU1EbUJZdXdHc0tOTE9BQXZDdDV1c2dUTjMtbGxmbm8yOVQtUWtuMkRoZWdDeGxYSXd3YkZsZnVmV01hM0ZLNkhKM2ZB?oc=5",
-      "published": "2026-12-11",
-      "excerpt": "SUPER JUMP POWER VS GIANT BOSSES!! #stealaneggroblox #stealanegg #roblox #fyp Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "74159f0a8c402dd855c075c9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Two Studio processes starting at the same time delete the saved login",
-      "url": "https://devforum.roblox.com/t/two-studio-processes-starting-at-the-same-time-delete-the-saved-login/5027529",
-      "published": "2026-12-11",
-      "excerpt": "When two Studio processes start within about a second of each other, and no Studio has been started in the previous 15 minutes, one of them fails to sign in and deletes the saved login. Every Studio started afterwards shows the login screen until I sign in again. Windows that were already open stay ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/two-studio-processes-starting-at-the-same-time-delete-the-saved-login/5027529.rss",
-      "id": "6fc41f5f469802388ecd3110"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Is it possible to make different light settings for day and night?",
-      "url": "https://devforum.roblox.com/t/is-it-possible-to-make-different-light-settings-for-day-and-night/5027426",
-      "published": "2026-12-11",
-      "excerpt": "Hello my Night is a bit dark, ive seen it on UnrealEngine for example that you can change the nights graphics a bit so it isnt that dark, is this possible for Roblox Studio too? 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/is-it-possible-to-make-different-light-settings-for-day-and-night/5027426.rss",
-      "id": "6f1753dded729f4d827cbde4"
     }
   ]
 }
