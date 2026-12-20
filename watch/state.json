@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "6ef1f425733f01e5ba7ceeec5cc6848be751be8a",
-      "head_subject": "Update selenium requirement from ~=4.52.0 to ~=4.54.0 (#4819)",
+      "head": "4c0c96be3da19d62f7ddf1facc62174c9a3e3e76",
+      "head_subject": "History - Two snapshots where only ignored text was different were saved as one file and one showed the wrong text, each text now has its own file (#5000)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",

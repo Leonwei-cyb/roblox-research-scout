@@ -1,11 +1,5 @@
 {
   "seen": [
-    "cde87c5b93ff6777e0c700f0",
-    "4b15cef027e3a8cad3d146fa",
-    "dfb8e33186be9c7f6629c1d3",
-    "e4cbdbe59d4252da834d84bd",
-    "11172e071dbe0e9733be886d",
-    "b6f4c4ee21e4fe15a09fb500",
     "d1e11e593367ed33a0df4723",
     "a64247a17b9e03c8873982e3",
     "284028ec02e2178a2fbee52a",
@@ -3999,9 +3993,26 @@
     "11a1e74c491545aa81d181b4",
     "520e4acd03022772f03af156",
     "b119839ae7599fd68355f8b4",
-    "9df352baa5283384289dd71b"
+    "9df352baa5283384289dd71b",
+    "a4d8c64b52511c4b4058b0ca",
+    "2a941e31c37a00ab9b91d48e",
+    "a6abe473ab7b33f08db6bf5c",
+    "43ed8ccdd93de0301580e39e",
+    "90b065146aeba476cd290a9e",
+    "f7b765fe61e2b1383bd1b09e"
   ],
   "items": [
+    {
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
+      "category": "youtube",
+      "title": "Boxing, Coding, and a Street Fighter 6 Update: The Story Behind Untitled Boxing Game",
+      "url": "https://www.youtube.com/watch?v=N0YCzeq58GQ",
+      "published": "2026-12-20",
+      "excerpt": "",
+      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
+      "id": "f7b765fe61e2b1383bd1b09e"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4090,6 +4101,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Questionnaire stuck on 16+ Bug since Dec 11",
+      "url": "https://devforum.roblox.com/t/questionnaire-stuck-on-16-bug-since-dec-11/5041145",
+      "published": "2026-12-20",
+      "excerpt": "No issues on Issues & Appeals, no violations listed elsewhere either. Group also locked since December 2, no violations listed. Expected behavior Group gets unlocked after 48h review Page URL: https://create.roblox.com/dashboard/creations/experiences/10770555006/manage-audience 1 post - 1 participan",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/questionnaire-stuck-on-16-bug-since-dec-11/5041145.rss",
+      "id": "a6abe473ab7b33f08db6bf5c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Uishadows stop working on rotated elements",
+      "url": "https://devforum.roblox.com/t/uishadows-stop-working-on-rotated-elements/5041154",
+      "published": "2026-12-20",
+      "excerpt": "the smooth fade behind the lines disappear and the lines become thicker instead 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/uishadows-stop-working-on-rotated-elements/5041154.rss",
+      "id": "a4d8c64b52511c4b4058b0ca"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Ruiguang-Inspired Tower",
       "url": "https://devforum.roblox.com/t/ruiguang-inspired-tower/5041061",
       "published": "2026-12-20",
@@ -4121,6 +4156,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ugc-copyright-enforcement-not-affecting-a-reuploaded-emote/5040877.rss",
       "id": "96dbebf634673627404cc7f1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "PlayerOwnsAssetAsync can return improperly formatted errors",
+      "url": "https://devforum.roblox.com/t/playerownsassetasync-can-return-improperly-formatted-errors/5041108",
+      "published": "2026-12-20",
+      "excerpt": "For certain invocations of PlayerOwnsAssetAsync, you get obscure errors such as: game:GetService(\"MarketplaceService\"):PlayerOwnsAssetAsync(<redacted>, <redacted>) Unable to cast value to Object Stack Begin Script 'CommandBar', Line 1 Stack End I assume there’s some network error underneath (403?) w",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/playerownsassetasync-can-return-improperly-formatted-errors/5041108.rss",
+      "id": "90b065146aeba476cd290a9e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4270,6 +4317,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Filtering method for player written source code",
+      "url": "https://devforum.roblox.com/t/filtering-method-for-player-written-source-code/5041120",
+      "published": "2026-12-20",
+      "excerpt": "A TextChatService method that takes in a raw string and parsing rules to filter player-written code in games related to programming. This feature would be useful because the current text filtering system for signs and chat are not designed to parse through and ensure that code is written properly. A",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/filtering-method-for-player-written-source-code/5041120.rss",
+      "id": "43ed8ccdd93de0301580e39e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "\"Pay with group funds\" is locked on for non-owners in the \"Speed up your review\" window",
       "url": "https://devforum.roblox.com/t/pay-with-group-funds-is-locked-on-for-non-owners-in-the-speed-up-your-review-window/5040742",
       "published": "2026-12-20",
@@ -4325,6 +4384,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/difficulty-operating-non-commercial-experiences-due-to-automatic-creator-rewards/5040619.rss",
       "id": "2b2ae4d315db44061a898771"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Support form: \"My experience's genre changed by Roblox\" appeal fails with \"Something went wrong\"",
+      "url": "https://devforum.roblox.com/t/support-form-my-experiences-genre-changed-by-roblox-appeal-fails-with-something-went-wrong/5041148",
+      "published": "2026-12-20",
+      "excerpt": "I can’t submit a genre appeal on the Roblox Support page. Every time I try, I get a “Something went wrong, please try again later.” error, so I have no way to get my experience’s genre fixed. Background Roblox set the Genre and Subgenre of my experience incorrectly. They should be: Genre: Simulation",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/support-form-my-experiences-genre-changed-by-roblox-appeal-fails-with-something-went-wrong/5041148.rss",
+      "id": "2a941e31c37a00ab9b91d48e"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11119,78 +11190,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/game-removed-with-zero-notice-to-the-owner-and-support-is-unresponsive/5027349.rss",
       "id": "430f755b5ef19532888baddd"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "103 images rejected by moderation on account \"somecrets\" while identical images were approved",
-      "url": "https://devforum.roblox.com/t/103-images-rejected-by-moderation-on-account-somecrets-while-identical-images-were-approved/5026684",
-      "published": "2026-12-11",
-      "excerpt": "Account: somecrets (User ID 11681446075) Between December 4 and December 6, 2026, I uploaded 389 images to my account. 103 of them were rejected by moderation and now show a warning icon in Creator Hub > Creations > Development Items > Images. The other 286 images, uploaded the same days, were appro",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/103-images-rejected-by-moderation-on-account-somecrets-while-identical-images-were-approved/5026684.rss",
-      "id": "41fa52109032c4a55f5cb0d3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Experience randomly hit with reduced exposure flag without any transparency as to what content is restricted (Universe ID: 10780674233)",
-      "url": "https://devforum.roblox.com/t/experience-randomly-hit-with-reduced-exposure-flag-without-any-transparency-as-to-what-content-is-restricted-universe-id-10780674233/5026932",
-      "published": "2026-12-11",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/experience-randomly-hit-with-reduced-exposure-flag-without-any-transparency-as-to-what-content-is-restricted-universe-id-10780674233/5026932.rss",
-      "id": "3d63d523542984df1763962e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FOR HIRE] Dreamforce Delusion | Roblox Luau scripting, bug fixes & systems",
-      "url": "https://devforum.roblox.com/t/for-hire-dreamforce-delusion-roblox-luau-scripting-bug-fixes-systems/5028057",
-      "published": "2026-12-11",
-      "excerpt": "Hello! I’m HybridY2K, representing Dreamforce Delusion, an independent Roblox development studio. We are accepting scoped, paid Luau development commissions. Portfolio: our original AI-assisted developer asset collection includes ten reusable modules, tested in Roblox Studio, with source, installati",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/for-hire-dreamforce-delusion-roblox-luau-scripting-bug-fixes-systems/5028057.rss",
-      "id": "39ae4291b74ae9e7f98eef45"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Community-owned moderated texture cannot be appealed by the community owner",
-      "url": "https://devforum.roblox.com/t/community-owned-moderated-texture-cannot-be-appealed-by-the-community-owner/5027471",
-      "published": "2026-12-11",
-      "excerpt": "This report concerns a potential defect in the appeals system, rather than a request to overturn a moderation decision through the Developer Forum. We are experiencing an issue with the Roblox moderation and appeals system. A MetalnessMap texture owned by our community, has been moderated (details i",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/community-owned-moderated-texture-cannot-be-appealed-by-the-community-owner/5027471.rss",
-      "id": "2a89a4ad4c9c0a63393bc21b"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "Secret admin today for players in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MbnJqcWFKOGJUbjN3Nnkzd01LeE9PbzFWSnBxa1o3dlBlakJGV3kwMVhPbnoxX20zMkptUlJEeGREODhVb3VQWkFiOVVwbVMyYmZmZE5R?oc=5",
-      "published": "2026-12-11",
-      "excerpt": "Secret admin today for players in my game Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "27a222ca5f828c55900d4722"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "OMG! I Got World's Biggest Divine Nightclaw Egg! 1,4T Egg..! ☠️ #stealanegg #roblox #fyp - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMUUdkOGJLdUhJU3JjYV95S1JxY25NVi1Ya3pUZW5jXzIyY0g5bnU2Yy1DT1RTMmVaWFYtd1VVaWFabTlWb0NsSkFVSTBQNzhiS1RZR0pR?oc=5",
-      "published": "2026-12-11",
-      "excerpt": "OMG! I Got World's Biggest Divine Nightclaw Egg! 1,4T Egg..! ☠️ #stealanegg #roblox #fyp Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "2261f4af389463cc5a1ccfac"
     }
   ]
 }

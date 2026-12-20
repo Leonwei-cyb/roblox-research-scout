@@ -4,22 +4,22 @@
 
 | Classification | Entries |
 |---|---:|
-| original video/post URL (unwatched) | 10 |
-| public metadata / page | 542 |
-| indexed redirect (not original) | 46 |
+| original video/post URL (unwatched) | 11 |
+| public metadata / page | 543 |
+| indexed redirect (not original) | 44 |
 | promotional / risky title | 2 |
 | invalid | 0 |
 
 Total sampled entries: **600**.
-Direct-original share: **1.7%** (still unwatched).
-Indexed redirects: **46**. They require primary-source verification.
+Direct-original share: **1.8%** (still unwatched).
+Indexed redirects: **44**. They require primary-source verification.
 
 ## Active configured sources
 
 The store keeps history from feeds that are no longer polled; this section counts only feeds in watch/feeds.json today.
 
-Active-source entries: **600**; direct originals **10**; indexed redirects **46**.
-Active-source direct-original share: **1.7%** (still unwatched).
+Active-source entries: **600**; direct originals **11**; indexed redirects **44**.
+Active-source direct-original share: **1.8%** (still unwatched).
 Entries from paused/unconfigured sources: **0**.
 
 ## Indexed redirects by publisher
@@ -28,7 +28,7 @@ Google News redirect links are not resolved: the current article format needs Go
 
 | Publisher | Redirects |
 |---|---:|
-| www.instagram.com | 24 |
+| www.instagram.com | 22 |
 | www.youtube.com | 11 |
 | www.tiktok.com | 5 |
 | x.com | 5 |

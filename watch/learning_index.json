@@ -1619,19 +1619,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5028057:1",
-      "url": "https://devforum.roblox.com/t/for-hire-dreamforce-delusion-roblox-luau-scripting-bug-fixes-systems/5028057",
-      "title": "[FOR HIRE] Dreamforce Delusion | Roblox Luau scripting, bug fixes & systems",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5028061:1",
       "url": "https://devforum.roblox.com/t/ad-campaign-not-generating-impressions/5028061",
       "title": "Ad campaign not generating impressions",
@@ -3447,6 +3434,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5041120:1",
+      "url": "https://devforum.roblox.com/t/filtering-method-for-player-written-source-code/5041120",
+      "title": "Filtering method for player written source code",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5027434:1",
       "url": "https://devforum.roblox.com/t/uploading-creating-assets-gets-blocked-by-timeout/5027434",
       "title": "Uploading / Creating assets gets blocked by Timeout",
@@ -3933,6 +3933,17 @@
       "title": "can’t stop dying in fated realms? try these tips. https://rblx.co/fatedrealms",
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "published": "2026-12-11",
+      "kind": "youtube",
+      "signals": [],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "youtube:N0YCzeq58GQ",
+      "url": "https://www.youtube.com/watch?v=N0YCzeq58GQ",
+      "title": "Boxing, Coding, and a Street Fighter 6 Update: The Story Behind Untitled Boxing Game",
+      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
+      "published": "2026-12-20",
       "kind": "youtube",
       "signals": [],
       "score": 4,
@@ -5138,6 +5149,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5041108:1",
+      "url": "https://devforum.roblox.com/t/playerownsassetasync-can-return-improperly-formatted-errors/5041108",
+      "title": "PlayerOwnsAssetAsync can return improperly formatted errors",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5041145:1",
+      "url": "https://devforum.roblox.com/t/questionnaire-stuck-on-16-bug-since-dec-11/5041145",
+      "title": "Questionnaire stuck on 16+ Bug since Dec 11",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5026646:1",
       "url": "https://devforum.roblox.com/t/can-a-moderated-experience-be-reviewed-again-or-republished-after-removing-violating-content/5026646",
       "title": "Can a moderated experience be reviewed again or republished after removing violating content?",
@@ -5152,17 +5189,6 @@
       "key": "devforum:5026660:1",
       "url": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660",
       "title": "Inside Roblox Warp: the UV distortion maths behind Base Warp Strength",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5026684:1",
-      "url": "https://devforum.roblox.com/t/103-images-rejected-by-moderation-on-account-somecrets-while-identical-images-were-approved/5026684",
-      "title": "103 images rejected by moderation on account \"somecrets\" while identical images were approved",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -5196,17 +5222,6 @@
       "key": "devforum:5026870:1",
       "url": "https://devforum.roblox.com/t/community-and-experience-stolen-after-account-compromise-ticket-190035551/5026870",
       "title": "Community and experience stolen after account compromise - Ticket 190035551",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5026932:1",
-      "url": "https://devforum.roblox.com/t/experience-randomly-hit-with-reduced-exposure-flag-without-any-transparency-as-to-what-content-is-restricted-universe-id-10780674233/5026932",
-      "title": "Experience randomly hit with reduced exposure flag without any transparency as to what content is restricted (Universe ID: 10780674233)",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -5262,17 +5277,6 @@
       "key": "devforum:5027407:1",
       "url": "https://devforum.roblox.com/t/moderation-bug-possible-accidental-ban-evasion/5027407",
       "title": "Moderation Bug - possible Accidental ban evasion",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027471:1",
-      "url": "https://devforum.roblox.com/t/community-owned-moderated-texture-cannot-be-appealed-by-the-community-owner/5027471",
-      "title": "Community-owned moderated texture cannot be appealed by the community owner",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -6953,6 +6957,28 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5041148:1",
+      "url": "https://devforum.roblox.com/t/support-form-my-experiences-genre-changed-by-roblox-appeal-fails-with-something-went-wrong/5041148",
+      "title": "Support form: \"My experience's genre changed by Roblox\" appeal fails with \"Something went wrong\"",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5041154:1",
+      "url": "https://devforum.roblox.com/t/uishadows-stop-working-on-rotated-elements/5041154",
+      "title": "Uishadows stop working on rotated elements",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiPkFVX3lxTE9xZ1pVR2FsZEMtQWhRMHpYLVNMRmJFUHdxRURyMU85ZUpzWmdtMWs5b2VFV3VfaHB2YnVsNDB3",
       "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9xZ1pVR2FsZEMtQWhRMHpYLVNMRmJFUHdxRURyMU85ZUpzWmdtMWs5b2VFV3VfaHB2YnVsNDB3?oc=5",
       "title": "Plasmanode (@plasma_node) - X",
@@ -7261,20 +7287,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9MbnJqcWFKOGJUbjN3Nnkzd01LeE9PbzFWSnBxa1o3dlBlakJGV3kwMVhPbnoxX20zMkptUlJEeGREODhVb3VQWkFiOVVwbVMyYmZmZE5R",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MbnJqcWFKOGJUbjN3Nnkzd01LeE9PbzFWSnBxa1o3dlBlakJGV3kwMVhPbnoxX20zMkptUlJEeGREODhVb3VQWkFiOVVwbVMyYmZmZE5R?oc=5",
-      "title": "Secret admin today for players in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-11",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops",
-        "player feedback and marketing"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9NQ2R4aF9RUV9JQXBRTmM5T1pHR2luU0dtSV9KN2xnbUNacXJ2alR4QlYtMEVGYzVxQWZCRVB6Nk83d1lLVndRZFZQcFRLMFliWDZocXNR",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NQ2R4aF9RUV9JQXBRTmM5T1pHR2luU0dtSV9KN2xnbUNacXJ2alR4QlYtMEVGYzVxQWZCRVB6Nk83d1lLVndRZFZQcFRLMFliWDZocXNR?oc=5",
       "title": "Best admins in event in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
@@ -7377,17 +7389,6 @@
       "title": "How to Make Roblox Game Thumbnails With AI (Free Skill) - YouTube",
       "source": "syphodev-claude",
       "published": "2026-12-13",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBMUUdkOGJLdUhJU3JjYV95S1JxY25NVi1Ya3pUZW5jXzIyY0g5bnU2Yy1DT1RTMmVaWFYtd1VVaWFabTlWb0NsSkFVSTBQNzhiS1RZR0pR",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMUUdkOGJLdUhJU3JjYV95S1JxY25NVi1Ya3pUZW5jXzIyY0g5bnU2Yy1DT1RTMmVaWFYtd1VVaWFabTlWb0NsSkFVSTBQNzhiS1RZR0pR?oc=5",
-      "title": "OMG! I Got World's Biggest Divine Nightclaw Egg! 1,4T Egg..! ☠️ #stealanegg #roblox #fyp - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-11",
       "kind": "index-only",
       "signals": [],
       "score": 0,
