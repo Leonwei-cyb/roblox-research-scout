@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "4c0c96be3da19d62f7ddf1facc62174c9a3e3e76",
-      "head_subject": "History - Two snapshots where only ignored text was different were saved as one file and one showed the wrong text, each text now has its own file (#5000)",
+      "head": "296ea75fb81d8dbe54ccdf7dbd0d930b4748836b",
+      "head_subject": "Update python-socketio requirement from <6,>=5.18.1 to >=5.20.0,<6 (#5038)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",

@@ -1,8 +1,5 @@
 {
   "seen": [
-    "d1e11e593367ed33a0df4723",
-    "a64247a17b9e03c8873982e3",
-    "284028ec02e2178a2fbee52a",
     "5a9d6d4829b25c1a1d4f74ba",
     "1dd5ca6d874ed2afbe0d4df8",
     "35d89e567e342af4c4a127dd",
@@ -3999,7 +3996,10 @@
     "a6abe473ab7b33f08db6bf5c",
     "43ed8ccdd93de0301580e39e",
     "90b065146aeba476cd290a9e",
-    "f7b765fe61e2b1383bd1b09e"
+    "f7b765fe61e2b1383bd1b09e",
+    "38ff29f571016887de3bcaf2",
+    "7b4ccf4688a531ba417bbc36",
+    "43c59d7c625e409adfda401e"
   ],
   "items": [
     {
@@ -4116,7 +4116,7 @@
       "title": "Uishadows stop working on rotated elements",
       "url": "https://devforum.roblox.com/t/uishadows-stop-working-on-rotated-elements/5041154",
       "published": "2026-12-20",
-      "excerpt": "the smooth fade behind the lines disappear and the lines become thicker instead 2 posts - 2 participants Read full topic",
+      "excerpt": "the smooth fade behind the lines disappear and the lines become thicker instead 3 posts - 2 participants Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/uishadows-stop-working-on-rotated-elements/5041154.rss",
       "id": "a4d8c64b52511c4b4058b0ca"
@@ -4180,6 +4180,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302.rss",
       "id": "7b9624df3d07c956f4d30be3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "TATTLETAIL: REMAKE on Roblox",
+      "url": "https://devforum.roblox.com/t/tattletail-remake-on-roblox/5041246",
+      "published": "2026-12-20",
+      "excerpt": "Alright so I’m making my own Tattletail remake on roblox the 2017 classic, I’d like feedback on things you would like to see or want me to change. Thanks in advance 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/tattletail-remake-on-roblox/5041246.rss",
+      "id": "7b4ccf4688a531ba417bbc36"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4329,6 +4341,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Find the Golden Present: pick presents by hand, build machines, find the one golden gift (feedback wanted)",
+      "url": "https://devforum.roblox.com/t/find-the-golden-present-pick-presents-by-hand-build-machines-find-the-one-golden-gift-feedback-wanted/5041201",
+      "published": "2026-12-20",
+      "excerpt": "Hey everyone! I’ve been making a Christmas game called Find the Golden Present and I’d love some honest feedback before the holidays. Play it: Find the Golden Present | Play on Roblox What it is Somewhere inside a tower of thousands of presents there is one golden present. You start by picking prese",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/find-the-golden-present-pick-presents-by-hand-build-machines-find-the-one-golden-gift-feedback-wanted/5041201.rss",
+      "id": "43c59d7c625e409adfda401e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "\"Pay with group funds\" is locked on for non-owners in the \"Speed up your review\" window",
       "url": "https://devforum.roblox.com/t/pay-with-group-funds-is-locked-on-for-non-owners-in-the-speed-up-your-review-window/5040742",
       "published": "2026-12-20",
@@ -4348,6 +4372,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/fade-out-not-working/5040534.rss",
       "id": "3d0e53295e495acbee47b6e0"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Problems with my 'drift' turn script",
+      "url": "https://devforum.roblox.com/t/problems-with-my-drift-turn-script/5041251",
+      "published": "2026-12-20",
+      "excerpt": "So for some context, I’m making a Pizza Tower fangame. Late, I know. Anyway, I’ve successfully made a 2D movement script, and I’m attempting to make a machrun script, where you: Get faster over time (Mach 1 → Mach 4) Be able to use certain other platforming abilities (e.g. rolling, dashing, slamming",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/problems-with-my-drift-turn-script/5041251.rss",
+      "id": "38ff29f571016887de3bcaf2"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11154,42 +11190,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/type-is-not-a-type-in-luau/5027245.rss",
       "id": "4f87b46d742787394a3e03a3"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
-      "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
-      "published": "2026-12-11",
-      "excerpt": "Key Takeaways Third-party apps like bootstrappers, launchers, and browser extensions used with Roblox are subject to our Terms of Use. Be cautious when installing external tools, as software that modifies the client, changes platform features, or accesses internal data puts your account and device a",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773.rss",
-      "id": "4dd9fe98c6b8e83c5a2e5e36"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "New HUD system - seeking feedback",
-      "url": "https://devforum.roblox.com/t/new-hud-system-seeking-feedback/5026671",
-      "published": "2026-12-11",
-      "excerpt": "I was working on this Kiroshi optics/dead space-inspired HUD for this futsal game I’ve been solo devving for a couple of months now. In the video I showcase the new HUD as well as the boot sequence (wip). the hud features fully customizable 14 segment display modules. I also show the 2k style icon p",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/new-hud-system-seeking-feedback/5026671.rss",
-      "id": "4b3e16d35fdc67976497f6b3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Game removed with zero notice to the owner, and Support is unresponsive",
-      "url": "https://devforum.roblox.com/t/game-removed-with-zero-notice-to-the-owner-and-support-is-unresponsive/5027349",
-      "published": "2026-12-11",
-      "excerpt": "Our game was removed from the platform with zero notice. The owner was never told why: there’s been no email, inbox message or ban note, and View violation just opens an Issues & appeals page that says “No issues found”. We’ve been contacting Support for days and have only had automated or unrelated",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/game-removed-with-zero-notice-to-the-owner-and-support-is-unresponsive/5027349.rss",
-      "id": "430f755b5ef19532888baddd"
     }
   ]
 }
