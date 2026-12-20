@@ -1,6 +1,5 @@
 {
   "seen": [
-    "5a9d6d4829b25c1a1d4f74ba",
     "1dd5ca6d874ed2afbe0d4df8",
     "35d89e567e342af4c4a127dd",
     "7b81db56354503f46a24f974",
@@ -3999,9 +3998,22 @@
     "f7b765fe61e2b1383bd1b09e",
     "38ff29f571016887de3bcaf2",
     "7b4ccf4688a531ba417bbc36",
-    "43c59d7c625e409adfda401e"
+    "43c59d7c625e409adfda401e",
+    "fa1ff0a2cbfd9dd1722e3491"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Server Authority: AnimationTrack state is sent to clients for characters outside their streaming radius",
+      "url": "https://devforum.roblox.com/t/server-authority-animationtrack-state-is-sent-to-clients-for-characters-outside-their-streaming-radius/5041295",
+      "published": "2026-12-20",
+      "excerpt": "With streaming enabled, characters whose animations are played by the server keep costing every client bandwidth even when the character model has never streamed to that client. Like, the model wont be even near the client, won’t be loaded in by the client, but for some reason its animation track in",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/server-authority-animationtrack-state-is-sent-to-clients-for-characters-outside-their-streaming-radius/5041295.rss",
+      "id": "fa1ff0a2cbfd9dd1722e3491"
+    },
     {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
@@ -11178,18 +11190,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/your-experience-has-failed-to-properly-implement-roblox%E2%80%99s-textchatservice-api/5027640.rss",
       "id": "543ac251db8992ddc930cf93"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Type is not a type in Luau",
-      "url": "https://devforum.roblox.com/t/type-is-not-a-type-in-luau/5027245",
-      "published": "2026-12-11",
-      "excerpt": "For the start please check this script: --!strict type A = {} type B = {} local function fa(a: A) end local function fb(b: B) end local a: A = {} local b: B = {} local aArray: {A} = {} fa(a) fb(a) fa(b) fb(b) fa(aArray) fb(aArray) Main problem here is: with script analysis enabled it has no warnings",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/type-is-not-a-type-in-luau/5027245.rss",
-      "id": "4f87b46d742787394a3e03a3"
     }
   ]
 }
