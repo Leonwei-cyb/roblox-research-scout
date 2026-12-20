@@ -1,5 +1,4 @@
 {
-  "deferred_until": "2026-12-19T21:43:01Z",
   "etags": {
     "https://api.github.com/repos/NateBJones-Projects/OB1/git/trees/1dd6f718e217c65c47e5795dda29a0421369b08d?recursive=1": {
       "data": {
@@ -262,7 +261,7 @@
       },
       "etag": "\"82fa3000a5f717439bd6ab73dfefdd22414d0734be425f904844ced794664a46\""
     },
-    "https://api.github.com/repos/totec448-spec/chat-on-steroids/git/trees/456ae6622871bf6c0da2ce36a086f04800d0ba2a?recursive=1": {
+    "https://api.github.com/repos/totec448-spec/chat-on-steroids/git/trees/1b8da0d24727c85b0d1fbe60f43a14c1b420ba2d?recursive=1": {
       "data": {
         "manifests": [
           "package.json",
@@ -279,7 +278,7 @@
           "scripts/verify-agent-output.cjs",
           "scripts/verify-background-process-dock.cjs"
         ],
-        "tests": 619,
+        "tests": 620,
         "tests_sample": [
           "docs/superpowers/specs/2026-10-11-app-id-attribution-design.md",
           "docs/superpowers/specs/2026-10-11-tab-group-placement-design.md",
@@ -289,8 +288,8 @@
         ],
         "truncated": false
       },
-      "etag": "\"4959d077c21e3b69ec888b69b5854475a0d83af2eed3e546d00e13716abad9cb\""
+      "etag": "\"876035f630dfdc3698291dd62d71cb098a2c4921cecc08d66f77d529289b5acb\""
     }
   },
-  "last_run": "2026-12-19T21:42:01Z"
+  "last_run": "2026-12-20T04:21:08Z"
 }
