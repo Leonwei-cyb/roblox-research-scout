@@ -1,8 +1,5 @@
 {
   "seen": [
-    "ee2ec50d9a02cc69e54816e4",
-    "4352583402c37459a00e35a0",
-    "a816cdaea4c600de035b7a59",
     "c08d958476c0c614cf0a80fe",
     "d02814717b1b277e661844bc",
     "8f79ba111c448c93749189be",
@@ -3999,7 +3996,10 @@
     "7b9624df3d07c956f4d30be3",
     "5ac783eb871b37f8cf33df49",
     "eea3684aa1422a5fdbe7d9fe",
-    "b0740ff0e2a24d22d807d11a"
+    "b0740ff0e2a24d22d807d11a",
+    "6fb197925b8c12cf2a774ecb",
+    "307fa1b5aa5f422489092422",
+    "78ea3131ac1d6988e22e2ac8"
   ],
   "items": [
     {
@@ -4042,6 +4042,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Let users hide their friends list, and have GetFriendsAsync respect it",
+      "url": "https://devforum.roblox.com/t/let-users-hide-their-friends-list-and-have-getfriendsasync-respect-it/5040343",
+      "published": "2026-12-20",
+      "excerpt": "It is currently not possible to stop a friends list from being read by any experience through Players:GetFriendsAsync(), including the one’s where people have their friend’s private. The method returns the full friends list for any valid UserId, with no viewer-side permission check and no general us",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/let-users-hide-their-friends-list-and-have-getfriendsasync-respect-it/5040343.rss",
+      "id": "78ea3131ac1d6988e22e2ac8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "I can't get this to work anymore for some reason",
+      "url": "https://devforum.roblox.com/t/i-cant-get-this-to-work-anymore-for-some-reason/5040383",
+      "published": "2026-12-20",
+      "excerpt": "could anyone try to fix it or rewrite it more efficiently I am trying to store colors and change three gui strokes based on the stored color values which are currently stored in replicatedstorage values but there is probably a more efficient way local textLabel = script.Parent local message1 = “This",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/i-cant-get-this-to-work-anymore-for-some-reason/5040383.rss",
+      "id": "6fb197925b8c12cf2a774ecb"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Collision Groups for Camera",
       "url": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300",
       "published": "2026-12-20",
@@ -4049,6 +4073,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300.rss",
       "id": "5ac783eb871b37f8cf33df49"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Feedback on \"StudioTestService:ExecutePlayModeAsync\"",
+      "url": "https://devforum.roblox.com/t/feedback-on-studiotestserviceexecuteplaymodeasync/5040361",
+      "published": "2026-12-20",
+      "excerpt": "Docs say the argument can be nil, but it’s refused Affected URL: StudioTestService | Documentation - Roblox Creator Hub 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-studiotestserviceexecuteplaymodeasync/5040361.rss",
+      "id": "307fa1b5aa5f422489092422"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11155,42 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/wraptexturetransfer-projects-textures-wrong-on-faces-that-touch-a-uv-seam-in-the-wraptarget-cage/5026180.rss",
       "id": "a3aed7e1f37ffd8aa096d588"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Is there any way to blend tool animations with walk animations?",
-      "url": "https://devforum.roblox.com/t/is-there-any-way-to-blend-tool-animations-with-walk-animations/5025328",
-      "published": "2026-12-10",
-      "excerpt": "I cant figure out how to combine a walk animation and a tool animation. In this video I give the player a tool animation with a higher priority, and it cancels out all the torso’s animation from the walk animation. Is there any way to blend the rotation of an animation with the underlying walk anima",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/is-there-any-way-to-blend-tool-animations-with-walk-animations/5025328.rss",
-      "id": "a0c7007dfbb12da2cf683198"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Feedback] +1 Pogo Jump Every Second - a solo-made simulator",
-      "url": "https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907",
-      "published": "2026-12-10",
-      "excerpt": "Hi everyone! I’m a solo developer behind Closelands , and I just released my latest game: +1 Pogo Jump Every Second The loop: every second you bounce, your Jump power grows. You charge a pogo jump (release in the green zone for a PERFECT jump), clear a wall, land on a WIN pad and spend Wins on new p",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907.rss",
-      "id": "9f9bbc4ea0aace16d40e665c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "RTBF Deletion doesn’t work",
-      "url": "https://devforum.roblox.com/t/rtbf-deletion-doesn%E2%80%99t-work/5025988",
-      "published": "2026-12-10",
-      "excerpt": "I’ve setup RBTF deletion and double-checked everything, but it isn’t working and I still have to delete player data manually in Roblox Studio 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/rtbf-deletion-doesn%E2%80%99t-work/5025988.rss",
-      "id": "9d13cfe677de5e28309c2da2"
     }
   ]
 }
