@@ -121,8 +121,8 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "ed9aacf9f720d67b28650cda040ec9fb25da1e74",
-      "head_subject": "feat: connect-bower saves its signal, and makes one from a step's columns (#251)",
+      "head": "fbb7c1dd7da7cc7f516839657538aae4b861e0c7",
+      "head_subject": "fix(web): failed reads say so with Retry everywhere; a drawer whose record was deleted closes and says so (#253)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",

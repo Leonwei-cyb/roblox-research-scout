@@ -2,6 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — UI - Watch list on narrow screens: the menu button and Edit were off the screen, the menu and the cards now stay as wide as the screen (#5012).
+- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — fix(web): failed reads say so with Retry everywhere; a drawer whose record was deleted closes and says so (#253).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

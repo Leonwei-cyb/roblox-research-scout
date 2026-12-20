@@ -208,21 +208,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5027304:1",
-      "url": "https://devforum.roblox.com/t/severe-ui-freeze-unresponsive-file-menu-and-gpu-driver-crash-when-opening-2-studio-tabssessions-acer-aspire-a315-41-amd-radeon-vega/5027304",
-      "title": "Severe UI freeze, unresponsive File menu, and GPU driver crash when opening 2 Studio tabs/sessions (Acer Aspire A315-41 / AMD Radeon Vega)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "UI and menus",
-        "tools and performance"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5029164:1",
       "url": "https://devforum.roblox.com/t/free-bloxma-roblox-ui-editor-design-prototype-animate-roblox-guis/5029164",
       "title": "[FREE] Bloxma - Roblox UI Editor | Design, Prototype & Animate Roblox GUIs",
@@ -732,6 +717,20 @@
       "key": "devforum:5041477:1",
       "url": "https://devforum.roblox.com/t/server-no-longer-receiving-the-same-animationtrack-in-animationplayed-event-when-playing-the-same-animationtrack-on-the-client/5041477",
       "title": "Server no longer receiving the same AnimationTrack in AnimationPlayed event when playing the same AnimationTrack on the client",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "tools and performance"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5041580:1",
+      "url": "https://devforum.roblox.com/t/motion-an-all-in-one-animation-plugin/5041580",
+      "title": "Motion | An All-in-One Animation Plugin",
       "source": "roblox-devforum-latest",
       "published": "2026-12-20",
       "kind": "devforum",
@@ -1505,6 +1504,20 @@
       "signals": [
         "UI and menus",
         "player feedback and marketing"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5041578:1",
+      "url": "https://devforum.roblox.com/t/new-game-planning-a-lot-of-robux-into-advertising-need-feedback/5041578",
+      "title": "New Game; Planning a lot of Robux into advertising; need feedback",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -3507,6 +3520,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5041542:1",
+      "url": "https://devforum.roblox.com/t/prometheus-fx-pfx-10-free-open-source-particle-vfx-editor/5041542",
+      "title": "Prometheus FX (PFX) 1.0 -- Free & Open-Source Particle / VFX Editor",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5041585:1",
+      "url": "https://devforum.roblox.com/t/various-music-genre-feedback/5041585",
+      "title": "Various Music Genre Feedback",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5027434:1",
       "url": "https://devforum.roblox.com/t/uploading-creating-assets-gets-blocked-by-timeout/5027434",
       "title": "Uploading / Creating assets gets blocked by Timeout",
@@ -4042,19 +4081,6 @@
       "key": "devforum:5026677:1",
       "url": "https://devforum.roblox.com/t/surfacegui-doesnt-become-invisible/5026677",
       "title": "SurfaceGUI doesn't become invisible?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027138:1",
-      "url": "https://devforum.roblox.com/t/how-can-i-report-suspected-downvote-botting-across-18-roblox-experiences/5027138",
-      "title": "How can I report suspected downvote botting across 18 Roblox experiences?",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -5209,14 +5235,16 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5026646:1",
-      "url": "https://devforum.roblox.com/t/can-a-moderated-experience-be-reviewed-again-or-republished-after-removing-violating-content/5026646",
-      "title": "Can a moderated experience be reviewed again or republished after removing violating content?",
+      "key": "devforum:5041575:1",
+      "url": "https://devforum.roblox.com/t/happy-birthday-me/5041575",
+      "title": "Happy Birthday me!",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5312,17 +5340,6 @@
       "url": "https://devforum.roblox.com/t/rollback-denied-for-a-same-day-reported-cookie-logged-trade-129m-rap-with-inconsistent-reasons-from-support/5027651",
       "title": "Rollback denied for a same-day-reported cookie-logged trade (1.29M RAP), with inconsistent reasons from Support",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027794:1",
-      "url": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794",
-      "title": "Sunsetting ProductId in GetProductInfoAsync()",
-      "source": "roblox-devforum-updates",
       "published": "2026-12-11",
       "kind": "devforum",
       "signals": [],
@@ -7091,17 +7108,6 @@
       "title": "Which Treadmill you Pick 😳 #roblox #StealAnEgg - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-12-14",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE1Lc2JWN3ZGRWRSaVNISXNMY0dqc1pNR01XTDJTNFBIbnliZzlIclptNFp0Q3UxV1lEUnRqSEpEaVpZUkVseVRpUXNmYzhoSnhOZmktd2J3",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Lc2JWN3ZGRWRSaVNISXNMY0dqc1pNR01XTDJTNFBIbnliZzlIclptNFp0Q3UxV1lEUnRqSEpEaVpZUkVseVRpUXNmYzhoSnhOZmktd2J3?oc=5",
-      "title": "How To Vibe Code Roblox Games With Claude (2026) - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-12-11",
       "kind": "index-only",
       "signals": [],
       "score": 0,

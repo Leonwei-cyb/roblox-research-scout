@@ -7,14 +7,16 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Unexpected Roblox Process Termination During Luau Runtime Execution](https://devforum.roblox.com/t/unexpected-roblox-process-termination-during-luau-runtime-execution/5041439)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: Today I discovered a reproducible Luau runtime issue that can cause native Roblox process termination code only a few lines long I reproduced the issue in Studio, client, and server environments In native game server-side, connected clients
-- **[Can't Publish .rbxl File to Roblox](https://devforum.roblox.com/t/cant-publish-rbxl-file-to-roblox/5041453)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: Save/Publish options (and several others) no longer appear on .rbxl files. This is inconvenient because I have to manually copy everything in the different services over to the new game. 2 posts - 2 participants Read full topic
-- **[Experience removed for Violent Content and Gore, but no violation shows up to appeal](https://devforum.roblox.com/t/experience-removed-for-violent-content-and-gore-but-no-violation-shows-up-to-appeal/5041442)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: Our experience C.H.I.M.P (Place ID 118268875817267, Universe ID 10781088792) was removed and locked for Violent Content and Gore around December 13. The problem is that the violation doesn’t show up anywhere, so we have no way to appeal it.
-- **[Server no longer receiving the same AnimationTrack in AnimationPlayed event when playing the same AnimationTrack on the client](https://devforum.roblox.com/t/server-no-longer-receiving-the-same-animationtrack-in-animationplayed-event-when-playing-the-same-animationtrack-on-the-client/5041477)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: When playing the same AnimationTrack on the client multiple times, the server no longer receives the same AnimationTrack reference across the events received in the AnimationPlayed event. Reproduction steps: Load an animation on the client,
+- **[New Game; Planning a lot of Robux into advertising; need feedback](https://devforum.roblox.com/t/new-game-planning-a-lot-of-robux-into-advertising-need-feedback/5041578)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Before we start this game is 16+ because of the engaged players requirement Hello everyone, I’m planning to release a new game for noteric’s studio and I need all the feedback I can get before release. If you would like to respond (which me
+- **[Prometheus FX (PFX) 1.0 -- Free & Open-Source Particle / VFX Editor](https://devforum.roblox.com/t/prometheus-fx-pfx-10-free-open-source-particle-vfx-editor/5041542)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Until now, Roblox didn’t have a big, serious, modern Free & open-source particle editor to make getting into Real-Time FX faster and more enjoyable. I’m a Real-Time FX artist with experience across 7+ game engines – and I don’t know how to 
+- **[Happy Birthday me!](https://devforum.roblox.com/t/happy-birthday-me/5041575)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Hello, Player! Hello, dear roblox! 21 december is my birthday! 2 posts - 2 participants Read full topic
+- **[Motion \| An All-in-One Animation Plugin](https://devforum.roblox.com/t/motion-an-all-in-one-animation-plugin/5041580)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Motion \| An All-in-One Animation Plugin Download Motion is currently in Beta and free to download. I plan on making it a paid plugin in the future, so make sure to grab it while it’s still free! What is Motion? Some of you might remember rF
+- **[Various Music Genre Feedback](https://devforum.roblox.com/t/various-music-genre-feedback/5041585)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: It’s been a bit since I last posted some music and decided to dig up some music I’ve made over the course of the month. /secure-uploads/uploads/original/5X/4/7/0/d/470d60478d4a35636eec07b23cbfadaec076d736.mp3 /secure-uploads/uploads/origina
 
 ---
 
