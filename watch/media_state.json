@@ -1,10 +1,5 @@
 {
   "seen": [
-    "6a7d790de7b7bd25e9000ef0",
-    "bac2826e0d133fddd0ddc88d",
-    "9a52fe239ede682f3aee8475",
-    "ca00e9c934450d85710fd2af",
-    "1b9eea0191aeff9d9b19e6f3",
     "bc1b849c929db021cf04d694",
     "a28df79b31355ae49e45480d",
     "c2c2587d1ba4aab372efd1a9",
@@ -3999,7 +3994,12 @@
     "3f249200dde49ceb33da4322",
     "796a66af2c92961e049bd3ff",
     "71bef8b130cd454a80d24faf",
-    "24a742a15756fccb7d9e9822"
+    "24a742a15756fccb7d9e9822",
+    "96dbebf634673627404cc7f1",
+    "d3291a3fb21bef2962cdd85f",
+    "c7dd63e78d14497ae714aac8",
+    "b70d24f0ce36241104216936",
+    "c2e165b804eb3041888b6c4b"
   ],
   "items": [
     {
@@ -4042,6 +4042,42 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "ProVision | Automated Visual Presentation Framework -- Development Showcase",
+      "url": "https://devforum.roblox.com/t/provision-automated-visual-presentation-framework-development-showcase/5040856",
+      "published": "2026-12-20",
+      "excerpt": "Status: In development Last updated: December 20, 2026 I’ll return to this post periodically as ProVision develops, so consider it a live document rather than a showcase of a finished product. 1. Introduction The idea behind ProVision is relatively simple. A lot of what I want to accomplish is alrea",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/provision-automated-visual-presentation-framework-development-showcase/5040856.rss",
+      "id": "d3291a3fb21bef2962cdd85f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Need feedback on a random game I'm working on",
+      "url": "https://devforum.roblox.com/t/need-feedback-on-a-random-game-im-working-on/5040850",
+      "published": "2026-12-20",
+      "excerpt": "Some images of a map The gameplay! 2026-12-20 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/need-feedback-on-a-random-game-im-working-on/5040850.rss",
+      "id": "c7dd63e78d14497ae714aac8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[FEEDBACK] About the UI and Gameplay",
+      "url": "https://devforum.roblox.com/t/feedback-about-the-ui-and-gameplay/5040828",
+      "published": "2026-12-20",
+      "excerpt": "Hello fellow developers, Following up on my previous feedback topic ( Topic ), I’ve just released a new update for Tower Defense Arena . This update is primarily focused on a complete UI rework based on your earlier feedback. The interface has been rebuilt from the ground up to be much cleaner, clea",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-about-the-ui-and-gameplay/5040828.rss",
+      "id": "b70d24f0ce36241104216936"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Lighting & Environment Artist",
       "url": "https://devforum.roblox.com/t/lighting-environment-artist/5040389",
       "published": "2026-12-20",
@@ -4049,6 +4085,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/lighting-environment-artist/5040389.rss",
       "id": "9a4f8b71e630bf26ca61e20b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "UGC Copyright Enforcement Not Affecting a Reuploaded Emote",
+      "url": "https://devforum.roblox.com/t/ugc-copyright-enforcement-not-affecting-a-reuploaded-emote/5040877",
+      "published": "2026-12-20",
+      "excerpt": "The group AnonymousGroupHolder , owned by Vok5r , has uploaded an emote that appear to be a reupload of an existing emote. They have matching or near-matching names and were uploaded after the earlier versions. Examples | Emote | Earlier upload | Suspected reupload | Uploading: image.png… |—|—|—| | ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ugc-copyright-enforcement-not-affecting-a-reuploaded-emote/5040877.rss",
+      "id": "96dbebf634673627404cc7f1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11143,54 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-core-ui-topbar-intermittently-missing-on-mobile-devices/5027427.rss",
       "id": "10e7e6885b87548280b0c6c8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Emerald Voxel Plugin - Free & Supporter editions",
-      "url": "https://devforum.roblox.com/t/emerald-voxel-plugin-free-supporter-editions/5026944",
-      "published": "2026-12-11",
-      "excerpt": "Hi all! I have just released a little voxel editor tool and thought I should share it here. Create voxel models block by block to more easily prototype and explore game ideas. While editing, the blocks will be separate but when you hit done, the parts will be unioned by material set. Models save the",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/emerald-voxel-plugin-free-supporter-editions/5026944.rss",
-      "id": "0a151331acf1dd95a7a4c3d2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "More stud building",
-      "url": "https://devforum.roblox.com/t/more-stud-building/5026847",
-      "published": "2026-12-11",
-      "excerpt": "It’s been a while since I’ve built anything on Studio, let alone touch it at all. This is a follow up with this post just to show my progress on it, since it’s been a few months. It’s a small update, figured I might as well show it off. by the way this is on a local copy. the game is public but thes",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/more-stud-building/5026847.rss",
-      "id": "084ca2aad5b2b059ded03d85"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "MisstiqCore — Appeals Failure and Child Safety Ban",
-      "url": "https://devforum.roblox.com/t/misstiqcore-%E2%80%94-appeals-failure-and-child-safety-ban/5027514",
-      "published": "2026-12-11",
-      "excerpt": "User: MisstiqCore ID: 298669570 Testimony And Request For Manual Human Review MisstiqCore was permanently banned on November 11th by roblox’s automated artificial intelligence system under the category “Child Safety”, Without being provided with any evidence in the moderation dashboard. the only mes",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/misstiqcore-%E2%80%94-appeals-failure-and-child-safety-ban/5027514.rss",
-      "id": "076013b54e6484e79f93f956"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "My game has been banned since Dec 5, the fix is ready, and nobody at Roblox will look at it",
-      "url": "https://devforum.roblox.com/t/my-game-has-been-banned-since-dec-5-the-fix-is-ready-and-nobody-at-roblox-will-look-at-it/5025899",
-      "published": "2026-12-10",
-      "excerpt": "(Posting from my alt: the owner account Golden_DevBoi can’t create topics on the forum yet.) My experience TRUTH OR DARE (place 137637755143764) got moderated on Dec 5 for “Misusing Roblox Systems: failed to properly implement TextChatService API”. I fixed it the same night. All player-typed text no",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/my-game-has-been-banned-since-dec-5-the-fix-is-ready-and-nobody-at-roblox-will-look-at-it/5025899.rss",
-      "id": "f662bb01d38cbea22391fccc"
     }
   ]
 }
