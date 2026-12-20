@@ -1,10 +1,5 @@
 {
   "seen": [
-    "c08d958476c0c614cf0a80fe",
-    "d02814717b1b277e661844bc",
-    "8f79ba111c448c93749189be",
-    "9fb3ce978c0a94e5b5d1f3da",
-    "e72d9302802385c0b82696f3",
     "6a9ef58648a1906ab676ab43",
     "8b95759261845bfb23fa5ed3",
     "d922234a98e43ed1616d9b71",
@@ -3999,7 +3994,12 @@
     "b0740ff0e2a24d22d807d11a",
     "6fb197925b8c12cf2a774ecb",
     "307fa1b5aa5f422489092422",
-    "78ea3131ac1d6988e22e2ac8"
+    "78ea3131ac1d6988e22e2ac8",
+    "4817a1e4bc4e994d4ca1da86",
+    "62d98c32cc55117f13d55907",
+    "504494bc7f4c21cdfd3c6eb3",
+    "9a4f8b71e630bf26ca61e20b",
+    "278d50aa74ead6b3f6bf58a0"
   ],
   "items": [
     {
@@ -4025,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/futures-lighting-one-click-high-quality-lighting-presets-for-studio/5040293.rss",
       "id": "eea3684aa1422a5fdbe7d9fe"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Lighting & Environment Artist",
+      "url": "https://devforum.roblox.com/t/lighting-environment-artist/5040389",
+      "published": "2026-12-20",
+      "excerpt": "About Me Hi there! I’m Vinnie, a Brazilian Roblox Lighting and Environment artist with 8 years of experience, creating and working on projects within Roblox. I specialize in lighting, atmosphere, and composition, but I can work with 3D modeling as well. My main focus is to bring life to games with l",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/lighting-environment-artist/5040389.rss",
+      "id": "9a4f8b71e630bf26ca61e20b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4057,10 +4069,22 @@
       "title": "I can't get this to work anymore for some reason",
       "url": "https://devforum.roblox.com/t/i-cant-get-this-to-work-anymore-for-some-reason/5040383",
       "published": "2026-12-20",
-      "excerpt": "could anyone try to fix it or rewrite it more efficiently I am trying to store colors and change three gui strokes based on the stored color values which are currently stored in replicatedstorage values but there is probably a more efficient way local textLabel = script.Parent local message1 = “This",
+      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/i-cant-get-this-to-work-anymore-for-some-reason/5040383.rss",
       "id": "6fb197925b8c12cf2a774ecb"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "I need some help with this uistroke color changing script",
+      "url": "https://devforum.roblox.com/t/i-need-some-help-with-this-uistroke-color-changing-script/5040422",
+      "published": "2026-12-20",
+      "excerpt": "local textLabel = script.Parent local message1 = “This is an example.” local message2 = “Try out a few of them to see what you like.” local message3 = “Of course it’s not bad to just choose normal.” local message4 = “This won’t affect any of the story probably.” local speed = game.ReplicatedStorage.",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/i-need-some-help-with-this-uistroke-color-changing-script/5040422.rss",
+      "id": "62d98c32cc55117f13d55907"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4073,6 +4097,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300.rss",
       "id": "5ac783eb871b37f8cf33df49"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Clickdetector Through walls",
+      "url": "https://devforum.roblox.com/t/clickdetector-through-walls/5040409",
+      "published": "2026-12-20",
+      "excerpt": "I want to make my clickdetector being able to be clicked through invisible walls I tried both game.Players.LocalPlayer:GetMouse().tar = workspace:WaitForChild(\"Store\"):WaitForChild(\"Walls\") & The canQuery technique, yet none of them actually renders any of the inputs local clickDetect = Instance.new",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/clickdetector-through-walls/5040409.rss",
+      "id": "504494bc7f4c21cdfd3c6eb3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Dark and Darker Inspired Escape Portal",
+      "url": "https://devforum.roblox.com/t/dark-and-darker-inspired-escape-portal/5040425",
+      "published": "2026-12-20",
+      "excerpt": "Any thoughts? 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/dark-and-darker-inspired-escape-portal/5040425.rss",
+      "id": "4817a1e4bc4e994d4ca1da86"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4793,6 +4841,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/klosmith-%E2%80%94-record-a-game-you-play-get-your-own-version-built-in-studio-ai-builder/5038772.rss",
       "id": "58167ff73268f186847e36bd"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "😱🥶 JUMP 67 VS HUGE GUARDS EGG! #stealaneggroblox #stealanegg #roblox - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VR0JTTmoydUx0UmxETkk0R2pOM0Z3cEhVVmd3amdCYkhPR3IzcjByZldIOEl5bGpKay03MlZGOG9ySTBDX1B0a2lFazJJa0xuYmNOQXF3?oc=5",
+      "published": "2026-12-19",
+      "excerpt": "😱🥶 JUMP 67 VS HUGE GUARDS EGG! #stealaneggroblox #stealanegg #roblox Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "5114f186891a731144a211ec"
     },
     {
       "source": "roblox-devforum-latest",
@@ -5560,18 +5620,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/server-authority-a-uibutton-inputbinding-in-an-inputcontext-under-the-player-drops-clicks-pressed-and-released-within-one-frame/5038192.rss",
       "id": "53ca620fe0219d6fb664c297"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "😱🥶 JUMP 67 VS HUGE GUARDS EGG! #stealaneggroblox #stealanegg #roblox - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VR0JTTmoydUx0UmxETkk0R2pOM0Z3cEhVVmd3amdCYkhPR3IzcjByZldIOEl5bGpKay03MlZGOG9ySTBDX1B0a2lFazJJa0xuYmNOQXF3?oc=5",
-      "published": "2026-12-18",
-      "excerpt": "😱🥶 JUMP 67 VS HUGE GUARDS EGG! #stealaneggroblox #stealanegg #roblox Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "5114f186891a731144a211ec"
     },
     {
       "source": "roblox-devforum-updates",
@@ -11143,54 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/inconsistent-icons-in-simulation/5026002.rss",
       "id": "c2231cf129de4604314ade85"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "[Studio Beta] Grab, Throw, and Use Objects with the Character Controller Library",
-      "url": "https://devforum.roblox.com/t/studio-beta-grab-throw-and-use-objects-with-the-character-controller-library/5026502",
-      "published": "2026-12-10",
-      "excerpt": "Key Takeaways New object interaction abilities for the Character Controller Library are now in Studio Beta. Players can now grab, hold, throw, and use objects as default abilities. Enable it as “AvatarAbilities Character Controller Library” under File > Beta Features in Studio. Hi Creators, Today we",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-beta-grab-throw-and-use-objects-with-the-character-controller-library/5026502.rss",
-      "id": "bc3aa0326ac8be413a8d84f1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Account gets two usernames when signing up",
-      "url": "https://devforum.roblox.com/t/account-gets-two-usernames-when-signing-up/5025993",
-      "published": "2026-12-10",
-      "excerpt": "When making an account with the new google/apple login method, it gives me two usernames. This might have been caused because I clicked “Sign in to existing account” instead of “Create account” Then I went to “Other sign-in options” and either pressed “Google” or “Apple”. Sign in as normal on those ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/account-gets-two-usernames-when-signing-up/5025993.rss",
-      "id": "a62b3663ca31a3e7d3b109f6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "The email for 'W-8BEN form will expire in X days', uses out-of-date information and is not helpful",
-      "url": "https://devforum.roblox.com/t/the-email-for-w-8ben-form-will-expire-in-x-days-uses-out-of-date-information-and-is-not-helpful/5026603",
-      "published": "2026-12-10",
-      "excerpt": "As seen in the email above, the instructions for updating the W-8BEN form simply takes you to tipalti, however; Following the steps in the email is impossible as there is literally no “resubmit form” or “update form” button on the Tipalti website: This should be updated to use the new creator hub ta",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/the-email-for-w-8ben-form-will-expire-in-x-days-uses-out-of-date-information-and-is-not-helpful/5026603.rss",
-      "id": "a602f4fc68cd44c0dbb2c396"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "WrapTextureTransfer projects textures wrong on faces that touch a UV seam in the WrapTarget cage",
-      "url": "https://devforum.roblox.com/t/wraptexturetransfer-projects-textures-wrong-on-faces-that-touch-a-uv-seam-in-the-wraptarget-cage/5026180",
-      "published": "2026-12-10",
-      "excerpt": "A Decal with a WrapTextureTransfer is mapped correctly onto most of a MeshPart. But faces that touch a UV seam of the WrapTarget’s cage show the texture stretched across a large part of the image, as if one corner of each face took its UV from the UV island on the other side of the seam (I think?) S",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/wraptexturetransfer-projects-textures-wrong-on-faces-that-touch-a-uv-seam-in-the-wraptarget-cage/5026180.rss",
-      "id": "a3aed7e1f37ffd8aa096d588"
     }
   ]
 }
