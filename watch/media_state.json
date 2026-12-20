@@ -1,7 +1,5 @@
 {
   "seen": [
-    "11dca9ebf01184bac2371942",
-    "9d79888cf79158264ae159fe",
     "b9e40e750b27a9bc8c2699d7",
     "d0d21b901663743c20dd6e3b",
     "1d7f9d4a214a6bdc2bfc807f",
@@ -3999,7 +3997,9 @@
     "3d0e53295e495acbee47b6e0",
     "f43b6bba33e37b34f01b7d5c",
     "6e6750ddc45d50ca7d7bcec2",
-    "37b7691d639a8acaffc50eff"
+    "37b7691d639a8acaffc50eff",
+    "052182c2259e61e150c32f58",
+    "2b2ae4d315db44061a898771"
   ],
   "items": [
     {
@@ -4198,6 +4198,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Difficulty Operating Non-Commercial Experiences Due to Automatic Creator Rewards",
+      "url": "https://devforum.roblox.com/t/difficulty-operating-non-commercial-experiences-due-to-automatic-creator-rewards/5040619",
+      "published": "2026-12-20",
+      "excerpt": "As a Roblox developer, it is currently too hard to run a completely non-commercial experience without unintentionally earning Robux through the Creator Rewards program. Not all experiences are built for financial gain; many are created for education, community activities, or personal projects. Howev",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/difficulty-operating-non-commercial-experiences-due-to-automatic-creator-rewards/5040619.rss",
+      "id": "2b2ae4d315db44061a898771"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Question on Roblox TOS technicality regarding Item power ups",
       "url": "https://devforum.roblox.com/t/question-on-roblox-tos-technicality-regarding-item-power-ups/5040444",
       "published": "2026-12-20",
@@ -4217,6 +4229,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/issues-appeals-page-says-you-can-appeal-by-jun-16-2027-but-the-appeal-limit-is-reached-and-the-button-is-greyed-out/5040259.rss",
       "id": "1d19f7e27af9465438ebfae1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio MCP returns empty upload_directories even after I add my FBX folders",
+      "url": "https://devforum.roblox.com/t/studio-mcp-returns-empty-uploaddirectories-even-after-i-add-my-fbx-folders/5040645",
+      "published": "2026-12-20",
+      "excerpt": "I’m trying to import a couple of rigged FBX characters through Studio’s built-in MCP server on Windows. Codex connects fine and can edit the place, but it stops before uploading the models because it can’t see any approved folders. I added my Assets folder under MCP Permissions → Local file access ,",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-mcp-returns-empty-uploaddirectories-even-after-i-add-my-fbx-folders/5040645.rss",
+      "id": "052182c2259e61e150c32f58"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11167,30 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/verification-badge-inconsistently-displayed-on-the-website/5025553.rss",
       "id": "eb35e6c81b3f6d4c9b150f91"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Issues with the New Roblox Topbar",
-      "url": "https://devforum.roblox.com/t/issues-with-the-new-roblox-topbar/5025538",
-      "published": "2026-12-10",
-      "excerpt": "Issue #1 The new Top bar seems to have issues when opening a new place. The window will leave a gap between the main computer screen & The top bar. this causes the “mininize, deck & close” buttons to appear lower than expected. Issue #2 The top bar itself also appears white, regardless of which Robl",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/issues-with-the-new-roblox-topbar/5025538.rss",
-      "id": "e9e7892a72d227d64b063f39"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[HELP] Account Termination for game that i never affiliated - with no chances of appeal",
-      "url": "https://devforum.roblox.com/t/help-account-termination-for-game-that-i-never-affiliated-with-no-chances-of-appeal/5025594",
-      "published": "2026-12-10",
-      "excerpt": "Hi everyone I’m posting here because I want to share what happened to my account. @2DVRI (id: 1818952661) that have been played for almost 6 years, was banned on December 7th for “Sexual Content,” tied to two games, Titan King Simulator (id: 74314301168872) and Boxing vs RNG (id:81086330303284), I h",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/help-account-termination-for-game-that-i-never-affiliated-with-no-chances-of-appeal/5025594.rss",
-      "id": "e17679c0653a10c6493cb20b"
     }
   ]
 }

@@ -2,7 +2,6 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat: send a test from an OpenBower step, and from any saved step in the CLI (#249).
-- **Unreviewed lead:** [christopher-buss/jest-roblox-cli](https://github.com/christopher-buss/jest-roblox-cli) (39 stars). roblox cli for running jest
+- **Unreviewed lead:** [Wanli-Lee/awesome-skydive](https://github.com/Wanli-Lee/awesome-skydive) (15 stars). A community collection of real-world OpenAI Skydive use cases, videos, and firsthand reports.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
