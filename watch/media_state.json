@@ -1,9 +1,5 @@
 {
   "seen": [
-    "eb5a54f99d677108ae2dda96",
-    "ca185b1a346cba08b1d94619",
-    "faecbfd60f60afb3f7552c83",
-    "f560f60250db56718a01042b",
     "11dca9ebf01184bac2371942",
     "9d79888cf79158264ae159fe",
     "b9e40e750b27a9bc8c2699d7",
@@ -3999,9 +3995,25 @@
     "2266b862a70ac4b92b902edb",
     "5f7ec00e0101ab0e89f3b3fb",
     "2d2658ed317e7182c974b715",
-    "20ab67a2841186403419f103"
+    "20ab67a2841186403419f103",
+    "3d0e53295e495acbee47b6e0",
+    "f43b6bba33e37b34f01b7d5c",
+    "6e6750ddc45d50ca7d7bcec2",
+    "37b7691d639a8acaffc50eff"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Tutorial] Layered Fake Realistic \"Volumetric\" Clouds",
+      "url": "https://devforum.roblox.com/t/tutorial-layered-fake-realistic-volumetric-clouds/5040531",
+      "published": "2026-12-20",
+      "excerpt": "Step - 1: Create a large-scale 2D noise pattern of your choice until it takes on the shapes of clouds. Use the software of your preference. I used Substance 3D Painter. (For better results, add fade border mask) Step - 2: Clone the first layer and invisible the original. Subtract the Position about ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/tutorial-layered-fake-realistic-volumetric-clouds/5040531.rss",
+      "id": "f43b6bba33e37b34f01b7d5c"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4078,6 +4090,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Regi | Roblox Scripter | Contributed to 200M+ Visits",
+      "url": "https://devforum.roblox.com/t/regi-roblox-scripter-contributed-to-200m-visits/5040478",
+      "published": "2026-12-20",
+      "excerpt": "About Me Hi, I’m Regi ( eternallyregi ), a Roblox scripter. I have collaborated on games with a total of 200M+ visits . I work across the full stack, from server architecture to client polish , on shooters, party games, PvP, tycoons and simulators. I’ve shipped my own games from scratch and contribu",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/regi-roblox-scripter-contributed-to-200m-visits/5040478.rss",
+      "id": "6e6750ddc45d50ca7d7bcec2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "I need some help with this uistroke color changing script",
       "url": "https://devforum.roblox.com/t/i-need-some-help-with-this-uistroke-color-changing-script/5040422",
       "published": "2026-12-20",
@@ -4133,6 +4157,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/dark-and-darker-inspired-escape-portal/5040425.rss",
       "id": "4817a1e4bc4e994d4ca1da86"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Fade out not working",
+      "url": "https://devforum.roblox.com/t/fade-out-not-working/5040534",
+      "published": "2026-12-20",
+      "excerpt": "I tried making a fade in and out system by scratch, the fade in works fine but the fade out doesnt work. I don’t know if it’s the if statements or the end, it’s giving me a headache right now. If anyone knows a fix to the if statements or if it’s not that let me know please. local function fadetext(",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/fade-out-not-working/5040534.rss",
+      "id": "3d0e53295e495acbee47b6e0"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Dawnfall: Lane Legends | One-lane MOBA, Alpha testers wanted",
+      "url": "https://devforum.roblox.com/t/dawnfall-lane-legends-one-lane-moba-alpha-testers-wanted/5040477",
+      "published": "2026-12-20",
+      "excerpt": "Hi everyone! Dawnfall: Lane Legends is a one-lane MOBA built on Roblox. Two teams, Sunfire and Nightfall , fight down a single lane. You farm creeps, level up your hero, buy items, take down towers and destroy the enemy Core. If you’ve played DotA-style games, you’ll feel at home. If you haven’t, th",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/dawnfall-lane-legends-one-lane-moba-alpha-testers-wanted/5040477.rss",
+      "id": "37b7691d639a8acaffc50eff"
     },
     {
       "source": "roblox-devforum-latest",
@@ -5050,10 +5098,10 @@
       "source": "brock-tiktok",
       "label": "Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d",
       "category": "Roblox creator / Steal An Egg",
-      "title": "How to unlock the Krampus Castle in Steal an Egg #Roblox #StealanEgg | krampus - TikTok",
+      "title": "How to unlock the Krampus Castle in Steal an Egg #Roblox #StealanEgg | Steal An Egg Roblox Game - TikTok",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZTHZsXzJGbkcwVk9LZFJma01zY0tDM2VmMmV3R24wUjVUQ3NaVDBnVnB1YkdRQkFjc0Q4T2QzNDBIaF85dWNCNDM1MWZoWVhuTVVzMmJWVW5qa2NZMVlBc3R0STVOeEhTN2RiXw?oc=5",
       "published": "2026-12-19",
-      "excerpt": "How to unlock the Krampus Castle in Steal an Egg #Roblox #StealanEgg | krampus TikTok",
+      "excerpt": "How to unlock the Krampus Castle in Steal an Egg #Roblox #StealanEgg | Steal An Egg Roblox Game TikTok",
       "creator": "",
       "publisher": "https://www.tiktok.com",
       "id": "00c2365aae8b9afea5e45494"
@@ -11143,54 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/help-account-termination-for-game-that-i-never-affiliated-with-no-chances-of-appeal/5025594.rss",
       "id": "e17679c0653a10c6493cb20b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Experience configs break past 500 keys (docs say 1,000)",
-      "url": "https://devforum.roblox.com/t/experience-configs-break-past-500-keys-docs-say-1000/5025426",
-      "published": "2026-12-10",
-      "excerpt": "The Experience configs docs say “You can have up to 1,000 active configs at any given time”. We hit over 500 configs on Run a Restaurant on December 5 (the first time our config went over 500 keys) What happens once an experience has more than 500 keys Publishing still reports success. Through Open ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/experience-configs-break-past-500-keys-docs-say-1000/5025426.rss",
-      "id": "df94ff6bb4c2df8221afb86d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Music rights we hold on roblox",
-      "url": "https://devforum.roblox.com/t/music-rights-we-hold-on-roblox/5025811",
-      "published": "2026-12-10",
-      "excerpt": "Hi all, a few questions on music licensing for experiences: Consent: If the composition and the master recording have different rights holders, do we need written consent from all of them before uploading? Does that consent need to cover Roblox’s royalty-free licence in the Creator Terms? Collecting",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/music-rights-we-hold-on-roblox/5025811.rss",
-      "id": "d8d946fdadc2ea8a0ff311ff"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Essentials - an All-in-One Plugin",
-      "url": "https://devforum.roblox.com/t/essentials-an-all-in-one-plugin/5026050",
-      "published": "2026-12-10",
-      "excerpt": "Essentials Description Hey all! I have decided to make a plugin that combines features that can be useful time-to-time, such as delete on click, welding and unwelding multiple tools, copying and pasting attributes from tool to tool, and so much more, called Essentials! As of now, Essentials only has",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/essentials-an-all-in-one-plugin/5026050.rss",
-      "id": "d69f16fcd2c3091d0ffefc59"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How would i make a Block Coding System like Scratch?",
-      "url": "https://devforum.roblox.com/t/how-would-i-make-a-block-coding-system-like-scratch/5025890",
-      "published": "2026-12-10",
-      "excerpt": "How would i go around making a block coding language/system like scratch? I Already tried to look at other posts but everything i find is either too confusing for me or not related to what i want at all The stuff i’m trying to figure out: Dragable blocks + making them connect when you drag them insi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-would-i-make-a-block-coding-system-like-scratch/5025890.rss",
-      "id": "d279ea3390caf11e4afec38c"
     }
   ]
 }

@@ -5,22 +5,16 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[How To ACTUALLY make GOOD Roblox Games With AI (Full Workflow and free tool) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YMUFIUXBhQVJDR010Rm41enQ3ZnJRcGoxaURzbUFxLXFsN3E1c1phV0ZISW1LVnNRVGprR2ItTTVtWWpXazE5UmpuNmcyb1JUSkJ2U2VR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-13
-  - Feed excerpt: How To ACTUALLY make GOOD Roblox Games With AI (Full Workflow and free tool) YouTube
-
-## Roblox Creator / Steal An Egg
-
-- **[How to Unlock the Secret Mines in Steal an Egg #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZT0tTV1l2cnpmREliMElIeUR4WGF6TWs1bHdPbU9WTm9YWXVBTXNXc3hBTkNnNU40dWp2WmI4akxVdjRKVS1Nb0dJNzIwby1IVHpOclBn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-12
-  - Feed excerpt: How to Unlock the Secret Mines in Steal an Egg #roblox #stealanegg Instagram
-
 ## Roblox Updates
 
-- **[Question on Roblox TOS technicality regarding Item power ups](https://devforum.roblox.com/t/question-on-roblox-tos-technicality-regarding-item-power-ups/5040444)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: Hello, recently I’ve been working on a little side project and in this project there are two items that are of possible concern to me. I’m aware that there is a TOS violation against drug usage indication and paraphernalia regarding narcoti
-- **[Why is John Player in my private tester only game? And how do I make it not be able to join?](https://devforum.roblox.com/t/why-is-john-player-in-my-private-tester-only-game-and-how-do-i-make-it-not-be-able-to-join/5040429)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: Recently my whitelist system of my game(thats currently set to tester only) is notifying me like crazy about the literal founding father of playing games joining my game, and its doing it repeatedly which is kinda flooding my webhook, im as
+- **[Regi \| Roblox Scripter \| Contributed to 200M+ Visits](https://devforum.roblox.com/t/regi-roblox-scripter-contributed-to-200m-visits/5040478)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: About Me Hi, I’m Regi ( eternallyregi ), a Roblox scripter. I have collaborated on games with a total of 200M+ visits . I work across the full stack, from server architecture to client polish , on shooters, party games, PvP, tycoons and sim
+- **[\[Tutorial\] Layered Fake Realistic "Volumetric" Clouds](https://devforum.roblox.com/t/tutorial-layered-fake-realistic-volumetric-clouds/5040531)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Step - 1: Create a large-scale 2D noise pattern of your choice until it takes on the shapes of clouds. Use the software of your preference. I used Substance 3D Painter. (For better results, add fade border mask) Step - 2: Clone the first la
+- **[Dawnfall: Lane Legends \| One-lane MOBA, Alpha testers wanted](https://devforum.roblox.com/t/dawnfall-lane-legends-one-lane-moba-alpha-testers-wanted/5040477)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Hi everyone! Dawnfall: Lane Legends is a one-lane MOBA built on Roblox. Two teams, Sunfire and Nightfall , fight down a single lane. You farm creeps, level up your hero, buy items, take down towers and destroy the enemy Core. If you’ve play
+- **[Fade out not working](https://devforum.roblox.com/t/fade-out-not-working/5040534)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: I tried making a fade in and out system by scratch, the fade in works fine but the fade out doesnt work. I don’t know if it’s the if statements or the end, it’s giving me a headache right now. If anyone knows a fix to the if statements or i
 
 ---
 
