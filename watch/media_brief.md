@@ -7,10 +7,10 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Perseida Brawl update: starter weapons for new players + PERSEIDA3 code (all weapons forever, redeem by Dec 23)](https://devforum.roblox.com/t/perseida-brawl-update-starter-weapons-for-new-players-perseida3-code-all-weapons-forever-redeem-by-dec-23/5040740)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: Hi everyone! Perseida Brawl just got an update based on feedback from this forum: NEW: New players now start with over-the-top weapons right away, so the first launch is spectacular from minute one. Multiplayer up to 10 players, giant bosse
-- **["Pay with group funds" is locked on for non-owners in the "Speed up your review" window](https://devforum.roblox.com/t/pay-with-group-funds-is-locked-on-for-non-owners-in-the-speed-up-your-review-window/5040742)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: In the “Speed up your review” window (50,000 Robux), “Pay with group funds” was switched on and greyed out. My account can edit this group-owned game but was not the group owner. I could not pay from my own balance, and the window did not e
+- **[Studio Crashing on launching a place](https://devforum.roblox.com/t/studio-crashing-on-launching-a-place/5040783)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: It happens in any experience I try to join in studio. System Information: If that helps. And for the beta features I have every beta feature enabled and I sadly can’t provide a reproduction file as my studio crashes when I open a place and 
+- **[\[Bowline\] Ropes, cables, chains and bridges: click two points](https://devforum.roblox.com/t/bowline-ropes-cables-chains-and-bridges-click-two-points/5040769)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Click two points. Get a rope. Ropes, cables, chains, bridges, string lights and bunting, with a live preview, a real hanging curve and one undo. What it does Click two points. Press Place and click twice. Eleven presets. Rope, cable, chain,
 
 ---
 

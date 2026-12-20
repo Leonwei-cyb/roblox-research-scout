@@ -1,7 +1,5 @@
 {
   "seen": [
-    "1d7f9d4a214a6bdc2bfc807f",
-    "ee08bb45763d6cabd7bf5930",
     "6a7d790de7b7bd25e9000ef0",
     "bac2826e0d133fddd0ddc88d",
     "9a52fe239ede682f3aee8475",
@@ -3999,7 +3997,9 @@
     "052182c2259e61e150c32f58",
     "2b2ae4d315db44061a898771",
     "3f249200dde49ceb33da4322",
-    "796a66af2c92961e049bd3ff"
+    "796a66af2c92961e049bd3ff",
+    "71bef8b130cd454a80d24faf",
+    "24a742a15756fccb7d9e9822"
   ],
   "items": [
     {
@@ -4085,6 +4085,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/let-users-hide-their-friends-list-and-have-getfriendsasync-respect-it/5040343.rss",
       "id": "78ea3131ac1d6988e22e2ac8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio Crashing on launching a place",
+      "url": "https://devforum.roblox.com/t/studio-crashing-on-launching-a-place/5040783",
+      "published": "2026-12-20",
+      "excerpt": "It happens in any experience I try to join in studio. System Information: If that helps. And for the beta features I have every beta feature enabled and I sadly can’t provide a reproduction file as my studio crashes when I open a place and therefore I can’t make a copy of it and send it here. Expect",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-crashing-on-launching-a-place/5040783.rss",
+      "id": "71bef8b130cd454a80d24faf"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4229,6 +4241,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/difficulty-operating-non-commercial-experiences-due-to-automatic-creator-rewards/5040619.rss",
       "id": "2b2ae4d315db44061a898771"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Bowline] Ropes, cables, chains and bridges: click two points",
+      "url": "https://devforum.roblox.com/t/bowline-ropes-cables-chains-and-bridges-click-two-points/5040769",
+      "published": "2026-12-20",
+      "excerpt": "Click two points. Get a rope. Ropes, cables, chains, bridges, string lights and bunting, with a live preview, a real hanging curve and one undo. What it does Click two points. Press Place and click twice. Eleven presets. Rope, cable, chain, bridge, lights, bunting and more. Move a pole, the rope fol",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/bowline-ropes-cables-chains-and-bridges-click-two-points/5040769.rss",
+      "id": "24a742a15756fccb7d9e9822"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11167,30 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/my-game-has-been-banned-since-dec-5-the-fix-is-ready-and-nobody-at-roblox-will-look-at-it/5025899.rss",
       "id": "f662bb01d38cbea22391fccc"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Introducing Cloud Play: Smoother, More Stable Gameplay on Lower-End Devices",
-      "url": "https://devforum.roblox.com/t/introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices/5026467",
-      "published": "2026-12-10",
-      "excerpt": "Key Takeaways Cloud Play is now rolling out to a small, random group of players. It runs gameplay in the cloud to cut crashes, raise frame rates, and sharpen visuals - especially for lower-end devices. It is currently available for Roblox Plus subscribers in North America with specific Android devic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices/5026467.rss",
-      "id": "f54f1a9add4ed8fd06e4a5c3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox keeps freezing my entire PC a couple seconds after it launches",
-      "url": "https://devforum.roblox.com/t/roblox-keeps-freezing-my-entire-pc-a-couple-seconds-after-it-launches/5026429",
-      "published": "2026-12-10",
-      "excerpt": "This didn’t use to happen before roblox updated the topbar of the studio, like the new custom one. Prior to that, when they were rolling it out, studio kept freezing my entire PC, like fully, had to shut down my PC through the physical button as I couldn’t do anything. Then I guess roblox rolled bac",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-keeps-freezing-my-entire-pc-a-couple-seconds-after-it-launches/5026429.rss",
-      "id": "f1ff39ae2ff1a7cd413e429d"
     }
   ]
 }
