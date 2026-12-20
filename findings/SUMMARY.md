@@ -3,18 +3,18 @@
 Automated GitHub metadata scoring, not an endorsement. Nothing listed here was installed or run by the bot.
 Only a tested review in [findings/reviews](reviews/) can mark something **adopt**.
 
-- Last run: 2026-12-20T12:53:37Z (schedule, partial)
-- Repos tracked: 380; adopt 0, needs-test 255, reject 125
-- Actionable backlog: 236
-- Feed health: deferred 6, ok 30
+- Last run: 2026-12-20T19:43:08Z (local, ok)
+- Repos tracked: 379; adopt 0, needs-test 256, reject 123
+- Actionable backlog: 237
+- Feed health: ok 38
 - Coverage: polling snapshots every few hours, **not** continuous.
 
 ## Actionable backlog (bounded candidate tasks)
 
 - **Wheel** · score 100 · [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile/tree/e40f12bd97f1ec062f46a052167c4549dc050a22)
   - Pin 1llu50ry/Decompile@​e40f12b, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
-- **Wheel** · score 100 · [23blocks-OS/ai-maestro](https://github.com/23blocks-OS/ai-maestro/tree/84c03af86df604ea7c0fad7fd4de54cdfaf4173e)
-  - Pin 23blocks-OS/ai-maestro@​84c03af, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+- **Wheel** · score 100 · [23blocks-OS/ai-maestro](https://github.com/23blocks-OS/ai-maestro/tree/694407a3038959f4914e2be076b828ddcbf5605b)
+  - Pin 23blocks-OS/ai-maestro@​694407a, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [777genius/universal-agent-plugins](https://github.com/777genius/universal-agent-plugins/tree/bc7537d1d67b74ca75a9ac860335c48fc3f5b70c)
   - Pin 777genius/universal-agent-plugins@​bc7537d, read its Apache-2.0 license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [agent-sh/agentsys](https://github.com/agent-sh/agentsys/tree/523854f14149d98245ec4f67f91824a19957c498)
@@ -35,5 +35,38 @@ Only a tested review in [findings/reviews](reviews/) can mark something **adopt*
   - Pin escoffier-labs/brigadestack@​02ee148, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
 - **Wheel** · score 100 · [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain/tree/793b3268c8c9f8bf7bdd5f06e31465c48c5fe8f3)
   - Pin huytieu/COG-second-brain@​793b326, read its MIT license and source, run its tests or a minimal proof in an isolated scratch dir \(no installs on the Mac\), and record adopt/reject for: Parallel ChatGPT/Claude/Codex workers with real ACKs \(Hub PR \#74 Bridge, \#75 Wheel\).
+
+## Changes this run
+
+- Issue updated: open-mercato/cezar #2226 Release line release/v0.20.x is red
+- Issue updated: open-mercato/cezar #2930 Release line release/v0.21.x is red
+- Issue updated: reviewdog/reviewdog #1040 Dependency Dashboard
+- Issue updated: obra/superpowers #2820 Proposal: conformance harness for hook contracts \(prototype\)
+- Issue updated: obra/superpowers #2034 Subagent dispatches outside SDD have no model guidance, so they inherit the session model
+- New candidate: steipete/pi-mono (reject)
+- Issue updated: earendil-works/pi #12242 Compaction summary grows on every update \(17k to 164k chars over nine compactions\)
+- Issue updated: ComposioHQ/awesome-claude-skills #2599 \[Submission\] ReMynd — Local photographic memory for your Mac and your AI agents.
+- New candidate: OpenHands/OpenHands (reject)
+- New candidate: modelcontextprotocol/servers (reject)
+- New candidate: anthropics/claude-code (reject)
+- New candidate: openai/codex (reject)
+- New candidate: creosB/AI-Side-Panel-Extension (reject)
+- New candidate: Robbings/chatgpt-graph-navigator (reject)
+- New candidate: keyonzeng/prompt\_ark (reject)
+- New candidate: ollama/ollama (reject)
+- New candidate: taishi-i/awesome-ChatGPT-repositories (reject)
+- Issue updated: totec448-spec/chat-on-steroids #482 Roadmap: feature ideas in one place
+- Release: catalystbyzoho/agent-skills v2026.10.08-69e5df0 to v2026.11.26-87c18dc
+- Issue updated: catalystbyzoho/agent-skills #11 Clarify Catalyst guidance for vector-heavy and high-volume document-sync workloads
+- Issue updated: catalystbyzoho/agent-skills #14 Community agent-readiness batch: evals + finding-packet workflow
+- Issue updated: catalystbyzoho/agent-skills #32 \[Medium\] Skills-only release omits the root router and feedback reference
+- Issue updated: catalystbyzoho/agent-skills #36 \[High\] AutoML and QuickML are conflated, so data center availability guidance is wrong in both direc
+- Issue updated: catalystbyzoho/agent-skills #41 catalyst-sdk: add the JavaScript SDK \('@​zcatalyst/\*'\) and flag the Node.js SDK v2 as deprecated
+- Release: gokalpgecekusu/artcraft-skills v1.0.6 to v3.3.2
+- Release: oil-oil/oil-ui v0.33.4 to v0.37.0
+- Issue updated: oil-oil/oil-ui #51 \[Oil UI Pro\] 明确要求三方向设计稿时，Codex 和 Gemini 都自行编写了对比页，未采用标准 Style Explorer
+- Issue updated: oil-oil/oil-ui #43 python PySide6 设计界面支持
+- Release: arifszn/slide-wright v1.10.0 to v1.14.0
+- Release: phuryn/mini-harness v1.0.5 to v1.8.2
 
 Machine-readable: [candidates.jsonl](candidates.jsonl), [status/discovery.json](../status/discovery.json).
