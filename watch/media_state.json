@@ -1,6 +1,5 @@
 {
   "seen": [
-    "f0a663b9794c52954f72480c",
     "312f452b6effa4eebc374cb2",
     "019fc983914e786b074b76a5",
     "7410b7363de7e9b6b10574a5",
@@ -3999,7 +3998,8 @@
     "91913b7ab2c4cd5790ae0968",
     "87aae93f5222e8ac23046f23",
     "43748b800d2ecb1b1f668228",
-    "7e43f4cff115a8498d57ee09"
+    "7e43f4cff115a8498d57ee09",
+    "1d19f7e27af9465438ebfae1"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/i-made-a-game-where-you-jump-to-collect-superhero-cards/5040213.rss",
       "id": "f0e2194f1cd7cc4d145b7b9a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Issues & appeals page says \"You can appeal by Jun 16, 2027\", but the appeal limit is reached and the button is greyed out",
+      "url": "https://devforum.roblox.com/t/issues-appeals-page-says-you-can-appeal-by-jun-16-2027-but-the-appeal-limit-is-reached-and-the-button-is-greyed-out/5040259",
+      "published": "2026-12-20",
+      "excerpt": "Creator Hub and roblox.com show opposite information about the same violation. 1. Creator Hub (Safety > Issues & appeals, open the violation): the box says “Send an appeal. You can appeal by Jun 16, 2027, 11:28 AM UTC”, but it’s greyed out and nothing happens when I click it. The page doesn’t explai",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/issues-appeals-page-says-you-can-appeal-by-jun-16-2027-but-the-appeal-limit-is-reached-and-the-button-is-greyed-out/5040259.rss",
+      "id": "1d19f7e27af9465438ebfae1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11178,18 +11190,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/new-studio-bar-causes-studio-applications-to-open-in-windowed-mode-instead-of-fullscreen/5025996.rss",
       "id": "8dc375e1a458e418e72e5bcd"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "SLIM doesn't work on models inserted at runtime, only ones saved in the place",
-      "url": "https://devforum.roblox.com/t/slim-doesnt-work-on-models-inserted-at-runtime-only-ones-saved-in-the-place/5025583",
-      "published": "2026-12-10",
-      "excerpt": "my maps are Model assets that a server script inserts into Workspace on startup. if the map is saved in the place file, SLIM works on everything (terrain, buildings props etc) if the exact same map gets inserted at runtime, props still get their SLIM mesh but my terrain chunks get nothing. when past",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/slim-doesnt-work-on-models-inserted-at-runtime-only-ones-saved-in-the-place/5025583.rss",
-      "id": "8c7f52383af160559d0f421e"
     }
   ]
 }

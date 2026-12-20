@@ -685,21 +685,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5025583:1",
-      "url": "https://devforum.roblox.com/t/slim-doesnt-work-on-models-inserted-at-runtime-only-ones-saved-in-the-place/5025583",
-      "title": "SLIM doesn't work on models inserted at runtime, only ones saved in the place",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-10",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "world and visual design",
-        "tools and performance"
-      ],
-      "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5030011:1",
       "url": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011",
       "title": "[ImprovedPhysicsReplication] NPC with no server Humanoid desyncs to world origin on unanchored platforms (live servers only)",
@@ -7009,6 +6994,17 @@
       "title": "Parts not aligned and crashed into each other",
       "source": "roblox-devforum-latest",
       "published": "2026-12-19",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5040259:1",
+      "url": "https://devforum.roblox.com/t/issues-appeals-page-says-you-can-appeal-by-jun-16-2027-but-the-appeal-limit-is-reached-and-the-button-is-greyed-out/5040259",
+      "title": "Issues & appeals page says \"You can appeal by Jun 16, 2027\", but the appeal limit is reached and the button is greyed out",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
       "kind": "devforum",
       "signals": [],
       "score": 2,

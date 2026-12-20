@@ -7,16 +7,8 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Learning 3D Creature Design](https://devforum.roblox.com/t/learning-3d-creature-design/5040205)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: I’ve always enjoyed 3D modeling , particularly hard-surface modeling and sculpting. Over time, I’ve become increasingly interested in creature creation and organic modeling, and it’s something I want to dedicate more time to improving. One 
-- **[Parts not aligned and crashed into each other](https://devforum.roblox.com/t/parts-not-aligned-and-crashed-into-each-other/5040185)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: When I editing, they crash into parts and jammed together. So… Engineers need to solve and remove the welds because it’s very easy to get misaligned. Expected behavior This part can’t align with welds because they crashing into each other. 
-- **[\[FREE\] Realistic Horror Props Sample (4 PBR Models — Oil Drum, Crate, Sign, Flashlight)](https://devforum.roblox.com/t/free-realistic-horror-props-sample-4-pbr-models-%E2%80%94-oil-drum-crate-sign-flashlight/5040176)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Hey, made a free 4-prop horror sample on the Creator Store. Scaled for R15 with PBR SurfaceAppearance, no gore. Grab It Free on Creator Store https://create.roblox.com/store/asset/96052451917120 What’s Included (4 Props \| 16,244 tris \| PBR)
-- **[\[FREE\] Stylized Nature Sample (4 Assets — Oak Tree, Boulder, Crystal & Mushrooms)](https://devforum.roblox.com/t/free-stylized-nature-sample-4-assets-%E2%80%94-oak-tree-boulder-crystal-mushrooms/5040167)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Hey, sharing 4 free stylized nature models on the Creator Store. Clean meshes with SurfaceAppearance, anchored and ready to drop in. Grab It Free on Creator Store https://create.roblox.com/store/asset/72295071739417 What’s Included (4 Asset
-- **[I made a game where you jump to collect superhero cards!](https://devforum.roblox.com/t/i-made-a-game-where-you-jump-to-collect-superhero-cards/5040213)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: Hey guys! I’ve been working on Jump for Hero Cards and I’d love to get some feedback! You jump on a trampoline, fly through space and open card packs when you land. There are 120 characters to collect and 20 zones to explore. Let me know wh
+- **[Issues & appeals page says "You can appeal by Jun 16, 2027", but the appeal limit is reached and the button is greyed out](https://devforum.roblox.com/t/issues-appeals-page-says-you-can-appeal-by-jun-16-2027-but-the-appeal-limit-is-reached-and-the-button-is-greyed-out/5040259)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Creator Hub and roblox.com show opposite information about the same violation. 1. Creator Hub (Safety > Issues & appeals, open the violation): the box says “Send an appeal. You can appeal by Jun 16, 2027, 11:28 AM UTC”, but it’s greyed out 
 
 ---
 
