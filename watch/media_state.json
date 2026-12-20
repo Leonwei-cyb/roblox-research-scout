@@ -1,13 +1,5 @@
 {
   "seen": [
-    "1dd5ca6d874ed2afbe0d4df8",
-    "35d89e567e342af4c4a127dd",
-    "7b81db56354503f46a24f974",
-    "10dc0cf2fa40b9edc6ebd883",
-    "d9edeee3e89075dc95979ef5",
-    "e7e33ab9ad32084ee89ba714",
-    "1ae596bf8699765eebbc8231",
-    "5d35e6ce4335be12271889c0",
     "a1fa07f85657f75baccf960b",
     "52b396d98fed3468835697a7",
     "ba7ce0474d5cdbf39af28d7e",
@@ -3999,7 +3991,15 @@
     "38ff29f571016887de3bcaf2",
     "7b4ccf4688a531ba417bbc36",
     "43c59d7c625e409adfda401e",
-    "fa1ff0a2cbfd9dd1722e3491"
+    "fa1ff0a2cbfd9dd1722e3491",
+    "1d9ffc3244ac0fe417c1cd47",
+    "8661e92f021150dd682a1809",
+    "c844a5be71a799254f90b413",
+    "844579483411362c0e7804f4",
+    "d2e5f2b10347e61dda914c43",
+    "f7e26f9a6730d0d6b9bf4c2f",
+    "b334ce5e960679537e04f29f",
+    "8ccfd03e80ddfb682461deba"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/server-authority-animationtrack-state-is-sent-to-clients-for-characters-outside-their-streaming-radius/5041295.rss",
       "id": "fa1ff0a2cbfd9dd1722e3491"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Requesting Feedback for First Published Game",
+      "url": "https://devforum.roblox.com/t/requesting-feedback-for-first-published-game/5041368",
+      "published": "2026-12-20",
+      "excerpt": "Hey, guys. I’m apart of a two man team. We wanted to get something out for Christmas so we put some of our resource time into an arcade-like experience. We have a few other games in development as well, but I’ll save those topics for another time The game is called Santa Shredder , which plays like ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/requesting-feedback-for-first-published-game/5041368.rss",
+      "id": "f7e26f9a6730d0d6b9bf4c2f"
     },
     {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
@@ -4077,6 +4089,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Unable to hide Party Chat core gui on mobile/phone",
+      "url": "https://devforum.roblox.com/t/unable-to-hide-party-chat-core-gui-on-mobilephone/5041385",
+      "published": "2026-12-20",
+      "excerpt": "Recently, when I joined a game I worked on, I discovered this button on the top-left of my screen next to the chat icon while playing on my IPhone 12. I can not see this on the device simulator, and the “CoreGuiType” doesn’t mention any party chat ui at all for me to disable. I have experimented wit",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unable-to-hide-party-chat-core-gui-on-mobilephone/5041385.rss",
+      "id": "d2e5f2b10347e61dda914c43"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Getting weird toolbox errors when uploading ugc",
+      "url": "https://devforum.roblox.com/t/getting-weird-toolbox-errors-when-uploading-ugc/5041399",
+      "published": "2026-12-20",
+      "excerpt": "so whenever i try to upload ugc, i get this odd error: 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/getting-weird-toolbox-errors-when-uploading-ugc/5041399.rss",
+      "id": "c844a5be71a799254f90b413"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Need feedback on a random game I'm working on",
       "url": "https://devforum.roblox.com/t/need-feedback-on-a-random-game-im-working-on/5040850",
       "published": "2026-12-20",
@@ -4096,6 +4132,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-about-the-ui-and-gameplay/5040828.rss",
       "id": "b70d24f0ce36241104216936"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experience stuck on \"Final review in progress\" (Ages 16+) for 4+ days after suspension lift (Universe ID: 4883441943)",
+      "url": "https://devforum.roblox.com/t/experience-stuck-on-final-review-in-progress-ages-16-for-4-days-after-suspension-lift-universe-id-4883441943/5041351",
+      "published": "2026-12-20",
+      "excerpt": "Universe ID: 4883441943 / Place ID: 14105274545 Suspension was lifted Dec 16,2026 (16:00 UTC). All 6 Reach more players items are complete (2,655 highly engaged players+) but Audience reach is still stuck on “final review in progress” (Ages 16+) after 4+ days. even though its supposed to take only 4",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experience-stuck-on-final-review-in-progress-ages-16-for-4-days-after-suspension-lift-universe-id-4883441943/5041351.rss",
+      "id": "b334ce5e960679537e04f29f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4180,6 +4228,42 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/playerownsassetasync-can-return-improperly-formatted-errors/5041108.rss",
       "id": "90b065146aeba476cd290a9e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Game Architecture Feedback",
+      "url": "https://devforum.roblox.com/t/game-architecture-feedback/5041329",
+      "published": "2026-12-20",
+      "excerpt": "Hello! (apologies if this isn’t the right category, I haven’t touched the new topic button in forever) My indev game has two places; the main menu and the ‘round’ place. Players select a map or create a lobby from the menu place, which teleports them to the round place. The thing is that these place",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/game-architecture-feedback/5041329.rss",
+      "id": "8ccfd03e80ddfb682461deba"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to make a Main Menu sound",
+      "url": "https://devforum.roblox.com/t/how-to-make-a-main-menu-sound/5041403",
+      "published": "2026-12-20",
+      "excerpt": "Hello, i have already tried it but i did not find the right tutorial since everything was just with a button and i am really frustrated. i want that in my main menu where you have buttons to click play etc that there is also a music that plays so the main menu isnt dead i just want that a sound play",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-make-a-main-menu-sound/5041403.rss",
+      "id": "8661e92f021150dd682a1809"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Is there a way to Set Render Hierarchy for Map Objects?",
+      "url": "https://devforum.roblox.com/t/is-there-a-way-to-set-render-hierarchy-for-map-objects/5041393",
+      "published": "2026-12-20",
+      "excerpt": "So Recently, I have noticed that, Map in my project, loads oddly, in a sense that, if there are trees on a hill, chances are, the game will render the trees first, then the hills mesh, and stuff, so this causes issues, where the trees are just floating, or the ground itself, isn’t visible, and just ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/is-there-a-way-to-set-render-hierarchy-for-map-objects/5041393.rss",
+      "id": "844579483411362c0e7804f4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4468,6 +4552,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/question-on-roblox-tos-technicality-regarding-item-power-ups/5040444.rss",
       "id": "2266b862a70ac4b92b902edb"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Face not appearing",
+      "url": "https://devforum.roblox.com/t/face-not-appearing/5041409",
+      "published": "2026-12-20",
+      "excerpt": "I am currently learning editable meshes and having problems with the rendering for example for script the face doesnt appear when i run the game bu it doesnt show any error. local assetservice = game:GetService(\"AssetService\")local points = workspace:WaitForChild(\"points\") repeattask.wait()until #po",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/face-not-appearing/5041409.rss",
+      "id": "1d9ffc3244ac0fe417c1cd47"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11095,101 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/is-it-possible-to-make-different-light-settings-for-day-and-night/5027426.rss",
       "id": "6f1753dded729f4d827cbde4"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Introducing Roblox Archives (.rbx)",
-      "url": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517",
-      "published": "2026-12-11",
-      "excerpt": "Key Takeaways We’re introducing Roblox Archives ( .rbx ), a new file format designed to make Roblox content easier to work with and build tools around. Starting today, we’re giving creators early access to the new format through local saves in Studio, ahead of our planned rollout for cloud saves in ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517.rss",
-      "id": "6c69c3314be21a2d37641ed2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "ThumbnailConfiguration not being applied, now uses \"Thumbnail Orientation\" and is incorrect",
-      "url": "https://devforum.roblox.com/t/thumbnailconfiguration-not-being-applied-now-uses-thumbnail-orientation-and-is-incorrect/5026894",
-      "published": "2026-12-11",
-      "excerpt": "When uploading a new accessory to Roblox with a ThumbnailConfiguration, it displays correctly until the accessories asset category is selected, in which a new tab called Thumbnail Orientation shows up, and I’m only able to select from the six of them, which are all incorrect. I’ve tried it out with ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/thumbnailconfiguration-not-being-applied-now-uses-thumbnail-orientation-and-is-incorrect/5026894.rss",
-      "id": "67c516ab116f755380ce3ace"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Horrific engine bug with ParticleEmitter:Emit()",
-      "url": "https://devforum.roblox.com/t/horrific-engine-bug-with-particleemitteremit/5027548",
-      "published": "2026-12-11",
-      "excerpt": "Unable to post in bug reports, posting here, hopefully it can be moved or seen. TL;DR: The snow falls from the sky, hits the ground, and sticks to it. Except that the snow won’t render on anchored parts with no rotation. I created a system that puts particle snowflakes on the ground using raycasts! ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/horrific-engine-bug-with-particleemitteremit/5027548.rss",
-      "id": "5cbb74c3a5b8fb00f46cfe1e"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "A \"Mad Games\" inspired murda game. [PROJECT MURDA]",
-      "url": "https://devforum.roblox.com/t/a-mad-games-inspired-murda-game-project-murda/5026810",
-      "published": "2026-12-11",
-      "excerpt": "I’m working on a mad games inspired murder game called Project Murda, images below. I wanted to get feedbacks on what you think a murder game should have that other murder games are not addressing. ** More info coming soon … The game is abut 80% complete and will release for beta soon. Let me know i",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/a-mad-games-inspired-murda-game-project-murda/5026810.rss",
-      "id": "5aefd5f2706fe70d2ab052d5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Video Thumbnail Uploading - Drops my upload. No error message or feedback why",
-      "url": "https://devforum.roblox.com/t/video-thumbnail-uploading-drops-my-upload-no-error-message-or-feedback-why/5027713",
-      "published": "2026-12-11",
-      "excerpt": "In this video I start it right after the selected video was confirmed for my file directory privacy. Then I speed it up since it took about a minute to pend uploading. Expected behavior The expected behavior is you see that it uploaded and is pending moderation, and it uses up a monthly upload slot,",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/video-thumbnail-uploading-drops-my-upload-no-error-message-or-feedback-why/5027713.rss",
-      "id": "5a60fa9b1999ec1400bbfa52"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "Creator Showdown Seoul (English)",
-      "url": "https://www.youtube.com/watch?v=9jF36lrp5-4",
-      "published": "2026-12-11",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "5a1fa0ad08660e118112adb6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Studio Constant Crashing",
-      "url": "https://devforum.roblox.com/t/roblox-studio-constant-crashing/5027357",
-      "published": "2026-12-11",
-      "excerpt": "So after I downloaded Roblox Studio, the first session I open up is very smooth, but the next session I open up becomes very laggy. After getting laggy, opening Roblox Studio is a nightmare because it freezes just after 3 seconds of opening so. My specs are fine as it is NVIDIA RTX 5060, i7 13th gen",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-studio-constant-crashing/5027357.rss",
-      "id": "57d6fd4eef05c389ddfa63e7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Your experience has failed to properly implement Roblox’s TextChatService API",
-      "url": "https://devforum.roblox.com/t/your-experience-has-failed-to-properly-implement-roblox%E2%80%99s-textchatservice-api/5027640",
-      "published": "2026-12-11",
-      "excerpt": "Hello! My game Life in Olympus was taken down on December 8th, 2026. https://www.roblox.com/games/112177392585645/Life-in-Olympus The reason was it failed to implement TextChatService API, I have a lot of places where I use this and forgot one, I’m aware of the issue now and can quickly fix it but u",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/your-experience-has-failed-to-properly-implement-roblox%E2%80%99s-textchatservice-api/5027640.rss",
-      "id": "543ac251db8992ddc930cf93"
     }
   ]
 }

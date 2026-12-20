@@ -10,7 +10,7 @@ On hold, NOT current work: Cat Magic. Their older report files are historical on
 
 ## Highest-value source checks
 
-- **P0 · first-session and mobile:** [Can’t scroll far enough in the mobile Avatar Editor to select R6./R15](https://devforum.roblox.com/t/can%E2%80%99t-scroll-far-enough-in-the-mobile-avatar-editor-to-select-r6r15/5026890)
+- **P0 · first-session and mobile:** [Unable to hide Party Chat core gui on mobile/phone](https://devforum.roblox.com/t/unable-to-hide-party-chat-core-gui-on-mobilephone/5041385)
   - devforum · **UNVIEWED_METADATA** · Check: Can a first-time desktop player place both opening settlements and roads without help text?
 - **P1 · UI and menus:** [\[FREE\] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace](https://devforum.roblox.com/t/free-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684)
   - devforum · **UNVIEWED_METADATA** · Check: Are hand cards, build costs, dice and end-turn readable at full desktop viewport without covering the board?
