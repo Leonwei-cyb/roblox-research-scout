@@ -5,21 +5,22 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Ai Development
+
+- **[How To ACTUALLY make GOOD Roblox Games With AI (Full Workflow and free tool) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YMUFIUXBhQVJDR010Rm41enQ3ZnJRcGoxaURzbUFxLXFsN3E1c1phV0ZISW1LVnNRVGprR2ItTTVtWWpXazE5UmpuNmcyb1JUSkJ2U2VR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-13
+  - Feed excerpt: How To ACTUALLY make GOOD Roblox Games With AI (Full Workflow and free tool) YouTube
+
 ## Roblox Creator / Steal An Egg
 
-- **[Onett Removed This REQUIREMENT For Dark Scythe & Tide Popper... (Bee Swarm Simulator) #roblox #bananabss - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lWElKWnU1RVpFSExaU2NRSkR2MUt0c3F2UmUzSmNaeThMSWFkT0lyWmRyX2dGcHhadmJKSmJWalIyZkZMdEREQjVJOFZ5MjJUbllpbTlB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-10
-  - Feed excerpt: Onett Removed This REQUIREMENT For Dark Scythe & Tide Popper... (Bee Swarm Simulator) #roblox #bananabss Instagram
+- **[How to Unlock the Secret Mines in Steal an Egg #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZT0tTV1l2cnpmREliMElIeUR4WGF6TWs1bHdPbU9WTm9YWXVBTXNXc3hBTkNnNU40dWp2WmI4akxVdjRKVS1Nb0dJNzIwby1IVHpOclBn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-12
+  - Feed excerpt: How to Unlock the Secret Mines in Steal an Egg #roblox #stealanegg Instagram
 
 ## Roblox Updates
 
-- **[Clickdetector Through walls](https://devforum.roblox.com/t/clickdetector-through-walls/5040409)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: I want to make my clickdetector being able to be clicked through invisible walls I tried both game.Players.LocalPlayer:GetMouse().tar = workspace:WaitForChild("Store"):WaitForChild("Walls") & The canQuery technique, yet none of them actuall
-- **[Dark and Darker Inspired Escape Portal](https://devforum.roblox.com/t/dark-and-darker-inspired-escape-portal/5040425)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: Any thoughts? 1 post - 1 participant Read full topic
-- **[I need some help with this uistroke color changing script](https://devforum.roblox.com/t/i-need-some-help-with-this-uistroke-color-changing-script/5040422)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: local textLabel = script.Parent local message1 = “This is an example.” local message2 = “Try out a few of them to see what you like.” local message3 = “Of course it’s not bad to just choose normal.” local message4 = “This won’t affect any o
-- **[Lighting & Environment Artist](https://devforum.roblox.com/t/lighting-environment-artist/5040389)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: About Me Hi there! I’m Vinnie, a Brazilian Roblox Lighting and Environment artist with 8 years of experience, creating and working on projects within Roblox. I specialize in lighting, atmosphere, and composition, but I can work with 3D mode
+- **[Question on Roblox TOS technicality regarding Item power ups](https://devforum.roblox.com/t/question-on-roblox-tos-technicality-regarding-item-power-ups/5040444)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Hello, recently I’ve been working on a little side project and in this project there are two items that are of possible concern to me. I’m aware that there is a TOS violation against drug usage indication and paraphernalia regarding narcoti
+- **[Why is John Player in my private tester only game? And how do I make it not be able to join?](https://devforum.roblox.com/t/why-is-john-player-in-my-private-tester-only-game-and-how-do-i-make-it-not-be-able-to-join/5040429)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Recently my whitelist system of my game(thats currently set to tester only) is notifying me like crazy about the literal founding father of playing games joining my game, and its doing it repeatedly which is kinda flooding my webhook, im as
 
 ---
 

@@ -1,9 +1,5 @@
 {
   "seen": [
-    "6a9ef58648a1906ab676ab43",
-    "8b95759261845bfb23fa5ed3",
-    "d922234a98e43ed1616d9b71",
-    "3e98f7c30472eff2e8040d00",
     "eb5a54f99d677108ae2dda96",
     "ca185b1a346cba08b1d94619",
     "faecbfd60f60afb3f7552c83",
@@ -3999,7 +3995,11 @@
     "62d98c32cc55117f13d55907",
     "504494bc7f4c21cdfd3c6eb3",
     "9a4f8b71e630bf26ca61e20b",
-    "278d50aa74ead6b3f6bf58a0"
+    "278d50aa74ead6b3f6bf58a0",
+    "2266b862a70ac4b92b902edb",
+    "5f7ec00e0101ab0e89f3b3fb",
+    "2d2658ed317e7182c974b715",
+    "20ab67a2841186403419f103"
   ],
   "items": [
     {
@@ -4090,6 +4090,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Why is John Player in my private tester only game? And how do I make it not be able to join?",
+      "url": "https://devforum.roblox.com/t/why-is-john-player-in-my-private-tester-only-game-and-how-do-i-make-it-not-be-able-to-join/5040429",
+      "published": "2026-12-20",
+      "excerpt": "Recently my whitelist system of my game(thats currently set to tester only) is notifying me like crazy about the literal founding father of playing games joining my game, and its doing it repeatedly which is kinda flooding my webhook, im assuming its due to my whitelist kicking it from the game, is ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/why-is-john-player-in-my-private-tester-only-game-and-how-do-i-make-it-not-be-able-to-join/5040429.rss",
+      "id": "5f7ec00e0101ab0e89f3b3fb"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Collision Groups for Camera",
       "url": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300",
       "published": "2026-12-20",
@@ -4133,6 +4145,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-on-studiotestserviceexecuteplaymodeasync/5040361.rss",
       "id": "307fa1b5aa5f422489092422"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Question on Roblox TOS technicality regarding Item power ups",
+      "url": "https://devforum.roblox.com/t/question-on-roblox-tos-technicality-regarding-item-power-ups/5040444",
+      "published": "2026-12-20",
+      "excerpt": "Hello, recently I’ve been working on a little side project and in this project there are two items that are of possible concern to me. I’m aware that there is a TOS violation against drug usage indication and paraphernalia regarding narcotics and such. HOWEVER, I’ve seen a few games that technically",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/question-on-roblox-tos-technicality-regarding-item-power-ups/5040444.rss",
+      "id": "2266b862a70ac4b92b902edb"
     },
     {
       "source": "roblox-devforum-latest",
@@ -9133,6 +9157,18 @@
       "id": "24258009b76d93a3e4b7a242"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How To ACTUALLY make GOOD Roblox Games With AI (Full Workflow and free tool) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YMUFIUXBhQVJDR010Rm41enQ3ZnJRcGoxaURzbUFxLXFsN3E1c1phV0ZISW1LVnNRVGprR2ItTTVtWWpXazE5UmpuNmcyb1JUSkJ2U2VR?oc=5",
+      "published": "2026-12-13",
+      "excerpt": "How To ACTUALLY make GOOD Roblox Games With AI (Full Workflow and free tool) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "20ab67a2841186403419f103"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -9994,6 +10030,18 @@
       "creator": "",
       "publisher": "https://www.youtube.com",
       "id": "32086551294a23003f371247"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "How to Unlock the Secret Mines in Steal an Egg #roblox #stealanegg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZT0tTV1l2cnpmREliMElIeUR4WGF6TWs1bHdPbU9WTm9YWXVBTXNXc3hBTkNnNU40dWp2WmI4akxVdjRKVS1Nb0dJNzIwby1IVHpOclBn?oc=5",
+      "published": "2026-12-12",
+      "excerpt": "How to Unlock the Secret Mines in Steal an Egg #roblox #stealanegg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "2d2658ed317e7182c974b715"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11143,54 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-would-i-make-a-block-coding-system-like-scratch/5025890.rss",
       "id": "d279ea3390caf11e4afec38c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Game taken down for \"Bullying and Discrimination\"",
-      "url": "https://devforum.roblox.com/t/game-taken-down-for-bullying-and-discrimination/5025939",
-      "published": "2026-12-10",
-      "excerpt": "Game (place) ID: 80120745517483 Reference ID: d51c6b2b-fe7d-4cd5-af87-d19b34f035f7 My game is a cartoon grand strategy game in the countryball style, it has nothing even remotely to do with bullying or discrimination, and there are far larger games similar to mine on Roblox that hold 10k ccu that ha",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/game-taken-down-for-bullying-and-discrimination/5025939.rss",
-      "id": "d1d62e792d743e174997bd38"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[PAID / VOLUNTEER] Recruiting Developers for an Open-World Superhero RPG | The 616 — Beyond The Mask",
-      "url": "https://devforum.roblox.com/t/paid-volunteer-recruiting-developers-for-an-open-world-superhero-rpg-the-616-%E2%80%94-beyond-the-mask/5025566",
-      "published": "2026-12-10",
-      "excerpt": "THE 616 Beyond The Mask Being a superhero is more than putting on a suit. It’s balancing two lives, protecting your identity, fulfilling your responsibilities, and deciding what kind of hero you want to become. Welcome to Project 616. Genre: Third-Person Open-World Action RPG / PvE Setting: Manhatta",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/paid-volunteer-recruiting-developers-for-an-open-world-superhero-rpg-the-616-%E2%80%94-beyond-the-mask/5025566.rss",
-      "id": "d14807d6bc1022dd1f7a6520"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[ OPEN ] Full-stack Multitalented Developer FOR HIRE",
-      "url": "https://devforum.roblox.com/t/open-full-stack-multitalented-developer-for-hire/5025821",
-      "published": "2026-12-10",
-      "excerpt": "About Hello, I am GotorFI and I am 20-year-old multitalented developer. I am advanced full-stack programmer with over 7+ years of experience. I have been working on multiple commissions and game projects and I am known as a developer with optimized models, frameworks, systems, etc. I have been drawi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/open-full-stack-multitalented-developer-for-hire/5025821.rss",
-      "id": "c83c4066c9f81c06fb43ddaf"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Inconsistent icons in simulation",
-      "url": "https://devforum.roblox.com/t/inconsistent-icons-in-simulation/5026002",
-      "published": "2026-12-10",
-      "excerpt": "This is only a minor issue but it confused me, the gamepad icon is the only one coloured in white, which gives the impression that it is currently activated. It should be an outline like the rest of them, or the icons should be made bigger if they have to, because this is poor readability. 1 post - ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/inconsistent-icons-in-simulation/5026002.rss",
-      "id": "c2231cf129de4604314ade85"
     }
   ]
 }
