@@ -1,6 +1,33 @@
 {
-  "deferred_until": "2026-12-20T05:41:42Z",
   "etags": {
+    "https://api.github.com/repos/ChatGPTBox-dev/chatGPTBox/git/trees/a5747f6d00cbc5dd77854e43bc47510f4ab16c94?recursive=1": {
+      "data": {
+        "manifests": [
+          "package.json",
+          "src/manifest.json"
+        ],
+        "readme": [
+          "README.md"
+        ],
+        "sources": [
+          "src/services/init-session.mjs",
+          "src/services/local-session.mjs",
+          "src/utils/get-conversation-pairs.mjs",
+          "src/utils/get-core-content-text.mjs",
+          "src/components/ConversationCard/session.mjs"
+        ],
+        "tests": 84,
+        "tests_sample": [
+          "tests/setup/bing-web-lifecycle-loader-hooks.mjs",
+          "tests/setup/browser-shim.mjs",
+          "tests/setup/content-script-selection-toolbar-loader-hooks.mjs",
+          "tests/setup/conversation-card-lifecycle-loader-hooks.mjs",
+          "tests/setup/floating-toolbar-subscriptions-loader-hooks.mjs"
+        ],
+        "truncated": false
+      },
+      "etag": "\"fc9c87aea56535ec5d0f1ed9326c957ca33c97dadd3677ac264dc2606240eab3\""
+    },
     "https://api.github.com/repos/NateBJones-Projects/OB1/git/trees/1dd6f718e217c65c47e5795dda29a0421369b08d?recursive=1": {
       "data": {
         "manifests": [
@@ -89,6 +116,39 @@
         "truncated": false
       },
       "etag": "\"a447b261b34e4abbb5aca1fad3a93bb2789dad64aedca04af7fe14f373693a30\""
+    },
+    "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/git/trees/b6d5306e903648c5154bf3b8b2ccf9ea871c4a64?recursive=1": {
+      "data": {
+        "manifests": [
+          "advanced_llm_apps/chat-with-tarots/requirements.txt",
+          "advanced_llm_apps/cursor_ai_experiments/requirements.txt",
+          "advanced_llm_apps/excaliflow/package.json",
+          "advanced_llm_apps/gpt_oss_critique_improvement_loop/requirements.txt",
+          "advanced_llm_apps/needle/package.json",
+          "advanced_llm_apps/resume_job_matcher/requirements.txt"
+        ],
+        "readme": [
+          "README.md"
+        ],
+        "sources": [
+          "advanced_llm_apps/cursor_ai_experiments/multi_agent_researcher.py",
+          "always_on_agents/always_on_hn_briefing_agent/agent.py",
+          "always_on_agents/release_radar_agent/agent.py",
+          "mcp_ai_agents/github_mcp_agent/github_agent.py",
+          "mcp_ai_agents/multi_mcp_agent/multi_mcp_agent.py",
+          "mcp_ai_agents/multi_mcp_agent_router/agent_forge.py"
+        ],
+        "tests": 203,
+        "tests_sample": [
+          "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent/test_game_over.py",
+          "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent/test_app.py",
+          "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent/test_gemini_model.py",
+          "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent/test_terminal_board.py",
+          "advanced_ai_agents/multi_agent_apps/agent_teams/ag2_adaptive_research_team/test_default_model.py"
+        ],
+        "truncated": false
+      },
+      "etag": "\"a611030bdae6a5e22c4dc5c99b729e3d766c9319d4ddc9150ebc3df477411f2a\""
     },
     "https://api.github.com/repos/SillySerpent/Dichrome/git/trees/8fac1617d1352f62ecf1e32f3ccc8afe690946b6?recursive=1": {
       "data": {
@@ -292,5 +352,5 @@
       "etag": "\"876035f630dfdc3698291dd62d71cb098a2c4921cecc08d66f77d529289b5acb\""
     }
   },
-  "last_run": "2026-12-20T05:40:42Z"
+  "last_run": "2026-12-20T11:33:09Z"
 }
