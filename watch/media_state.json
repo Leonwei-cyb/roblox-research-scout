@@ -1,7 +1,5 @@
 {
   "seen": [
-    "b9e40e750b27a9bc8c2699d7",
-    "d0d21b901663743c20dd6e3b",
     "1d7f9d4a214a6bdc2bfc807f",
     "ee08bb45763d6cabd7bf5930",
     "6a7d790de7b7bd25e9000ef0",
@@ -3999,7 +3997,9 @@
     "6e6750ddc45d50ca7d7bcec2",
     "37b7691d639a8acaffc50eff",
     "052182c2259e61e150c32f58",
-    "2b2ae4d315db44061a898771"
+    "2b2ae4d315db44061a898771",
+    "3f249200dde49ceb33da4322",
+    "796a66af2c92961e049bd3ff"
   ],
   "items": [
     {
@@ -4061,6 +4061,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302.rss",
       "id": "7b9624df3d07c956f4d30be3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Perseida Brawl update: starter weapons for new players + PERSEIDA3 code (all weapons forever, redeem by Dec 23)",
+      "url": "https://devforum.roblox.com/t/perseida-brawl-update-starter-weapons-for-new-players-perseida3-code-all-weapons-forever-redeem-by-dec-23/5040740",
+      "published": "2026-12-20",
+      "excerpt": "Hi everyone! Perseida Brawl just got an update based on feedback from this forum: NEW: New players now start with over-the-top weapons right away, so the first launch is spectacular from minute one. Multiplayer up to 10 players, giant bosses, sandbox machines (washing machine, presses, trampolines),",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/perseida-brawl-update-starter-weapons-for-new-players-perseida3-code-all-weapons-forever-redeem-by-dec-23/5040740.rss",
+      "id": "796a66af2c92961e049bd3ff"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4157,6 +4169,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/dark-and-darker-inspired-escape-portal/5040425.rss",
       "id": "4817a1e4bc4e994d4ca1da86"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "\"Pay with group funds\" is locked on for non-owners in the \"Speed up your review\" window",
+      "url": "https://devforum.roblox.com/t/pay-with-group-funds-is-locked-on-for-non-owners-in-the-speed-up-your-review-window/5040742",
+      "published": "2026-12-20",
+      "excerpt": "In the “Speed up your review” window (50,000 Robux), “Pay with group funds” was switched on and greyed out. My account can edit this group-owned game but was not the group owner. I could not pay from my own balance, and the window did not explain why. It only said “Insufficient Robux” because the gr",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/pay-with-group-funds-is-locked-on-for-non-owners-in-the-speed-up-your-review-window/5040742.rss",
+      "id": "3f249200dde49ceb33da4322"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11167,30 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-keeps-freezing-my-entire-pc-a-couple-seconds-after-it-launches/5026429.rss",
       "id": "f1ff39ae2ff1a7cd413e429d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Parts of SLIM LODs are visible while standing on top of them, and have part offsets",
-      "url": "https://devforum.roblox.com/t/parts-of-slim-lods-are-visible-while-standing-on-top-of-them-and-have-part-offsets/5026602",
-      "published": "2026-12-10",
-      "excerpt": "I have chunks of the world’s part terrain broken into models so that they can LOD and be shown at a distance. They’re using SLIM. Many of them seem to have offset pieces which are visible from a distance as seams. When the client is right up close sometimes they are not replaced, so the offset piece",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/parts-of-slim-lods-are-visible-while-standing-on-top-of-them-and-have-part-offsets/5026602.rss",
-      "id": "f1a9a6905a911fb4d895a1b2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Verification badge inconsistently displayed on the website",
-      "url": "https://devforum.roblox.com/t/verification-badge-inconsistently-displayed-on-the-website/5025553",
-      "published": "2026-12-10",
-      "excerpt": "For some weird reason, the blue checkmark isn’t displayed everywhere, depending on what page you’re on Avatar page: Home Profile, trading, inventory … It’s minor, but I just find it weird 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/verification-badge-inconsistently-displayed-on-the-website/5025553.rss",
-      "id": "eb35e6c81b3f6d4c9b150f91"
     }
   ]
 }

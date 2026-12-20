@@ -7,10 +7,10 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Studio MCP returns empty upload_directories even after I add my FBX folders](https://devforum.roblox.com/t/studio-mcp-returns-empty-uploaddirectories-even-after-i-add-my-fbx-folders/5040645)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: I’m trying to import a couple of rigged FBX characters through Studio’s built-in MCP server on Windows. Codex connects fine and can edit the place, but it stops before uploading the models because it can’t see any approved folders. I added 
-- **[Difficulty Operating Non-Commercial Experiences Due to Automatic Creator Rewards](https://devforum.roblox.com/t/difficulty-operating-non-commercial-experiences-due-to-automatic-creator-rewards/5040619)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: As a Roblox developer, it is currently too hard to run a completely non-commercial experience without unintentionally earning Robux through the Creator Rewards program. Not all experiences are built for financial gain; many are created for 
+- **[Perseida Brawl update: starter weapons for new players + PERSEIDA3 code (all weapons forever, redeem by Dec 23)](https://devforum.roblox.com/t/perseida-brawl-update-starter-weapons-for-new-players-perseida3-code-all-weapons-forever-redeem-by-dec-23/5040740)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Hi everyone! Perseida Brawl just got an update based on feedback from this forum: NEW: New players now start with over-the-top weapons right away, so the first launch is spectacular from minute one. Multiplayer up to 10 players, giant bosse
+- **["Pay with group funds" is locked on for non-owners in the "Speed up your review" window](https://devforum.roblox.com/t/pay-with-group-funds-is-locked-on-for-non-owners-in-the-speed-up-your-review-window/5040742)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: In the “Speed up your review” window (50,000 Robux), “Pay with group funds” was switched on and greyed out. My account can edit this group-owned game but was not the group owner. I could not pay from my own balance, and the window did not e
 
 ---
 
