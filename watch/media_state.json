@@ -1,9 +1,5 @@
 {
   "seen": [
-    "312f452b6effa4eebc374cb2",
-    "019fc983914e786b074b76a5",
-    "7410b7363de7e9b6b10574a5",
-    "2ca77ec606442a28bb1f7753",
     "ee2ec50d9a02cc69e54816e4",
     "4352583402c37459a00e35a0",
     "a816cdaea4c600de035b7a59",
@@ -3999,7 +3995,11 @@
     "87aae93f5222e8ac23046f23",
     "43748b800d2ecb1b1f668228",
     "7e43f4cff115a8498d57ee09",
-    "1d19f7e27af9465438ebfae1"
+    "1d19f7e27af9465438ebfae1",
+    "7b9624df3d07c956f4d30be3",
+    "5ac783eb871b37f8cf33df49",
+    "eea3684aa1422a5fdbe7d9fe",
+    "b0740ff0e2a24d22d807d11a"
   ],
   "items": [
     {
@@ -4013,6 +4013,42 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/i-made-a-game-where-you-jump-to-collect-superhero-cards/5040213.rss",
       "id": "f0e2194f1cd7cc4d145b7b9a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Future's Lighting - one-click high quality lighting presets for Studio",
+      "url": "https://devforum.roblox.com/t/futures-lighting-one-click-high-quality-lighting-presets-for-studio/5040293",
+      "published": "2026-12-20",
+      "excerpt": "Hey everyone! I’m the creator of Future’s Lighting , a Studio plugin that sets up your game’s whole lighting in one click. I just released a big revamp update with a brand new UI, so I wanted to share it here. What does it do? Good lighting usually means tweaking Atmosphere, Bloom, ColorCorrection, ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/futures-lighting-one-click-high-quality-lighting-presets-for-studio/5040293.rss",
+      "id": "eea3684aa1422a5fdbe7d9fe"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Feedback needed] How to increase retention?",
+      "url": "https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302",
+      "published": "2026-12-20",
+      "excerpt": "**Hello, please consider leaving any and all feedback for my new game inspired by Draw a cart. I need advice on how to improve retention and session time. Thank you! ** Roblox [ABILITIES] Draw Cart Combat Check out [ABILITIES] Draw Cart Combat. It’s one of the millions of unique, user-generated 3D e",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302.rss",
+      "id": "7b9624df3d07c956f4d30be3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Collision Groups for Camera",
+      "url": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300",
+      "published": "2026-12-20",
+      "excerpt": "Please Note: This context, and reasons why this would make game development easier, especially for newer developers getting into creating Roblox experiences. Please scroll to see the “ What I’m Asking For ” section to see what this post is asking for.) Background / Context: I have seen so many ways ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300.rss",
+      "id": "5ac783eb871b37f8cf33df49"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4397,6 +4433,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-do-i-handle-text-filtering-for-coding/5039915.rss",
       "id": "b575024db9e5bba3fa946a39"
+    },
+    {
+      "source": "x-ui",
+      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
+      "category": "UI showcases",
+      "title": "N4Animation - X",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OUHBjWHFUR1lURXR5OXpwT01WdE9xTWVPTzRQZk00ZlpwOEV3NkRSMHVyUUZUT01KUjQ2MEo2Q3NUb1BuX3N5WA?oc=5",
+      "published": "2026-12-19",
+      "excerpt": "N4Animation X",
+      "creator": "",
+      "publisher": "https://x.com",
+      "id": "b0740ff0e2a24d22d807d11a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11143,53 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/rtbf-deletion-doesn%E2%80%99t-work/5025988.rss",
       "id": "9d13cfe677de5e28309c2da2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "New studio title bar has visual glitches",
-      "url": "https://devforum.roblox.com/t/new-studio-title-bar-has-visual-glitches/5025495",
-      "published": "2026-12-10",
-      "excerpt": "The drop down tabs in the title bar have these ugly black squares behind them. Also, when your mouse stops hovering over one of the drop downs, the black square stays visible for a brief moment. Another issue I noticed is when you click on the drop down button quickly, hovering over the other drop d",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/new-studio-title-bar-has-visual-glitches/5025495.rss",
-      "id": "92f147b502ce5481effbe361"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "next stop: creator showdown. live from seoul dec 10, 11pm pdt on youtube.",
-      "url": "https://www.youtube.com/shorts/V9JxYWJ1j-M",
-      "published": "2026-12-10",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "9116022a9edc0e00ca1463da"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Using \"Union\" On 2 Meshes Does Not Save Correctly",
-      "url": "https://devforum.roblox.com/t/using-union-on-2-meshes-does-not-save-correctly/5026338",
-      "published": "2026-12-10",
-      "excerpt": "I had a higher quality Blender cylinder (32 vertices) and I negate a smaller one in the middle of it and then I union both together to create this ring but when I reopened Studio the ring had become a basic block. This has happened multiple times. I am not sure if solid modeling is just not supporte",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/using-union-on-2-meshes-does-not-save-correctly/5026338.rss",
-      "id": "8f02a2778c5fb4fa837489db"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "New Studio bar causes Studio applications to open in windowed mode instead of fullscreen",
-      "url": "https://devforum.roblox.com/t/new-studio-bar-causes-studio-applications-to-open-in-windowed-mode-instead-of-fullscreen/5025996",
-      "published": "2026-12-10",
-      "excerpt": "Ever since the new Studio bar, I’ve had an issue that new applications that are opened will open in windowed mode and not fullscreen. Expected behavior I expect Studio to open in fullscreen like it did before this update. 2 posts - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/new-studio-bar-causes-studio-applications-to-open-in-windowed-mode-instead-of-fullscreen/5025996.rss",
-      "id": "8dc375e1a458e418e72e5bcd"
     }
   ]
 }

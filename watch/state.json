@@ -121,8 +121,8 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "12882431ef20309d1fac71e9e2c41f41c497c41b",
-      "head_subject": "docs: add ARCHITECTURE.md, the design principles every change follows (#248)",
+      "head": "f87f30ef9000f5e641b63c85a2802581c1f1efdd",
+      "head_subject": "feat: send a test from an OpenBower step, and from any saved step in the CLI (#249)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
@@ -256,6 +256,7 @@
     "cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases",
     "cherrypath0/tuxblox",
     "chiragmangaldev3112/agent-playbooks",
+    "christopher-buss/jest-roblox-cli",
     "chteau/rbx-native",
     "cnlinxi/LLM-paper-daily",
     "codenameone/CodenameOne",
