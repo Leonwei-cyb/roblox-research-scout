@@ -7,16 +7,16 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Updates
 
-- **[Penui \| Make your AI good at Roblox UI](https://devforum.roblox.com/t/penui-make-your-ai-good-at-roblox-ui/5040103)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Hey everyone, For a couple of months I’ve been working on penui , an MCP server that lets your AI build Roblox UI by browsing through a library of real, hand-made UI packs. I’d like some honest feedback. Harsh feedback and feature requests 
-- **[Team Create server fails to start, preventing compliance with moderation notice](https://devforum.roblox.com/t/team-create-server-fails-to-start-preventing-compliance-with-moderation-notice/5040087)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: I recently received a moderation notice requiring me to remove a model from my experience, FORGOT MY EXAM. However, when attempting to open the experience in Roblox Studio, it remains stuck on “Setting up server…” before returning the follo
-- **[Feedback for a new game getting little traction](https://devforum.roblox.com/t/feedback-for-a-new-game-getting-little-traction/5040048)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: I’ve released a new game called League Fighters and have been monitoring and making changes for 2 weeks now, and seemingly the game doesn’t seem to be taking off and noticing some early players disliking the game without leaving feedback. I
-- **[ReflectedMethods missing the documented field "CanYield"](https://devforum.roblox.com/t/reflectedmethods-missing-the-documented-field-canyield/5040074)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Any methods returned by ReflectionService:GetMethodsOfClass() will not contain any info on their yielding behaviour. Repro: for _, method in game:GetService("ReflectionService"):GetMethodsOfClass("HttpService") do if method.Name == "GetAsyn
-- **[\[FREE\] Modular Horror Bunker Sample (4 Assets — Rigged Lever, Emissive EXIT, 4x4m Grid)](https://devforum.roblox.com/t/free-modular-horror-bunker-sample-4-assets-%E2%80%94-rigged-lever-emissive-exit-4x4m-grid/5040152)** · Roblox Developer Forum latest · 2026-12-19
-  - Feed excerpt: Hey devs! Sharing a FREE 4-asset modular horror bunker sample right on the Roblox Creator Store — 0% blood, 0% gore , completely moderation-safe and ready for R15 ( 1m = 4 studs ). Grab It Free on Creator Store https://create.roblox.com/sto
+- **[Learning 3D Creature Design](https://devforum.roblox.com/t/learning-3d-creature-design/5040205)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: I’ve always enjoyed 3D modeling , particularly hard-surface modeling and sculpting. Over time, I’ve become increasingly interested in creature creation and organic modeling, and it’s something I want to dedicate more time to improving. One 
+- **[Parts not aligned and crashed into each other](https://devforum.roblox.com/t/parts-not-aligned-and-crashed-into-each-other/5040185)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: When I editing, they crash into parts and jammed together. So… Engineers need to solve and remove the welds because it’s very easy to get misaligned. Expected behavior This part can’t align with welds because they crashing into each other. 
+- **[\[FREE\] Realistic Horror Props Sample (4 PBR Models — Oil Drum, Crate, Sign, Flashlight)](https://devforum.roblox.com/t/free-realistic-horror-props-sample-4-pbr-models-%E2%80%94-oil-drum-crate-sign-flashlight/5040176)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Hey, made a free 4-prop horror sample on the Creator Store. Scaled for R15 with PBR SurfaceAppearance, no gore. Grab It Free on Creator Store https://create.roblox.com/store/asset/96052451917120 What’s Included (4 Props \| 16,244 tris \| PBR)
+- **[\[FREE\] Stylized Nature Sample (4 Assets — Oak Tree, Boulder, Crystal & Mushrooms)](https://devforum.roblox.com/t/free-stylized-nature-sample-4-assets-%E2%80%94-oak-tree-boulder-crystal-mushrooms/5040167)** · Roblox Developer Forum latest · 2026-12-19
+  - Feed excerpt: Hey, sharing 4 free stylized nature models on the Creator Store. Clean meshes with SurfaceAppearance, anchored and ready to drop in. Grab It Free on Creator Store https://create.roblox.com/store/asset/72295071739417 What’s Included (4 Asset
+- **[I made a game where you jump to collect superhero cards!](https://devforum.roblox.com/t/i-made-a-game-where-you-jump-to-collect-superhero-cards/5040213)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: Hey guys! I’ve been working on Jump for Hero Cards and I’d love to get some feedback! You jump on a trampoline, fly through space and open card packs when you land. There are 120 characters to collect and 20 zones to explore. Let me know wh
 
 ---
 

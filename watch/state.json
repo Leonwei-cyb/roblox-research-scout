@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "a163f1702262892272e00ae1192447c7103f0f59",
-      "head_subject": "Fix loading=lazy breaking HTML (#9841)",
+      "head": "e17b4297b7a534a37c222028ca50778719000276",
+      "head_subject": "Lychee CI: hide links that aren't checked from the log of PRs (#9842)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -121,8 +121,8 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "a98a852b2d0fd1f0bfd6b4e4a894147644427c33",
-      "head_subject": "feat: a saved OpenBower signal's Used by, and its delete refused while in use (#246)",
+      "head": "6b4afb1620fa05331745a2a66f8a40f9309b4fac",
+      "head_subject": "feat(web): add and edit an OpenBower step that sends to a saved signal (#247)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
@@ -173,6 +173,7 @@
     "Drix10/ai-resources",
     "EL4CTEO/blender-skills",
     "EL4CTEO/rbx-studio-mcp",
+    "EL4CTEO/roblox-skills",
     "Emmanuel448/mcp-rojo-bridge",
     "Er2oneousbit/claude-code-game-kit",
     "EvoLinkAI/Awesome-Nano-Banana-3-usecases-library",
