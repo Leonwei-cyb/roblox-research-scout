@@ -7,19 +7,15 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Creator / Ai Development
 
-- **[The FASTEST Way To Make 2,000,000 Robux with an AI VIRAL Roblox Game (NO BULLSH*T) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tdEQxV2pqaS1Kb1FSVWVIeUV0el9NS1ZsODBGa3FfdWVBLXdMSGJyX3ZsU2RNVFZoVHlWMV9xZkg3X2NSdXlPTEoxVDNXRmFQOHBtSVNn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-11-21
-  - Feed excerpt: The FASTEST Way To Make 2,000,000 Robux with an AI VIRAL Roblox Game (NO BULLSH*T) YouTube
+- **[How I Make Viral Roblox Games With Antigravity and Earn Money (No Coding) (ForgeGUI) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93Y2xMUkl0ekFEQ21KcE9ING1GZ0Y0MG5VNDlDREd2bGVHeVhPT0huaDM1OHdEUEtnTjBVdTFJQ2FWQ3hvYWJzejZMYVd3SGRVel8tWWV3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-14
+  - Feed excerpt: How I Make Viral Roblox Games With Antigravity and Earn Money (No Coding) (ForgeGUI) YouTube
 
 ## Roblox Updates
 
-- **[\[FEEDBACK\] About the UI and Gameplay](https://devforum.roblox.com/t/feedback-about-the-ui-and-gameplay/5040828)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: Hello fellow developers, Following up on my previous feedback topic ( Topic ), I’ve just released a new update for Tower Defense Arena . This update is primarily focused on a complete UI rework based on your earlier feedback. The interface 
-- **[Need feedback on a random game I'm working on](https://devforum.roblox.com/t/need-feedback-on-a-random-game-im-working-on/5040850)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: Some images of a map The gameplay! 2026-12-20 2 posts - 2 participants Read full topic
-- **[ProVision \| Automated Visual Presentation Framework -- Development Showcase](https://devforum.roblox.com/t/provision-automated-visual-presentation-framework-development-showcase/5040856)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: Status: In development Last updated: December 20, 2026 I’ll return to this post periodically as ProVision develops, so consider it a live document rather than a showcase of a finished product. 1. Introduction The idea behind ProVision is re
-- **[UGC Copyright Enforcement Not Affecting a Reuploaded Emote](https://devforum.roblox.com/t/ugc-copyright-enforcement-not-affecting-a-reuploaded-emote/5040877)** · Roblox Developer Forum latest · 2026-12-20
-  - Feed excerpt: The group AnonymousGroupHolder , owned by Vok5r , has uploaded an emote that appear to be a reupload of an existing emote. They have matching or near-matching names and were uploaded after the earlier versions. Examples \| Emote \| Earlier up
+- **[Rbxtest - Run Roblox Luau tests from the terminal without Studio](https://devforum.roblox.com/t/rbxtest-run-roblox-luau-tests-from-the-terminal-without-studio/5040977)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: I wrote a headless test runner for Roblox Luau called rbxtest . It runs on embedded Luau 748 via mlua , so you can run tests, code coverage, benchmarks and mutation tests from the terminal or CI without opening Studio. GitHub: Virtualdesign
+- **[Chess.js Lua fork for Roblox (Chess module)](https://devforum.roblox.com/t/chessjs-lua-fork-for-roblox-chess-module/5040959)** · Roblox Developer Forum latest · 2026-12-20
+  - Feed excerpt: I have noticed people making Chess on Roblox and have decided to port this TypeScript library into Lua. Enjoy. Here is how a game could be run. local Chess = require(Chess.chess).Chess local chessGame = Chess.new() while not chessGame:isGam
 
 ---
 

@@ -1,8 +1,5 @@
 {
   "seen": [
-    "bc1b849c929db021cf04d694",
-    "a28df79b31355ae49e45480d",
-    "c2c2587d1ba4aab372efd1a9",
     "94d77fac36325c67b5e34022",
     "f03ca757898805c405d36776",
     "cde87c5b93ff6777e0c700f0",
@@ -3999,7 +3996,10 @@
     "d3291a3fb21bef2962cdd85f",
     "c7dd63e78d14497ae714aac8",
     "b70d24f0ce36241104216936",
-    "c2e165b804eb3041888b6c4b"
+    "c2e165b804eb3041888b6c4b",
+    "4a3e617c00f458a760511387",
+    "11a1e74c491545aa81d181b4",
+    "520e4acd03022772f03af156"
   ],
   "items": [
     {
@@ -4045,7 +4045,7 @@
       "title": "ProVision | Automated Visual Presentation Framework -- Development Showcase",
       "url": "https://devforum.roblox.com/t/provision-automated-visual-presentation-framework-development-showcase/5040856",
       "published": "2026-12-20",
-      "excerpt": "Status: In development Last updated: December 20, 2026 I’ll return to this post periodically as ProVision develops, so consider it a live document rather than a showcase of a finished product. 1. Introduction The idea behind ProVision is relatively simple. A lot of what I want to accomplish is alrea",
+      "excerpt": "Status: In development Last updated: December 20, 2026 I’ll return to this post periodically as ProVision develops, so consider it a live document rather than a showcase of a finished product. The idea behind ProVision is relatively simple. A lot of what I want to accomplish is already possible in S",
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/provision-automated-visual-presentation-framework-development-showcase/5040856.rss",
       "id": "d3291a3fb21bef2962cdd85f"
@@ -4222,6 +4222,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Rbxtest - Run Roblox Luau tests from the terminal without Studio",
+      "url": "https://devforum.roblox.com/t/rbxtest-run-roblox-luau-tests-from-the-terminal-without-studio/5040977",
+      "published": "2026-12-20",
+      "excerpt": "I wrote a headless test runner for Roblox Luau called rbxtest . It runs on embedded Luau 748 via mlua , so you can run tests, code coverage, benchmarks and mutation tests from the terminal or CI without opening Studio. GitHub: Virtualdesign0/rbxtest Why I made it Testing server logic usually means w",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/rbxtest-run-roblox-luau-tests-from-the-terminal-without-studio/5040977.rss",
+      "id": "4a3e617c00f458a760511387"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Dark and Darker Inspired Escape Portal",
       "url": "https://devforum.roblox.com/t/dark-and-darker-inspired-escape-portal/5040425",
       "published": "2026-12-20",
@@ -4325,6 +4337,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/issues-appeals-page-says-you-can-appeal-by-jun-16-2027-but-the-appeal-limit-is-reached-and-the-button-is-greyed-out/5040259.rss",
       "id": "1d19f7e27af9465438ebfae1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Chess.js Lua fork for Roblox (Chess module)",
+      "url": "https://devforum.roblox.com/t/chessjs-lua-fork-for-roblox-chess-module/5040959",
+      "published": "2026-12-20",
+      "excerpt": "I have noticed people making Chess on Roblox and have decided to port this TypeScript library into Lua. Enjoy. Here is how a game could be run. local Chess = require(Chess.chess).Chess local chessGame = Chess.new() while not chessGame:isGameOver() do local moves = chessGame:moves() local move = move",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/chessjs-lua-fork-for-roblox-chess-module/5040959.rss",
+      "id": "11a1e74c491545aa81d181b4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -8569,6 +8593,18 @@
       "id": "52ddd82c757c5fba29fe38b3"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How I Make Viral Roblox Games With Antigravity and Earn Money (No Coding) (ForgeGUI) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93Y2xMUkl0ekFEQ21KcE9ING1GZ0Y0MG5VNDlDREd2bGVHeVhPT0huaDM1OHdEUEtnTjBVdTFJQ2FWQ3hvYWJzejZMYVd3SGRVel8tWWV3?oc=5",
+      "published": "2026-12-14",
+      "excerpt": "How I Make Viral Roblox Games With Antigravity and Earn Money (No Coding) (ForgeGUI) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "520e4acd03022772f03af156"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -11155,42 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-r15-animator/5027360.rss",
       "id": "1869124f69b5e5333ad15e15"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Studio not actually fullscreening?",
-      "url": "https://devforum.roblox.com/t/roblox-studio-not-actually-fullscreening/5027730",
-      "published": "2026-12-11",
-      "excerpt": "Basically I was on roblox studio, and I full screened it by pressing F11, but it doesn’t actually full screen. What happens is, it goes into full screen, but leaves a few pixels still on the edge. It isn’t a huge crazy problem, but it does bug me a bit. As you can see in the image below, the red par",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-studio-not-actually-fullscreening/5027730.rss",
-      "id": "17308f041c9a80abfed4d911"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[URGENT] Clothing textures fail to load on our custom rigs, resulting in EVERY PLAYER seeing characters naked. Unable to fix",
-      "url": "https://devforum.roblox.com/t/urgent-clothing-textures-fail-to-load-on-our-custom-rigs-resulting-in-every-player-seeing-characters-naked-unable-to-fix/5027608",
-      "published": "2026-12-11",
-      "excerpt": "My game HELLMET ( HELLMET | Play on Roblox ) has just launched its code rewrite update, which includes a fully artificial character engine that uses no Humanoids and MeshPart s for character limbs. For clothing, we render the clothing textures onto the character’s individual limbs via SurfaceAppeara",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/urgent-clothing-textures-fail-to-load-on-our-custom-rigs-resulting-in-every-player-seeing-characters-naked-unable-to-fix/5027608.rss",
-      "id": "1419992607604e401b8374b3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox Core UI (Topbar) intermittently missing on mobile devices",
-      "url": "https://devforum.roblox.com/t/roblox-core-ui-topbar-intermittently-missing-on-mobile-devices/5027427",
-      "published": "2026-12-11",
-      "excerpt": "Description We have recently received multiple reports from mobile players experiencing an issue where the Roblox Core UI in the top-left corner of the screen does not appear at all, including the Roblox menu and chat icons. The issue appears to occur intermittently when joining an experience. Affec",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-core-ui-topbar-intermittently-missing-on-mobile-devices/5027427.rss",
-      "id": "10e7e6885b87548280b0c6c8"
     }
   ]
 }

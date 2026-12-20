@@ -223,21 +223,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5027427:1",
-      "url": "https://devforum.roblox.com/t/roblox-core-ui-topbar-intermittently-missing-on-mobile-devices/5027427",
-      "title": "Roblox Core UI (Topbar) intermittently missing on mobile devices",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "UI and menus",
-        "player feedback and marketing"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5029164:1",
       "url": "https://devforum.roblox.com/t/free-bloxma-roblox-ui-editor-design-prototype-animate-roblox-guis/5029164",
       "title": "[FREE] Bloxma - Roblox UI Editor | Design, Prototype & Animate Roblox GUIs",
@@ -915,20 +900,6 @@
       "signals": [
         "economy and income",
         "animation and audio"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027730:1",
-      "url": "https://devforum.roblox.com/t/roblox-studio-not-actually-fullscreening/5027730",
-      "title": "Roblox Studio not actually fullscreening?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "tools and performance"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -1618,19 +1589,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027608:1",
-      "url": "https://devforum.roblox.com/t/urgent-clothing-textures-fail-to-load-on-our-custom-rigs-resulting-in-every-player-seeing-characters-naked-unable-to-fix/5027608",
-      "title": "[URGENT] Clothing textures fail to load on our custom rigs, resulting in EVERY PLAYER seeing characters naked. Unable to fix",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3485,6 +3443,19 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5040977:1",
+      "url": "https://devforum.roblox.com/t/rbxtest-run-roblox-luau-tests-from-the-terminal-without-studio/5040977",
+      "title": "Rbxtest - Run Roblox Luau tests from the terminal without Studio",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -6974,6 +6945,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5040959:1",
+      "url": "https://devforum.roblox.com/t/chessjs-lua-fork-for-roblox-chess-module/5040959",
+      "title": "Chess.js Lua fork for Roblox (Chess module)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-20",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiPkFVX3lxTE9xZ1pVR2FsZEMtQWhRMHpYLVNMRmJFUHdxRURyMU85ZUpzWmdtMWs5b2VFV3VfaHB2YnVsNDB3",
       "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9xZ1pVR2FsZEMtQWhRMHpYLVNMRmJFUHdxRURyMU85ZUpzWmdtMWs5b2VFV3VfaHB2YnVsNDB3?oc=5",
       "title": "Plasmanode (@plasma_node) - X",
@@ -7262,6 +7244,20 @@
       "published": "2026-12-12",
       "kind": "index-only",
       "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE93Y2xMUkl0ekFEQ21KcE9ING1GZ0Y0MG5VNDlDREd2bGVHeVhPT0huaDM1OHdEUEtnTjBVdTFJQ2FWQ3hvYWJzejZMYVd3SGRVel8tWWV3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93Y2xMUkl0ekFEQ21KcE9ING1GZ0Y0MG5VNDlDREd2bGVHeVhPT0huaDM1OHdEUEtnTjBVdTFJQ2FWQ3hvYWJzejZMYVd3SGRVel8tWWV3?oc=5",
+      "title": "How I Make Viral Roblox Games With Antigravity and Earn Money (No Coding) (ForgeGUI) - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-12-14",
+      "kind": "index-only",
+      "signals": [
+        "economy and income",
         "genres and successful loops"
       ],
       "score": 0,
