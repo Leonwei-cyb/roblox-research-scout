@@ -16,8 +16,8 @@ Account provenance: [https://linktr.ee/Brockodile](https://linktr.ee/Brockodile)
 - [youtube](https://www.youtube.com/@brockkodile) — developer Linktree; direct posts: handle verified; UC channel ID not confirmed
 - [roblox](https://www.roblox.com/users/3889785873/profile) — developer Linktree; direct posts: public profile
 
-**Collected media leads:** 0 matched metadata records.
-- None verified in currently collected public feeds.
+**Collected media leads:** 1 matched metadata records.
+- [Brockodile - TikTok](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZTHZsXzJGbkcwVk9LZFJma01zY0tDM2VmMmV3R24wUjVUQ3NaVDBnVnB1YkdRQkFjc0Q4T2QzNDBIaF85dWNCNDM1MWZoWVhuTVVzMmJWVW5qa2NZMVlBc3R0STVOeEhTN2RiXw?oc=5) — indexed public mention — authorship NOT verified · 2026-12-19
 
 ## Tizzy RBLX — Roblox game design
 

@@ -6,18 +6,18 @@ Active game: **UNKNOWN**. No game-specific tests are proposed.
 Every captured public lead was triaged and deduplicated; this is NOT every post
 on X, Instagram, TikTok or the wider internet. Inaccessible sources stay UNKNOWN.
 
-Records processed: 600; unique posts: 596; fully reviewed: 0.
+Records processed: 600; unique posts: 597; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 543
+- devforum: 544
 - index-only: 44
 - youtube: 9
 
 ## First-Session And Mobile
 
 - [Game UI/UX Designer — Solys Design | Registered studio (USA LLC)](https://devforum.roblox.com/t/game-uiux-designer-%E2%80%94-solys-design-registered-studio-usa-llc/5038489) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [Pre-Roll Ads: A New Way to Earn on Roblox](https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Server Stats.Network keeps ~273 ServerStatsItems per player after they leave, so InstanceCount grows all day](https://devforum.roblox.com/t/server-statsnetwork-keeps-273-serverstatsitems-per-player-after-they-leave-so-instancecount-grows-all-day/5042369) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Board Game And Turn Flow
 
@@ -31,17 +31,17 @@ Records processed: 600; unique posts: 596; fully reviewed: 0.
 ## Economy And Income
 
 - [High minimized/idle CPU usage in Studio v750 - Built-in Lua UI windows re-render EVERY FRAME and React mutates 31 ImageRectOffsets/frame](https://devforum.roblox.com/t/high-minimizedidle-cpu-usage-in-studio-v750-built-in-lua-ui-windows-re-render-every-frame-and-react-mutates-31-imagerectoffsetsframe/5031104) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [Your Pet Adventures - Share your Feedback!](https://devforum.roblox.com/t/your-pet-adventures-share-your-feedback/5038001) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Pre-Roll Ads: A New Way to Earn on Roblox](https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Ui And Menus
 
 - [\[FREE\] Simulator UI Kit LITE for Roblox Studio: glossy buttons, panels, stat bars, rarity tags + icons (PNG/SVG, 9-slice values)](https://devforum.roblox.com/t/free-simulator-ui-kit-lite-for-roblox-studio-glossy-buttons-panels-stat-bars-rarity-tags-icons-pngsvg-9-slice-values/5031140) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [\[FREE\] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace](https://devforum.roblox.com/t/free-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Studio UI - UI renders past its bounds while Device Simulator shows the bounds for the ScreenInsets but also renders past them](https://devforum.roblox.com/t/studio-ui-ui-renders-past-its-bounds-while-device-simulator-shows-the-bounds-for-the-screeninsets-but-also-renders-past-them/5032723) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Animation And Audio
 
 - [I made a pet collecting game where you can transform ınto your pets feedback wanted](https://devforum.roblox.com/t/i-made-a-pet-collecting-game-where-you-can-transform-%C4%B1nto-your-pets-feedback-wanted/5034471) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Your Pet Adventures - Share your Feedback!](https://devforum.roblox.com/t/your-pet-adventures-share-your-feedback/5038001) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## World And Visual Design
 
@@ -50,8 +50,8 @@ Records processed: 600; unique posts: 596; fully reviewed: 0.
 
 ## Genres And Successful Loops
 
-- [Studio UI - UI renders past its bounds while Device Simulator shows the bounds for the ScreenInsets but also renders past them](https://devforum.roblox.com/t/studio-ui-ui-renders-past-its-bounds-while-device-simulator-shows-the-bounds-for-the-screeninsets-but-also-renders-past-them/5032723) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [EditorQuality should be editable without having to leave the Device Simulator open!](https://devforum.roblox.com/t/editorquality-should-be-editable-without-having-to-leave-the-device-simulator-open/5035273) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Klosmith — Record a Game You Play, Get Your Own Version Built in Studio (AI Builder)](https://devforum.roblox.com/t/klosmith-%E2%80%94-record-a-game-you-play-get-your-own-version-built-in-studio-ai-builder/5038772) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Player Feedback And Marketing
 
@@ -60,14 +60,14 @@ Records processed: 600; unique posts: 596; fully reviewed: 0.
 
 ## Tools And Performance
 
+- [How put in a walking animation that only overrides the idle animation into a tool?](https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [\[FREE\] Bloxma - Roblox UI Editor | Design, Prototype & Animate Roblox GUIs](https://devforum.roblox.com/t/free-bloxma-roblox-ui-editor-design-prototype-animate-roblox-guis/5029164) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [Each player join leaks about 270 server instances](https://devforum.roblox.com/t/each-player-join-leaks-about-270-server-instances/5033922) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one Each player join leaks about 270 server instances test with measurable pass/fail.
+3. Explain WHY it matters and propose one \[FREE\] Bloxma - Roblox UI Editor | Design, Prototype & Animate Roblox GUIs test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 

@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "d99f169f1673ee7d4cbba7293cebc34be09b57ea",
-      "head_subject": "docs: add Claes Norin to CREDITS.md (#9861)",
+      "head": "ba2ced7488cc7a2876dd2d5254246855b526395d",
+      "head_subject": "GReader API: Report a refused rename-tag as a failure (#9838)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "2a7c36d267e194935d59783d929a5c3bad30e97d",
-      "head_subject": "UI - Watch list on narrow screens: the menu button and Edit were off the screen, the menu and the cards now stay as wide as the screen (#5012)",
+      "head": "4cd4448d5e0fde84403b970aba6b9bfa73675fac",
+      "head_subject": "UI - The edit, preview and history pages named the watch without its icon, the favicon is now shown before the name (#5050)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",
@@ -105,11 +105,11 @@
       "url": "https://github.com/fagemx/gstack-game"
     },
     "huginn/huginn": {
-      "head": "28536debb2bb93d62fadce667b6fa5c4000a47c0",
-      "head_subject": "Merge pull request #3883 from huginn/upgrade-webmock-5",
+      "head": "8ae044da1c350515781e7fa0e992761bf4fdc485",
+      "head_subject": "Merge pull request #3884 from huginn/automation/lockfile-maintenance",
       "name": "huginn/huginn",
-      "release_tag": "v2026.11.30",
-      "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.11.30",
+      "release_tag": "v2026.12.21",
+      "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.12.21",
       "url": "https://github.com/huginn/huginn"
     },
     "obra/superpowers": {
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "8a71c43b48a2f3adc89651b62d0ee95060f08cea",
-      "head_subject": "Add muse-glimmer-1.5 (#20680)",
+      "head": "660a5de9ac871df5414594320a133d21b101f6d6",
+      "head_subject": "openai: buffer streamed Responses API text and reasoning by item (#20733)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.25",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",

@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 596,
+  "unique_posts": 597,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -53,21 +53,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5027684:1",
-      "url": "https://devforum.roblox.com/t/free-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684",
-      "title": "[FREE] Kroma UI Studio — All-in-One Vector, Pixel Paint, Auto Layout & UI Animator Workspace",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "animation and audio",
-        "tools and performance"
-      ],
-      "score": 11,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5031104:1",
       "url": "https://devforum.roblox.com/t/high-minimizedidle-cpu-usage-in-studio-v750-built-in-lua-ui-windows-re-render-every-frame-and-react-mutates-31-imagerectoffsetsframe/5031104",
       "title": "High minimized/idle CPU usage in Studio v750 - Built-in Lua UI windows re-render EVERY FRAME and React mutates 31 ImageRectOffsets/frame",
@@ -107,6 +92,21 @@
       "signals": [
         "first-session and mobile",
         "UI and menus",
+        "tools and performance"
+      ],
+      "score": 11,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042369:1",
+      "url": "https://devforum.roblox.com/t/server-statsnetwork-keeps-273-serverstatsitems-per-player-after-they-leave-so-instancecount-grows-all-day/5042369",
+      "title": "Server Stats.Network keeps ~273 ServerStatsItems per player after they leave, so InstanceCount grows all day",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "player feedback and marketing",
         "tools and performance"
       ],
       "score": 11,
@@ -742,6 +742,34 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5042254:1",
+      "url": "https://devforum.roblox.com/t/paid-realistic-horror-props-pack-for-roblox-studio-28-models/5042254",
+      "title": "[PAID] Realistic Horror Props Pack for Roblox Studio (28 Models)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "tools and performance"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042395:1",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-new-animation-pack/5042395",
+      "title": "Feedback on my new animation pack",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "player feedback and marketing"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5030011:1",
       "url": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011",
       "title": "[ImprovedPhysicsReplication] NPC with no server Humanoid desyncs to world origin on unanchored platforms (live servers only)",
@@ -917,6 +945,21 @@
         "first-session and mobile",
         "UI and menus",
         "genres and successful loops"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042433:1",
+      "url": "https://devforum.roblox.com/t/tari-builder-modeler/5042433",
+      "title": "Tari - Builder / Modeler",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "world and visual design",
+        "tools and performance"
       ],
       "score": 7,
       "evidence": "UNVIEWED_METADATA"
@@ -1537,75 +1580,10 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5026695:1",
-      "url": "https://devforum.roblox.com/t/studio-starts-in-fullscreen-mode/5026695",
-      "title": "Studio starts in fullscreen mode",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027005:1",
-      "url": "https://devforum.roblox.com/t/how-to-get-a-textbox-text-after-player-press-enter/5027005",
-      "title": "How to get a TextBox text after player press Enter",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5027169:1",
       "url": "https://devforum.roblox.com/t/is-it-possible-to-have-a-tool-in-your-backpack-to-enable-disabled-scripts-from-replicatedstorage-serverstorage-etc/5027169",
       "title": "Is it possible to have a Tool in your backpack to enable disabled scripts from ReplicatedStorage, ServerStorage, etc.?",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027583:1",
-      "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
-      "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027588:1",
-      "url": "https://devforum.roblox.com/t/need-someone-to-help-me-fix-studio-asap/5027588",
-      "title": "Need someone to help me fix studio ASAP",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027755:1",
-      "url": "https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755",
-      "title": "New Visual Audio Debugging Tools in Studio",
-      "source": "roblox-devforum-updates",
       "published": "2026-12-11",
       "kind": "devforum",
       "signals": [
@@ -3534,17 +3512,29 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5027623:1",
-      "url": "https://devforum.roblox.com/t/mouse-movement-is-heavily-delayed-and-camera-movement-does-not-work-over-remote-connections/5027623",
-      "title": "Mouse movement is heavily delayed and camera movement does not work over remote connections",
+      "key": "devforum:5042241:1",
+      "url": "https://devforum.roblox.com/t/need-help-with-turning-the-model-to-face-the-hmds-orientation-vr/5042241",
+      "title": "Need help with turning the model to face the HMD's orientation [VR]",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
+      "published": "2026-12-21",
       "kind": "devforum",
       "signals": [
-        "player feedback and marketing",
-        "tools and performance"
+        "world and visual design"
       ],
-      "score": 4,
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042284:1",
+      "url": "https://devforum.roblox.com/t/is-it-posible-to-animate-highlights-outline/5042284",
+      "title": "Is it posible to animate Highlight's outline?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -4041,19 +4031,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5027701:1",
-      "url": "https://devforum.roblox.com/t/content-questionnaire-in-manage-audience-has-no-subgenre-field-and-locks-subgenre-as-none/5027701",
-      "title": "Content Questionnaire in Manage Audience has no Subgenre field and locks Subgenre as None",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5027758:1",
       "url": "https://devforum.roblox.com/t/weird-cabbage-glitch/5027758",
       "title": "Weird cabbage glitch",
@@ -4067,19 +4044,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5027790:1",
-      "url": "https://devforum.roblox.com/t/particleemitter2d-particles-on-particle-emitter-2d-are-blurryyyy/5027790",
-      "title": "[ParticleEmitter2D] particles on particle emitter 2d are blurryyyy",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5027806:1",
       "url": "https://devforum.roblox.com/t/output-is-spammed-for-using-our-custom-rigs/5027806",
       "title": "Output is spammed for using our custom rigs",
@@ -4088,19 +4052,6 @@
       "kind": "devforum",
       "signals": [
         "animation and audio"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5028036:1",
-      "url": "https://devforum.roblox.com/t/falsely-terminated-id-verified-account-empty-violation-dashboard-loop-and-lack-of-evidence/5028036",
-      "title": "Falsely Terminated ID-Verified Account, Empty Violation Dashboard Loop, and Lack of Evidence",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -5224,6 +5175,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5042251:1",
+      "url": "https://devforum.roblox.com/t/where-would-you-go-first-in-aetherion%E2%80%99s-starting-plaza/5042251",
+      "title": "Where would you go first in Aetherion’s starting plaza?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5026660:1",
       "url": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660",
       "title": "Inside Roblox Warp: the UV distortion maths behind Base Warp Strength",
@@ -5260,17 +5224,6 @@
       "key": "devforum:5027401:1",
       "url": "https://devforum.roblox.com/t/experience-ownership-transferred-under-a-temporary-agreement-but-not-returned-ticket-190085215/5027401",
       "title": "Experience ownership transferred under a temporary agreement, but not returned [Ticket #190085215]",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027513:1",
-      "url": "https://devforum.roblox.com/t/unable-to-publish-moderated-experience-after-implementing-required-textchatservice-fixes-for-suspended-place/5027513",
-      "title": "Unable to Publish Moderated Experience After Implementing Required TextChatService Fixes for Suspended Place",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -7028,6 +6981,61 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5042171:1",
+      "url": "https://devforum.roblox.com/t/revenue-share-sky-breakers-is-recruiting-developers/5042171",
+      "title": "[REVENUE SHARE] Sky Breakers Is Recruiting Developers!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042172:1",
+      "url": "https://devforum.roblox.com/t/looking-for-devs-for-my-ro-store-project/5042172",
+      "title": "Looking for devs for my ro-store project!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042233:1",
+      "url": "https://devforum.roblox.com/t/how-do-you-actually-join-the-allowfeaturerequests-group/5042233",
+      "title": "How do you actually join the @AllowFeatureRequests group?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042359:1",
+      "url": "https://devforum.roblox.com/t/randomly-got-a-violation-on-my-roblox-account-for-having-a-link-to-a-roblox-game-in-my-profile/5042359",
+      "title": "Randomly got a violation on my Roblox account for having a link to a Roblox game in my profile",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042393:1",
+      "url": "https://devforum.roblox.com/t/gameplay-video-upload-consumed-my-last-monthly-slot-but-disappeared-without-a-moderation-status/5042393",
+      "title": "Gameplay video upload consumed my last monthly slot but disappeared without a moderation status",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE5PR0F6SUw4eHFzcGV3Uy1JRVVSN1BqVENpbjgyVUFWc1JhaHV6VHcyakFwNFU1Rnhfdi0w",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5PR0F6SUw4eHFzcGV3Uy1JRVVSN1BqVENpbjgyVUFWc1JhaHV6VHcyakFwNFU1Rnhfdi0w?oc=5",
       "title": "Samzy! (@samzy9wbg) - X",
@@ -7550,13 +7558,11 @@
     {
       "key": "news.google.com/rss/articles/CBMibEFVX3lxTFBZTHZsXzJGbkcwVk9LZFJma01zY0tDM2VmMmV3R24wUjVUQ3NaVDBnVnB1YkdRQkFjc0Q4T2QzNDBIaF85dWNCNDM1MWZoWVhuTVVzMmJWVW5qa2NZMVlBc3R0STVOeEhTN2RiXw",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZTHZsXzJGbkcwVk9LZFJma01zY0tDM2VmMmV3R24wUjVUQ3NaVDBnVnB1YkdRQkFjc0Q4T2QzNDBIaF85dWNCNDM1MWZoWVhuTVVzMmJWVW5qa2NZMVlBc3R0STVOeEhTN2RiXw?oc=5",
-      "title": "How to unlock the Krampus Castle in Steal an Egg #Roblox #StealanEgg | Steal An Egg Roblox Game - TikTok",
+      "title": "Brockodile - TikTok",
       "source": "brock-tiktok",
       "published": "2026-12-19",
       "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
+      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

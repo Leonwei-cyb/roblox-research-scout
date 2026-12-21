@@ -5,23 +5,37 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Ui Showcases
+## Roblox Creator / Ai Development
 
-- **[Samzy! (@samzy9wbg) - X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5PR0F6SUw4eHFzcGV3Uy1JRVVSN1BqVENpbjgyVUFWc1JhaHV6VHcyakFwNFU1Rnhfdi0w?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2026-12-20
-  - Feed excerpt: Samzy! (@samzy9wbg) X
+- **[\[2026 BEST!\] How To Make INSANE VOXEL Models with AI! - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE51WEFGdHJ6YlItREQ0S28zTF9ka2tMaTFBWjgzcHlKMVlXMi10c2RRYy0taTNCMlZxSWFWWHhvdFpoemQ5cXktTUZvOVg1a09Qbm9KMDdn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-11
+  - Feed excerpt: \[2026 BEST!\] How To Make INSANE VOXEL Models with AI! YouTube
 
 ## Roblox Updates
 
-- **[GIZMO \| Token Efficient MCP for ROBLOX Studio](https://devforum.roblox.com/t/gizmo-token-efficient-mcp-for-roblox-studio/5041748)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: open sourcing this due to me not really caring about roblox more recently and i think gatekeeping is dumb the creature github.com GitHub - V4IN-GLORY/Gizmo: Roblox Studio MCP for Luau execution, UI checks,... Roblox Studio MCP for Luau exec
-- **[Can I Use Censored/Bleeps in Audio?](https://devforum.roblox.com/t/can-i-use-censoredbleeps-in-audio/5041849)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: Hi there! I am in the process of creating an experience with voice acting, and was curious whether having censored/bleeped audio (with no actual swear in the audio) to emulate a swear is allowed to be under 18. I would assume not as I belie
-- **[Group locked with no reason, no support response](https://devforum.roblox.com/t/group-locked-with-no-reason-no-support-response/5041827)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: On November 28th, I was alerted by a fan in our group Discord server that our group, “Cube_Studios” was locked. I got no reason for why this happened, no messages, no email, no flag on the account standing page. I sent a support ticket that
-- **[Realistic Lens Flares and Optical Effects ( fully procedural )](https://devforum.roblox.com/t/realistic-lens-flares-and-optical-effects-fully-procedural/5041848)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: A procedural lens flare system for Roblox, generated at runtime using real-world lens data from Ray by kuwacom ( A minecraft’s shader ). Features camera-like auto exposure and smooth occlusion as light sources move behind objects. It looks 
-- **[\[OPEN\] Experienced Rigger Wanted](https://devforum.roblox.com/t/open-experienced-rigger-wanted/5041872)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: Hello! Just a quick introduction: My name is Honey, and I’m actively developing an animal roleplay x survival game on the Roblox platform as my sole passion project. Read below to see what’s needed and what the requirements are! About The J
+- **[Feedback on my new animation pack](https://devforum.roblox.com/t/feedback-on-my-new-animation-pack/5042395)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: I took a break from making animation packs for a bit, but I’m officially back with the second version of my V animation pack from Murder Drones! I hope you enjoy the update Roblox V Murder Drones Cute Animation Pack v1.1 Customize your avat
+- **[Tari - Builder / Modeler](https://devforum.roblox.com/t/tari-builder-modeler/5042433)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: About Me Professional and passionate Roblox Studio builder with engineering degree. Specialized in building large 1:1 city maps. Focused on making builds and models with high attention to detail. Standalone game developer with extensive Rob
+- **[\[PAID\] Realistic Horror Props Pack for Roblox Studio (28 Models)](https://devforum.roblox.com/t/paid-realistic-horror-props-pack-for-roblox-studio-28-models/5042254)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: I made a paid collection of realistic horror props for Roblox Studio. It is a larger collection than the free four-prop sample I shared earlier. What’s included The pack is listed as 28 models: four theatrical masks, tools and equipment, in
+- **[Gameplay video upload consumed my last monthly slot but disappeared without a moderation status](https://devforum.roblox.com/t/gameplay-video-upload-consumed-my-last-monthly-slot-but-disappeared-without-a-moderation-status/5042393)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: I uploaded a gameplay video for my game and the upload consumed my last remaining monthly slot but the video disappeared without any approval, rejection or pending moderation status Google Chrome 159.0.8154.108 Expected behavior Once a vide
+- **[How do you actually join the @AllowFeatureRequests group?](https://devforum.roblox.com/t/how-do-you-actually-join-the-allowfeaturerequests-group/5042233)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: Hey uh, I have already applied to join the @AllowFeatureRequests but have yet to hear back. I was wondering if there is any specific criteria required to be approved to join or if applications are considered at certain times. On top of that
+- **[Is it posible to animate Highlight's outline?](https://devforum.roblox.com/t/is-it-posible-to-animate-highlights-outline/5042284)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: Hello Everyone. I just wanted to ask - is it posible to make animations with highlight outline? Or there is any tricks? Like instead of poping up insantly it goes into an animation, for example: From ends it goes to center. Any help would b
+- **[Looking for devs for my ro-store project!](https://devforum.roblox.com/t/looking-for-devs-for-my-ro-store-project/5042172)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: Hello, I am currently looking for developers to help me work on my roblox shopping game project Aldi, PLC. About Aldi, PLC Aldi, PLC is a roblox shopping game aiming to re-create real life aldi. It is a realistic shopping experience with re
+- **[Need help with turning the model to face the HMD's orientation \[VR\]](https://devforum.roblox.com/t/need-help-with-turning-the-model-to-face-the-hmds-orientation-vr/5042241)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: I want the model to turn to face the head’s look direction, like in many VR games, to allow for room-scale movement. The issue is, nothing works. Setting the CFrame rotation every time your head moves violently flings you. Using an align or
+- **[Randomly got a violation on my Roblox account for having a link to a Roblox game in my profile](https://devforum.roblox.com/t/randomly-got-a-violation-on-my-roblox-account-for-having-a-link-to-a-roblox-game-in-my-profile/5042359)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: For roughly 2 years now, I’ve had a link to a roblox game I’m a developer for in my Roblox profile. Just today, I got a warning on my account for having that official roblox website link in my profile. The warning explicitly says “Roblox do
+- **[Server Stats.Network keeps ~273 ServerStatsItems per player after they leave, so InstanceCount grows all day](https://devforum.roblox.com/t/server-statsnetwork-keeps-273-serverstatsitems-per-player-after-they-leave-so-instancecount-grows-all-day/5042369)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: On live servers, every player who joins adds about 510 ServerStatsItem instances under Stats.Network . When the player leaves, only about 237 of them are removed. The other ~273 stay until the server shuts down, so Stats.InstanceCount climb
+- **[Where would you go first in Aetherion’s starting plaza?](https://devforum.roblox.com/t/where-would-you-go-first-in-aetherion%E2%80%99s-starting-plaza/5042251)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: This is Vesper Heights, the starting city in Aetherion, our fantasy RPG on Roblox. We’re trying to find out how well the plaza itself helps a new player choose a direction. Where would you walk first, and what would you expect to find there
+- **[\[REVENUE SHARE\] Sky Breakers Is Recruiting Developers!](https://devforum.roblox.com/t/revenue-share-sky-breakers-is-recruiting-developers/5042171)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: About Us Hi there! We’re Sky Breakers , an upcoming Roblox game development project focused on creating an immersive superhero battleground experience. We’re currently expanding our development team and looking for talented, passionate indi
 
 ---
 
