@@ -4,7 +4,7 @@
 
 | Topic | Mention count | Source examples |
 |---|---:|---|
-| 3D / art | 33 | [Is there a way to Set Render Hierarchy for Map Objects?](https://devforum.roblox.com/t/is-there-a-way-to-set-render-hierarchy-for-map-objects/5041393); [Starxy \| Building & 3D Modeling Portfolio](https://devforum.roblox.com/t/starxy-building-3d-modeling-portfolio/5039759) |
+| 3D / art | 32 | [Is there a way to Set Render Hierarchy for Map Objects?](https://devforum.roblox.com/t/is-there-a-way-to-set-render-hierarchy-for-map-objects/5041393); [Starxy \| Building & 3D Modeling Portfolio](https://devforum.roblox.com/t/starxy-building-3d-modeling-portfolio/5039759) |
 | Pets / collection | 29 | [The Tundra Biome is leaving Steal an Egg 💔 - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE04QTdRcGRuaVFRcGQxTGE1WjhLMTR3QXZVWTlxNy04YUc4SDB6Qi00S1htVGF2V2RMdFRXRUF1TXMyT1JnZ09zVkpiOFJ1Rzc4VVBFZDdB?oc=5); [😱🥶 JUMP 67 VS HUGE GUARDS EGG! #stealaneggroblox #stealanegg #roblox - Insta](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VR0JTTmoydUx0UmxETkk0R2pOM0Z3cEhVVmd3amdCYkhPR3IzcjByZldIOEl5bGpKay03MlZGOG9ySTBDX1B0a2lFazJJa0xuYmNOQXF3?oc=5) |
 | Steal / risk | 29 | [Dark and Darker Inspired Escape Portal](https://devforum.roblox.com/t/dark-and-darker-inspired-escape-portal/5040425); [The Tundra Biome is leaving Steal an Egg 💔 - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE04QTdRcGRuaVFRcGQxTGE1WjhLMTR3QXZVWTlxNy04YUc4SDB6Qi00S1htVGF2V2RMdFRXRUF1TXMyT1JnZ09zVkpiOFJ1Rzc4VVBFZDdB?oc=5) |
 | UI / UX | 25 | [\[FEEDBACK\] About the UI and Gameplay](https://devforum.roblox.com/t/feedback-about-the-ui-and-gameplay/5040828); [Uishadows stop working on rotated elements](https://devforum.roblox.com/t/uishadows-stop-working-on-rotated-elements/5041154) |

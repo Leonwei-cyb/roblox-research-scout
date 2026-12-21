@@ -1,6 +1,5 @@
 {
   "seen": [
-    "bd3a0f6832332207d3528784",
     "8ee6c2189c3abbd0d4a90587",
     "1815a47b57fe4da0cb78f8e1",
     "907e4fa5fa59a58c600ff926",
@@ -3999,9 +3998,22 @@
     "8f4e96d0b20fdcab7ff23832",
     "36d25cf7fc5ebd5a067caf99",
     "82ecd2eeb1d7d08a28f0cf1d",
-    "0cadd51c75fdaec6c5de9da2"
+    "0cadd51c75fdaec6c5de9da2",
+    "95f5e85d2b9f54d799cc6f5f"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Help with CreateDataModelContent to adjust mesh collision geometry",
+      "url": "https://devforum.roblox.com/t/help-with-createdatamodelcontent-to-adjust-mesh-collision-geometry/5041630",
+      "published": "2026-12-21",
+      "excerpt": "Hey guys, I was looking over the CreateDataModelContent features and it seems like it could allow me to deform meshes and re-create them in run time to allow the new mesh to have appropriate collision geometry. I’m making a procedurally generated road and want to use bones to manipulate the road’s c",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/help-with-createdatamodelcontent-to-adjust-mesh-collision-geometry/5041630.rss",
+      "id": "95f5e85d2b9f54d799cc6f5f"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -11179,18 +11191,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/releasing-dec-15-%E2%80%A2-free-for-24h-kroma-ui-studio-%E2%80%94-all-in-one-vector-pixel-paint-auto-layout-ui-animator-workspace/5027684.rss",
       "id": "84f5f2a55b818e0b5b9f72a8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Is it possible to import a honey texture in Roblox Studio using Blender?",
-      "url": "https://devforum.roblox.com/t/is-it-possible-to-import-a-honey-texture-in-roblox-studio-using-blender/5027738",
-      "published": "2026-12-11",
-      "excerpt": "Hello, I am uncertain about the current state of the roblox engine and It’s capabilities on materials As I haven’t really messed around with that aspect of it alot. The Goal Is Simple: I want to recreate this blender texture in Roblox Studio: Whether Roblox can do this in it’s current state is the q",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/is-it-possible-to-import-a-honey-texture-in-roblox-studio-using-blender/5027738.rss",
-      "id": "83dbfbb2f90888edf44c96ac"
     }
   ]
 }
