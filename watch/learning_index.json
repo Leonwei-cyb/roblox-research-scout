@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 595,
+  "unique_posts": 596,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -1520,19 +1520,6 @@
         "tools and performance"
       ],
       "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5026680:1",
-      "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-for-over-a-week-after-content-maturity-questionnaire-resubmission/5026680",
-      "title": "Kids & Select Final Review Stuck for Over a Week After Content Maturity Questionnaire Resubmission",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3533,6 +3520,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5041696:1",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-first-game/5041696",
+      "title": "Feedback on my first game",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5027434:1",
       "url": "https://devforum.roblox.com/t/uploading-creating-assets-gets-blocked-by-timeout/5027434",
       "title": "Uploading / Creating assets gets blocked by Timeout",
@@ -5235,20 +5235,22 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5026660:1",
-      "url": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660",
-      "title": "Inside Roblox Warp: the UV distortion maths behind Base Warp Strength",
+      "key": "devforum:5041691:1",
+      "url": "https://devforum.roblox.com/t/party-button-always-appears-in-topbar/5041691",
+      "title": "Party button always appears in topbar",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
+      "published": "2026-12-21",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "first-session and mobile"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5026817:1",
-      "url": "https://devforum.roblox.com/t/at-this-point-its-getting-annoying-textchatservice-needs-to-be-resolved-fast-as-possible/5026817",
-      "title": "At this point it's getting ANNOYING. TextChatService needs to be resolved fast as possible",
+      "key": "devforum:5026660:1",
+      "url": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660",
+      "title": "Inside Roblox Warp: the UV distortion maths behind Base Warp Strength",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -5293,17 +5295,6 @@
       "key": "devforum:5027401:1",
       "url": "https://devforum.roblox.com/t/experience-ownership-transferred-under-a-temporary-agreement-but-not-returned-ticket-190085215/5027401",
       "title": "Experience ownership transferred under a temporary agreement, but not returned [Ticket #190085215]",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027407:1",
-      "url": "https://devforum.roblox.com/t/moderation-bug-possible-accidental-ban-evasion/5027407",
-      "title": "Moderation Bug - possible Accidental ban evasion",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -7009,6 +7000,28 @@
       "key": "devforum:5041630:1",
       "url": "https://devforum.roblox.com/t/help-with-createdatamodelcontent-to-adjust-mesh-collision-geometry/5041630",
       "title": "Help with CreateDataModelContent to adjust mesh collision geometry",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5041665:1",
+      "url": "https://devforum.roblox.com/t/creators-of-the-dev-forum-can-yall-read/5041665",
+      "title": "Creators of the dev forum... Can ya'll read?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5041709:1",
+      "url": "https://devforum.roblox.com/t/possible-audio-moderation-false-positive-affecting-three-code-generated-emergency-siren-packs/5041709",
+      "title": "Possible audio moderation false positive affecting three code-generated emergency siren packs",
       "source": "roblox-devforum-latest",
       "published": "2026-12-21",
       "kind": "devforum",

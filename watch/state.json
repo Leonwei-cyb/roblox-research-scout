@@ -121,8 +121,8 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "fbb7c1dd7da7cc7f516839657538aae4b861e0c7",
-      "head_subject": "fix(web): failed reads say so with Retry everywhere; a drawer whose record was deleted closes and says so (#253)",
+      "head": "3a29d5e231c70ce4eac225085c456642203c22d9",
+      "head_subject": "feat: move a watch's step, and a step takes values only from steps above it (#254)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
