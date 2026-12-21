@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "ba2ced7488cc7a2876dd2d5254246855b526395d",
-      "head_subject": "GReader API: Report a refused rename-tag as a failure (#9838)",
+      "head": "8ea0b5661d48de6a57aeb1a362763a0a7f263129",
+      "head_subject": "Fix author names ending with an entity in API and JSON export (#9871)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "1f121d9cf2ba4c044b5376c8e062e8bc9fa6ac74",
-      "head_subject": "chore: Update mods/",
+      "head": "5871ec6ea95113fc2d9de352db98b91eb6a48862",
+      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.353",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "release_tag": "v2.1.354",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "69623295de2d00108e3a38e600a0c6c2923bf038",
-      "head_subject": "feat(web): move a watch's steps from their menu, or drag them on desktop (#255)",
+      "head": "b0ad46eadb8c4691c4980bbd37a030581c39535c",
+      "head_subject": "ci: pass the PR branch name to the check through env, not inline (#258)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "660a5de9ac871df5414594320a133d21b101f6d6",
-      "head_subject": "openai: buffer streamed Responses API text and reasoning by item (#20733)",
+      "head": "a36f966b7dc44b29eb6c3f1b5854cded847dbf92",
+      "head_subject": "nemochonk: address review follow-ups (#20663)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.25",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",

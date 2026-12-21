@@ -7,35 +7,47 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Creator / Ai Development
 
-- **[\[2026 BEST!\] How To Make INSANE VOXEL Models with AI! - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE51WEFGdHJ6YlItREQ0S28zTF9ka2tMaTFBWjgzcHlKMVlXMi10c2RRYy0taTNCMlZxSWFWWHhvdFpoemQ5cXktTUZvOVg1a09Qbm9KMDdn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-11
-  - Feed excerpt: \[2026 BEST!\] How To Make INSANE VOXEL Models with AI! YouTube
+- **[18 Free Claude Code Skills That Build Your Roblox Game From Idea to Launch #Shorts - YouTube](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0TEVlM3hyMUpYU0pnVV9FWnF0b2FjNFh5eXN5Z3ktOUJ2NXo2SDlOWHQ3X21za3NCT0I3RGZBSEhjc2pmWFN3ODZreDlNZDY0LUkyOQ?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-15
+  - Feed excerpt: 18 Free Claude Code Skills That Build Your Roblox Game From Idea to Launch #Shorts YouTube
+- **[Before You Make a Roblox Game With Claude AI, Watch This - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91TXcyMnRzcTFiRW4yZzZXODQ1R3pUN2MzbDlfRlJSOFViUlZfOVd1cWp5NTNNMkx2MDdPYnVyREx1U0p2X2l1ZVE0RC1SUlVKbUdqZ3V3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-11
+  - Feed excerpt: Before You Make a Roblox Game With Claude AI, Watch This YouTube
+
+## Roblox Creator / Steal An Egg
+
+- **[ADA DIVINE SI ADMIN ABUSE KEMAREN?! #brilliantdc #roblox #robloxindonesia - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZkFCN3A0Q09wQVNCZEIwQmNmdmd0Qm9aTDhVZ3FtTTJwQzV1eF9xN2d1RDgzRnRxeWJWNHlMMTJHOHRBSDdiTmxfWXE4empJZHpuRUZ3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-21
+  - Feed excerpt: ADA DIVINE SI ADMIN ABUSE KEMAREN?! #brilliantdc #roblox #robloxindonesia Instagram
+
+## Ui Showcases
+
+- **[Replies by DERCHOA (@derchoatwo) - X](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KZGNqcGwybDZpOEVwRmVSZ3dOM0RXWUJaclhRVWIzcndNR0xOSDA3MUl4dnFFQVNvZGRVX1Fya2NOeFlITm9Dd0dCRzhzZw?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2026-12-18
+  - Feed excerpt: Replies by DERCHOA (@derchoatwo) X
 
 ## Roblox Updates
 
-- **[Feedback on my new animation pack](https://devforum.roblox.com/t/feedback-on-my-new-animation-pack/5042395)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: I took a break from making animation packs for a bit, but I’m officially back with the second version of my V animation pack from Murder Drones! I hope you enjoy the update Roblox V Murder Drones Cute Animation Pack v1.1 Customize your avat
-- **[Tari - Builder / Modeler](https://devforum.roblox.com/t/tari-builder-modeler/5042433)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: About Me Professional and passionate Roblox Studio builder with engineering degree. Specialized in building large 1:1 city maps. Focused on making builds and models with high attention to detail. Standalone game developer with extensive Rob
-- **[\[PAID\] Realistic Horror Props Pack for Roblox Studio (28 Models)](https://devforum.roblox.com/t/paid-realistic-horror-props-pack-for-roblox-studio-28-models/5042254)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: I made a paid collection of realistic horror props for Roblox Studio. It is a larger collection than the free four-prop sample I shared earlier. What’s included The pack is listed as 28 models: four theatrical masks, tools and equipment, in
-- **[Gameplay video upload consumed my last monthly slot but disappeared without a moderation status](https://devforum.roblox.com/t/gameplay-video-upload-consumed-my-last-monthly-slot-but-disappeared-without-a-moderation-status/5042393)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: I uploaded a gameplay video for my game and the upload consumed my last remaining monthly slot but the video disappeared without any approval, rejection or pending moderation status Google Chrome 159.0.8154.108 Expected behavior Once a vide
-- **[How do you actually join the @AllowFeatureRequests group?](https://devforum.roblox.com/t/how-do-you-actually-join-the-allowfeaturerequests-group/5042233)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: Hey uh, I have already applied to join the @AllowFeatureRequests but have yet to hear back. I was wondering if there is any specific criteria required to be approved to join or if applications are considered at certain times. On top of that
-- **[Is it posible to animate Highlight's outline?](https://devforum.roblox.com/t/is-it-posible-to-animate-highlights-outline/5042284)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: Hello Everyone. I just wanted to ask - is it posible to make animations with highlight outline? Or there is any tricks? Like instead of poping up insantly it goes into an animation, for example: From ends it goes to center. Any help would b
-- **[Looking for devs for my ro-store project!](https://devforum.roblox.com/t/looking-for-devs-for-my-ro-store-project/5042172)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: Hello, I am currently looking for developers to help me work on my roblox shopping game project Aldi, PLC. About Aldi, PLC Aldi, PLC is a roblox shopping game aiming to re-create real life aldi. It is a realistic shopping experience with re
-- **[Need help with turning the model to face the HMD's orientation \[VR\]](https://devforum.roblox.com/t/need-help-with-turning-the-model-to-face-the-hmds-orientation-vr/5042241)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: I want the model to turn to face the head’s look direction, like in many VR games, to allow for room-scale movement. The issue is, nothing works. Setting the CFrame rotation every time your head moves violently flings you. Using an align or
-- **[Randomly got a violation on my Roblox account for having a link to a Roblox game in my profile](https://devforum.roblox.com/t/randomly-got-a-violation-on-my-roblox-account-for-having-a-link-to-a-roblox-game-in-my-profile/5042359)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: For roughly 2 years now, I’ve had a link to a roblox game I’m a developer for in my Roblox profile. Just today, I got a warning on my account for having that official roblox website link in my profile. The warning explicitly says “Roblox do
-- **[Server Stats.Network keeps ~273 ServerStatsItems per player after they leave, so InstanceCount grows all day](https://devforum.roblox.com/t/server-statsnetwork-keeps-273-serverstatsitems-per-player-after-they-leave-so-instancecount-grows-all-day/5042369)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: On live servers, every player who joins adds about 510 ServerStatsItem instances under Stats.Network . When the player leaves, only about 237 of them are removed. The other ~273 stay until the server shuts down, so Stats.InstanceCount climb
-- **[Where would you go first in Aetherion’s starting plaza?](https://devforum.roblox.com/t/where-would-you-go-first-in-aetherion%E2%80%99s-starting-plaza/5042251)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: This is Vesper Heights, the starting city in Aetherion, our fantasy RPG on Roblox. We’re trying to find out how well the plaza itself helps a new player choose a direction. Where would you walk first, and what would you expect to find there
-- **[\[REVENUE SHARE\] Sky Breakers Is Recruiting Developers!](https://devforum.roblox.com/t/revenue-share-sky-breakers-is-recruiting-developers/5042171)** · Roblox Developer Forum latest · 2026-12-21
-  - Feed excerpt: About Us Hi there! We’re Sky Breakers , an upcoming Roblox game development project focused on creating an immersive superhero battleground experience. We’re currently expanding our development team and looking for talented, passionate indi
+- **[\[For Hire\] Quivery \| Systems & UI Programmer \| Luau, roblox-ts \| 6 years](https://devforum.roblox.com/t/for-hire-quivery-systems-ui-programmer-luau-roblox-ts-6-years/5042804)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: Hey, I’m Quivery , a Roblox programmer with about 6 years of experience. I work across the whole game: data and back-end systems, networking and security, and UI. I’m looking for a long-term role or larger contracts. Portfolio: quivery.dev 
+- **[\[Free & Open Source\] RoLocaleGrid – A Spreadsheet-Style Localization Editor for Roblox Studio](https://devforum.roblox.com/t/free-open-source-rolocalegrid-%E2%80%93-a-spreadsheet-style-localization-editor-for-roblox-studio/5042741)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: RoLocaleGrid – A Powerful Localization Table Editor for Roblox Studio Free • Open Source • Native Roblox Localization Hey developers! I’m excited to introduce RoLocaleGrid , a free and open-source Roblox Studio plugin designed to make manag
+- **[Experiments lose all data if not "enrolling users as expected"](https://devforum.roblox.com/t/experiments-lose-all-data-if-not-enrolling-users-as-expected/5042562)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: Since the update that shows the “Your variants are not enrolling users as expected” banner, all of our experiment data now says N/A. The banner is also invalid in our case, because we’re intentionally only enrolling users who are using the 
+- **[\[Mac\] "Edit in Studio" fails with "There is no application set to open the URL": StudioProtocolHandler has an empty CFBundleExecutable](https://devforum.roblox.com/t/mac-edit-in-studio-fails-with-there-is-no-application-set-to-open-the-url-studioprotocolhandler-has-an-empty-cfbundleexecutable/5042847)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: Clicking “Edit in Studio” on Creator Hub doesn’t open Studio. macOS shows “There is no application set to open the URL roblox-studio:1+launchtime…”. Studio is installed and opens normally by itself. The helper app that handles roblox-studio
+- **["Publish to Roblox", the Team Create session can no longer be joined — "Lost connection to the game server, please reconnect" (3 places)](https://devforum.roblox.com/t/publish-to-roblox-the-team-create-session-can-no-longer-be-joined-%E2%80%94-lost-connection-to-the-game-server-please-reconnect-3-places/5042820)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: Since 2026-12-21 ~14:10 UTC I cannot open three of my Team Create places in Studio. In every case the problem started right after a “Publish to Roblox”. Steps Open a group-owned Team Create place in Studio and work in it (script edits, Draf
+- **[Checkmark badge only shows up in "Avatar" page on the name](https://devforum.roblox.com/t/checkmark-badge-only-shows-up-in-avatar-page-on-the-name/5042468)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: This is how it looks in any page except “Avatar” page, for some reason the checkmark badge doesnt show right next to the name in the sidebar or in the topbar This is how it is in the Avatar page, as intented it has the checkmark badge right
+- **[Device Simulator should remember selected device](https://devforum.roblox.com/t/device-simulator-should-remember-selected-device/5042837)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: As a Roblox developer, it is currently too hard to test my experience on the same device while switching between platforms in the Device Simulator, because my device selection resets every time I switch. For example: Switch to Phone (defaul
+- **[Game being botted to make servers act as if they're full despite no accounts joining](https://devforum.roblox.com/t/game-being-botted-to-make-servers-act-as-if-theyre-full-despite-no-accounts-joining/5042646)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: For about 20 days (late report, I know, but I expected this to die off naturally), a game I dev for has been dealing with botting issues, in which existing servers and a bunch of new 0-player servers are “filled” to capacity, such that join
+- **[Icons inside of Custom Icons Directory not working properly anymore](https://devforum.roblox.com/t/icons-inside-of-custom-icons-directory-not-working-properly-anymore/5042781)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: I noticed that my icons got replaced. Looking into the Files, the icons are unchanged, however in studio they are. Visual Aids: Studio’s Original Files: Custom Icons Directory: Expected behavior My icons should show up. A list of icons shou
+- **[Selling my game "Mace PVP"](https://devforum.roblox.com/t/selling-my-game-mace-pvp/5042738)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: FOR SALE: Mace FFA Roblox \[💥\] Mace FFA 👋 Welcome to Mace FFA 💥 A game where the hight is your damage 👥 Its more fun with friends 👍 Like the game to support the developer ♥️ Favorating the game will be appreciated #Tags mace, pvp, fighting, 
+- **[\[ OPEN \] Full-Stack Developer FOR HIRE](https://devforum.roblox.com/t/open-full-stack-developer-for-hire/5042603)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: Full-stack Multi-talented Developer FOR-HIRE Important! Before contacting me, please read this entire post carefully, including the payment methods and deadlines. When reaching out, please include answers to these 3 questions: Project Detai
+- **[\[OPEN\] Ga \| Senior Full-Stack Programmer & AI Engineer \| Trusted by Teams Behind 3B+ Visits](https://devforum.roblox.com/t/open-ga-senior-full-stack-programmer-ai-engineer-trusted-by-teams-behind-3b-visits/5042583)** · Roblox Developer Forum latest · 2026-12-21
+  - Feed excerpt: Full Game Development · LiveOps · Player Analytics · AI Tool Design Available for commissions · Part-time · Remote · GMT+7 Roblox profile · Previous account · Business email · Discord gaaaaaaaa 50M+ visits on games where I led development 2
 
 ---
 

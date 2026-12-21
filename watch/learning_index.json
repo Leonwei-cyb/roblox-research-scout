@@ -193,21 +193,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5027206:1",
-      "url": "https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206",
-      "title": "How put in a walking animation that only overrides the idle animation into a tool?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "economy and income",
-        "animation and audio",
-        "tools and performance"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5029164:1",
       "url": "https://devforum.roblox.com/t/free-bloxma-roblox-ui-editor-design-prototype-animate-roblox-guis/5029164",
       "title": "[FREE] Bloxma - Roblox UI Editor | Design, Prototype & Animate Roblox GUIs",
@@ -770,6 +755,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5042804:1",
+      "url": "https://devforum.roblox.com/t/for-hire-quivery-systems-ui-programmer-luau-roblox-ts-6-years/5042804",
+      "title": "[For Hire] Quivery | Systems & UI Programmer | Luau, roblox-ts | 6 years",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus",
+        "tools and performance"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5030011:1",
       "url": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011",
       "title": "[ImprovedPhysicsReplication] NPC with no server Humanoid desyncs to world origin on unanchored platforms (live servers only)",
@@ -975,34 +974,6 @@
         "player feedback and marketing"
       ],
       "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027256:1",
-      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5027256",
-      "title": "Looking for feedback on my game",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design",
-        "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027960:1",
-      "url": "https://devforum.roblox.com/t/feedback-on-solid-modeling/5027960",
-      "title": "Feedback on \"Solid modeling\"",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1580,16 +1551,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5027169:1",
-      "url": "https://devforum.roblox.com/t/is-it-possible-to-have-a-tool-in-your-backpack-to-enable-disabled-scripts-from-replicatedstorage-serverstorage-etc/5027169",
-      "title": "Is it possible to have a Tool in your backpack to enable disabled scripts from ReplicatedStorage, ServerStorage, etc.?",
+      "key": "devforum:5042837:1",
+      "url": "https://devforum.roblox.com/t/device-simulator-should-remember-selected-device/5042837",
+      "title": "Device Simulator should remember selected device",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
+      "published": "2026-12-21",
       "kind": "devforum",
       "signals": [
-        "tools and performance"
+        "first-session and mobile",
+        "genres and successful loops"
       ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3538,6 +3510,45 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5042741:1",
+      "url": "https://devforum.roblox.com/t/free-open-source-rolocalegrid-%E2%80%93-a-spreadsheet-style-localization-editor-for-roblox-studio/5042741",
+      "title": "[Free & Open Source] RoLocaleGrid – A Spreadsheet-Style Localization Editor for Roblox Studio",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042820:1",
+      "url": "https://devforum.roblox.com/t/publish-to-roblox-the-team-create-session-can-no-longer-be-joined-%E2%80%94-lost-connection-to-the-game-server-please-reconnect-3-places/5042820",
+      "title": "\"Publish to Roblox\", the Team Create session can no longer be joined — \"Lost connection to the game server, please reconnect\" (3 places)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042847:1",
+      "url": "https://devforum.roblox.com/t/mac-edit-in-studio-fails-with-there-is-no-application-set-to-open-the-url-studioprotocolhandler-has-an-empty-cfbundleexecutable/5042847",
+      "title": "[Mac] \"Edit in Studio\" fails with \"There is no application set to open the URL\": StudioProtocolHandler has an empty CFBundleExecutable",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5028217:1",
       "url": "https://devforum.roblox.com/t/free-explorer-icon-library-%E2%80%94-reusable-explorer-icons-and-folder-colors/5028217",
       "title": "[Free] Explorer Icon Library — reusable Explorer icons and folder colors",
@@ -3952,17 +3963,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "youtube:JoTf5rtfDs4",
-      "url": "https://www.youtube.com/shorts/JoTf5rtfDs4",
-      "title": "can’t stop dying in fated realms? try these tips. https://rblx.co/fatedrealms",
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "published": "2026-12-11",
-      "kind": "youtube",
-      "signals": [],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "youtube:N0YCzeq58GQ",
       "url": "https://www.youtube.com/watch?v=N0YCzeq58GQ",
       "title": "Boxing, Coding, and a Street Fighter 6 Update: The Story Behind Untitled Boxing Game",
@@ -4018,35 +4018,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5026654:1",
-      "url": "https://devforum.roblox.com/t/potential-false-positive-in-sexual-content-moderation-%E2%80%93-normal-animal-gameplay/5026654",
-      "title": "Potential False Positive in Sexual Content Moderation – Normal Animal Gameplay",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5027758:1",
       "url": "https://devforum.roblox.com/t/weird-cabbage-glitch/5027758",
       "title": "Weird cabbage glitch",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027806:1",
-      "url": "https://devforum.roblox.com/t/output-is-spammed-for-using-our-custom-rigs/5027806",
-      "title": "Output is spammed for using our custom rigs",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -5188,64 +5162,48 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5026660:1",
-      "url": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660",
-      "title": "Inside Roblox Warp: the UV distortion maths behind Base Warp Strength",
+      "key": "devforum:5042583:1",
+      "url": "https://devforum.roblox.com/t/open-ga-senior-full-stack-programmer-ai-engineer-trusted-by-teams-behind-3b-visits/5042583",
+      "title": "[OPEN] Ga | Senior Full-Stack Programmer & AI Engineer | Trusted by Teams Behind 3B+ Visits",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
+      "published": "2026-12-21",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042646:1",
+      "url": "https://devforum.roblox.com/t/game-being-botted-to-make-servers-act-as-if-theyre-full-despite-no-accounts-joining/5042646",
+      "title": "Game being botted to make servers act as if they're full despite no accounts joining",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042781:1",
+      "url": "https://devforum.roblox.com/t/icons-inside-of-custom-icons-directory-not-working-properly-anymore/5042781",
+      "title": "Icons inside of Custom Icons Directory not working properly anymore",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
       "key": "devforum:5026870:1",
       "url": "https://devforum.roblox.com/t/community-and-experience-stolen-after-account-compromise-ticket-190035551/5026870",
       "title": "Community and experience stolen after account compromise - Ticket 190035551",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027230:1",
-      "url": "https://devforum.roblox.com/t/roughness-map-image-asset-falsely-flagged-for-sexual-content/5027230",
-      "title": "Roughness map image asset falsely flagged for sexual content",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027401:1",
-      "url": "https://devforum.roblox.com/t/experience-ownership-transferred-under-a-temporary-agreement-but-not-returned-ticket-190085215/5027401",
-      "title": "Experience ownership transferred under a temporary agreement, but not returned [Ticket #190085215]",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027651:1",
-      "url": "https://devforum.roblox.com/t/rollback-denied-for-a-same-day-reported-cookie-logged-trade-129m-rap-with-inconsistent-reasons-from-support/5027651",
-      "title": "Rollback denied for a same-day-reported cookie-logged trade (1.29M RAP), with inconsistent reasons from Support",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-11",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5027804:1",
-      "url": "https://devforum.roblox.com/t/contagion-detector-anti-virus/5027804",
-      "title": "Contagion Detector - ANTI VIRUS",
       "source": "roblox-devforum-latest",
       "published": "2026-12-11",
       "kind": "devforum",
@@ -7036,6 +6994,50 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5042468:1",
+      "url": "https://devforum.roblox.com/t/checkmark-badge-only-shows-up-in-avatar-page-on-the-name/5042468",
+      "title": "Checkmark badge only shows up in \"Avatar\" page on the name",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042562:1",
+      "url": "https://devforum.roblox.com/t/experiments-lose-all-data-if-not-enrolling-users-as-expected/5042562",
+      "title": "Experiments lose all data if not \"enrolling users as expected\"",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042603:1",
+      "url": "https://devforum.roblox.com/t/open-full-stack-developer-for-hire/5042603",
+      "title": "[ OPEN ] Full-Stack Developer FOR HIRE",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5042738:1",
+      "url": "https://devforum.roblox.com/t/selling-my-game-mace-pvp/5042738",
+      "title": "Selling my game \"Mace PVP\"",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-21",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE5PR0F6SUw4eHFzcGV3Uy1JRVVSN1BqVENpbjgyVUFWc1JhaHV6VHcyakFwNFU1Rnhfdi0w",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5PR0F6SUw4eHFzcGV3Uy1JRVVSN1BqVENpbjgyVUFWc1JhaHV6VHcyakFwNFU1Rnhfdi0w?oc=5",
       "title": "Samzy! (@samzy9wbg) - X",
@@ -7087,6 +7089,30 @@
       "published": "2026-12-18",
       "kind": "index-only",
       "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiTkFVX3lxTE5KZGNqcGwybDZpOEVwRmVSZ3dOM0RXWUJaclhRVWIzcndNR0xOSDA3MUl4dnFFQVNvZGRVX1Fya2NOeFlITm9Dd0dCRzhzZw",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KZGNqcGwybDZpOEVwRmVSZ3dOM0RXWUJaclhRVWIzcndNR0xOSDA3MUl4dnFFQVNvZGRVX1Fya2NOeFlITm9Dd0dCRzhzZw?oc=5",
+      "title": "Replies by DERCHOA (@derchoatwo) - X",
+      "source": "x-ui",
+      "published": "2026-12-18",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVEFVX3lxTFA0TEVlM3hyMUpYU0pnVV9FWnF0b2FjNFh5eXN5Z3ktOUJ2NXo2SDlOWHQ3X21za3NCT0I3RGZBSEhjc2pmWFN3ODZreDlNZDY0LUkyOQ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0TEVlM3hyMUpYU0pnVV9FWnF0b2FjNFh5eXN5Z3ktOUJ2NXo2SDlOWHQ3X21za3NCT0I3RGZBSEhjc2pmWFN3ODZreDlNZDY0LUkyOQ?oc=5",
+      "title": "18 Free Claude Code Skills That Build Your Roblox Game From Idea to Launch #Shorts - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-12-15",
+      "kind": "index-only",
+      "signals": [
+        "building and purchases"
+      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
@@ -7218,17 +7244,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE1vcjBmZzZ4ZTdWSXN0enY2ZGk3WE50OFViTHhhYjFlM0pGUFJfSDZyR0haTUplRUpoRmh2Y2lfTTlWQXNiNE5UQmJDVnlJNWxDYVJyMXp3",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vcjBmZzZ4ZTdWSXN0enY2ZGk3WE50OFViTHhhYjFlM0pGUFJfSDZyR0haTUplRUpoRmh2Y2lfTTlWQXNiNE5UQmJDVnlJNWxDYVJyMXp3?oc=5",
-      "title": "OMG! I Got Biggest Divine Titan Zero Egg..! ☠️ #stealanegg #roblox - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-11",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE56SE5WZ3lTZGNUb0tweklpQVF0RGRRTXZsd253M2dYcFBYQ2RpbFhaQWNITWhYUVEycGctM2ExeU82NXBDUWxsQjhTX1ZCaTNxOER1REpn",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56SE5WZ3lTZGNUb0tweklpQVF0RGRRTXZsd253M2dYcFBYQ2RpbFhaQWNITWhYUVEycGctM2ExeU82NXBDUWxsQjhTX1ZCaTNxOER1REpn?oc=5",
       "title": "Claude Code mein Nano Banana 3 se Ads Kaise Banayein - YouTube",
@@ -7274,19 +7289,6 @@
       "kind": "index-only",
       "signals": [
         "animation and audio"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5wZThpTDMtWTBEbUxQWDFpYXBRdXVPZHl6UzRQMnRTa2JmWlQ5RXlvZF9hQWhBNm9haHZWd1pZbTU5anZnanl4dmQ2d1JrMHlfbHpRZFpB",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wZThpTDMtWTBEbUxQWDFpYXBRdXVPZHl6UzRQMnRTa2JmWlQ5RXlvZF9hQWhBNm9haHZWd1pZbTU5anZnanl4dmQ2d1JrMHlfbHpRZFpB?oc=5",
-      "title": "I’m Adding Secret Mines To Steal An Egg #roblox #stealanegg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-11",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
@@ -7371,15 +7373,13 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9lS1h5azJHWHE4VHREOHlHaUtfb3BPVVBpcTRpXzB5VFdmT1U5Y3VXc0ttX1JOZXRSQkVnZjRfVWpCbDNGczJyb2l6MWN4ZkZaYWxDOGFR",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lS1h5azJHWHE4VHREOHlHaUtfb3BPVVBpcTRpXzB5VFdmT1U5Y3VXc0ttX1JOZXRSQkVnZjRfVWpCbDNGczJyb2l6MWN4ZkZaYWxDOGFR?oc=5",
-      "title": "All today with admins in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9VZkFCN3A0Q09wQVNCZEIwQmNmdmd0Qm9aTDhVZ3FtTTJwQzV1eF9xN2d1RDgzRnRxeWJWNHlMMTJHOHRBSDdiTmxfWXE4empJZHpuRUZ3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZkFCN3A0Q09wQVNCZEIwQmNmdmd0Qm9aTDhVZ3FtTTJwQzV1eF9xN2d1RDgzRnRxeWJWNHlMMTJHOHRBSDdiTmxfWXE4empJZHpuRUZ3?oc=5",
+      "title": "ADA DIVINE SI ADMIN ABUSE KEMAREN?! #brilliantdc #roblox #robloxindonesia - Instagram",
       "source": "brock-ig-reels",
-      "published": "2026-12-11",
+      "published": "2026-12-21",
       "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
+      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

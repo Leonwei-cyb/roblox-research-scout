@@ -1,21 +1,5 @@
 {
   "seen": [
-    "47624736799fbab6bb91c07a",
-    "8f747d620f755a7e68e71a3f",
-    "111e1fae4e27cf57a16f1fc2",
-    "c6e9f8e839149bd5a4d2a6c5",
-    "40522056131ad66b72bb30f7",
-    "d1fa66b3544e56047dea7945",
-    "eb5863ad7a4149b08dd59b0b",
-    "1f25bd170bbf0c8009befd4f",
-    "4204c52007c72454dd2d0305",
-    "4a549240c1d6eef63b9832e8",
-    "3c2738d6c5213d08bbe73e66",
-    "f2cd6a4a4ba022ae53e7f128",
-    "6479afb25ee96d4b3b0acc93",
-    "a57249aacd23dc077d18577c",
-    "83471ecb338282614fdf2eb2",
-    "0d58a26cd7a1f18a11581c8a",
     "46dd2cba80853099c618b983",
     "1130cc9a508287f09b5e666b",
     "a0129a4a3a519be8a807bf87",
@@ -3999,7 +3983,23 @@
     "5f6e2cbb09842ad05495b1cc",
     "8fdce8615bfd2fad667b872e",
     "81a1da8f37a9333bdd85fc24",
-    "869f7e9c5282894b229954e3"
+    "869f7e9c5282894b229954e3",
+    "139f59f0649dd97ade64b3fc",
+    "cdb4db001e250111257c407b",
+    "ec9c7b00dcd98a781993fd3d",
+    "819ad5cba3b6d8a77e59fb01",
+    "f757afaa8b4b786f257910d3",
+    "21cea0bedcae7dd4fb42cbd0",
+    "954893a92614597810925ee1",
+    "e454d463d74758c40f75f29d",
+    "8bf11d7fc8696a4116577b18",
+    "2ff4f3d61b145ef8a9d91443",
+    "1012f6068a516ea977277bef",
+    "00ecd7357df289dfdbd18686",
+    "022c9ad2714dc77a702f568f",
+    "b2e719c1640a0aefd6853413",
+    "b983d7d546b6d81a36b1b533",
+    "230664c04f97993a59a2b225"
   ],
   "items": [
     {
@@ -4013,6 +4013,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/group-locked-with-no-reason-no-support-response/5041827.rss",
       "id": "ffe2837bd4189b70b766c288"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Icons inside of Custom Icons Directory not working properly anymore",
+      "url": "https://devforum.roblox.com/t/icons-inside-of-custom-icons-directory-not-working-properly-anymore/5042781",
+      "published": "2026-12-21",
+      "excerpt": "I noticed that my icons got replaced. Looking into the Files, the icons are unchanged, however in studio they are. Visual Aids: Studio’s Original Files: Custom Icons Directory: Expected behavior My icons should show up. A list of icons should be updated as well, so I can change the icon in case it’s",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/icons-inside-of-custom-icons-directory-not-working-properly-anymore/5042781.rss",
+      "id": "f757afaa8b4b786f257910d3"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4042,6 +4054,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "\"Publish to Roblox\", the Team Create session can no longer be joined — \"Lost connection to the game server, please reconnect\" (3 places)",
+      "url": "https://devforum.roblox.com/t/publish-to-roblox-the-team-create-session-can-no-longer-be-joined-%E2%80%94-lost-connection-to-the-game-server-please-reconnect-3-places/5042820",
+      "published": "2026-12-21",
+      "excerpt": "Since 2026-12-21 ~14:10 UTC I cannot open three of my Team Create places in Studio. In every case the problem started right after a “Publish to Roblox”. Steps Open a group-owned Team Create place in Studio and work in it (script edits, Drafts / collaborative editing on). File > Publish to Roblox. St",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/publish-to-roblox-the-team-create-session-can-no-longer-be-joined-%E2%80%94-lost-connection-to-the-game-server-please-reconnect-3-places/5042820.rss",
+      "id": "ec9c7b00dcd98a781993fd3d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Randomly got a violation on my Roblox account for having a link to a Roblox game in my profile",
       "url": "https://devforum.roblox.com/t/randomly-got-a-violation-on-my-roblox-account-for-having-a-link-to-a-roblox-game-in-my-profile/5042359",
       "published": "2026-12-21",
@@ -4049,6 +4073,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/randomly-got-a-violation-on-my-roblox-account-for-having-a-link-to-a-roblox-game-in-my-profile/5042359.rss",
       "id": "ea36f6141dc717fa6de84241"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Game being botted to make servers act as if they're full despite no accounts joining",
+      "url": "https://devforum.roblox.com/t/game-being-botted-to-make-servers-act-as-if-theyre-full-despite-no-accounts-joining/5042646",
+      "published": "2026-12-21",
+      "excerpt": "For about 20 days (late report, I know, but I expected this to die off naturally), a game I dev for has been dealing with botting issues, in which existing servers and a bunch of new 0-player servers are “filled” to capacity, such that joining them from the site lands you in a queue and attempting t",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/game-being-botted-to-make-servers-act-as-if-theyre-full-despite-no-accounts-joining/5042646.rss",
+      "id": "e454d463d74758c40f75f29d"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4073,6 +4109,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/can-i-use-censoredbleeps-in-audio/5041849.rss",
       "id": "d04bf314cd190ad474d42eab"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Device Simulator should remember selected device",
+      "url": "https://devforum.roblox.com/t/device-simulator-should-remember-selected-device/5042837",
+      "published": "2026-12-21",
+      "excerpt": "As a Roblox developer, it is currently too hard to test my experience on the same device while switching between platforms in the Device Simulator, because my device selection resets every time I switch. For example: Switch to Phone (defaults to iPhone 17 Pro ) Open the dropdown and select Samsung G",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/device-simulator-should-remember-selected-device/5042837.rss",
+      "id": "cdb4db001e250111257c407b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4111,6 +4159,18 @@
       "id": "b51d49639deb080e5155ee76"
     },
     {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "ADA DIVINE SI ADMIN ABUSE KEMAREN?! #brilliantdc #roblox #robloxindonesia - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZkFCN3A0Q09wQVNCZEIwQmNmdmd0Qm9aTDhVZ3FtTTJwQzV1eF9xN2d1RDgzRnRxeWJWNHlMMTJHOHRBSDdiTmxfWXE4empJZHpuRUZ3?oc=5",
+      "published": "2026-12-21",
+      "excerpt": "ADA DIVINE SI ADMIN ABUSE KEMAREN?! #brilliantdc #roblox #robloxindonesia Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "b2e719c1640a0aefd6853413"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4133,6 +4193,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/help-with-createdatamodelcontent-to-adjust-mesh-collision-geometry/5041630.rss",
       "id": "95f5e85d2b9f54d799cc6f5f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Selling my game \"Mace PVP\"",
+      "url": "https://devforum.roblox.com/t/selling-my-game-mace-pvp/5042738",
+      "published": "2026-12-21",
+      "excerpt": "FOR SALE: Mace FFA Roblox [💥] Mace FFA 👋 Welcome to Mace FFA 💥 A game where the hight is your damage 👥 Its more fun with friends 👍 Like the game to support the developer ♥️ Favorating the game will be appreciated #Tags mace, pvp, fighting, battlegrounds, fight, smash, explosion,... ABOUT ME Hi im cl",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/selling-my-game-mace-pvp/5042738.rss",
+      "id": "954893a92614597810925ee1"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4174,6 +4246,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "[ OPEN ] Full-Stack Developer FOR HIRE",
+      "url": "https://devforum.roblox.com/t/open-full-stack-developer-for-hire/5042603",
+      "published": "2026-12-21",
+      "excerpt": "Full-stack Multi-talented Developer FOR-HIRE Important! Before contacting me, please read this entire post carefully, including the payment methods and deadlines. When reaching out, please include answers to these 3 questions: Project Details: What is your project about? What does it need, how much ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-full-stack-developer-for-hire/5042603.rss",
+      "id": "8bf11d7fc8696a4116577b18"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[REVENUE SHARE] Sky Breakers Is Recruiting Developers!",
       "url": "https://devforum.roblox.com/t/revenue-share-sky-breakers-is-recruiting-developers/5042171",
       "published": "2026-12-21",
@@ -4181,6 +4265,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/revenue-share-sky-breakers-is-recruiting-developers/5042171.rss",
       "id": "81a1da8f37a9333bdd85fc24"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[For Hire] Quivery | Systems & UI Programmer | Luau, roblox-ts | 6 years",
+      "url": "https://devforum.roblox.com/t/for-hire-quivery-systems-ui-programmer-luau-roblox-ts-6-years/5042804",
+      "published": "2026-12-21",
+      "excerpt": "Hey, I’m Quivery , a Roblox programmer with about 6 years of experience. I work across the whole game: data and back-end systems, networking and security, and UI. I’m looking for a long-term role or larger contracts. Portfolio: quivery.dev GitHub: github.com/qvyra What I’ve built Geode , an open-sou",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/for-hire-quivery-systems-ui-programmer-luau-roblox-ts-6-years/5042804.rss",
+      "id": "819ad5cba3b6d8a77e59fb01"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4234,6 +4330,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "[OPEN] Ga | Senior Full-Stack Programmer & AI Engineer | Trusted by Teams Behind 3B+ Visits",
+      "url": "https://devforum.roblox.com/t/open-ga-senior-full-stack-programmer-ai-engineer-trusted-by-teams-behind-3b-visits/5042583",
+      "published": "2026-12-21",
+      "excerpt": "Full Game Development · LiveOps · Player Analytics · AI Tool Design Available for commissions · Part-time · Remote · GMT+7 Roblox profile · Previous account · Business email · Discord gaaaaaaaa 50M+ visits on games where I led development 250M+ visits on games I contributed to ≈10K peak concurrent p",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-ga-senior-full-stack-programmer-ai-engineer-trusted-by-teams-behind-3b-visits/5042583.rss",
+      "id": "2ff4f3d61b145ef8a9d91443"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[OPEN] Experienced Rigger Wanted",
       "url": "https://devforum.roblox.com/t/open-experienced-rigger-wanted/5041872",
       "published": "2026-12-21",
@@ -4258,6 +4366,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "[Free & Open Source] RoLocaleGrid – A Spreadsheet-Style Localization Editor for Roblox Studio",
+      "url": "https://devforum.roblox.com/t/free-open-source-rolocalegrid-%E2%80%93-a-spreadsheet-style-localization-editor-for-roblox-studio/5042741",
+      "published": "2026-12-21",
+      "excerpt": "RoLocaleGrid – A Powerful Localization Table Editor for Roblox Studio Free • Open Source • Native Roblox Localization Hey developers! I’m excited to introduce RoLocaleGrid , a free and open-source Roblox Studio plugin designed to make managing, editing, and validating localization tables easier, fas",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/free-open-source-rolocalegrid-%E2%80%93-a-spreadsheet-style-localization-editor-for-roblox-studio/5042741.rss",
+      "id": "21cea0bedcae7dd4fb42cbd0"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Mac] \"Edit in Studio\" fails with \"There is no application set to open the URL\": StudioProtocolHandler has an empty CFBundleExecutable",
+      "url": "https://devforum.roblox.com/t/mac-edit-in-studio-fails-with-there-is-no-application-set-to-open-the-url-studioprotocolhandler-has-an-empty-cfbundleexecutable/5042847",
+      "published": "2026-12-21",
+      "excerpt": "Clicking “Edit in Studio” on Creator Hub doesn’t open Studio. macOS shows “There is no application set to open the URL roblox-studio:1+launchtime…”. Studio is installed and opens normally by itself. The helper app that handles roblox-studio: links has an empty CFBundleExecutable in its Info.plist, s",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/mac-edit-in-studio-fails-with-there-is-no-application-set-to-open-the-url-studioprotocolhandler-has-an-empty-cfbundleexecutable/5042847.rss",
+      "id": "139f59f0649dd97ade64b3fc"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Creators of the dev forum... Can ya'll read?",
       "url": "https://devforum.roblox.com/t/creators-of-the-dev-forum-can-yall-read/5041665",
       "published": "2026-12-21",
@@ -4265,6 +4397,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/creators-of-the-dev-forum-can-yall-read/5041665.rss",
       "id": "13908d179bc786a066d75491"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experiments lose all data if not \"enrolling users as expected\"",
+      "url": "https://devforum.roblox.com/t/experiments-lose-all-data-if-not-enrolling-users-as-expected/5042562",
+      "published": "2026-12-21",
+      "excerpt": "Since the update that shows the “Your variants are not enrolling users as expected” banner, all of our experiment data now says N/A. The banner is also invalid in our case, because we’re intentionally only enrolling users who are using the feature we’re experimenting on. Including every user (the on",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experiments-lose-all-data-if-not-enrolling-users-as-expected/5042562.rss",
+      "id": "1012f6068a516ea977277bef"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Checkmark badge only shows up in \"Avatar\" page on the name",
+      "url": "https://devforum.roblox.com/t/checkmark-badge-only-shows-up-in-avatar-page-on-the-name/5042468",
+      "published": "2026-12-21",
+      "excerpt": "This is how it looks in any page except “Avatar” page, for some reason the checkmark badge doesnt show right next to the name in the sidebar or in the topbar This is how it is in the Avatar page, as intented it has the checkmark badge right next to the name. Expected behavior The checkmark badge sho",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/checkmark-badge-only-shows-up-in-avatar-page-on-the-name/5042468.rss",
+      "id": "00ecd7357df289dfdbd18686"
     },
     {
       "source": "roblox-devforum-latest",
@@ -6773,6 +6929,18 @@
       "id": "07b834ddca1d7214be2ff689"
     },
     {
+      "source": "x-ui",
+      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
+      "category": "UI showcases",
+      "title": "Replies by DERCHOA (@derchoatwo) - X",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KZGNqcGwybDZpOEVwRmVSZ3dOM0RXWUJaclhRVWIzcndNR0xOSDA3MUl4dnFFQVNvZGRVX1Fya2NOeFlITm9Dd0dCRzhzZw?oc=5",
+      "published": "2026-12-18",
+      "excerpt": "Replies by DERCHOA (@derchoatwo) X",
+      "creator": "",
+      "publisher": "https://x.com",
+      "id": "022c9ad2714dc77a702f568f"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -8279,6 +8447,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cannot-make-games-public/5032840.rss",
       "id": "caba13f6e6f9cc451f7f2668"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "18 Free Claude Code Skills That Build Your Roblox Game From Idea to Launch #Shorts - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0TEVlM3hyMUpYU0pnVV9FWnF0b2FjNFh5eXN5Z3ktOUJ2NXo2SDlOWHQ3X21za3NCT0I3RGZBSEhjc2pmWFN3ODZreDlNZDY0LUkyOQ?oc=5",
+      "published": "2026-12-15",
+      "excerpt": "18 Free Claude Code Skills That Build Your Roblox Game From Idea to Launch #Shorts YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "b983d7d546b6d81a36b1b533"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11013,185 +11193,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/community-and-experience-stolen-after-account-compromise-ticket-190035551/5026870.rss",
       "id": "f9b150eb8611f4e7f61f10d6"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "can’t stop dying in fated realms? try these tips. https://rblx.co/fatedrealms",
-      "url": "https://www.youtube.com/shorts/JoTf5rtfDs4",
-      "published": "2026-12-11",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "f7e6c4e13987f9f51241bfc1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Looking for feedback on my game",
-      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5027256",
-      "published": "2026-12-11",
-      "excerpt": "Hey I made a horror game im wondering if I can get some feedback on it? Roblox Move Out Quietly.{NEW!} Check out Move Out Quietly.{NEW!}. It’s one of the millions of unique, user-generated 3D experiences created on Roblox. The owners are home. Don't wake them. 🔦🚚 Move Out Quietly is a 1–4 player co-",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5027256.rss",
-      "id": "f60b70de5b10d82452a08e92"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "All today with admins in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lS1h5azJHWHE4VHREOHlHaUtfb3BPVVBpcTRpXzB5VFdmT1U5Y3VXc0ttX1JOZXRSQkVnZjRfVWpCbDNGczJyb2l6MWN4ZkZaYWxDOGFR?oc=5",
-      "published": "2026-12-11",
-      "excerpt": "All today with admins in Steal an egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "f50699470e08378ade834faa"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Experience ownership transferred under a temporary agreement, but not returned [Ticket #190085215]",
-      "url": "https://devforum.roblox.com/t/experience-ownership-transferred-under-a-temporary-agreement-but-not-returned-ticket-190085215/5027401",
-      "published": "2026-12-11",
-      "excerpt": "Experience ownership transferred under a temporary agreement, but the other user refuses to return it Hi everyone, I’m posting because I’m having a serious issue with the ownership of my Roblox experience. I originally created and developed it, but temporarily transferred its ownership to another us",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/experience-ownership-transferred-under-a-temporary-agreement-but-not-returned-ticket-190085215/5027401.rss",
-      "id": "eefaa4deae3be66ed2a7b105"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roughness map image asset falsely flagged for sexual content",
-      "url": "https://devforum.roblox.com/t/roughness-map-image-asset-falsely-flagged-for-sexual-content/5027230",
-      "published": "2026-12-11",
-      "excerpt": "I am writing this on behalf of @warriorgoku (613106) after he got falsely banned for 7 days uploading an asset (120457795586953) that was meant to serve as the roughness map for one of his gun skins and having his appeals get auto denied by the AI moderation system on the Violations & Appeals form a",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roughness-map-image-asset-falsely-flagged-for-sexual-content/5027230.rss",
-      "id": "e885594fd0f4e40cb88a6c4f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Inside Roblox Warp: the UV distortion maths behind Base Warp Strength",
-      "url": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660",
-      "published": "2026-12-11",
-      "excerpt": "Hey everyone! I wanted to know the exact formula Roblox uses for Warp, the UV distortion behind ParticleEmitter’s warp texture feature. It’s not in the docs, so.. It started with one small thing that didn’t make sense. The rule: the Red channel of a warp texture moves things left and right, and the ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/inside-roblox-warp-the-uv-distortion-maths-behind-base-warp-strength/5026660.rss",
-      "id": "e49ef9c30fa14e346d7ceef5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Contagion Detector - ANTI VIRUS",
-      "url": "https://devforum.roblox.com/t/contagion-detector-anti-virus/5027804",
-      "published": "2026-12-11",
-      "excerpt": "CONTAGION DETECTOR [BETA] - V.1.0.0 (2026) \"So you’re a Skid huh? You can’t make your own assets and you resort to using free assets. You keep finding viruses. Don’t fear any viruses any longer. With Contagion Detector it automatically detects known viruses and will keep your skidding safe.\" Contagi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/contagion-detector-anti-virus/5027804.rss",
-      "id": "e1fb0866d73abf5eb0391fb9"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "I’m Adding Secret Mines To Steal An Egg #roblox #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wZThpTDMtWTBEbUxQWDFpYXBRdXVPZHl6UzRQMnRTa2JmWlQ5RXlvZF9hQWhBNm9haHZWd1pZbTU5anZnanl4dmQ2d1JrMHlfbHpRZFpB?oc=5",
-      "published": "2026-12-11",
-      "excerpt": "I’m Adding Secret Mines To Steal An Egg #roblox #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "e118de6ecbfacb161fd9d996"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Output is spammed for using our custom rigs",
-      "url": "https://devforum.roblox.com/t/output-is-spammed-for-using-our-custom-rigs/5027806",
-      "published": "2026-12-11",
-      "excerpt": "Our game Notoriety uses custom rigs (we refer to them as R7), recently (as of appx Dec. 9th), we found that our output is being spammed with the same message repeatedly, hundreds of times per second. We don’t really have an easy way to fix it without disrupting our own animations according to our in",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/output-is-spammed-for-using-our-custom-rigs/5027806.rss",
-      "id": "d9b50c7a6352af0b0c313d1d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Rollback denied for a same-day-reported cookie-logged trade (1.29M RAP), with inconsistent reasons from Support",
-      "url": "https://devforum.roblox.com/t/rollback-denied-for-a-same-day-reported-cookie-logged-trade-129m-rap-with-inconsistent-reasons-from-support/5027651",
-      "published": "2026-12-11",
-      "excerpt": "Hi everyone, I’m posting this because I’ve exhausted every option through Support, and I think my case shows a gap in how cookie-logged compromises are reviewed. What happened On October 1, 2020, someone sent me a link on Discord and I clicked it. Later that day, my account made a trade I never sent",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/rollback-denied-for-a-same-day-reported-cookie-logged-trade-129m-rap-with-inconsistent-reasons-from-support/5027651.rss",
-      "id": "d97b147989a5737499058262"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How put in a walking animation that only overrides the idle animation into a tool?",
-      "url": "https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206",
-      "published": "2026-12-11",
-      "excerpt": "this is my second message on this platform! Anyways, I’ve looked everywhere to help me with this problem. (Dev Forums, Roblox’s Lua Script Learning Etc.) I’m still a newbie at this scripting thing.. I can’t seem to do things correctly.. I know there was probably another discussion for it, but it wou",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-put-in-a-walking-animation-that-only-overrides-the-idle-animation-into-a-tool/5027206.rss",
-      "id": "d7d532bc2fc720768e6631b5"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "OMG! I Got Biggest Divine Titan Zero Egg..! ☠️ #stealanegg #roblox - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vcjBmZzZ4ZTdWSXN0enY2ZGk3WE50OFViTHhhYjFlM0pGUFJfSDZyR0haTUplRUpoRmh2Y2lfTTlWQXNiNE5UQmJDVnlJNWxDYVJyMXp3?oc=5",
-      "published": "2026-12-11",
-      "excerpt": "OMG! I Got Biggest Divine Titan Zero Egg..! ☠️ #stealanegg #roblox Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "d7556b68bbb53615098bfa36"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feedback on \"Solid modeling\"",
-      "url": "https://devforum.roblox.com/t/feedback-on-solid-modeling/5027960",
-      "published": "2026-12-11",
-      "excerpt": "really awesome update, especially for destruction games, but there is an error in one of the example scripts, there is a space between the “r” and the “eturn” in the “return” on line 22. Affected URL: Solid modeling | Documentation - Roblox Creator Hub 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-on-solid-modeling/5027960.rss",
-      "id": "d69c0491bf3f17b26f4f43db"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Is it possible to have a Tool in your backpack to enable disabled scripts from ReplicatedStorage, ServerStorage, etc.?",
-      "url": "https://devforum.roblox.com/t/is-it-possible-to-have-a-tool-in-your-backpack-to-enable-disabled-scripts-from-replicatedstorage-serverstorage-etc/5027169",
-      "published": "2026-12-11",
-      "excerpt": "Hey, it’s my first time typing a message!! I’m so happy to be on here to ask for tons of help! Anyways I’m a new scripter trying to do some awesome stuff. I’ll make it quick, even though I talk a lot. Is it possible to have a Tool in your backpack to enable (when on use of the tool.) disabled script",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/is-it-possible-to-have-a-tool-in-your-backpack-to-enable-disabled-scripts-from-replicatedstorage-serverstorage-etc/5027169.rss",
-      "id": "d2fd9bbd95b543ea6ea75afb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Potential False Positive in Sexual Content Moderation – Normal Animal Gameplay",
-      "url": "https://devforum.roblox.com/t/potential-false-positive-in-sexual-content-moderation-%E2%80%93-normal-animal-gameplay/5026654",
-      "published": "2026-12-11",
-      "excerpt": "I am experiencing a potential false positive in Roblox’s moderation system. On December 10, 2026, I received a warning for “Romance or Sexual Content” while playing and testing my own experience, +1 Animal Leveling. The experience is a simulator focused on training, fighting animal bosses, and colle",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/potential-false-positive-in-sexual-content-moderation-%E2%80%93-normal-animal-gameplay/5026654.rss",
-      "id": "d252115fc4dcf6a8a061f139"
     }
   ]
 }
