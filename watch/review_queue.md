@@ -19,4 +19,4 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 ## Claude / automation / testing
 
 - **[\[Full Release\] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud](https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325)** — Public text/page, video not confirmed
-- **[\[Plugin + Free Tool\] Economy Lab — Balancing Roblox upgrade prices with 7,000 simulated players](https://devforum.roblox.com/t/plugin-free-tool-economy-lab-%E2%80%94-balancing-roblox-upgrade-prices-with-7000-simulated-players/5037597)** — Public text/page, video not confirmed
+- **[GitSync Plugin - Big News for the Missing Link Between GitHub and Roblox Studio](https://devforum.roblox.com/t/gitsync-plugin-big-news-for-the-missing-link-between-github-and-roblox-studio/5043371)** — Public text/page, video not confirmed

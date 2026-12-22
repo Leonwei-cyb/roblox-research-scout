@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "8ea0b5661d48de6a57aeb1a362763a0a7f263129",
-      "head_subject": "Fix author names ending with an entity in API and JSON export (#9871)",
+      "head": "ea4b38c625c1d6c8216ea7658d5eef80755f79f4",
+      "head_subject": "i18n(tr): translate the remaining strings and fix mistakes (#9876)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -41,7 +41,7 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "ee698cc691486d4f20a726559c1bcf5b1940e3ef",
+      "head": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
       "head_subject": "update Open Source Docs from Roblox internal teams",
       "name": "Roblox/creator-docs",
       "release_tag": "",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "5871ec6ea95113fc2d9de352db98b91eb6a48862",
-      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
+      "head": "efbf289785ba5cb8c5fbfd199d41d5cab0948f4a",
+      "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.354",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "release_tag": "v2.1.355",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "4cd4448d5e0fde84403b970aba6b9bfa73675fac",
-      "head_subject": "UI - The edit, preview and history pages named the watch without its icon, the favicon is now shown before the name (#5050)",
+      "head": "4d241b125f753343f15fe4a75ff3ac58f344ef04",
+      "head_subject": "UI - The watch list's form had lost \"Edit first, then watch\", it has both buttons again (#5057)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.4",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "edf262abef6b0f6849c11e4d71c9fc73fa048b4a",
-      "head_subject": "mlxrunner: reject CUDA startup without a visible GPU (#20777)",
+      "head": "587e5b47c83ac2a273595f3040d0cac7b8e4f475",
+      "head_subject": "integration: skip missing CUDA device errors on Windows hosts without NVIDIA GPUs (#20778)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.25",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
