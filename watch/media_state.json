@@ -1,13 +1,5 @@
 {
   "seen": [
-    "46dd2cba80853099c618b983",
-    "1130cc9a508287f09b5e666b",
-    "a0129a4a3a519be8a807bf87",
-    "0790867a159d93894410e803",
-    "1de2fc1c00a9df0837b20c82",
-    "ce83dbdd6112626428ebf361",
-    "4ed92303a3e6878b9f6fb7fc",
-    "69b631f05de2ddfb267842f1",
     "167f9355627c4392ae411326",
     "b19852aaf475dcf2a66880ec",
     "d5bbb7ea2960f7e7e9550910",
@@ -3999,9 +3991,101 @@
     "022c9ad2714dc77a702f568f",
     "b2e719c1640a0aefd6853413",
     "b983d7d546b6d81a36b1b533",
-    "230664c04f97993a59a2b225"
+    "230664c04f97993a59a2b225",
+    "17c77f8e6c744b6951ce8ca4",
+    "743c76e93335b84e03ce3556",
+    "a966a6e733ebc112a94859a1",
+    "8b84c0b2b7991adee0726add",
+    "cc50321a1f65879ac65afbf0",
+    "fddecf1bc3d9265b17594bb8",
+    "e9d03807f76bdf7cd4229fe1",
+    "677fe1d63612983c7f4ab4cb"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[OPEN] [REVENUE SHARE] Ads & Marketing Partner for a new anime RNG game",
+      "url": "https://devforum.roblox.com/t/open-revenue-share-ads-marketing-partner-for-a-new-anime-rng-game/5042957",
+      "published": "2026-12-22",
+      "excerpt": "About Us Hi! We’re Jolly Business , a small team that just launched Kawaii Roll RNG : a polished anime-style RNG collection game, fully playable on PC, mobile, tablet and console. The game is finished, live and already monetized . It launched a few days ago, so we’re early. What we need now is someo",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-revenue-share-ads-marketing-partner-for-a-new-anime-rng-game/5042957.rss",
+      "id": "fddecf1bc3d9265b17594bb8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Fully transparent Parts with CastShadow disabled cause unnecessary shadow map updates during object and camera movement",
+      "url": "https://devforum.roblox.com/t/fully-transparent-parts-with-castshadow-disabled-cause-unnecessary-shadow-map-updates-during-object-and-camera-movement/5042955",
+      "published": "2026-12-22",
+      "excerpt": "Moving a single anchored Part with Transparency = 1 and CastShadow = false causes the shadow triangle count to jump from 0 to roughly 200,000 per frame. The camera, sun, and all 231 visible spheres stay fixed. There is no visible change to the scene. Steps to reproduce Open InvisibleShadowUpdates.rb",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/fully-transparent-parts-with-castshadow-disabled-cause-unnecessary-shadow-map-updates-during-object-and-camera-movement/5042955.rss",
+      "id": "e9d03807f76bdf7cd4229fe1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "I need some feedback for the start of my game!",
+      "url": "https://devforum.roblox.com/t/i-need-some-feedback-for-the-start-of-my-game/5043048",
+      "published": "2026-12-22",
+      "excerpt": "My game has some pretty bad stats! The game is all ages, so if you have any feedback on why the player play time is so low please let me know. Thanks! 2 posts - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/i-need-some-feedback-for-the-start-of-my-game/5043048.rss",
+      "id": "cc50321a1f65879ac65afbf0"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "\"No asset content representation found while do_not_fallback_to_baseline is set to true.\" when setting ColorMapContent on Textures/Decals",
+      "url": "https://devforum.roblox.com/t/no-asset-content-representation-found-while-donotfallbacktobaseline-is-set-to-true-when-setting-colormapcontent-on-texturesdecals/5043096",
+      "published": "2026-12-22",
+      "excerpt": "Whenever I set the “ColorMapContent” or “Texture” properties on Decals & Textures, it always ends up blank and sends a “ ContentId: rbxassetid://XXXXX failed due to: No asset content representation found while do_not_fallback_to_baseline is set to true. ” warning to the output. I have restarted and ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/no-asset-content-representation-found-while-donotfallbacktobaseline-is-set-to-true-when-setting-colormapcontent-on-texturesdecals/5043096.rss",
+      "id": "a966a6e733ebc112a94859a1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[OPEN] Fullstack programmer FOR HIRE | USD/RBX",
+      "url": "https://devforum.roblox.com/t/open-fullstack-programmer-for-hire-usdrbx/5043077",
+      "published": "2026-12-22",
+      "excerpt": "About Me Hello! My name is Quinn! I’m an 18-year-old, full-stack programmer of 5+ years . Ever since I’ve started on Roblox, game development was one of my biggest passions. Working on countless solo projects has given me experience and a deep understanding of mechanics and what goes into making a g",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-fullstack-programmer-for-hire-usdrbx/5043077.rss",
+      "id": "8b84c0b2b7991adee0726add"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Can't do anything to reply back",
+      "url": "https://devforum.roblox.com/t/cant-do-anything-to-reply-back/5043100",
+      "published": "2026-12-22",
+      "excerpt": "when you talk in global just tags with no warning 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/cant-do-anything-to-reply-back/5043100.rss",
+      "id": "743c76e93335b84e03ce3556"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Devex Payment Rejected due to Bank Sanction despite Bank not being sanctioned",
+      "url": "https://devforum.roblox.com/t/devex-payment-rejected-due-to-bank-sanction-despite-bank-not-being-sanctioned/5043146",
+      "published": "2026-12-22",
+      "excerpt": "I have recently had a DevEX rejected due to my bank being on the international sanctions list. I did some digging, and the sanctions are only on the UAE side of my bank. After asking tipalti, they told me to contact Roblox. However, Roblox support has not responded to any of my emails for the past 2",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/devex-payment-rejected-due-to-bank-sanction-despite-bank-not-being-sanctioned/5043146.rss",
+      "id": "17c77f8e6c744b6951ce8ca4"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4289,6 +4373,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/where-would-you-go-first-in-aetherion%E2%80%99s-starting-plaza/5042251.rss",
       "id": "6b3a18908582d9cb2df2c9e1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[WIP] FOES — Custom Tactical FPS (Vehicles, Classes & Revive System) | Progress Log",
+      "url": "https://devforum.roblox.com/t/wip-foes-%E2%80%94-custom-tactical-fps-vehicles-classes-revive-system-progress-log/5042910",
+      "published": "2026-12-21",
+      "excerpt": "FOES — Large-Scale Tactical FPS [WIP Devlog] Hi everyone! I’m currently developing FOES , a large-scale tactical FPS inspired by Battlefield (BF) and Call of Duty: Modern Warfare (MW) . This thread will serve as my development log — I’ll be posting new GIFs, clips, and progress updates right here as",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/wip-foes-%E2%80%94-custom-tactical-fps-vehicles-classes-revive-system-progress-log/5042910.rss",
+      "id": "677fe1d63612983c7f4ab4cb"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11097,102 +11193,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/characteradded-playerleaving-connection-not-firing/5029078.rss",
       "id": "16c5b2e4841e41bdf19604c6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "\"Inconsistent Moderation Decisions Between Linked Accounts\"s",
-      "url": "https://devforum.roblox.com/t/inconsistent-moderation-decisions-between-linked-accountss/5029435",
-      "published": "2026-12-12",
-      "excerpt": "POSTING FOR A FRIEND On September 17, 2026, at 2:20 PM, both my main account and alternate account were permanently terminated for Terrorism/Extremism violations related to an item description. I will provide the item names and descriptions for review. After submitting evidence and providing the inf",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/inconsistent-moderation-decisions-between-linked-accountss/5029435.rss",
-      "id": "1617a2c97f5a6467675fb1a5"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "For our players with ben in my game Steal an Egg #roblox #robloxfyp #stealanegg - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82YXhHb01La3dWX3IxdlAySlRJMERMbktHUUxTVzQxcTFiWGFadnpCZlh5MUNDamMwMk5oUWVDRzhKR2MtaDQtZk5VbEk1TFdIV3E1RndR?oc=5",
-      "published": "2026-12-12",
-      "excerpt": "For our players with ben in my game Steal an Egg #roblox #robloxfyp #stealanegg Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "14376aad37218e6dddb5794b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "GUI Animator Plugin V2 is finally complete!",
-      "url": "https://devforum.roblox.com/t/gui-animator-plugin-v2-is-finally-complete/5029489",
-      "published": "2026-12-12",
-      "excerpt": "GUI Animator Plugin V2 is now available! [ Plugin ] GUI Animator V2 is a plugin that lets you create GUI animations directly inside Roblox Studio. It’s an update to my original GUI Animator, now with support for animating multiple GUIs at once, different keyframe styles, and a lot more customization",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/gui-animator-plugin-v2-is-finally-complete/5029489.rss",
-      "id": "11c42d81dbe4b25aabe2d674"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Looking for feedback & ratings on my game!",
-      "url": "https://devforum.roblox.com/t/looking-for-feedback-ratings-on-my-game/5028257",
-      "published": "2026-12-12",
-      "excerpt": "Hi everyone! Over the past week, I’ve been working on Slice the Universe , an educational simulator where you take a cleaver to massive objects: from the entire universe and planets all the way down to microscopic atoms, slicing them in half over and over to reveal what’s inside each layer. What’s i",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/looking-for-feedback-ratings-on-my-game/5028257.rss",
-      "id": "11249b354c1459cab079a8ca"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "Finally I Cracked Ricks Clips Animation Style with Claude (FREE Skill) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15X05pM0RoLXlTNDVPa0dlZE5VNWFPdmFXQk11Mm1iM2hhX0RWU0ZfS091YXN1N0NDSzNZLUtIUTRfU2dTemZ1c2U2QU1BR0FBZ3hVWFNn?oc=5",
-      "published": "2026-12-12",
-      "excerpt": "Finally I Cracked Ricks Clips Animation Style with Claude (FREE Skill) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "10cf220ec491d5c58f0f5b5a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Ad campaign not generating impressions",
-      "url": "https://devforum.roblox.com/t/ad-campaign-not-generating-impressions/5028061",
-      "published": "2026-12-11",
-      "excerpt": "Hello, I launched an ad campaign two hours ago which hasn’t yet generated any impressions. From my experience, campaigns start to generate a large amount of impressions around 30 minutes after launch, before slowing down until ad credits run out. Page URL: https://create.roblox.com/advertise/manage?",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/ad-campaign-not-generating-impressions/5028061.rss",
-      "id": "fde129d7b67900e1bd55d542"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Weird cabbage glitch",
-      "url": "https://devforum.roblox.com/t/weird-cabbage-glitch/5027758",
-      "published": "2026-12-11",
-      "excerpt": "my friend was loading into my game and this is going to sound actually insane, but this image of CABBAGE randomly popped up on the screen, none of us have ever seen this before, it sounds like im lying but im dead serious what is happening 5 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/weird-cabbage-glitch/5027758.rss",
-      "id": "fb3ab00c3dc7a2c7250fe214"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Community and experience stolen after account compromise - Ticket 190035551",
-      "url": "https://devforum.roblox.com/t/community-and-experience-stolen-after-account-compromise-ticket-190035551/5026870",
-      "published": "2026-12-11",
-      "excerpt": "Hi everyone, My account QriosiT (User ID 72727793) was compromised early on December 11, 2026 (PHT). I’ve recovered and secured it, but the attacker used it to take my community and my main experience, and they are still selling gamepasses in it. I opened Support ticket #190035551 within hours and s",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/community-and-experience-stolen-after-account-compromise-ticket-190035551/5026870.rss",
-      "id": "f9b150eb8611f4e7f61f10d6"
     }
   ]
 }

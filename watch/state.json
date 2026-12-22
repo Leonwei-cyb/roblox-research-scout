@@ -25,11 +25,11 @@
       "url": "https://github.com/FreshRSS/FreshRSS"
     },
     "PepeElToro41/ui-labs": {
-      "head": "1e8f45f4fac34a10bc12d9263d8e3e2a8af0f2bd",
+      "head": "c6ffd7e73bc68dddbd26bd5680ed3c9d13f9c298",
       "head_subject": "bump version",
       "name": "PepeElToro41/ui-labs",
-      "release_tag": "v1.6.1",
-      "release_url": "https://github.com/PepeElToro41/ui-labs/releases/tag/v1.6.1",
+      "release_tag": "v1.6.2",
+      "release_url": "https://github.com/PepeElToro41/ui-labs/releases/tag/v1.6.2",
       "url": "https://github.com/PepeElToro41/ui-labs"
     },
     "RSSHub/RSSHub": {
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "b0ad46eadb8c4691c4980bbd37a030581c39535c",
-      "head_subject": "ci: pass the PR branch name to the check through env, not inline (#258)",
+      "head": "0aff5fa1fbc0c9c400c63f88ea6fe44a1e8484d7",
+      "head_subject": "feat: the Activity page, figures, a chart and each watch's share across your watches (#259)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "a36f966b7dc44b29eb6c3f1b5854cded847dbf92",
-      "head_subject": "nemochonk: address review follow-ups (#20663)",
+      "head": "edf262abef6b0f6849c11e4d71c9fc73fa048b4a",
+      "head_subject": "mlxrunner: reject CUDA startup without a visible GPU (#20777)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.25",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
@@ -189,6 +189,7 @@
     "JackEasons/github-trending",
     "JefferyLee/awesome-vibe-coded-apps",
     "KSaifStack/SearchTern-Listings",
+    "KanzeroG/roblox-vfx-animation",
     "KloBraticc/Voidstrap",
     "LinuxSuRen/awesome-ai",
     "MSayib/roblox-dev-skill",
@@ -274,6 +275,7 @@
     "fazlanahamed423/lunar-core-framework",
     "felvieira/claude-skills-fv",
     "fourgames/resources",
+    "frankxai/awesome-motion-design-agent-skills",
     "gamedev-skills/awesome-gamedev-agent-skills",
     "genex-games/genex-desktop",
     "giacomo-folli/awesome-ai-craft",
