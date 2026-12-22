@@ -1,17 +1,5 @@
 {
   "seen": [
-    "cfc9a032717caa3b831f046a",
-    "f5a4cdfb2244760e6cf6b44e",
-    "31b901f763ec1b83fa3e85c6",
-    "d35b2b41430c48178bd1087d",
-    "6301cfcaa6da545bb620bd38",
-    "0eff6e26a2b820e481a012f6",
-    "d5edf918a674a861ac935e0b",
-    "10e6f2410ee16c9573d0c165",
-    "2166ea16dc9016a80c095341",
-    "6e50535103a7688258501c6f",
-    "485c55921bb130ed1b20a8fe",
-    "105ed8320c724e561a22babd",
     "0728eeffacd59f04083c8437",
     "ba1ad99c63ef4fb8e446819d",
     "d30b423bb9eef34feb878865",
@@ -3999,7 +3987,19 @@
     "7845a051d0224e3630e44827",
     "57abab831ac5a4e1fc565b80",
     "89675a89c3c4621fd1ede916",
-    "7f2e1210b12558e52721f5f6"
+    "7f2e1210b12558e52721f5f6",
+    "5c2217ab726b8ad1fb722306",
+    "a5c2e8cd7c995608e0069b98",
+    "8b35564d3f94f394b58934d7",
+    "ba7f1b7fa3642179f0d05961",
+    "cd5b04b61a2503a33d5a711b",
+    "eb7d49b78bd632f3248d5945",
+    "40a2c896ab8e5782655d8e53",
+    "57fe47157863c585054f9f2a",
+    "6843b36a77dafbc04153147a",
+    "15f52341b136bf067f3be072",
+    "e3a457f5f6ec0546256ee561",
+    "282dc24b89d7d15a45c7f22c"
   ],
   "items": [
     {
@@ -4030,6 +4030,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Does a browser for player-made brick builds count as \"Media sharing\" (16+)?",
+      "url": "https://devforum.roblox.com/t/does-a-browser-for-player-made-brick-builds-count-as-media-sharing-16/5043940",
+      "published": "2026-12-22",
+      "excerpt": "Hey, I need a clarification on whether I’m affected by “Media Sharing” in the questionaire. In my game players build with predefined 3D bricks that I made. There is no drawing, no image or audio upload, and no custom meshes. I’d like to let players publish a build for others to browse, view and plac",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/does-a-browser-for-player-made-brick-builds-count-as-media-sharing-16/5043940.rss",
+      "id": "eb7d49b78bd632f3248d5945"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Fully transparent Parts with CastShadow disabled cause unnecessary shadow map updates during object and camera movement",
       "url": "https://devforum.roblox.com/t/fully-transparent-parts-with-castshadow-disabled-cause-unnecessary-shadow-map-updates-during-object-and-camera-movement/5042955",
       "published": "2026-12-22",
@@ -4037,6 +4049,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/fully-transparent-parts-with-castshadow-disabled-cause-unnecessary-shadow-map-updates-during-object-and-camera-movement/5042955.rss",
       "id": "e9d03807f76bdf7cd4229fe1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Client error: \"Asset … is not allowed to be forked\" for an asset my game never references",
+      "url": "https://devforum.roblox.com/t/client-error-asset-%E2%80%A6-is-not-allowed-to-be-forked-for-an-asset-my-game-never-references/5043773",
+      "published": "2026-12-22",
+      "excerpt": "this randomly showed up once in my game’s client error reports, with no script or line number attached Asset 111142905496432 is not allowed to be forked. Please contact the owner to share the asset. i looked up the asset and its a mesh owned by some random group i have nothing to do with. i searched",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/client-error-asset-%E2%80%A6-is-not-allowed-to-be-forked-for-an-asset-my-game-never-references/5043773.rss",
+      "id": "e3a457f5f6ec0546256ee561"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "MAJOR: Studio memory leak, 22 GB+, crashes PC",
+      "url": "https://devforum.roblox.com/t/major-studio-memory-leak-22-gb-crashes-pc/5043988",
+      "published": "2026-12-22",
+      "excerpt": "This is insane. I was working on Roblox Studio. I am not afraid to say I was using Claude and I was just laying at work and stuff. When I come back my screen is black so I just restart my PC. I try again and now it says there was a critical issue and said, “Critical process died.” Then I tried again",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/major-studio-memory-leak-22-gb-crashes-pc/5043988.rss",
+      "id": "cd5b04b61a2503a33d5a711b"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4066,6 +4102,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Feedback on my GFX",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-gfx/5043993",
+      "published": "2026-12-22",
+      "excerpt": "Do you think its good? 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-my-gfx/5043993.rss",
+      "id": "ba7f1b7fa3642179f0d05961"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[FREE] New Year 2027 Event & Dino/Planet Egg UI Sample Packs (24 Transparent PNGs + 9-Slice Values)",
       "url": "https://devforum.roblox.com/t/free-new-year-2027-event-dinoplanet-egg-ui-sample-packs-24-transparent-pngs-9-slice-values/5043269",
       "published": "2026-12-22",
@@ -4085,6 +4133,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/no-asset-content-representation-found-while-donotfallbacktobaseline-is-set-to-true-when-setting-colormapcontent-on-texturesdecals/5043096.rss",
       "id": "a966a6e733ebc112a94859a1"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Getting tired of ROBLOX Studio signing me out constantly",
+      "url": "https://devforum.roblox.com/t/getting-tired-of-roblox-studio-signing-me-out-constantly/5044036",
+      "published": "2026-12-22",
+      "excerpt": "ROBLOX Studio has been constantly signing me out despite me still being completely logged in on the site and everything. It happens everytime I open up studio and it’s really really annoying and starting to trigger me. I can’t keep having these setback distractions slowing me down on my progress for",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/getting-tired-of-roblox-studio-signing-me-out-constantly/5044036.rss",
+      "id": "a5c2e8cd7c995608e0069b98"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4133,6 +4193,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/open-fullstack-programmer-for-hire-usdrbx/5043077.rss",
       "id": "8b84c0b2b7991adee0726add"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Audio assets intermittently failing to load despite experience permissions being granted and confirmed",
+      "url": "https://devforum.roblox.com/t/audio-assets-intermittently-failing-to-load-despite-experience-permissions-being-granted-and-confirmed/5043999",
+      "published": "2026-12-22",
+      "excerpt": "Some players in My Cat Cafe report hearing no music. Music plays in my Studio tests. The experience and audio assets belong to the same group. I granted the experience access to each track several days ago. When I try adding the experience again, Creator Dashboard says it already has permission. Exp",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/audio-assets-intermittently-failing-to-load-despite-experience-permissions-being-granted-and-confirmed/5043999.rss",
+      "id": "8b35564d3f94f394b58934d7"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4197,6 +4269,42 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "TextService FilterStringAsync - Filtering certain unicode works but will later cause HTTP 500 Internal Error that breaks the API for those characters",
+      "url": "https://devforum.roblox.com/t/textservice-filterstringasync-filtering-certain-unicode-works-but-will-later-cause-http-500-internal-error-that-breaks-the-api-for-those-characters/5043841",
+      "published": "2026-12-22",
+      "excerpt": "Description FilterStringAsync can throw HTTP 400 and HTTP 500 errors. The bug with HTTP 400 is explained here: FilterStringAsync HTTP post exception for line breaks HTTP 500 errors are caused by a range of other characters. I have a list of them. But it’s characters like: 3164 FE0F FFFE (this here w",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/textservice-filterstringasync-filtering-certain-unicode-works-but-will-later-cause-http-500-internal-error-that-breaks-the-api-for-those-characters/5043841.rss",
+      "id": "6843b36a77dafbc04153147a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Custom MaterialVariants on Terrain are flat on mobile",
+      "url": "https://devforum.roblox.com/t/custom-materialvariants-on-terrain-are-flat-on-mobile/5044051",
+      "published": "2026-12-22",
+      "excerpt": "On mobile, terrain that uses a custom MaterialVariant shows only a flat color, with no texture. The same variants show correctly on Parts on the same phone, and Roblox’s default materials show correctly on terrain. Steps: In a new Baseplate place, add one MaterialVariant with BaseMaterial Grass and ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/custom-materialvariants-on-terrain-are-flat-on-mobile/5044051.rss",
+      "id": "5c2217ab726b8ad1fb722306"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "32x32 textures on materialvariants cause a weird pixelated effect",
+      "url": "https://devforum.roblox.com/t/32x32-textures-on-materialvariants-cause-a-weird-pixelated-effect/5043871",
+      "published": "2026-12-22",
+      "excerpt": "i am using a materialvariant for a texture in my game. the texture is 32x32 because the game is going for an n64 artstyle but instead of it being blurry it has a weird pixelated look. this happens in studio and ingame file of material: txt.rbxm (1.3 KB) how it looks: i have the beta feature “materia",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/32x32-textures-on-materialvariants-cause-a-weird-pixelated-effect/5043871.rss",
+      "id": "57fe47157863c585054f9f2a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Game Icon appears to be tv static instead of the game icon",
       "url": "https://devforum.roblox.com/t/game-icon-appears-to-be-tv-static-instead-of-the-game-icon/5043479",
       "published": "2026-12-22",
@@ -4204,6 +4312,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/game-icon-appears-to-be-tv-static-instead-of-the-game-icon/5043479.rss",
       "id": "50c96b45b7d30eae4b0979fe"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "My game- One RTC Tower",
+      "url": "https://devforum.roblox.com/t/my-game-one-rtc-tower/5043936",
+      "published": "2026-12-22",
+      "excerpt": "Is this game good? any lag, broken things, bugs or suggestions? One RTC Tower | Play on Roblox 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/my-game-one-rtc-tower/5043936.rss",
+      "id": "40a2c896ab8e5782655d8e53"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Shoulder Accessory category changed to back",
+      "url": "https://devforum.roblox.com/t/shoulder-accessory-category-changed-to-back/5043727",
+      "published": "2026-12-22",
+      "excerpt": "My shoulder accessory, double flags, automatically recategorized to “Back Accessory”. I made it to the exact specifications of a shoulder accessory and published it as such. Now the category is changed, back accessories have different proportions and I would have made the item much different if i wo",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/shoulder-accessory-category-changed-to-back/5043727.rss",
+      "id": "282dc24b89d7d15a45c7f22c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4228,6 +4360,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/devex-payment-rejected-due-to-bank-sanction-despite-bank-not-being-sanctioned/5043146.rss",
       "id": "17c77f8e6c744b6951ce8ca4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Trick Race Quiz: Who Really Won? - a voting game where the first finisher is rarely the winner",
+      "url": "https://devforum.roblox.com/t/trick-race-quiz-who-really-won-a-voting-game-where-the-first-finisher-is-rarely-the-winner/5043827",
+      "published": "2026-12-22",
+      "excerpt": "Hey everyone - I just published my first game and I’d love feedback from actual developers, especially on round pacing and readability. The concept: four runners race, but the finish line lies. One runner started 2 seconds late, another lane is secretly shorter, someone clipped a penalty cone. A rul",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/trick-race-quiz-who-really-won-a-voting-game-where-the-first-finisher-is-rarely-the-winner/5043827.rss",
+      "id": "15f52341b136bf067f3be072"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11049,149 +11193,6 @@
       "creator": "",
       "publisher": "https://www.youtube.com",
       "id": "a26c51678b4df38c92eb7239"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "New Flag Editor is forced on-top when alt tabbed out of Studio",
-      "url": "https://devforum.roblox.com/t/new-flag-editor-is-forced-on-top-when-alt-tabbed-out-of-studio/5029565",
-      "published": "2026-12-12",
-      "excerpt": "Description The new Flag Editor when you open it, if you alt tab out of Studio, the new Flag Editor’s window stays on screen. The old one didn’t do that. Re-production Steps Go on a Windows Operating System, I tried this on Windows Open the Flag Editor Alt tab out of Studio Expected Result When you ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/new-flag-editor-is-forced-on-top-when-alt-tabbed-out-of-studio/5029565.rss",
-      "id": "9a33bef9b7e928be2f29db08"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Studio autorecovery window automatically resizes itself to 0px tall making it impossible to close and therefore unusable",
-      "url": "https://devforum.roblox.com/t/studio-autorecovery-window-automatically-resizes-itself-to-0px-tall-making-it-impossible-to-close-and-therefore-unusable/5028871",
-      "published": "2026-12-12",
-      "excerpt": "I was going to edit my game when the autorecovery window showed up and immediately resized itself to 0px tall. This may be a Qt error, but I’m not exactly sure. Expected behavior I expect the autorecovery window sizing to remain constant. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-autorecovery-window-automatically-resizes-itself-to-0px-tall-making-it-impossible-to-close-and-therefore-unusable/5028871.rss",
-      "id": "97332ccfa668f058aaa4f2a1"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[OPEN FOR WORK] 3D Artist [MODELS] - [MAPS]",
-      "url": "https://devforum.roblox.com/t/open-for-work-3d-artist-models-maps/5028971",
-      "published": "2026-12-12",
-      "excerpt": "About Me I’m a 3D modeler with over 6 years of experience, specializing in the Roblox ecosystem. I create UGC items for the marketplace, full environments, weapons, and — my favorite — characters and monsters, including rigging and textures. I work with both low-poly and mid-poly styles, always bala",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/open-for-work-3d-artist-models-maps/5028971.rss",
-      "id": "9463187d252b1af0dac68a33"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Home Recommendations barely show my game and only ~1% of viewers play it. What am I doing wrong with my thumbnails?",
-      "url": "https://devforum.roblox.com/t/home-recommendations-barely-show-my-game-and-only-1-of-viewers-play-it-what-am-i-doing-wrong-with-my-thumbnails/5029450",
-      "published": "2026-12-12",
-      "excerpt": "Hi everyone! I’m making “Anime Forest”, an idle/collection game for kids and young teens: you collect anime heroes, they chop trees for you (even while you’re offline), you sell the logs, level up heroes and axes and unlock new forests. Game: Anime Forest | Play on Roblox I want Home Recommendations",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/home-recommendations-barely-show-my-game-and-only-1-of-viewers-play-it-what-am-i-doing-wrong-with-my-thumbnails/5029450.rss",
-      "id": "897fc8188c8f79f47c50cf9f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Change Studio Mouse Sensitivity",
-      "url": "https://devforum.roblox.com/t/change-studio-mouse-sensitivity/5029510",
-      "published": "2026-12-12",
-      "excerpt": "Changing things for the sake of changing them has never been a good idea. But since we’re past that, let’s add something that might actually help (not hinder) developers. Just let me change my camera drag sensitivity. I use my mouse’s second-to-last DPI setting all the time. The only time I have cha",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/change-studio-mouse-sensitivity/5029510.rss",
-      "id": "87fbbfad67ba6fdd606fb0f0"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "nothing got cleaned but at least everyone had fun… right?",
-      "url": "https://www.youtube.com/shorts/NTlmZxFRkx8",
-      "published": "2026-12-12",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "828faaccc8377a34ad898c84"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FREE!] BLOXMA - A UI EDITOR with PROTOTYPE, UILINTER etc",
-      "url": "https://devforum.roblox.com/t/free-bloxma-a-ui-editor-with-prototype-uilinter-etc/5029162",
-      "published": "2026-12-12",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-bloxma-a-ui-editor-with-prototype-uilinter-etc/5029162.rss",
-      "id": "74bd56b1b37c338eed3806d6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FREE] Bloxma - Roblox UI Editor | Design, Prototype & Animate Roblox GUIs",
-      "url": "https://devforum.roblox.com/t/free-bloxma-roblox-ui-editor-design-prototype-animate-roblox-guis/5029164",
-      "published": "2026-12-12",
-      "excerpt": "The Roblox UI editor that lives inside Studio. Design in a Figma-style canvas, ship real, native Roblox UI. Creator Store Link: https://create.roblox.com/store/asset/91023834791131 Learn More about Bloxma: talegates.io/bloxma What is Bloxma? Bloxma is a visual Roblox UI editor built right into Roblo",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-bloxma-roblox-ui-editor-design-prototype-animate-roblox-guis/5029164.rss",
-      "id": "728d59e4b9d7722550b5fe26"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Can you give me feedback on my game?",
-      "url": "https://devforum.roblox.com/t/can-you-give-me-feedback-on-my-game/5028096",
-      "published": "2026-12-12",
-      "excerpt": "Hey there! i am a solo dev, and ive had this game ever since august of this year, and ever since then, no feedback has been given to me on this game (well to be fair, there was SOME but basically nothing). can you give me your feedback on it? if its bad, just say it. game link: Something terrible wi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/can-you-give-me-feedback-on-my-game/5028096.rss",
-      "id": "6cec3da604cda3f918afdb5d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Unable to verify my account ownership",
-      "url": "https://devforum.roblox.com/t/unable-to-verify-my-account-ownership/5028894",
-      "published": "2026-12-12",
-      "excerpt": "hello. Recently, I contacted Roblox Support to request the removal of personal information (PII) from my account. However, Support told me that I need to verify account ownership before they can process my request. I have already verified the email address associated with my Roblox account. However,",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/unable-to-verify-my-account-ownership/5028894.rss",
-      "id": "68dbf9ac69eddc05687b8133"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[NEW] 2.0 Devoted Water System (Realistic/Stylized Water + more)",
-      "url": "https://devforum.roblox.com/t/new-20-devoted-water-system-realisticstylized-water-more/5029577",
-      "published": "2026-12-12",
-      "excerpt": "Devoted Water System 2.0 – Animated Lakes, Rivers & Endless Oceans in one click Make water that feels alive from a single Studio panel. Devoted Water System lets you build animated lakes, flowing rivers, and endless oceans with dynamic waves, shoreline and obstacle foam, swimming, floating objects, ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/new-20-devoted-water-system-realisticstylized-water-more/5029577.rss",
-      "id": "683da28041149e54f88b7e69"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Switching between keyboard and controller freezes the client for about 1 second while StyleEngine re-matches every styled instance",
-      "url": "https://devforum.roblox.com/t/switching-between-keyboard-and-controller-freezes-the-client-for-about-1-second-while-styleengine-re-matches-every-styled-instance/5029278",
-      "published": "2026-12-12",
-      "excerpt": "Each time a PC player switches between keyboard/mouse and a controller, the client freezes for 1.0 to 1.2 seconds. It happens in both directions, on every switch. The MicroProfiler shows one StyleEngine::update inside PreRender taking up the whole freeze. In that update, every instance under every S",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/switching-between-keyboard-and-controller-freezes-the-client-for-about-1-second-while-styleengine-re-matches-every-styled-instance/5029278.rss",
-      "id": "66e1ce2db07f4447a9cd9785"
     }
   ]
 }

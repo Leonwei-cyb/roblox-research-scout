@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "ea4b38c625c1d6c8216ea7658d5eef80755f79f4",
-      "head_subject": "i18n(tr): translate the remaining strings and fix mistakes (#9876)",
+      "head": "58a8d454c6849be9a3a0285b71d8510f49e30274",
+      "head_subject": "GReader API: Delete every tag of a disable-tag request (#9881)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "efbf289785ba5cb8c5fbfd199d41d5cab0948f4a",
-      "head_subject": "chore: Update mods/",
+      "head": "7403d88521ec124142433e7f689de77cc2bc86f1",
+      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.355",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "release_tag": "v2.1.356",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -89,11 +89,11 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "4d241b125f753343f15fe4a75ff3ac58f344ef04",
-      "head_subject": "UI - The watch list's form had lost \"Edit first, then watch\", it has both buttons again (#5057)",
+      "head": "7c95fcff7d14a9fc7b7c70ed0f97b4e441f4a92a",
+      "head_subject": "Bump translations",
       "name": "dgtlmoon/changedetection.io",
-      "release_tag": "0.71.4",
-      "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4",
+      "release_tag": "0.71.5",
+      "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5",
       "url": "https://github.com/dgtlmoon/changedetection.io"
     },
     "fagemx/gstack-game": {
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "0aff5fa1fbc0c9c400c63f88ea6fe44a1e8484d7",
-      "head_subject": "feat: the Activity page, figures, a chart and each watch's share across your watches (#259)",
+      "head": "cf30d2c69bf658a42c369d46eb0558b47768690c",
+      "head_subject": "feat: a self-hosted mode that serves any address, with sign-up and cron for an install (#266)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "587e5b47c83ac2a273595f3040d0cac7b8e4f475",
-      "head_subject": "integration: skip missing CUDA device errors on Windows hosts without NVIDIA GPUs (#20778)",
+      "head": "2b95a20bcbcc7c872174c82fca71490b140d8415",
+      "head_subject": "Fix macOS installer app launch path (#16640)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.25",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",

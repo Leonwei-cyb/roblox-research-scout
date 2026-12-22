@@ -5,52 +5,32 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
-
-- **[How to Connect ChatGPT to Roblox Studio and Build Games with AI - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxLXlieUxPQy1iWDU4OC0xY2R0MWZfVXhZUUpiV2dCVFBFTkZ1eHNXejZyUnJxYlV2Uk1DS2Q0OWdKTENtN0VlRXNzeWRFRTREMXprY05R?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-14
-  - Feed excerpt: How to Connect ChatGPT to Roblox Studio and Build Games with AI YouTube
-- **[Making a Roblox Game From Scratch With Claude AI (Step-by-Step) Tutorial - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXdVE2XzhzYW5Tazk2cUtQMk83a2NTblR6WHBDRFRUQndVWWRSNGZyZ043Mmdka2lTTWxmWDZLZXptaFVzTi1WcXVRb2x5QWQyWGRGZmxn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-14
-  - Feed excerpt: Making a Roblox Game From Scratch With Claude AI (Step-by-Step) Tutorial YouTube
-
-## Roblox Creator / Steal An Egg
-
-- **[Can I Trap The THREE GUARD😱 in STEAL AN EGG 😭#roblox #stealanegg #usa #sayrblx - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE92Ym5ZeWxCazYyTkZaSm5jUTlPUjJMN1JhRlhiSi01QVFZbTZ6b2VZNlhnaVdmR3Eyb3RaM3JYdThSb0tHekF1VS1vS1NLMlRYMWM2WUlB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-18
-  - Feed excerpt: Can I Trap The THREE GUARD😱 in STEAL AN EGG 😭#roblox #stealanegg #usa #sayrblx Instagram
-- **[Chicken Beat ALL Guards...☠️ #roblox #stealanegg #usa #sayrblx - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE90SmxVUUhuVE9LMGZKRHNtWld0c0otTWV6M0NRdmEyaXFFelNlRTB3VVp2bmFoUFdlbDZzcFZnR252Wmw0Tjk3alNkRXZoMmdtRmtiZlNn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-19
-  - Feed excerpt: Chicken Beat ALL Guards...☠️ #roblox #stealanegg #usa #sayrblx Instagram
-- **[OMG! I Got New Krampus Skywhale Egg..! ☠️ #stealanegg #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5NDRacEM3T0Z4Rk4zd00tX29YdUZEWVhHOFhWU3NPeEkwQzZteUF0YXJWQzRUZ3FTU1NFSHJjcmUtQUswRlJENklMYkhhRmlFSTc0Tk93?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-20
-  - Feed excerpt: OMG! I Got New Krampus Skywhale Egg..! ☠️ #stealanegg #roblox Instagram
-
 ## Roblox Updates
 
-- **[GitSync Plugin - Big News for the Missing Link Between GitHub and Roblox Studio](https://devforum.roblox.com/t/gitsync-plugin-big-news-for-the-missing-link-between-github-and-roblox-studio/5043371)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: ( by Roller_Bott ) Enable auto-updates in Studio's "Manage Plugins" window for the best experience! \[ Creator Store Hyperlink \] \[ See on GitHub \] \[ Video Tutorial \] \[ Latest Changes \] \[ Changelog \] Hello again, scripters and script kiddies 
-- **[\[FREE\] New Year 2027 Event & Dino/Planet Egg UI Sample Packs (24 Transparent PNGs + 9-Slice Values)](https://devforum.roblox.com/t/free-new-year-2027-event-dinoplanet-egg-ui-sample-packs-24-transparent-pngs-9-slice-values/5043269)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: Hey everyone — I put together two free UI sample packs for anyone rushing out a New Year 2027 event or a dino/planet egg simulator update this week. Both packs are $0 on Gumroad, include commercial-use permission for unlimited Roblox games,
-- **[Emissive Mask Not Working in Roblox Player](https://devforum.roblox.com/t/emissive-mask-not-working-in-roblox-player/5043297)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: It seems there is a discrepancy between the emissive mask content in Roblox Studio and the Roblox Player. I tried to remake SurfaceAppearance instances and re-add the content with the ID, but it didn’t fix it. The game is published. Both Ro
-- **[AI moderation False-positive "Sexual Content" moderation on unchanged experience icon](https://devforum.roblox.com/t/ai-moderation-false-positive-sexual-content-moderation-on-unchanged-experience-icon/5043240)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: My experience, PHIGHTING: MIDNIGHT (Experience ID: 5796224530, Place ID: 16876860600) was hit with an automated “Sexual Content” moderation action on 12th December 2026 (Violation ID: 3NMcIV8X2vYtVQhbYvN4NnfCJP5) which resulted in a 7 day s
-- **[Game Icon appears to be tv static instead of the game icon](https://devforum.roblox.com/t/game-icon-appears-to-be-tv-static-instead-of-the-game-icon/5043479)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: Hello, I am trying to upload this as my group game’s icon, but it does not work and is showing up as static instead I noticed that this has been a problem in other threads, and so I tried submitting an appeal but I don’t think it was looked
-- **[How would i make a wall hop](https://devforum.roblox.com/t/how-would-i-make-a-wall-hop/5043275)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: so I want to make a system like jjs’ wall running where if you are in the air, pushing up against a wall, and jump again you can do a wall hop, I can’t think of any way to do this other than just checking collision which i feel like would b
-- **[Leaderboard Rank Script Help](https://devforum.roblox.com/t/leaderboard-rank-script-help/5043487)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: Im trying to make a script that gets the player rank even though their not in the top global leaderboard rank example their rank #6677 but it still shows in their UI even their not in top global leaderboard. What I tried: making the global 
-- **[Roblox Support CAPTCHA keeps failing on Brave](https://devforum.roblox.com/t/roblox-support-captcha-keeps-failing-on-brave/5043380)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: Hi, I was trying to contact Roblox Support today, but I kept getting stuck at the “Verify you’re human” step. I tried completing it several times in Brave, even with Brave Shields disabled, but it just kept failing. I then tried the same th
-- **[Star Prime (Stand Model) Feedback](https://devforum.roblox.com/t/star-prime-stand-model-feedback/5043318)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: I’m currently working on a jojo stand game called Viral, the stand name called Star Prime, is a sort of star platinum remodel. I have old model posted before, but now i remodeled. Im curious how well did i improved (Ignore the hair, im just
-- **[Support taxonomy and RequiredPropertyFilters in CatalogSearchParams](https://devforum.roblox.com/t/support-taxonomy-and-requiredpropertyfilters-in-catalogsearchparams/5043363)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: Currently, when using AvatarEditorService:SearchCatalogAsync() , it is impossible to query or get accurate results for some category types Roblox supports. I am requesting further parity with the https://catalog.roblox.com/v2/search/items/d
-- **[Texture bleeds through Decal](https://devforum.roblox.com/t/texture-bleeds-through-decal/5043332)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: before you ask, yes, i’ve already googled this issue and none of the solutions worked for my case! i’m trying to have this little doodle worm guy show up in the ocean of my game, but the ocean’s main water part is transparent, and the worm 
-- **[\[FOR HIRE\] Roblox UI Designer \| Modern & Clean UI](https://devforum.roblox.com/t/for-hire-roblox-ui-designer-modern-clean-ui/5043404)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: \[FOR HIRE\] Roblox UI Designer \| Modern & Clean UI Hey! I’m a Roblox UI designer currently looking for commissions and potential long-term opportunities. I specialize in creating clean, modern UI for Roblox experiences and I’m comfortable wo
-
-## Youtube
-
-- **[you wrapped for them. they wrapped for you. now everyone opens at once. unwrapping day 1 is here.](https://www.youtube.com/shorts/plKMmehSmLU)** · YouTube direct channel: Roblox official YouTube (verified channel ID) · 2026-12-22
+- **[Getting tired of ROBLOX Studio signing me out constantly](https://devforum.roblox.com/t/getting-tired-of-roblox-studio-signing-me-out-constantly/5044036)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: ROBLOX Studio has been constantly signing me out despite me still being completely logged in on the site and everything. It happens everytime I open up studio and it’s really really annoying and starting to trigger me. I can’t keep having t
+- **[MAJOR: Studio memory leak, 22 GB+, crashes PC](https://devforum.roblox.com/t/major-studio-memory-leak-22-gb-crashes-pc/5043988)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: This is insane. I was working on Roblox Studio. I am not afraid to say I was using Claude and I was just laying at work and stuff. When I come back my screen is black so I just restart my PC. I try again and now it says there was a critical
+- **[32x32 textures on materialvariants cause a weird pixelated effect](https://devforum.roblox.com/t/32x32-textures-on-materialvariants-cause-a-weird-pixelated-effect/5043871)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: i am using a materialvariant for a texture in my game. the texture is 32x32 because the game is going for an n64 artstyle but instead of it being blurry it has a weird pixelated look. this happens in studio and ingame file of material: txt.
+- **[Audio assets intermittently failing to load despite experience permissions being granted and confirmed](https://devforum.roblox.com/t/audio-assets-intermittently-failing-to-load-despite-experience-permissions-being-granted-and-confirmed/5043999)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: Some players in My Cat Cafe report hearing no music. Music plays in my Studio tests. The experience and audio assets belong to the same group. I granted the experience access to each track several days ago. When I try adding the experience 
+- **[Client error: "Asset … is not allowed to be forked" for an asset my game never references](https://devforum.roblox.com/t/client-error-asset-%E2%80%A6-is-not-allowed-to-be-forked-for-an-asset-my-game-never-references/5043773)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: this randomly showed up once in my game’s client error reports, with no script or line number attached Asset 111142905496432 is not allowed to be forked. Please contact the owner to share the asset. i looked up the asset and its a mesh owne
+- **[Custom MaterialVariants on Terrain are flat on mobile](https://devforum.roblox.com/t/custom-materialvariants-on-terrain-are-flat-on-mobile/5044051)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: On mobile, terrain that uses a custom MaterialVariant shows only a flat color, with no texture. The same variants show correctly on Parts on the same phone, and Roblox’s default materials show correctly on terrain. Steps: In a new Baseplate
+- **[Does a browser for player-made brick builds count as "Media sharing" (16+)?](https://devforum.roblox.com/t/does-a-browser-for-player-made-brick-builds-count-as-media-sharing-16/5043940)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: Hey, I need a clarification on whether I’m affected by “Media Sharing” in the questionaire. In my game players build with predefined 3D bricks that I made. There is no drawing, no image or audio upload, and no custom meshes. I’d like to let
+- **[Feedback on my GFX](https://devforum.roblox.com/t/feedback-on-my-gfx/5043993)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: Do you think its good? 1 post - 1 participant Read full topic
+- **[My game- One RTC Tower](https://devforum.roblox.com/t/my-game-one-rtc-tower/5043936)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: Is this game good? any lag, broken things, bugs or suggestions? One RTC Tower \| Play on Roblox 1 post - 1 participant Read full topic
+- **[Shoulder Accessory category changed to back](https://devforum.roblox.com/t/shoulder-accessory-category-changed-to-back/5043727)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: My shoulder accessory, double flags, automatically recategorized to “Back Accessory”. I made it to the exact specifications of a shoulder accessory and published it as such. Now the category is changed, back accessories have different propo
+- **[TextService FilterStringAsync - Filtering certain unicode works but will later cause HTTP 500 Internal Error that breaks the API for those characters](https://devforum.roblox.com/t/textservice-filterstringasync-filtering-certain-unicode-works-but-will-later-cause-http-500-internal-error-that-breaks-the-api-for-those-characters/5043841)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: Description FilterStringAsync can throw HTTP 400 and HTTP 500 errors. The bug with HTTP 400 is explained here: FilterStringAsync HTTP post exception for line breaks HTTP 500 errors are caused by a range of other characters. I have a list of
+- **[Trick Race Quiz: Who Really Won? - a voting game where the first finisher is rarely the winner](https://devforum.roblox.com/t/trick-race-quiz-who-really-won-a-voting-game-where-the-first-finisher-is-rarely-the-winner/5043827)** · Roblox Developer Forum latest · 2026-12-22
+  - Feed excerpt: Hey everyone - I just published my first game and I’d love feedback from actual developers, especially on round pacing and readability. The concept: four runners race, but the finish line lies. One runner started 2 seconds late, another lan
 
 ---
 

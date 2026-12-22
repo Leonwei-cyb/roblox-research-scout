@@ -10,9 +10,9 @@ Records processed: 600; unique posts: 597; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 547
+- devforum: 548
 - index-only: 41
-- youtube: 9
+- youtube: 8
 
 ## First-Session And Mobile
 
@@ -60,14 +60,14 @@ Records processed: 600; unique posts: 597; fully reviewed: 0.
 
 ## Tools And Performance
 
-- [\[FREE\] Bloxma - Roblox UI Editor | Design, Prototype & Animate Roblox GUIs](https://devforum.roblox.com/t/free-bloxma-roblox-ui-editor-design-prototype-animate-roblox-guis/5029164) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Each player join leaks about 270 server instances](https://devforum.roblox.com/t/each-player-join-leaks-about-270-server-instances/5033922) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Future's Lighting - one-click high quality lighting presets for Studio](https://devforum.roblox.com/t/futures-lighting-one-click-high-quality-lighting-presets-for-studio/5040293) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one Each player join leaks about 270 server instances test with measurable pass/fail.
+3. Explain WHY it matters and propose one Future's Lighting - one-click high quality lighting presets for Studio test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 

@@ -2,10 +2,10 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [Roblox/creator-docs](https://github.com/Roblox/creator-docs) — update Open Source Docs from Roblox internal teams.
-- **Release:** [anthropics/claude-code](https://github.com/anthropics/claude-code) v2.1.354 → v2.1.355.
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — integration: skip missing CUDA device errors on Windows hosts without NVIDIA GPUs (#20778).
-- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — UI - The watch list's form had lost "Edit first, then watch", it has both buttons again (#5057).
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — i18n(tr): translate the remaining strings and fix mistakes (#9876).
+- **Release:** [anthropics/claude-code](https://github.com/anthropics/claude-code) v2.1.355 → v2.1.356.
+- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — Fix macOS installer app launch path (#16640).
+- **Release:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) 0.71.4 → 0.71.5.
+- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat: a self-hosted mode that serves any address, with sign-up and cron for an install (#266).
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — GReader API: Delete every tag of a disable-tag request (#9881).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
