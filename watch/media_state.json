@@ -1,18 +1,5 @@
 {
   "seen": [
-    "ef7e9a7b2ce6ecee08bf6322",
-    "8e0c129546f3df0edf97cff8",
-    "87e0fae735f6dc80d418c463",
-    "eeb0e8adff02a9218b41aa19",
-    "effd73457d3e02d9aa10e34b",
-    "a8430edeae4258ea18c378f8",
-    "ef702b5d1643ec756c65da4d",
-    "940bc5b55db02531ae44fc0f",
-    "fd582cd602526141952a7055",
-    "597baaae40695600df43274b",
-    "c8dde8748806c80c3c653d5a",
-    "50a29a997dbab3a982705ea1",
-    "9b2f4dc5528ccdbb3cdce51d",
     "dcdc13cb85e38cf11f5bc10e",
     "f19a41250d8b14293c9f7841",
     "c18bc8e99acb63031e754e0a",
@@ -3999,9 +3986,34 @@
     "282f8332fe2582842a723475",
     "871f947c5e98bc0668dcf0ce",
     "c9402837bc24167b33bf6d35",
-    "1c4dab01c6eabb1d41fde00f"
+    "1c4dab01c6eabb1d41fde00f",
+    "4b33e4073d0e78a57ba38f54",
+    "4f7be4efac5b710b1a6e8638",
+    "db08c3c271a423febf498e02",
+    "c93e0566c2689409234ba354",
+    "5b2ad74182d53ef60df44c58",
+    "ea7829cf2d4c85d62cfb937e",
+    "1067b4a0965d6bbd5e83beb9",
+    "becabadb26c28d83e918bacd",
+    "598ceb9c7428a353e77e103e",
+    "e66766331e205d0d6159b287",
+    "fc7d23f43f8e088409ee8c2f",
+    "06c2756094b426ba00601947",
+    "122c98076c80f7646561578f"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Forced ui corners on bubble chat",
+      "url": "https://devforum.roblox.com/t/forced-ui-corners-on-bubble-chat/5045416",
+      "published": "2026-12-23",
+      "excerpt": "I’ve been trying to add custom chat bubbles to my game but every time I have it added weird gaps in the middle, I eventually figured out it was because it applies ui corners to 9 sliced corners as well. I found a dev forum post saying if you added a ui corner with a radius of 0 it would override the",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/forced-ui-corners-on-bubble-chat/5045416.rss",
+      "id": "fc7d23f43f8e088409ee8c2f"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4018,6 +4030,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Run Studio playtests directly on a connected phone or tablet",
+      "url": "https://devforum.roblox.com/t/run-studio-playtests-directly-on-a-connected-phone-or-tablet/5045540",
+      "published": "2026-12-23",
+      "excerpt": "As a Roblox developer, its currently too hard to test changes made in studio on a real phone or tablet. Everytime you want to actually test something on an actual device, you need to publish, then find the game, join the game and test it. Which is lots of extra steps and really not practical for qui",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/run-studio-playtests-directly-on-a-connected-phone-or-tablet/5045540.rss",
+      "id": "ea7829cf2d4c85d62cfb937e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "PBR textures fail to load in-game and TexturePack uploads return HTTP 429",
+      "url": "https://devforum.roblox.com/t/pbr-textures-fail-to-load-in-game-and-texturepack-uploads-return-http-429/5045469",
+      "published": "2026-12-23",
+      "excerpt": "I’m experiencing an issue where PBR textures using SurfaceAppearance and MaterialVariant fail to load correctly. The issue affects multiple models and custom materials, including models placed directly in Workspace in a separate test place. Roblox Studio reports the following errors: Failed to load ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/pbr-textures-fail-to-load-in-game-and-texturepack-uploads-return-http-429/5045469.rss",
+      "id": "e66766331e205d0d6159b287"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How accurate is the new Datastore Manager?",
       "url": "https://devforum.roblox.com/t/how-accurate-is-the-new-datastore-manager/5044739",
       "published": "2026-12-23",
@@ -4025,6 +4061,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/how-accurate-is-the-new-datastore-manager/5044739.rss",
       "id": "ddf18d8e94f732a4fcd2e5e9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Yueliang lua code compiling now timeouts on some devices when compiling major scripts",
+      "url": "https://devforum.roblox.com/t/yueliang-lua-code-compiling-now-timeouts-on-some-devices-when-compiling-major-scripts/5045610",
+      "published": "2026-12-23",
+      "excerpt": "Hello! I have a 2016 simulation game where users can make and code their own games with a filtering complaint script editor. It has a virtual sandbox to emulate 2016 engine and uses yueliang to compile the user’s lua scripts and roblox corescripts from that era into bytecode. This used to work fine ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/yueliang-lua-code-compiling-now-timeouts-on-some-devices-when-compiling-major-scripts/5045610.rss",
+      "id": "db08c3c271a423febf498e02"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4054,6 +4102,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "[TNLØ] How to make AI write based code",
+      "url": "https://devforum.roblox.com/t/tnl%C3%B8-how-to-make-ai-write-based-code/5045592",
+      "published": "2026-12-23",
+      "excerpt": "[TNLØ] How to make AI write based code I got tired of repeating the same Luau coding instructions to AI: use procedural code, keep state in typed arrays, stop wrapping small expressions in helper functions, and move fixed work into the build step. So I put those instructions into TNLØ — The New Luau",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/tnl%C3%B8-how-to-make-ai-write-based-code/5045592.rss",
+      "id": "c93e0566c2689409234ba354"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "How to optimize mesh bullet wound",
       "url": "https://devforum.roblox.com/t/how-to-optimize-mesh-bullet-wound/5044629",
       "published": "2026-12-23",
@@ -4073,6 +4133,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/asciieditableimage-ascii-text-in-editable-images/5044408.rss",
       "id": "c35e92f51131c60bcf77f479"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "GPU core acess for scripts",
+      "url": "https://devforum.roblox.com/t/gpu-core-acess-for-scripts/5045489",
+      "published": "2026-12-23",
+      "excerpt": "Right now, laua only lets you do scripts for the CPU cores, this can be very inefficiant for someone who wants to make real time shaders. We should have the ability to use scripts to access streaming processors for gpus, and cuda cores, tensor cores and raytracing cores for nvidia gpus. There will b",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/gpu-core-acess-for-scripts/5045489.rss",
+      "id": "becabadb26c28d83e918bacd"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4198,6 +4270,42 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Roblox 'Get Subscription' endpoint only works for your own account",
+      "url": "https://devforum.roblox.com/t/roblox-get-subscription-endpoint-only-works-for-your-own-account/5045560",
+      "published": "2026-12-23",
+      "excerpt": "Roblox ‘Get Subscription’ endpoint only works for your own account, even if you have the universe:write scope setup. I can only pull subscription data for my own account (531761235). I’ve tested with multiple people and multiple subscriptions across the same universe and API key. Everyone besides mi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-get-subscription-endpoint-only-works-for-your-own-account/5045560.rss",
+      "id": "5b2ad74182d53ef60df44c58"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Does using AI only to pick prewritten NPC replies count as \"AI Interaction\"?",
+      "url": "https://devforum.roblox.com/t/does-using-ai-only-to-pick-prewritten-npc-replies-count-as-ai-interaction/5045485",
+      "published": "2026-12-23",
+      "excerpt": "I am a developer of a game where there is a feature where users can interact with an NPC and submit feedback/bug reports/etc. however since implementing this, there has been multiple feedbacks submitted that contain concerning messages. Whilst there is nothing I can do to help these users (directly)",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/does-using-ai-only-to-pick-prewritten-npc-replies-count-as-ai-interaction/5045485.rss",
+      "id": "598ceb9c7428a353e77e103e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Can't Make Any Experiences Public",
+      "url": "https://devforum.roblox.com/t/cant-make-any-experiences-public/5045665",
+      "published": "2026-12-23",
+      "excerpt": "On my account I can’t make any of my experiences public. It shows that I am in good standing and have publishing privileges. I get a timeout error, or an error that says try again later. This started earlier today after I transfered an experience, and I haven’t been able to make any experience publi",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/cant-make-any-experiences-public/5045665.rss",
+      "id": "4f7be4efac5b710b1a6e8638"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Looking for feedback on the combat in my anime RPG (very early build)",
       "url": "https://devforum.roblox.com/t/looking-for-feedback-on-the-combat-in-my-anime-rpg-very-early-build/5045209",
       "published": "2026-12-23",
@@ -4205,6 +4313,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-the-combat-in-my-anime-rpg-very-early-build/5045209.rss",
       "id": "4ebb6ffee87d2e2e88a37184"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Allow all constantly visible CoreGui to be modifiable",
+      "url": "https://devforum.roblox.com/t/allow-all-constantly-visible-coregui-to-be-modifiable/5045668",
+      "published": "2026-12-23",
+      "excerpt": "Allow all constantly visible CoreGui to be modifiable Currently, developers cannot fully integrate Roblox’s CoreGui into their experience’s visual design. As a developer, I would like to be able to modify all constantly visible CoreGui elements, excluding purchase prompts, system messages and other ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/allow-all-constantly-visible-coregui-to-be-modifiable/5045668.rss",
+      "id": "4b33e4073d0e78a57ba38f54"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4291,6 +4411,30 @@
       "id": "136dcae7378f665835df990c"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How to Make Roblox Creature Models With AI (Free Skill) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VTlIxUVBrVUdvblQ0TVlOSXVCYms5Y1JSU2RnWWY0Rjk4dE5xalVtQTNLd0NmcWRXNmVPaXVGTTRQRHRrOHFpZVBFZmNDRFdYM3FSaDNn?oc=5",
+      "published": "2026-12-23",
+      "excerpt": "How to Make Roblox Creature Models With AI (Free Skill) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "122c98076c80f7646561578f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Bluetooth sound not supported on Roblox mobile (Android)",
+      "url": "https://devforum.roblox.com/t/bluetooth-sound-not-supported-on-roblox-mobile-android/5045511",
+      "published": "2026-12-23",
+      "excerpt": "Hello it’s been a few days that I cannot play Roblox games on my Android phone (Nothing Phone 2A) with my headphone on bluetooth (Nothing Headphone 1) and Roblox is the only app where I have this issue… In Roblox Settings, it doesn’t even detect my headphone device. If I try to raise the volume up, ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/bluetooth-sound-not-supported-on-roblox-mobile-android/5045511.rss",
+      "id": "1067b4a0965d6bbd5e83beb9"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -4325,6 +4469,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/experience-stuck-in-final-review-in-progress-locked-to-ages-16-past-48-hours-after-paid-expedited-review/5044769.rss",
       "id": "089e164cc82fd0733492a50b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "What's up with the ad impressions?",
+      "url": "https://devforum.roblox.com/t/whats-up-with-the-ad-impressions/5045395",
+      "published": "2026-12-23",
+      "excerpt": "I started some ad campaigns on a new game of mine, was testing out thumbnails. CTR improved from <1% to 8% in the latest campaign, but the impressions are decreasing?? I got 166k impressions from 24 ad credits in the first campaign, and only got 19k impressions in the previous one. How can the impre",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/whats-up-with-the-ad-impressions/5045395.rss",
+      "id": "06c2756094b426ba00601947"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11037,162 +11193,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/eternally-stuck-on-connecting-to-server/5029848.rss",
       "id": "3fa17d99f99931affd77df66"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Open-source Bézier curve",
-      "url": "https://devforum.roblox.com/t/open-source-b%C3%A9zier-curve/5030362",
-      "published": "2026-12-13",
-      "excerpt": "Hello, I’d like to present a Bézier curve package that I’ve been working on for some time. The main difference with this package is that it focuses on animations, from 3D to 2D. When I started with this package, it was just a module for calculations, and since my game had several scattered connectio",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/open-source-b%C3%A9zier-curve/5030362.rss",
-      "id": "36b9e62d1d58a958820f8e76"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Request for Assistance Regarding an Unresolved Roblox Account Moderation",
-      "url": "https://devforum.roblox.com/t/request-for-assistance-regarding-an-unresolved-roblox-account-moderation/5029830",
-      "published": "2026-12-13",
-      "excerpt": "On September 17, 2026, at 2:20 PM, both my main account and alternate account were permanently terminated for Terrorism/Extremism violations related to an item description. I will provide the item names and descriptions for review. After submitting evidence and providing the information Roblox reque",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/request-for-assistance-regarding-an-unresolved-roblox-account-moderation/5029830.rss",
-      "id": "275a7e2328e9dddc9e599342"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Content.fromObject() does not work with SpecialMeshes",
-      "url": "https://devforum.roblox.com/t/contentfromobject-does-not-work-with-specialmeshes/5030480",
-      "published": "2026-12-13",
-      "excerpt": "In an attempt to load an EditableMesh into a SpecialMesh to bypass the 2048 size limit, I found out that you cannot do that. Content.fromObject(EditableMesh) blatantly fails, reducing the part to render as a cube. The properties panel DOES show that an EditableMesh is set as the “MeshContent”, howev",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/contentfromobject-does-not-work-with-specialmeshes/5030480.rss",
-      "id": "25cdf73f256204501e614c11"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Request for Guidance Regarding Remaining Account and Group Moderation Actions",
-      "url": "https://devforum.roblox.com/t/request-for-guidance-regarding-remaining-account-and-group-moderation-actions/5029680",
-      "published": "2026-12-13",
-      "excerpt": "Hello Roblox Staff and Moderators, I am requesting assistance regarding several moderation actions that affected my Roblox accounts and groups. My main account was initially banned but was later successfully restored. Some of my groups were also restored, but my alternate account and another group r",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/request-for-guidance-regarding-remaining-account-and-group-moderation-actions/5029680.rss",
-      "id": "25a0969770a379deb450fc79"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Opus uploaded an image and I can't delete it",
-      "url": "https://devforum.roblox.com/t/opus-uploaded-an-image-and-i-cant-delete-it/5030720",
-      "published": "2026-12-13",
-      "excerpt": "Hi y’all, I have a slight problem, I had opus work on some UI, and it needed to upload a bone model image, sadly that bone image, looks very Sus, and I can’t delete it, what should I do to protect my account from a ban. 8 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/opus-uploaded-an-image-and-i-cant-delete-it/5030720.rss",
-      "id": "24258009b76d93a3e4b7a242"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "How To ACTUALLY make GOOD Roblox Games With AI (Full Workflow and free tool) - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YMUFIUXBhQVJDR010Rm41enQ3ZnJRcGoxaURzbUFxLXFsN3E1c1phV0ZISW1LVnNRVGprR2ItTTVtWWpXazE5UmpuNmcyb1JUSkJ2U2VR?oc=5",
-      "published": "2026-12-13",
-      "excerpt": "How To ACTUALLY make GOOD Roblox Games With AI (Full Workflow and free tool) YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "20ab67a2841186403419f103"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Kids & Select final review stuck past 48 hours, all requirements complete",
-      "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-past-48-hours-all-requirements-complete/5030844",
-      "published": "2026-12-13",
-      "excerpt": "My game Alien Ragdoll Playground has shown “Final review in progress. This can take up to 48 hours” for longer than 48 hours. Every requirement on Manage Audience is complete, with 278 highly engaged players as of Dec 13, but it’s still limited to 16+. Support only sent me information about the publ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/kids-select-final-review-stuck-past-48-hours-all-requirements-complete/5030844.rss",
-      "id": "1ffbbf588b454e4ef3ad50dc"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[ImprovedPhysicsReplication] NPC with no server Humanoid desyncs to world origin on unanchored platforms (live servers only)",
-      "url": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011",
-      "published": "2026-12-13",
-      "excerpt": "With ImprovedPhysicsReplication on (Enabled or Default), a player-owned NPC whose model has no Humanoid on the server replicates the wrong position while it stands on an unanchored assembly. The owning client has a Humanoid in the model (created locally). The server receives the NPC’s position relat",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011.rss",
-      "id": "1d927b2f9c10e5fe581e4aae"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Water Terrain not Rendering",
-      "url": "https://devforum.roblox.com/t/water-terrain-not-rendering/5030802",
-      "published": "2026-12-13",
-      "excerpt": "How would I achieve an effect with a lot of water that goes really far away, I know it has some water on the far ends but they only render when I get clos enough 4 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/water-terrain-not-rendering/5030802.rss",
-      "id": "1b0a31494ee5b42938e3a29a"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Grandfathered games with \"Roblox\" in the title are being DMCA'd by Roblox",
-      "url": "https://devforum.roblox.com/t/grandfathered-games-with-roblox-in-the-title-are-being-dmcad-by-roblox/5030360",
-      "published": "2026-12-13",
-      "excerpt": "Repro Steps: Have a legacy game (<2022) with “Roblox” in the title Get DMCA’d by Roblox Attempt to appeal, appeal is rejected This appears to be some form of uninformed copyright review and/or automated purge that mistakenly is affecting grandfathered games. If there is a different reason for the IP",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/grandfathered-games-with-roblox-in-the-title-are-being-dmcad-by-roblox/5030360.rss",
-      "id": "0efe0673958a491a8a8dd59f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Anyway to optimize lot of parts?",
-      "url": "https://devforum.roblox.com/t/anyway-to-optimize-lot-of-parts/5030426",
-      "published": "2026-12-13",
-      "excerpt": "Hello, i want to create a game like playrooms , i’d like to know how I could create a lot of part (balls) without losing many fps (they shouldn’t be anchored), i did some script but it was pretty bad If anyone have a ressource or idea it would be cool! 3 posts - 3 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/anyway-to-optimize-lot-of-parts/5030426.rss",
-      "id": "0ad9634b3f73998d28515c20"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "ANTI-VIRUS model taken down because of \"Misusing Roblox Systems\"",
-      "url": "https://devforum.roblox.com/t/anti-virus-model-taken-down-because-of-misusing-roblox-systems/5030769",
-      "published": "2026-12-13",
-      "excerpt": "Hello, few days ago I published a model in BETA inspired by Adonis Admin, which served as anti-virus for developers who relied on free models. ( Contagion Detector - ANTI VIRUS ) Yesterday Roblox took it down for “Misusing Roblox Systems”, but what doesn’t make sense is that this only happened after",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/anti-virus-model-taken-down-because-of-misusing-roblox-systems/5030769.rss",
-      "id": "078aa6dd2a0164de8294dfc3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feedback on \"VerifiedLevel\"",
-      "url": "https://devforum.roblox.com/t/feedback-on-verifiedlevel/5030957",
-      "published": "2026-12-13",
-      "excerpt": "If I were to implement this, I would have no idea what to tell the player as to why they cannot use a certain feature in my game. The page is missing what the verification levels mean, being vague with “low” and “high”. Affected URL: VerifiedLevel | Documentation - Roblox Creator Hub 1 post - 1 part",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-on-verifiedlevel/5030957.rss",
-      "id": "06b7ebfc70322a77c40bad0f"
     }
   ]
 }

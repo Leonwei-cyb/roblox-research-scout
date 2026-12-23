@@ -855,18 +855,31 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5030011:1",
-      "url": "https://devforum.roblox.com/t/improvedphysicsreplication-npc-with-no-server-humanoid-desyncs-to-world-origin-on-unanchored-platforms-live-servers-only/5030011",
-      "title": "[ImprovedPhysicsReplication] NPC with no server Humanoid desyncs to world origin on unanchored platforms (live servers only)",
+      "key": "devforum:5045511:1",
+      "url": "https://devforum.roblox.com/t/bluetooth-sound-not-supported-on-roblox-mobile-android/5045511",
+      "title": "Bluetooth sound not supported on Roblox mobile (Android)",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
+      "published": "2026-12-23",
       "kind": "devforum",
       "signals": [
-        "world and visual design",
-        "player feedback and marketing",
+        "first-session and mobile",
+        "animation and audio"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5045540:1",
+      "url": "https://devforum.roblox.com/t/run-studio-playtests-directly-on-a-connected-phone-or-tablet/5045540",
+      "title": "Run Studio playtests directly on a connected phone or tablet",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
         "tools and performance"
       ],
-      "score": 7,
+      "score": 8,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1799,32 +1812,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5030769:1",
-      "url": "https://devforum.roblox.com/t/anti-virus-model-taken-down-because-of-misusing-roblox-systems/5030769",
-      "title": "ANTI-VIRUS model taken down because of \"Misusing Roblox Systems\"",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5030802:1",
-      "url": "https://devforum.roblox.com/t/water-terrain-not-rendering/5030802",
-      "title": "Water Terrain not Rendering",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5030804:1",
       "url": "https://devforum.roblox.com/t/ill-draw-your-avataroc-for-free-building-my-portfolio/5030804",
       "title": "I'll draw your avatar/OC for FREE! (Building my portfolio)",
@@ -1833,19 +1820,6 @@
       "kind": "devforum",
       "signals": [
         "building and purchases"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5030844:1",
-      "url": "https://devforum.roblox.com/t/kids-select-final-review-stuck-past-48-hours-all-requirements-complete/5030844",
-      "title": "Kids & Select final review stuck past 48 hours, all requirements complete",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -1869,19 +1843,6 @@
       "key": "devforum:5030935:1",
       "url": "https://devforum.roblox.com/t/paypal-debit-card-doesnt-work-as-a-payment-method-for-ads/5030935",
       "title": "PayPal debit card doesn't work as a payment method for ads",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5030957:1",
-      "url": "https://devforum.roblox.com/t/feedback-on-verifiedlevel/5030957",
-      "title": "Feedback on \"VerifiedLevel\"",
       "source": "roblox-devforum-latest",
       "published": "2026-12-13",
       "kind": "devforum",
@@ -3523,6 +3484,58 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5045395:1",
+      "url": "https://devforum.roblox.com/t/whats-up-with-the-ad-impressions/5045395",
+      "title": "What's up with the ad impressions?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5045416:1",
+      "url": "https://devforum.roblox.com/t/forced-ui-corners-on-bubble-chat/5045416",
+      "title": "Forced ui corners on bubble chat",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5045489:1",
+      "url": "https://devforum.roblox.com/t/gpu-core-acess-for-scripts/5045489",
+      "title": "GPU core acess for scripts",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5045610:1",
+      "url": "https://devforum.roblox.com/t/yueliang-lua-code-compiling-now-timeouts-on-some-devices-when-compiling-major-scripts/5045610",
+      "title": "Yueliang lua code compiling now timeouts on some devices when compiling major scripts",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5030263:1",
       "url": "https://devforum.roblox.com/t/how-to-structure-a-low-latency-zone-based-combatpunching-bag-system/5030263",
       "title": "How to structure a low-latency zone-based combat/punching bag system?",
@@ -3532,34 +3545,6 @@
       "signals": [
         "building and purchases",
         "player feedback and marketing"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5030362:1",
-      "url": "https://devforum.roblox.com/t/open-source-b%C3%A9zier-curve/5030362",
-      "title": "Open-source Bézier curve",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio",
-        "world and visual design"
-      ],
-      "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5030720:1",
-      "url": "https://devforum.roblox.com/t/opus-uploaded-an-image-and-i-cant-delete-it/5030720",
-      "title": "Opus uploaded an image and I can't delete it",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "world and visual design"
       ],
       "score": 4,
       "evidence": "UNVIEWED_METADATA"
@@ -3901,6 +3886,34 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5045469:1",
+      "url": "https://devforum.roblox.com/t/pbr-textures-fail-to-load-in-game-and-texturepack-uploads-return-http-429/5045469",
+      "title": "PBR textures fail to load in-game and TexturePack uploads return HTTP 429",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5045592:1",
+      "url": "https://devforum.roblox.com/t/tnl%C3%B8-how-to-make-ai-write-based-code/5045592",
+      "title": "[TNLØ] How to make AI write based code",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:2eNtHHo7Lmg",
       "url": "https://www.youtube.com/shorts/2eNtHHo7Lmg",
       "title": "bring an umbrella. or don't. Giftsplosion starts Dec 17.",
@@ -4004,19 +4017,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5029830:1",
-      "url": "https://devforum.roblox.com/t/request-for-assistance-regarding-an-unresolved-roblox-account-moderation/5029830",
-      "title": "Request for Assistance Regarding an Unresolved Roblox Account Moderation",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5030139:1",
       "url": "https://devforum.roblox.com/t/atmosphere-object-causes-sun-texture-from-sky-to-be-blown-out/5030139",
       "title": "Atmosphere object causes sun texture from Sky to be blown out",
@@ -4025,32 +4025,6 @@
       "kind": "devforum",
       "signals": [
         "world and visual design"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5030360:1",
-      "url": "https://devforum.roblox.com/t/grandfathered-games-with-roblox-in-the-title-are-being-dmcad-by-roblox/5030360",
-      "title": "Grandfathered games with \"Roblox\" in the title are being DMCA'd by Roblox",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5030426:1",
-      "url": "https://devforum.roblox.com/t/anyway-to-optimize-lot-of-parts/5030426",
-      "title": "Anyway to optimize lot of parts?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -5226,20 +5200,35 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5029658:1",
-      "url": "https://devforum.roblox.com/t/new-flag-editor-and-more-react-components-suffer-from-this-search-bar-bug/5029658",
-      "title": "New Flag Editor and more React Components suffer from this search bar bug",
+      "key": "devforum:5045485:1",
+      "url": "https://devforum.roblox.com/t/does-using-ai-only-to-pick-prewritten-npc-replies-count-as-ai-interaction/5045485",
+      "title": "Does using AI only to pick prewritten NPC replies count as \"AI Interaction\"?",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
+      "published": "2026-12-23",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5029680:1",
-      "url": "https://devforum.roblox.com/t/request-for-guidance-regarding-remaining-account-and-group-moderation-actions/5029680",
-      "title": "Request for Guidance Regarding Remaining Account and Group Moderation Actions",
+      "key": "devforum:5045668:1",
+      "url": "https://devforum.roblox.com/t/allow-all-constantly-visible-coregui-to-be-modifiable/5045668",
+      "title": "Allow all constantly visible CoreGui to be modifiable",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5029658:1",
+      "url": "https://devforum.roblox.com/t/new-flag-editor-and-more-react-components-suffer-from-this-search-bar-bug/5029658",
+      "title": "New Flag Editor and more React Components suffer from this search bar bug",
       "source": "roblox-devforum-latest",
       "published": "2026-12-13",
       "kind": "devforum",
@@ -5295,17 +5284,6 @@
       "key": "devforum:5030444:1",
       "url": "https://devforum.roblox.com/t/i-turned-a-frutiger-aero-wallpaper-into-a-playable-roblox-experience-using-gpt-63-astra/5030444",
       "title": "I turned a Frutiger Aero wallpaper into a playable Roblox experience using GPT-6.3 Astra",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-13",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5030480:1",
-      "url": "https://devforum.roblox.com/t/contentfromobject-does-not-work-with-specialmeshes/5030480",
-      "title": "Content.fromObject() does not work with SpecialMeshes",
       "source": "roblox-devforum-latest",
       "published": "2026-12-13",
       "kind": "devforum",
@@ -7107,6 +7085,28 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5045560:1",
+      "url": "https://devforum.roblox.com/t/roblox-get-subscription-endpoint-only-works-for-your-own-account/5045560",
+      "title": "Roblox 'Get Subscription' endpoint only works for your own account",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5045665:1",
+      "url": "https://devforum.roblox.com/t/cant-make-any-experiences-public/5045665",
+      "title": "Can't Make Any Experiences Public",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0?oc=5",
       "title": "AKSMWORLD - X",
@@ -7224,17 +7224,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE1YMUFIUXBhQVJDR010Rm41enQ3ZnJRcGoxaURzbUFxLXFsN3E1c1phV0ZISW1LVnNRVGprR2ItTTVtWWpXazE5UmpuNmcyb1JUSkJ2U2VR",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YMUFIUXBhQVJDR010Rm41enQ3ZnJRcGoxaURzbUFxLXFsN3E1c1phV0ZISW1LVnNRVGprR2ItTTVtWWpXazE5UmpuNmcyb1JUSkJ2U2VR?oc=5",
-      "title": "How To ACTUALLY make GOOD Roblox Games With AI (Full Workflow and free tool) - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-12-13",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE1fZHdWbUhyRGlEd2NwcWtjb2JfcXFSQ0Zia3M1WmtNZ0JJQWZfT01XSGNSUHBlY0EwVlh2SU9haFNsTDdvWjFMbGIwbEUwa1N6V2JLYU1B",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fZHdWbUhyRGlEd2NwcWtjb2JfcXFSQ0Zia3M1WmtNZ0JJQWZfT01XSGNSUHBlY0EwVlh2SU9haFNsTDdvWjFMbGIwbEUwa1N6V2JLYU1B?oc=5",
       "title": "I added New Divine into Steal An egg #roblox #stealanegg - Instagram",
@@ -7268,6 +7257,19 @@
       "published": "2026-12-15",
       "kind": "index-only",
       "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5VTlIxUVBrVUdvblQ0TVlOSXVCYms5Y1JSU2RnWWY0Rjk4dE5xalVtQTNLd0NmcWRXNmVPaXVGTTRQRHRrOHFpZVBFZmNDRFdYM3FSaDNn",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VTlIxUVBrVUdvblQ0TVlOSXVCYms5Y1JSU2RnWWY0Rjk4dE5xalVtQTNLd0NmcWRXNmVPaXVGTTRQRHRrOHFpZVBFZmNDRFdYM3FSaDNn?oc=5",
+      "title": "How to Make Roblox Creature Models With AI (Free Skill) - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-12-23",
+      "kind": "index-only",
+      "signals": [
+        "world and visual design"
+      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

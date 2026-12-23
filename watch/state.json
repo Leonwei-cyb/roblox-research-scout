@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "aaf796eb98ab98c05890a319648be42e126f7b30",
-      "head_subject": "Changelog and credits",
+      "head": "0c69c77a08f841ec2315f925615a93bcf17c5d4c",
+      "head_subject": "Fix unread-by-date statistics links showing empty results (#9923)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "9d136da282ab07695974350f2b19990fb94248ba",
-      "head_subject": "Scheduler - A schedule that runs past midnight stopped at midnight, it now continues until its duration is over (#5080)",
+      "head": "acc653240b08f05532b7aad8fb610e36f0ec3e47",
+      "head_subject": "Watch list - The error of a 403 ended in a stray apostrophe after the proxies link, it ends at the link now (#5083)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.5",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5",
@@ -121,8 +121,8 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "b006821525cae4de0a3c872944e2ebba683b54a7",
-      "head_subject": "feat: a self-hosted install: one command, published images, open at the machine's address (#267)",
+      "head": "1b8e19894d93628a5273ce1814b6cbb10d4be738",
+      "head_subject": "refactor: magpie-admin's commands live in lib/ by topic, and files.txt lists an install's files (#269)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
