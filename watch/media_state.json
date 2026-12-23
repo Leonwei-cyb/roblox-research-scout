@@ -1,18 +1,5 @@
 {
   "seen": [
-    "0728eeffacd59f04083c8437",
-    "ba1ad99c63ef4fb8e446819d",
-    "d30b423bb9eef34feb878865",
-    "7cbdefdb2c97994b02eb4208",
-    "231f97bc4b5e5372e7c804b0",
-    "9c08a5591d7bc19e5fa2d83b",
-    "86777062ffa09f7784b010f2",
-    "89d3f811c2252327b0d55c45",
-    "f7d7204043ed6a76a543671f",
-    "14cfb5703b8b4337246bb94e",
-    "d4e9dd4052baec20942ee3f1",
-    "40ec56f25604c2b3dfe3995f",
-    "3940409c3176c9a8f727e026",
     "04f426fce9483f6fafba96da",
     "07c75df69d959220bb0919a9",
     "d60efa426ae23571d55a889b",
@@ -3999,9 +3986,58 @@
     "6843b36a77dafbc04153147a",
     "15f52341b136bf067f3be072",
     "e3a457f5f6ec0546256ee561",
-    "282dc24b89d7d15a45c7f22c"
+    "282dc24b89d7d15a45c7f22c",
+    "83fc74b1a5a56042275255fa",
+    "c35e92f51131c60bcf77f479",
+    "412d31162755f18063c650bf",
+    "014c20496dc5df19cea43964",
+    "7f5d1bb0bc3b72a6d4ce12e2",
+    "109529ba0a736298ae31ea8a",
+    "6b4a3f076e3dfe85de08cd6c",
+    "0e8b01a1e1d1eacfd9f04802",
+    "a4d5bf2c3c9d57848217674a",
+    "8334277a18228c0c9bd48b29",
+    "a6b7ca9fa894631344c9029b",
+    "6e2521279415ff285f825ef6",
+    "293928a529fbda7be5d42046"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "ASCIIEditableImage - ASCII Text in Editable Images",
+      "url": "https://devforum.roblox.com/t/asciieditableimage-ascii-text-in-editable-images/5044408",
+      "published": "2026-12-23",
+      "excerpt": "ASCIIEditableImage - ASCII Text in Editable Images I wanted Class-D uniforms in my game to have unique numbers, such as Class-D #9341 , drawn directly onto their textures. The idea was simple: take the clothing texture, draw the player’s number onto it, and use the resulting image. I couldn’t find a",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/asciieditableimage-ascii-text-in-editable-images/5044408.rss",
+      "id": "c35e92f51131c60bcf77f479"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "NPC Separation with SimplePath",
+      "url": "https://devforum.roblox.com/t/npc-separation-with-simplepath/5044414",
+      "published": "2026-12-23",
+      "excerpt": "SimplePath is such a great module, but it lacks seperation so I tried making my own using an old boid script from a tutorial, however it’s not working, idk if it’s the MoveTo being ineffective next to whatever SimplePath may be using. here is my failed attempt lol local RunService = game:GetService(",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/npc-separation-with-simplepath/5044414.rss",
+      "id": "83fc74b1a5a56042275255fa"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How do I make a roll mechanic like JJS",
+      "url": "https://devforum.roblox.com/t/how-do-i-make-a-roll-mechanic-like-jjs/5044397",
+      "published": "2026-12-23",
+      "excerpt": "im trying to make a system like jjs where if you press space RIGHT before landing then you roll, but for some reason its just really broken and works weirdly example videos of what i want it to look like and what mine is doing JJS: mine?? this is also the code i made for it (i basically used a fall ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-do-i-make-a-roll-mechanic-like-jjs/5044397.rss",
+      "id": "412d31162755f18063c650bf"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4138,6 +4174,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Unable to move character after joining game for the first time until respawn",
+      "url": "https://devforum.roblox.com/t/unable-to-move-character-after-joining-game-for-the-first-time-until-respawn/5044259",
+      "published": "2026-12-22",
+      "excerpt": "The issue: I noticed across a few games, sometimes I won’t be able to move my character when I first load in ever since the last update. I am able to move my camera and interact with UI. This issue fixes once I reset my character. There’s no errors in the console or videos I could possibly provide, ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unable-to-move-character-after-joining-game-for-the-first-time-until-respawn/5044259.rss",
+      "id": "a6b7ca9fa894631344c9029b"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Getting tired of ROBLOX Studio signing me out constantly",
       "url": "https://devforum.roblox.com/t/getting-tired-of-roblox-studio-signing-me-out-constantly/5044036",
       "published": "2026-12-22",
@@ -4157,6 +4205,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/for-hire-roblox-ui-designer-modern-clean-ui/5043404.rss",
       "id": "a557b43de5675a95f5f1119f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Looking for feedback on my pet mining game",
+      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-pet-mining-game/5044286",
+      "published": "2026-12-22",
+      "excerpt": "Hi, I am looking for feedback on my game called ‘Pet Mining Legends’. I’m mainly looking for feedback on the first +/- 10 minutes of the game as I have not yet unlocked under 16. In the game you have your own mine, a big mine where players dig together, many worlds, and of course, pets that mine wit",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/looking-for-feedback-on-my-pet-mining-game/5044286.rss",
+      "id": "a4d5bf2c3c9d57848217674a"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4219,6 +4279,30 @@
       "id": "86e5b2b578470ca28e0f3f43"
     },
     {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Group privacy setting for owner",
+      "url": "https://devforum.roblox.com/t/group-privacy-setting-for-owner/5044266",
+      "published": "2026-12-22",
+      "excerpt": "As a creator on Roblox, it is currently hard to avoid harassment, there are many such cases where people will get targeted and it will effect their day to day life due to the large amount of harassment they receive which feels really easy to avoid by adding this feature. I believe adding a toggle fe",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/group-privacy-setting-for-owner/5044266.rss",
+      "id": "8334277a18228c0c9bd48b29"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "I need some feedback about my MainMenu",
+      "url": "https://devforum.roblox.com/t/i-need-some-feedback-about-my-mainmenu/5044350",
+      "published": "2026-12-22",
+      "excerpt": "I’m currently working on a MainMenu Ui and need some feedback about it (The Ui and Backround) ( The stuff in the backround and the Ui isn’t finsished yet ) Main Menu Showcase 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/i-need-some-feedback-about-my-mainmenu/5044350.rss",
+      "id": "7f5d1bb0bc3b72a6d4ce12e2"
+    },
+    {
       "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
       "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
       "category": "youtube",
@@ -4264,6 +4348,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/texture-bleeds-through-decal/5043332.rss",
       "id": "70b1a1de22cfcde8b3029d22"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Tipalti Issue / No response since 24 days",
+      "url": "https://devforum.roblox.com/t/tipalti-issue-no-response-since-24-days/5044245",
+      "published": "2026-12-22",
+      "excerpt": "Hello everyone, I’m posting here because I’ve been unable to get a response from Roblox Support regarding an ongoing DevEx / Tipalti issue. Here’s a summary of my situation: 1. Account verification (November 1) I contacted Roblox Support to request verification of my Tipalti information, as I had ch",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/tipalti-issue-no-response-since-24-days/5044245.rss",
+      "id": "6e2521279415ff285f825ef6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "AI moderation False-positive “Hate Speech” moderation on my game, Restricted and cannot appeal",
+      "url": "https://devforum.roblox.com/t/ai-moderation-false-positive-%E2%80%9Chate-speech%E2%80%9D-moderation-on-my-game-restricted-and-cannot-appeal/5044305",
+      "published": "2026-12-22",
+      "excerpt": "Hello, I am very distressed as my game, which has been a passion project of mine for years, has been restricted and made unplayable out of nowhere, its accused of promoting hate speech and abusing roblox systems. My game is not guilty of this. Ive worked on this game for years and have never receive",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ai-moderation-false-positive-%E2%80%9Chate-speech%E2%80%9D-moderation-on-my-game-restricted-and-cannot-appeal/5044305.rss",
+      "id": "6b4a3f076e3dfe85de08cd6c"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4384,6 +4492,42 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/support-taxonomy-and-requiredpropertyfilters-in-catalogsearchparams/5043363.rss",
       "id": "14a3245d8dda9a96eb6f21c4"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Winter Holdings GFX logo!",
+      "url": "https://devforum.roblox.com/t/winter-holdings-gfx-logo/5044312",
+      "published": "2026-12-22",
+      "excerpt": "Hey there! Recently made this for one of my cafes, I own and I’d love to hear your feedback & what I can improve or do something more Please do not copy or reuse it, or use it, in any way, will result into a takedown request. 2 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/winter-holdings-gfx-logo/5044312.rss",
+      "id": "109529ba0a736298ae31ea8a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Unable to update community description\" error when including a DevForum link / \"Public Handbook\" (works on another group)",
+      "url": "https://devforum.roblox.com/t/unable-to-update-community-description-error-when-including-a-devforum-link-public-handbook-works-on-another-group/5044301",
+      "published": "2026-12-22",
+      "excerpt": "When trying to update the description for my community (“Winter Holdings”), saving fails with the red error banner “Unable to update community description” . The issue appears to be triggered by the line containing “Public Handbook” and the Roblox DevForum link ( https://devforum.roblox.com/t/winter",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/unable-to-update-community-description-error-when-including-a-devforum-link-public-handbook-works-on-another-group/5044301.rss",
+      "id": "0e8b01a1e1d1eacfd9f04802"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Who can build me a Map",
+      "url": "https://devforum.roblox.com/t/who-can-build-me-a-map/5044378",
+      "published": "2026-12-22",
+      "excerpt": "Can someone build me a simulator map for my game for free. Style: Low poly You can put your avatar as a credit builder if you want anywhere in the map. Just Uncopylocked the game after making it then comment the link. Thanks 6 posts - 4 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/who-can-build-me-a-map/5044378.rss",
+      "id": "014c20496dc5df19cea43964"
     },
     {
       "source": "roblox-devforum-latest",
@@ -7178,6 +7322,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-studio-editing-window-vanished/5038252.rss",
       "id": "2b3108ff8943847e1d2282f5"
+    },
+    {
+      "source": "x-ui",
+      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
+      "category": "UI showcases",
+      "title": "AKSMWORLD - X",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0?oc=5",
+      "published": "2026-12-18",
+      "excerpt": "AKSMWORLD X",
+      "creator": "",
+      "publisher": "https://x.com",
+      "id": "293928a529fbda7be5d42046"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11037,162 +11193,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/hyper-realistic-scale-elevator-hub-game-on-roblox-also-known-as-vdc-elevator-hub-or-carloyaels-elevatorslifts/5028677.rss",
       "id": "c0a8c4809a298231d2dd4f01"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "UiBlur and 2d Particles have some relationship issues it looks like",
-      "url": "https://devforum.roblox.com/t/uiblur-and-2d-particles-have-some-relationship-issues-it-looks-like/5029001",
-      "published": "2026-12-12",
-      "excerpt": "UiBlur 2DParticles sometimes when put together alongside the same frame hierarchy, the UiBlur will blur the particles. I’ll put demonstration videos in the private tab to keep some integrity. Expected behavior If i understand well UiBlur is supposed to blur out everything behind itself so that shoul",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/uiblur-and-2d-particles-have-some-relationship-issues-it-looks-like/5029001.rss",
-      "id": "bdb776f40210449870a8588c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "UICorner wrongly applies to ImageLabel",
-      "url": "https://devforum.roblox.com/t/uicorner-wrongly-applies-to-imagelabel/5028761",
-      "published": "2026-12-12",
-      "excerpt": "Reproduce the problem: Create a SurfaceGui Create an ImageLabel inside it Change the Size property to {0, 250},{0, 250} Change the ScaleType property to Fit Change the ImageContent property to any image with an aspect ratio of 4.1:1 reproImage.png Create a UICorner inside the ImageLabel Change the C",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/uicorner-wrongly-applies-to-imagelabel/5028761.rss",
-      "id": "bbde9c9550be9cf5a369b605"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Team Create fails to load and Roblox-hosted servers run Out of Memory on previously working place",
-      "url": "https://devforum.roblox.com/t/team-create-fails-to-load-and-roblox-hosted-servers-run-out-of-memory-on-previously-working-place/5028107",
-      "published": "2026-12-12",
-      "excerpt": "Since 22 November 2026, a previously working, group-owned place has repeatedly failed to open reliably in Team Create. Studio may accept the connection and receive a join snapshot, then remain waiting for initial streaming. Other sessions disconnect (including errors 277/288). Roblox Creator Dashboa",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/team-create-fails-to-load-and-roblox-hosted-servers-run-out-of-memory-on-previously-working-place/5028107.rss",
-      "id": "bb313ce23ec3ecec763541de"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Experienced Builder | Custom Maps, Lobbies & Assets (100 - 3,000 Robux)",
-      "url": "https://devforum.roblox.com/t/experienced-builder-custom-maps-lobbies-assets-100-3000-robux/5028897",
-      "published": "2026-12-12",
-      "excerpt": "About Me Hi everyone! I’m enenbatu00 , a dedicated Roblox builder with experience working on many different games. I am very passionate about what I do and always put a lot of hard work and care into every project. Currently, I am actively working on a large, realistic Roleplay (RP) game. Whether yo",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/experienced-builder-custom-maps-lobbies-assets-100-3000-robux/5028897.rss",
-      "id": "b96906181241edc5227d96a3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Players:GetNameFromUserIdAsync demands User instead of a number or number|User",
-      "url": "https://devforum.roblox.com/t/playersgetnamefromuseridasync-demands-user-instead-of-a-number-or-numberuser/5028097",
-      "published": "2026-12-12",
-      "excerpt": "3 posts - 3 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/playersgetnamefromuseridasync-demands-user-instead-of-a-number-or-numberuser/5028097.rss",
-      "id": "b8fb32694c32244be214a368"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Experienced Builder | Custom Maps, Lobbies & Assets (100 - 3,000 Robux)",
-      "url": "https://devforum.roblox.com/t/experienced-builder-custom-maps-lobbies-assets-100-3000-robux/5028862",
-      "published": "2026-12-12",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/experienced-builder-custom-maps-lobbies-assets-100-3000-robux/5028862.rss",
-      "id": "b8f988ec7fcc9c468bc58efe"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Searching for nil values w/ query filter in Explorer errors and breaks it",
-      "url": "https://devforum.roblox.com/t/searching-for-nil-values-w-query-filter-in-explorer-errors-and-breaks-it/5029573",
-      "published": "2026-12-12",
-      "excerpt": "Attempting to search for properties with a value of nil using the query: filter in Explorer will result in an error: Error: [Roblox][sabuiltin_ExplorerPlugin.rbxm.ExplorerPlugin.Packages._Index.Explorer.Explorer.Guest.InstanceGuestRPCInterface.createGuestSearching] Property Value of type RefType is ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/searching-for-nil-values-w-query-filter-in-explorer-errors-and-breaks-it/5029573.rss",
-      "id": "b65d59c2e8a8d202765e07a2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Privacy settings specifically for my favorited games",
-      "url": "https://devforum.roblox.com/t/privacy-settings-specifically-for-my-favorited-games/5028850",
-      "published": "2026-12-12",
-      "excerpt": "I don’t want to hide my profile, I just want to hide my favorited games so only my friends can see them. I am being harassed and questioned because I’ve favorited a few games with obvious AI tells and I don’t have the patience for it. Favorite games are like bookmarks, nobody outside of my social ci",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/privacy-settings-specifically-for-my-favorited-games/5028850.rss",
-      "id": "b045a4ac3b1c718f46f6c301"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Deoxys-II-256 LuaU Port",
-      "url": "https://devforum.roblox.com/t/deoxys-ii-256-luau-port/5028858",
-      "published": "2026-12-12",
-      "excerpt": "A while back I discovered my favorite encryption method, Deoxys-II-256, and I really wanted a LuaU port, and now I have it. What is Deoxys-II-256: It is a AEAD cipher with anti noice misuse, but with any encryption thing, you shouldn’t reuse variables. Want to know more?: Look it up, I’m not the bes",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/deoxys-ii-256-luau-port/5028858.rss",
-      "id": "b00b2a3af9c16528a2dbaa45"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Free] Explorer Icon Library — reusable Explorer icons and folder colors",
-      "url": "https://devforum.roblox.com/t/free-explorer-icon-library-%E2%80%94-reusable-explorer-icons-and-folder-colors/5028217",
-      "published": "2026-12-12",
-      "excerpt": "[Free] Explorer Icon Library — reusable Explorer icons and folder colors I made a Studio plugin for saving Explorer looks and applying them to selected Folders and Models. Save an image, a folder tint, or both as a named preset. Then select objects in Explorer and click the preset to apply it. You c",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-explorer-icon-library-%E2%80%94-reusable-explorer-icons-and-folder-colors/5028217.rss",
-      "id": "abedb9e50330e641d2335002"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[CRITICAL] false bans with no evidence, appeal and support system dysfunctional",
-      "url": "https://devforum.roblox.com/t/critical-false-bans-with-no-evidence-appeal-and-support-system-dysfunctional/5028278",
-      "published": "2026-12-12",
-      "excerpt": "There is a serious flaw in the way Roblox’s Violations & Appeals page and Support system work together. When a moderation action is missing, users are directed to Support, only to be sent back to the very page where they cannot appeal. This more detailed report is being posted on behalf of my friend",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/critical-false-bans-with-no-evidence-appeal-and-support-system-dysfunctional/5028278.rss",
-      "id": "a92adf632d6ff5cd82e8bfe3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Team Create consistently OOMs on formerly working large place since Studio 0.749; public servers OOM at 0 players",
-      "url": "https://devforum.roblox.com/t/team-create-consistently-ooms-on-formerly-working-large-place-since-studio-0749-public-servers-oom-at-0-players/5028999",
-      "published": "2026-12-12",
-      "excerpt": "Affected experience: Downmere & Asheford, Hampshire â€” group-owned, universe ID 8845012724, place ID 94469138342045. Experience . Issue: Team Create fails to open the original experience reliably, disconnecting or running out of hosted server memory. Reverting to an unchanged historical place versi",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/team-create-consistently-ooms-on-formerly-working-large-place-since-studio-0749-public-servers-oom-at-0-players/5028999.rss",
-      "id": "a7f528d490d63523292dddba"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "My AI-Built Game Broke—Here’s How I Fixed It Without Coding #shorts - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5WXVYTnhWYlBmbnJxbHd2VS1qWm02TzRUS01rSHZaZHdpdUtTNVQzdEc2bEt3OHNLcXNxUkV3dzI2aGtCNmhNUXRVVXNyWGt5S2tXalJB?oc=5",
-      "published": "2026-12-12",
-      "excerpt": "My AI-Built Game Broke—Here’s How I Fixed It Without Coding #shorts YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "a26c51678b4df38c92eb7239"
     }
   ]
 }

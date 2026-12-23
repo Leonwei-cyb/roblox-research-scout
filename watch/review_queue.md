@@ -6,7 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[Device Simulator should remember selected device](https://devforum.roblox.com/t/device-simulator-should-remember-selected-device/5042837)** — Public text/page, video not confirmed
+- **[Looking for feedback on my pet mining game](https://devforum.roblox.com/t/looking-for-feedback-on-my-pet-mining-game/5044286)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 

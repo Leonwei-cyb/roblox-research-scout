@@ -4,11 +4,11 @@ Counts only attempted feed failures. Deferred rate-limited sources retain their 
 
 | Source | Consecutive observed failures | What to do |
 |---|---:|---|
-| youtube-UC1g8RAPLVidtYUzZFFiX2GA (HTTP 404) | 594 | Investigate public URL and source schema. |
-| reddit-robloxstudio (HTTP 429) | 236 | Rate limited: reduce frequency; do not retry immediately. |
-| reddit-robloxdev (HTTP 404) | 202 | Investigate public URL and source schema. |
-| brock-ig-reels (HTTP 429) | 1 | Rate limited: reduce frequency; do not retry immediately. |
-| brock-tiktok (HTTP 429) | 1 | Rate limited: reduce frequency; do not retry immediately. |
-| syphodev-claude (HTTP 429) | 1 | Rate limited: reduce frequency; do not retry immediately. |
+| youtube-UC1g8RAPLVidtYUzZFFiX2GA (HTTP 404) | 595 | Investigate public URL and source schema. |
+| reddit-robloxstudio [cooling down — not retried] (HTTP 429) | 236 | Rate limited: reduce frequency; do not retry immediately. |
+| reddit-robloxdev (HTTP 404) | 203 | Investigate public URL and source schema. |
+| brock-ig-reels [cooling down — not retried] (HTTP 429) | 1 | Rate limited: reduce frequency; do not retry immediately. |
+| brock-tiktok [cooling down — not retried] (HTTP 429) | 1 | Rate limited: reduce frequency; do not retry immediately. |
+| syphodev-claude [cooling down — not retried] (HTTP 429) | 1 | Rate limited: reduce frequency; do not retry immediately. |
 
 Never assume a Google News result is original media or that a 200 response proves content quality.
