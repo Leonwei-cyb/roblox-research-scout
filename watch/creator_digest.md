@@ -16,7 +16,8 @@ Account provenance: [https://linktr.ee/Brockodile](https://linktr.ee/Brockodile)
 - [youtube](https://www.youtube.com/@brockkodile) — developer Linktree; direct posts: handle verified; UC channel ID not confirmed
 - [roblox](https://www.roblox.com/users/3889785873/profile) — developer Linktree; direct posts: public profile
 
-**Collected media leads:** 1 matched metadata records.
+**Collected media leads:** 2 matched metadata records.
+- [I added a Brockodile Pet in Steal an Egg #Roblox #StealanEgg - TikTok](https://news.google.com/rss/articles/CBMibEFVX3lxTE93Qjgta05YRm9RdHJKRGVXbHNDNFFmdkFrYW9qaGlNbXRzdDlsQ0VfOTFXdURQaGo3bTlmYWtOcXJmUUJhTjRxdkF6Q0NYWFJPRVgyM0c0QWpUcGV1bzdqWGZERU9GU3hOQXZ2aQ?oc=5) — indexed public mention — authorship NOT verified · 2026-12-22
 - [Brockodile - TikTok](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZTHZsXzJGbkcwVk9LZFJma01zY0tDM2VmMmV3R24wUjVUQ3NaVDBnVnB1YkdRQkFjc0Q4T2QzNDBIaF85dWNCNDM1MWZoWVhuTVVzMmJWVW5qa2NZMVlBc3R0STVOeEhTN2RiXw?oc=5) — indexed public mention — authorship NOT verified · 2026-12-19
 
 ## Tizzy RBLX — Roblox game design
