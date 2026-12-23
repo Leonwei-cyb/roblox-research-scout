@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 597,
+  "unique_posts": 598,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -778,6 +778,20 @@
       "kind": "devforum",
       "signals": [
         "animation and audio",
+        "player feedback and marketing"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5044581:1",
+      "url": "https://devforum.roblox.com/t/feedback-needed-third-rail-a-new-york-subway-simulator-where-you-can-drive-ride-or-walk-the-tunnels-what-should-i-improve/5044581",
+      "title": "[FEEDBACK NEEDED] Third Rail: a New York subway simulator where you can drive, ride, or walk the tunnels. What should I improve?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "genres and successful loops",
         "player feedback and marketing"
       ],
       "score": 8,
@@ -1624,19 +1638,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5028077:1",
-      "url": "https://devforum.roblox.com/t/build-feature-help/5028077",
-      "title": "Build feature help",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-12",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5028491:1",
       "url": "https://devforum.roblox.com/t/reducing-friction-in-roblox-studio/5028491",
       "title": "Reducing friction in roblox studio",
@@ -1692,19 +1693,6 @@
       "key": "devforum:5029454:1",
       "url": "https://devforum.roblox.com/t/boxsignal-v31-%E2%80%94-ultra-low-ram-zero-alloc-signal-for-luau-new-type-solver/5029454",
       "title": "BoxSignal v3.1 — Ultra-Low RAM, Zero-Alloc Signal for Luau New Type Solver",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-12",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5029465:1",
-      "url": "https://devforum.roblox.com/t/cannot-jump-in-studio-play-test/5029465",
-      "title": "Cannot Jump in Studio Play test",
       "source": "roblox-devforum-latest",
       "published": "2026-12-12",
       "kind": "devforum",
@@ -3478,17 +3466,55 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5029265:1",
-      "url": "https://devforum.roblox.com/t/expand-the-group-system-to-all-categories/5029265",
-      "title": "Expand the group system to all categories",
+      "key": "devforum:5044556:1",
+      "url": "https://devforum.roblox.com/t/how-would-i-fix-a-studio-debugger-bug/5044556",
+      "title": "How would I fix a Studio Debugger bug?",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-12",
+      "published": "2026-12-23",
       "kind": "devforum",
       "signals": [
-        "player feedback and marketing",
         "tools and performance"
       ],
-      "score": 4,
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5044571:1",
+      "url": "https://devforum.roblox.com/t/add-void-as-a-type-in-luau/5044571",
+      "title": "Add void as a type in Luau",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5044755:1",
+      "url": "https://devforum.roblox.com/t/local-plugin-data-not-appearing-nor-changing-in-settings-file/5044755",
+      "title": "Local plugin data not appearing nor changing in settings file",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5044769:1",
+      "url": "https://devforum.roblox.com/t/experience-stuck-in-final-review-in-progress-locked-to-ages-16-past-48-hours-after-paid-expedited-review/5044769",
+      "title": "Experience stuck in \"Final review in progress\" (locked to Ages 16+) past 48 hours after paid expedited review",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3944,32 +3970,6 @@
       "kind": "youtube",
       "signals": [],
       "score": 4,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5028444:1",
-      "url": "https://devforum.roblox.com/t/footsteps-footprints-zair-system-free/5028444",
-      "title": "Footsteps & Footprints (Zair System) [FREE]",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-12",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5029425:1",
-      "url": "https://devforum.roblox.com/t/new-game-chance-eggs/5029425",
-      "title": "New Game: Chance Eggs!",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-12",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5156,20 +5156,61 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5028084:1",
-      "url": "https://devforum.roblox.com/t/game-taken-down-for-sexual-content-without-any-further-details-as-to-what-got-flagged-as-such/5028084",
-      "title": "Game taken down for \"sexual content\" without any further details as to what got flagged as such",
+      "key": "devforum:5044625:1",
+      "url": "https://devforum.roblox.com/t/ragdoll-is-stiff/5044625",
+      "title": "Ragdoll is stiff",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-12",
+      "published": "2026-12-23",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5028236:1",
-      "url": "https://devforum.roblox.com/t/still-open-need-team-for-helicopter-sim-game-refer-to-attachments/5028236",
-      "title": "[STILL OPEN] Need Team for Helicopter Sim Game (Refer to attachments)",
+      "key": "devforum:5044719:1",
+      "url": "https://devforum.roblox.com/t/count-the-swarm-brain-trick-test-a-counting-party-game-where-margins-shrink-to-a-single-ball/5044719",
+      "title": "Count the Swarm: Brain Trick Test - a counting party game where margins shrink to a single ball",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5044730:1",
+      "url": "https://devforum.roblox.com/t/problems-with-my-account-status/5044730",
+      "title": "Problems with My Account Status",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5044791:1",
+      "url": "https://devforum.roblox.com/t/failed-to-save-a-maximum-of-2-labelhairaccessories-is-allowed-any-time-i-try-to-wear-more-then-2-hair-accessories/5044791",
+      "title": "\"Failed to save: A maximum of 2 Label.HairAccessories is allowed.\" Any time I try to wear more then 2 hair accessories",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5028084:1",
+      "url": "https://devforum.roblox.com/t/game-taken-down-for-sexual-content-without-any-further-details-as-to-what-got-flagged-as-such/5028084",
+      "title": "Game taken down for \"sexual content\" without any further details as to what got flagged as such",
       "source": "roblox-devforum-latest",
       "published": "2026-12-12",
       "kind": "devforum",
@@ -5222,31 +5263,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5028677:1",
-      "url": "https://devforum.roblox.com/t/hyper-realistic-scale-elevator-hub-game-on-roblox-also-known-as-vdc-elevator-hub-or-carloyaels-elevatorslifts/5028677",
-      "title": "Hyper Realistic scale elevator hub game on Roblox (Also known as VDC Elevator Hub or Carloyael's Elevators/Lifts)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-12",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5028775:1",
       "url": "https://devforum.roblox.com/t/games-moderated-for-having-roblox-in-the-games-title-despite-being-exceptions/5028775",
       "title": "Games moderated for having \"Roblox\" in the game's title, despite being exceptions",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-12",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5029343:1",
-      "url": "https://devforum.roblox.com/t/what-are-bigger-games-doing-better-than-mine/5029343",
-      "title": "What are bigger games doing better than mine?",
       "source": "roblox-devforum-latest",
       "published": "2026-12-12",
       "kind": "devforum",
@@ -7070,6 +7089,39 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5044623:1",
+      "url": "https://devforum.roblox.com/t/help-with-topbarplus-35/5044623",
+      "title": "Help with Topbarplus 3.5",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5044629:1",
+      "url": "https://devforum.roblox.com/t/how-to-optimize-mesh-bullet-wound/5044629",
+      "title": "How to optimize mesh bullet wound",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5044739:1",
+      "url": "https://devforum.roblox.com/t/how-accurate-is-the-new-datastore-manager/5044739",
+      "title": "How accurate is the new Datastore Manager?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-23",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0?oc=5",
       "title": "AKSMWORLD - X",
@@ -7224,19 +7276,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE1od0p4QnYyMG1vT3hPLWp1QW9mMjBla1pha24zQWNTSDMxclRkeGRLVkFLem1sWlVndFMtd1lFTnBSeXFsQUNiMnY4djZYeVNPWGRhNmZB",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1od0p4QnYyMG1vT3hPLWp1QW9mMjBla1pha24zQWNTSDMxclRkeGRLVkFLem1sWlVndFMtd1lFTnBSeXFsQUNiMnY4djZYeVNPWGRhNmZB?oc=5",
-      "title": "How to Make a Daily Reward System in Roblox Studio (7-Day Streak + Saving) - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-12-12",
-      "kind": "index-only",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5CZmNrb1RCeUQ0MzhubkpfOVBVN0Fob3V5ZUFUVUxROVJYYjZ1d1dRTnJ0N0V4ZGw1dHhSRkZwNFJXZzdycnl6aFVVWnVqZUpzVHlkZlpn",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CZmNrb1RCeUQ0MzhubkpfOVBVN0Fob3V5ZUFUVUxROVJYYjZ1d1dRTnJ0N0V4ZGw1dHhSRkZwNFJXZzdycnl6aFVVWnVqZUpzVHlkZlpn?oc=5",
       "title": "Noob Bacon VS Evil Rosa😂 Egg! . #stealaneggroblox #stealanegg #roblox - Instagram",
@@ -7293,19 +7332,6 @@
       "kind": "index-only",
       "signals": [
         "economy and income",
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9NQ2R4aF9RUV9JQXBRTmM5T1pHR2luU0dtSV9KN2xnbUNacXJ2alR4QlYtMEVGYzVxQWZCRVB6Nk83d1lLVndRZFZQcFRLMFliWDZocXNR",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NQ2R4aF9RUV9JQXBRTmM5T1pHR2luU0dtSV9KN2xnbUNacXJ2alR4QlYtMEVGYzVxQWZCRVB6Nk83d1lLVndRZFZQcFRLMFliWDZocXNR?oc=5",
-      "title": "Best admins in event in Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-12",
-      "kind": "index-only",
-      "signals": [
         "genres and successful loops"
       ],
       "score": 0,
@@ -7526,19 +7552,6 @@
       "title": "I Leaked The Krampus Castle in Steal An Egg #Roblox #StealanEgg | Roblox - TikTok",
       "source": "brock-tiktok",
       "published": "2026-12-17",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMibEFVX3lxTE1xMHhzS0drZDBPbHRYVnBZU1dGXzlYT2Z1TEl3VXhESGdYelRzUlEtT0F0UkdpX1pMQVFqazFqMTNoODVzTi1JdkRtRTRlS3FOQThoVExXdElUSzdESGttTm9zTGVRSlRIT2pIUw",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xMHhzS0drZDBPbHRYVnBZU1dGXzlYT2Z1TEl3VXhESGdYelRzUlEtT0F0UkdpX1pMQVFqazFqMTNoODVzTi1JdkRtRTRlS3FOQThoVExXdElUSzdESGttTm9zTGVRSlRIT2pIUw?oc=5",
-      "title": "How to Unlock the Secret Mines in Steal an Egg #Roblox #StealanEgg - TikTok",
-      "source": "brock-tiktok",
-      "published": "2026-12-12",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"

@@ -5,37 +5,32 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Ui Showcases
-
-- **[AKSMWORLD - X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2026-12-18
-  - Feed excerpt: AKSMWORLD X
-
 ## Roblox Updates
 
-- **[Unable to update community description" error when including a DevForum link / "Public Handbook" (works on another group)](https://devforum.roblox.com/t/unable-to-update-community-description-error-when-including-a-devforum-link-public-handbook-works-on-another-group/5044301)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: When trying to update the description for my community (“Winter Holdings”), saving fails with the red error banner “Unable to update community description” . The issue appears to be triggered by the line containing “Public Handbook” and the
-- **[Unable to move character after joining game for the first time until respawn](https://devforum.roblox.com/t/unable-to-move-character-after-joining-game-for-the-first-time-until-respawn/5044259)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: The issue: I noticed across a few games, sometimes I won’t be able to move my character when I first load in ever since the last update. I am able to move my camera and interact with UI. This issue fixes once I reset my character. There’s n
-- **[NPC Separation with SimplePath](https://devforum.roblox.com/t/npc-separation-with-simplepath/5044414)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: SimplePath is such a great module, but it lacks seperation so I tried making my own using an old boid script from a tutorial, however it’s not working, idk if it’s the MoveTo being ineffective next to whatever SimplePath may be using. here 
-- **[AI moderation False-positive “Hate Speech” moderation on my game, Restricted and cannot appeal](https://devforum.roblox.com/t/ai-moderation-false-positive-%E2%80%9Chate-speech%E2%80%9D-moderation-on-my-game-restricted-and-cannot-appeal/5044305)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: Hello, I am very distressed as my game, which has been a passion project of mine for years, has been restricted and made unplayable out of nowhere, its accused of promoting hate speech and abusing roblox systems. My game is not guilty of th
-- **[Group privacy setting for owner](https://devforum.roblox.com/t/group-privacy-setting-for-owner/5044266)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: As a creator on Roblox, it is currently hard to avoid harassment, there are many such cases where people will get targeted and it will effect their day to day life due to the large amount of harassment they receive which feels really easy t
-- **[I need some feedback about my MainMenu](https://devforum.roblox.com/t/i-need-some-feedback-about-my-mainmenu/5044350)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: I’m currently working on a MainMenu Ui and need some feedback about it (The Ui and Backround) ( The stuff in the backround and the Ui isn’t finsished yet ) Main Menu Showcase 2 posts - 2 participants Read full topic
-- **[Looking for feedback on my pet mining game](https://devforum.roblox.com/t/looking-for-feedback-on-my-pet-mining-game/5044286)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: Hi, I am looking for feedback on my game called ‘Pet Mining Legends’. I’m mainly looking for feedback on the first +/- 10 minutes of the game as I have not yet unlocked under 16. In the game you have your own mine, a big mine where players 
-- **[Tipalti Issue / No response since 24 days](https://devforum.roblox.com/t/tipalti-issue-no-response-since-24-days/5044245)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: Hello everyone, I’m posting here because I’ve been unable to get a response from Roblox Support regarding an ongoing DevEx / Tipalti issue. Here’s a summary of my situation: 1. Account verification (November 1) I contacted Roblox Support to
-- **[Who can build me a Map](https://devforum.roblox.com/t/who-can-build-me-a-map/5044378)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: Can someone build me a simulator map for my game for free. Style: Low poly You can put your avatar as a credit builder if you want anywhere in the map. Just Uncopylocked the game after making it then comment the link. Thanks 6 posts - 4 par
-- **[Winter Holdings GFX logo!](https://devforum.roblox.com/t/winter-holdings-gfx-logo/5044312)** · Roblox Developer Forum latest · 2026-12-22
-  - Feed excerpt: Hey there! Recently made this for one of my cafes, I own and I’d love to hear your feedback & what I can improve or do something more Please do not copy or reuse it, or use it, in any way, will result into a takedown request. 2 posts - 2 pa
-- **[ASCIIEditableImage - ASCII Text in Editable Images](https://devforum.roblox.com/t/asciieditableimage-ascii-text-in-editable-images/5044408)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: ASCIIEditableImage - ASCII Text in Editable Images I wanted Class-D uniforms in my game to have unique numbers, such as Class-D #9341 , drawn directly onto their textures. The idea was simple: take the clothing texture, draw the player’s nu
-- **[How do I make a roll mechanic like JJS](https://devforum.roblox.com/t/how-do-i-make-a-roll-mechanic-like-jjs/5044397)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: im trying to make a system like jjs where if you press space RIGHT before landing then you roll, but for some reason its just really broken and works weirdly example videos of what i want it to look like and what mine is doing JJS: mine?? t
+- **[Add void as a type in Luau](https://devforum.roblox.com/t/add-void-as-a-type-in-luau/5044571)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: As a Roblox developer, it is currently too uncomfortable to express functions that do not return a value using an intuitive and widely recognized type annotation. Luau currently uses () to represent a function that returns no values. While 
+- **[How would I fix a Studio Debugger bug?](https://devforum.roblox.com/t/how-would-i-fix-a-studio-debugger-bug/5044556)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: Anytime I try to playtest or run the game, I get 3 or more error messages in my output that say "\[Roblox\]\[Debugger.Debugger.Packages._Index.Rodux-31ab8d40-3.3.0.Rodux.Store\] sabuiltin_CollisionGroupsEditor.rbxm.CollisionGroupsEditor.Package
+- **[Local plugin data not appearing nor changing in settings file](https://devforum.roblox.com/t/local-plugin-data-not-appearing-nor-changing-in-settings-file/5044755)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: I just discovered this just now when I wanted to test data with one of my plugins. Occasionally, I would wipe all the contents inside the file to mimic a fresh plugin install. So, I can see if my plugins have issues when installing and if t
+- **[Ragdoll is stiff](https://devforum.roblox.com/t/ragdoll-is-stiff/5044625)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: so i’m using this ragdoll system: \[DEPRECATED\] Perfect R6 Ragdoll - Easiest Ragdoll System for R6 Avatars and I have run into this problem where it works fine for a while the at some point it just starts making the ragdolled player/dummy ve
+- **["Failed to save: A maximum of 2 Label.HairAccessories is allowed." Any time I try to wear more then 2 hair accessories](https://devforum.roblox.com/t/failed-to-save-a-maximum-of-2-labelhairaccessories-is-allowed-any-time-i-try-to-wear-more-then-2-hair-accessories/5044791)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: Visual Aids : Direct Links : Log in to Roblox System Information : CPU : Intel(R) Core™ i9-9900 CPU @ 3.10 GHz Memory : 32. 0 GB DDR4 GPU 1 : Intel(R) UHD Graphics 630 GPU 2 : NVIDA GeForce RTX 3080 Browser Information : Firefox Version 162
+- **[Count the Swarm: Brain Trick Test - a counting party game where margins shrink to a single ball](https://devforum.roblox.com/t/count-the-swarm-brain-trick-test-a-counting-party-game-where-margins-shrink-to-a-single-ball/5044719)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: I just published my second game, Count the Swarm: Brain Trick Test, and I would love feedback from actual developers before I keep iterating. The concept: a glass box full of colored balls bounces around for 9 seconds, then freezes. Everyon
+- **[Experience stuck in "Final review in progress" (locked to Ages 16+) past 48 hours after paid expedited review](https://devforum.roblox.com/t/experience-stuck-in-final-review-in-progress-locked-to-ages-16-past-48-hours-after-paid-expedited-review/5044769)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: Experience Name: Pixel Duels Universe ID: 10787453241 Place ID: 91010410790809 We paid 50,000 Robux for the expedited review, but our experience is stuck on “Final review in progress”, which says it can take up to 48 hours. It has now been 
+- **[Help with Topbarplus 3.5](https://devforum.roblox.com/t/help-with-topbarplus-35/5044623)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: I’m dealing with a issue in my code that I can not seem to find a solution of, here is the error: 21:25:44.869 ReplicatedStorage.Icon:945: argument\[1\] must be a valid topbarplus icon event name! - Client - Icon:945 I can’t seem to find what
+- **[How accurate is the new Datastore Manager?](https://devforum.roblox.com/t/how-accurate-is-the-new-datastore-manager/5044739)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: How accurate is the new Datastore Manager? I am working with Datastores right now, probably the first time ever doing it. And I have a ordered data store that I thought was not updating even though it was passing through the PCall with no p
+- **[How to optimize mesh bullet wound](https://devforum.roblox.com/t/how-to-optimize-mesh-bullet-wound/5044629)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: I created realistic meshes for a bullet wound. The only issue is this causes lag, I’m not sure if it’s because of the mesh detail or because of it constantly spawning meshes. What would be the approach for this. I was thinking of doing part
+- **[Problems with My Account Status](https://devforum.roblox.com/t/problems-with-my-account-status/5044730)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: Hello, My account status has remained at “At Risk” for several months, despite the time that has passed. I would like to formally request a review and adjustment of my account status. Based on the time elapsed, I believe my account should n
+- **[\[FEEDBACK NEEDED\] Third Rail: a New York subway simulator where you can drive, ride, or walk the tunnels. What should I improve?](https://devforum.roblox.com/t/feedback-needed-third-rail-a-new-york-subway-simulator-where-you-can-drive-ride-or-walk-the-tunnels-what-should-i-improve/5044581)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: Hi everyone! I’m working on **Third Rail** , a simulator of one New York subway line, and I’d like honest feedback before I decide where to take it. **The idea** You’re on the 6 line in the Bronx: 19 stations from Pelham Bay Park to 125 St,
 
 ---
 

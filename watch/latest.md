@@ -2,8 +2,8 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — integration: use the default temperature for Qwen 3.5 2B chat tests (#20784).
-- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat: a self-hosted install: one command, published images, open at the machine's address (#267).
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Use createMock() in tests (#9891).
+- **Release:** [anthropics/claude-code](https://github.com/anthropics/claude-code) v2.1.356 → v2.1.357.
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Add Morro888 to CREDITS.md (#9902).
+- **Unreviewed lead:** [Sagargupta16/awesome-skills](https://github.com/Sagargupta16/awesome-skills) (65 stars). A curated, CI-checked list of Agent Skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI and Copilot
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
