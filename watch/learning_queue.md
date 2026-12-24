@@ -10,8 +10,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 550
-- index-only: 40
+- devforum: 548
+- index-only: 42
 - youtube: 8
 
 ## First-Session And Mobile
@@ -45,8 +45,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## World And Visual Design
 
-- [Feedback On My Farming And Island-Building Game. (“Farmer Islands”)](https://devforum.roblox.com/t/feedback-on-my-farming-and-island-building-game-%E2%80%9Cfarmer-islands%E2%80%9D/5030917) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Feedback on My Office Chairs & Table Build (With Custom Seat Rotation)](https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Future's Lighting - one-click high quality lighting presets for Studio](https://devforum.roblox.com/t/futures-lighting-one-click-high-quality-lighting-presets-for-studio/5040293) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Genres And Successful Loops
 
@@ -61,13 +61,13 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 ## Tools And Performance
 
 - [Each player join leaks about 270 server instances](https://devforum.roblox.com/t/each-player-join-leaks-about-270-server-instances/5033922) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [Future's Lighting - one-click high quality lighting presets for Studio](https://devforum.roblox.com/t/futures-lighting-one-click-high-quality-lighting-presets-for-studio/5040293) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Server Authority: AnimationTrack state is sent to clients for characters outside their streaming radius](https://devforum.roblox.com/t/server-authority-animationtrack-state-is-sent-to-clients-for-characters-outside-their-streaming-radius/5041295) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one Future's Lighting - one-click high quality lighting presets for Studio test with measurable pass/fail.
+3. Explain WHY it matters and propose one Server Authority: AnimationTrack state is sent to clients for characters outside their streaming radius test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 

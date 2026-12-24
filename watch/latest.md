@@ -2,8 +2,9 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — Watch list - The error of a 403 ended in a stray apostrophe after the proxies link, it ends at the link now (#5083).
-- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — refactor: magpie-admin's commands live in lib/ by topic, and files.txt lists an install's files (#269).
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Fix unread-by-date statistics links showing empty results (#9923).
+- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
+- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — parsers: new improved version of Muse Glimmer tool calling (#20855).
+- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat: images for arm64 as well as amd64 (#270).
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Changelog.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

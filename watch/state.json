@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "0c69c77a08f841ec2315f925615a93bcf17c5d4c",
-      "head_subject": "Fix unread-by-date statistics links showing empty results (#9923)",
+      "head": "fb7d9e9999521b7b17ac3387b528611e1da56758",
+      "head_subject": "Changelog",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "c0b4966359f4063b7c3fbf190e8fa3aa31c10c60",
+      "head": "823e6c1cd42dd1fcc02f3656b6e5d9a584601d9e",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.357",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "1b8e19894d93628a5273ce1814b6cbb10d4be738",
-      "head_subject": "refactor: magpie-admin's commands live in lib/ by topic, and files.txt lists an install's files (#269)",
+      "head": "a167c77c394ab282b93379adbc4650267763dbad",
+      "head_subject": "feat: images for arm64 as well as amd64 (#270)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "4594b8afa0b82a8ba7eccb87d53c16a7a65ef0af",
-      "head_subject": "integration: use the default temperature for Qwen 3.5 2B chat tests (#20784)",
+      "head": "3446ba3fe637efbf449393ff65d6b4a3fe2568ca",
+      "head_subject": "parsers: new improved version of Muse Glimmer tool calling (#20855)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.25",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",

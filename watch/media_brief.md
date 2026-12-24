@@ -5,37 +5,43 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
+## Roblox Creator / Steal An Egg
 
-- **[How to Make Roblox Creature Models With AI (Free Skill) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VTlIxUVBrVUdvblQ0TVlOSXVCYms5Y1JSU2RnWWY0Rjk4dE5xalVtQTNLd0NmcWRXNmVPaXVGTTRQRHRrOHFpZVBFZmNDRFdYM3FSaDNn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-23
-  - Feed excerpt: How to Make Roblox Creature Models With AI (Free Skill) YouTube
+- **[I Found the NEW Gingerbread Dragon in Steal an Egg! 🍪🐉 #stealanegg #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40VW5ka0k1QVhtUU1yaDl5M19jRXJ6cTRNVmY5ek4tSGlIb0N2c0djOFZKTlA4X3BCblYxelR6X0ZSV3dwUkZ3ejd1S0ZMc2xUQVVBdHlB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-12
+  - Feed excerpt: I Found the NEW Gingerbread Dragon in Steal an Egg! 🍪🐉 #stealanegg #roblox Instagram
+- **[Wait for the Best Prank 😅 #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zTUJHZHJNNUNpMWpOWlU2ZDB4dXkybHBGZnNsZmtCY1JxODg1OXN3N0NHcnF4OUd1bG9pVkN1bXJ0YlVhVndSYmxTR3V0NEhOWTBHQ1JB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-19
+  - Feed excerpt: Wait for the Best Prank 😅 #roblox #stealanegg Instagram
+- **[The NEW Krampus Divine Is INSANE in Steal an Egg! 😱#stealanegg #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CNVZ2QW11QlQ5ODFMX2EzU3d0V1NGbXJ6Nm82SjloQk1qb1FOMTE3UlN3WGhGYldLdHlDSlJ6ZGltUi1ZZGUzRHU2UzdRY0tYRXdsV3hn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-20
+  - Feed excerpt: The NEW Krampus Divine Is INSANE in Steal an Egg! 😱#stealanegg #roblox Instagram
+- **[Brokdile and Ben Shocked me 😧 #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqM2FRMm9FYlVFS3A0UVQzTk1EMkhkQk9UZ00zX0RST1BYeVBRc19vUkFRRFJ5TzBKOEoybkpKYVVLNkpfZEN6ZzVBclpObGlyT3Ruam5n?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-22
+  - Feed excerpt: Brokdile and Ben Shocked me 😧 #roblox #stealanegg Instagram
 
 ## Roblox Updates
 
-- **[PBR textures fail to load in-game and TexturePack uploads return HTTP 429](https://devforum.roblox.com/t/pbr-textures-fail-to-load-in-game-and-texturepack-uploads-return-http-429/5045469)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: I’m experiencing an issue where PBR textures using SurfaceAppearance and MaterialVariant fail to load correctly. The issue affects multiple models and custom materials, including models placed directly in Workspace in a separate test place.
-- **[Run Studio playtests directly on a connected phone or tablet](https://devforum.roblox.com/t/run-studio-playtests-directly-on-a-connected-phone-or-tablet/5045540)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: As a Roblox developer, its currently too hard to test changes made in studio on a real phone or tablet. Everytime you want to actually test something on an actual device, you need to publish, then find the game, join the game and test it. W
-- **[\[TNLØ\] How to make AI write based code](https://devforum.roblox.com/t/tnl%C3%B8-how-to-make-ai-write-based-code/5045592)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: \[TNLØ\] How to make AI write based code I got tired of repeating the same Luau coding instructions to AI: use procedural code, keep state in typed arrays, stop wrapping small expressions in helper functions, and move fixed work into the buil
-- **[Allow all constantly visible CoreGui to be modifiable](https://devforum.roblox.com/t/allow-all-constantly-visible-coregui-to-be-modifiable/5045668)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: Allow all constantly visible CoreGui to be modifiable Currently, developers cannot fully integrate Roblox’s CoreGui into their experience’s visual design. As a developer, I would like to be able to modify all constantly visible CoreGui elem
-- **[Bluetooth sound not supported on Roblox mobile (Android)](https://devforum.roblox.com/t/bluetooth-sound-not-supported-on-roblox-mobile-android/5045511)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: Hello it’s been a few days that I cannot play Roblox games on my Android phone (Nothing Phone 2A) with my headphone on bluetooth (Nothing Headphone 1) and Roblox is the only app where I have this issue… In Roblox Settings, it doesn’t even d
-- **[Can't Make Any Experiences Public](https://devforum.roblox.com/t/cant-make-any-experiences-public/5045665)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: On my account I can’t make any of my experiences public. It shows that I am in good standing and have publishing privileges. I get a timeout error, or an error that says try again later. This started earlier today after I transfered an expe
-- **[Does using AI only to pick prewritten NPC replies count as "AI Interaction"?](https://devforum.roblox.com/t/does-using-ai-only-to-pick-prewritten-npc-replies-count-as-ai-interaction/5045485)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: I am a developer of a game where there is a feature where users can interact with an NPC and submit feedback/bug reports/etc. however since implementing this, there has been multiple feedbacks submitted that contain concerning messages. Whi
-- **[Forced ui corners on bubble chat](https://devforum.roblox.com/t/forced-ui-corners-on-bubble-chat/5045416)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: I’ve been trying to add custom chat bubbles to my game but every time I have it added weird gaps in the middle, I eventually figured out it was because it applies ui corners to 9 sliced corners as well. I found a dev forum post saying if yo
-- **[GPU core acess for scripts](https://devforum.roblox.com/t/gpu-core-acess-for-scripts/5045489)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: Right now, laua only lets you do scripts for the CPU cores, this can be very inefficiant for someone who wants to make real time shaders. We should have the ability to use scripts to access streaming processors for gpus, and cuda cores, ten
-- **[Roblox 'Get Subscription' endpoint only works for your own account](https://devforum.roblox.com/t/roblox-get-subscription-endpoint-only-works-for-your-own-account/5045560)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: Roblox ‘Get Subscription’ endpoint only works for your own account, even if you have the universe:write scope setup. I can only pull subscription data for my own account (531761235). I’ve tested with multiple people and multiple subscriptio
-- **[What's up with the ad impressions?](https://devforum.roblox.com/t/whats-up-with-the-ad-impressions/5045395)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: I started some ad campaigns on a new game of mine, was testing out thumbnails. CTR improved from <1% to 8% in the latest campaign, but the impressions are decreasing?? I got 166k impressions from 24 ad credits in the first campaign, and onl
-- **[Yueliang lua code compiling now timeouts on some devices when compiling major scripts](https://devforum.roblox.com/t/yueliang-lua-code-compiling-now-timeouts-on-some-devices-when-compiling-major-scripts/5045610)** · Roblox Developer Forum latest · 2026-12-23
-  - Feed excerpt: Hello! I have a 2016 simulation game where users can make and code their own games with a filtering complaint script editor. It has a virtual sandbox to emulate 2016 engine and uses yueliang to compile the user’s lua scripts and roblox core
+- **[Roblox falsely accuses me of hacking](https://devforum.roblox.com/t/roblox-falsely-accuses-me-of-hacking/5045779)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: I have evidence documented that I have been falsely accused of hacking concerning my park ranger station model I published to the creator store. I like all of you to check this too in Roblox Studio and see what it is even talking about, bec
+- **[Textures not loading in game](https://devforum.roblox.com/t/textures-not-loading-in-game/5045802)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: The majority of textures are failing to load in live game servers, causing assets and environments to appear incomplete or visually broken. These are PBR textures The affected textures are displaying correctly within Roblox Studio but are f
+- **[Apparently Roblox's own quick words aren't allowed on Roblox](https://devforum.roblox.com/t/apparently-robloxs-own-quick-words-arent-allowed-on-roblox/5045815)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: I was configuring quick words for my experience when I noticed something interesting. These are Roblox’s own default quick words, already approved before I made any changes. After replacing some of the other phrases with ones relevant to my
+- **[Game CONTENT RATING stuck on RESTRICTED status despite 2 approved appeals – Universe 10784035739](https://devforum.roblox.com/t/game-content-rating-stuck-on-restricted-status-despite-2-approved-appeals-%E2%80%93-universe-10784035739/5045751)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: Hello, Our game OVERLORD (Place ID 73202184106471, Universe ID 10784035739, group 7060982) is still limited to 18+, although two of our appeals were approved when ROBLOX rejected the content maturity ratings. Could someone help us get out o
+- **[How do I make smooth terrain, without getting those voxel-ripples?](https://devforum.roblox.com/t/how-do-i-make-smooth-terrain-without-getting-those-voxel-ripples/5045775)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: I’m working on a map using Roblox Terrain and I’m trying to build a clean, inclined slope, but I keep getting ugly wavy ripples across the surface and jagged transitions along the edges. What mine looks like: What I’m trying to achieve: Thi
+- **[Is there a way to bypass runtime scripts not being able to access Script source code?](https://devforum.roblox.com/t/is-there-a-way-to-bypass-runtime-scripts-not-being-able-to-access-script-source-code/5045828)** · Roblox Developer Forum latest · 2026-12-23
+  - Feed excerpt: I’m looking for a way to byasss the run time execution script to read scripts in my game and automatically reference bridges (create remote events) with BridgeNet2 (networking library) All methods I’ve currently tried are not plausible: Clo
+- **[429 TexturePack upload rate limits](https://devforum.roblox.com/t/429-texturepack-upload-rate-limits/5045995)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: Starting this week I began running into these 429 texture pack rate limits. Noticed some assets that looked fine in Studio, were missing parts of their PBR appearance in-game In studio: In game dev console: 1 post - 1 participant Read full 
+- **[Animation Problems](https://devforum.roblox.com/t/animation-problems/5045938)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: I’m currently facing a issue with my code of a animation not playing, there are NO errors either. I checked out the priority to “Action 4” the highest known priority there is with animations. Yet the animation dosen’t play at all. Heres my 
+- **[AnimationClipEditor: debug.profileEnd() - No active profile annotation. At: Stack Begin](https://devforum.roblox.com/t/animationclipeditor-debugprofileend-no-active-profile-annotation-at-stack-begin/5045914)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: open attached file: clip_editor.rbxl (93.1 KB) open Clip Editor select the model click + to add track to Part2 nothing happens this log appears (if it does not, click “+” several times): debug.profileEnd() - No active profile annotation. At
+- **[How would I make this system from GraphWar?](https://devforum.roblox.com/t/how-would-i-make-this-system-from-graphwar/5045983)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: How would I make this system from GraphWar ? this is super difficult for me to explain. sorry in advance for anything confusing; just ask for clarification if necessary Background I am making a game similar to GraphWar . Graphwar is an arti
+- **[My experience is being botted by a bad actor](https://devforum.roblox.com/t/my-experience-is-being-botted-by-a-bad-actor/5046040)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: @RbxRocketMan @BetterHashbrowns My experience is being botted by a bad actor, and it is tainting my stats. Roblox \[🎄\] Flame Trainer Codes: Use code XMAS2026 for a bullet & explosion colour! 🌈 Join from December 23 to January 23 to get the N
+- **[Need honest feedback on this car game](https://devforum.roblox.com/t/need-honest-feedback-on-this-car-game/5045925)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: Hi, I have this game called Park It! which has good overall stats, but I’m wondering what could I improve to fix my monetization, playtime and 60-180s bounce rate, and I’ve been seeing people disliking the game which leaves me confused why 
 
 ---
 
