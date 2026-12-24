@@ -1,17 +1,5 @@
 {
   "seen": [
-    "c16fc8dbb740b847b587272a",
-    "03e0d67b25a96bcaa5c0f760",
-    "6bcf5c009540ca15d61be14d",
-    "1ec241a8bd5de295d4517297",
-    "48763836c3a5032e3d11b092",
-    "dbbc6eb027d1dbbe86f1241a",
-    "6659e775a454c6cae6293de5",
-    "d44e1ae45577408c164f3f19",
-    "dcbcff4cc59f4b3c688dd8b7",
-    "c5e29170095bc22baa73d99a",
-    "57c926e8f27525f0905237cd",
-    "81cf3d05ad1599285c2ff900",
     "2176b07b93f57700d9891a42",
     "30d673e771168a43d9387ad7",
     "b74ba9e8212729cea657518e",
@@ -3999,9 +3987,33 @@
     "f1ff1680727595287c45fa6e",
     "4538146e795e22281cb5eea5",
     "52c70b86fc2ff10aff821b49",
-    "725afa8af2e8e4cfb03152bb"
+    "725afa8af2e8e4cfb03152bb",
+    "fc91424508d580b27190a11f",
+    "102eeb73ef585f2b5f1c98e0",
+    "bc471ab53fca0fb10c2f02d9",
+    "b2916af29a4f95de3b72ef31",
+    "fa0e671f3ffa5af68f84a500",
+    "7ca5e4abc3ea8ca94ff64717",
+    "557f790293f25ac8212bd942",
+    "727d6fe18d89cfe0b514d99e",
+    "9eac9e80308e49022bfd826e",
+    "c25192fa49637cdbe7b89b65",
+    "947f4f16bdad363eda2707d6",
+    "6c6aafa6ef7470f346f61cfb"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Quick survey regarding a game being created. Please do!",
+      "url": "https://devforum.roblox.com/t/quick-survey-regarding-a-game-being-created-please-do/5047233",
+      "published": "2026-12-24",
+      "excerpt": "Hey, I’m making a game where you climb real mountains with friends. Quick questions: Would you play it? Why or why not? What would make you come back the next day? What would make you quit? What’s the best co-op game you’ve played, and what made it fun? Any and all opinions are accepted. Thanks, and",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/quick-survey-regarding-a-game-being-created-please-do/5047233.rss",
+      "id": "fc91424508d580b27190a11f"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4013,6 +4025,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/my-experience-is-being-botted-by-a-bad-actor/5046040.rss",
       "id": "fa71c7f3bf89d13cd057d0a9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Roblox Ratelimiting TeleportService When my Game Updates",
+      "url": "https://devforum.roblox.com/t/roblox-ratelimiting-teleportservice-when-my-game-updates/5047155",
+      "published": "2026-12-24",
+      "excerpt": "My game, Refuse 2 Die , averages 100-300 ccu outside of active seasonal events. When my game receives a major seasonal update, it spikes to ~800 ccu. My game relies on memory stores for joining and creating lobbies. However, Roblox ratelimits my game as it is “smaller”, and the result is that player",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/roblox-ratelimiting-teleportservice-when-my-game-updates/5047155.rss",
+      "id": "fa0e671f3ffa5af68f84a500"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4078,6 +4102,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Check script for bugs or if it's unoptimized",
+      "url": "https://devforum.roblox.com/t/check-script-for-bugs-or-if-its-unoptimized/5047052",
+      "published": "2026-12-24",
+      "excerpt": "This is my script for a randomized startercharacter. I would like to have feedback if it’s good or not local Players = game:GetService(\"Players\") local ServerStorage = game:GetService(\"ServerStorage\") local StarterPlayer = game:GetService(\"StarterPlayer\") ---------------- SETTINGS ---------------- l",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/check-script-for-bugs-or-if-its-unoptimized/5047052.rss",
+      "id": "c25192fa49637cdbe7b89b65"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Need honest feedback on this car game",
       "url": "https://devforum.roblox.com/t/need-honest-feedback-on-this-car-game/5045925",
       "published": "2026-12-24",
@@ -4085,6 +4121,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/need-honest-feedback-on-this-car-game/5045925.rss",
       "id": "bdd6bf3223548d6d69c6acf9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "I've been messing around with Build lately",
+      "url": "https://devforum.roblox.com/t/ive-been-messing-around-with-build-lately/5047188",
+      "published": "2026-12-24",
+      "excerpt": "After Build was released, I figured I’d give it a test run with some simple puzzle games. Here are three games I created entirely using Build. Frutiger Aero Breakout In what seems to be a recurring trend, I started with a Breakout clone. This expands on my previous prototypes by introducing power-up",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ive-been-messing-around-with-build-lately/5047188.rss",
+      "id": "bc471ab53fca0fb10c2f02d9"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4109,6 +4157,42 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/midr-does-not-get-a-response-even-60-days-later-even-though-stated-in-tos-of-a-response-time-of-60-days/5046896.rss",
       "id": "b700687c18c9151979d63aa3"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Luablox – Learn Roblox Scripting with Interactive Luau Lessons and Coding Challenges",
+      "url": "https://devforum.roblox.com/t/luablox-%E2%80%93-learn-roblox-scripting-with-interactive-luau-lessons-and-coding-challenges/5047182",
+      "published": "2026-12-24",
+      "excerpt": "Hey everyone! I’ve been working on Luablox , a website where you can learn Luau and practice Roblox scripting in your browser. It’s pretty easy to find a tutorial when you know what you want to build. But say you’ve just learned how to use tables and you’d like to get a bit more comfortable with the",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/luablox-%E2%80%93-learn-roblox-scripting-with-interactive-luau-lessons-and-coding-challenges/5047182.rss",
+      "id": "b2916af29a4f95de3b72ef31"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[FOR HIRE] Roblox Luau Scripter | Combat Systems, NPC AI & Gameplay Systems",
+      "url": "https://devforum.roblox.com/t/for-hire-roblox-luau-scripter-combat-systems-npc-ai-gameplay-systems/5047099",
+      "published": "2026-12-24",
+      "excerpt": "[FOR HIRE] Roblox Luau Scripter | Combat Systems, NPC AI & Gameplay Systems Hello! I’m QuikPin, a Roblox Luau scripter looking for freelance opportunities and development teams to work with. I focus on building gameplay systems with an emphasis on clean, modular, and maintainable code. I enjoy desig",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/for-hire-roblox-luau-scripter-combat-systems-npc-ai-gameplay-systems/5047099.rss",
+      "id": "9eac9e80308e49022bfd826e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Maturity Labels on Game Pages Ignore Account Language and Follow Browser Language",
+      "url": "https://devforum.roblox.com/t/maturity-labels-on-game-pages-ignore-account-language-and-follow-browser-language/5047001",
+      "published": "2026-12-24",
+      "excerpt": "The maturity rating and its associated content descriptors displayed underneath Roblox game pages appear to follow the browser’s language rather than the language configured in the user’s Roblox account settings. For example, my browser language is Turkish, while my Roblox account language is Englis",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/maturity-labels-on-game-pages-ignore-account-language-and-follow-browser-language/5047001.rss",
+      "id": "947f4f16bdad363eda2707d6"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4198,6 +4282,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Game still removed for \"Discriminatory Content\" after Roblox cleared a clip of the same game",
+      "url": "https://devforum.roblox.com/t/game-still-removed-for-discriminatory-content-after-roblox-cleared-a-clip-of-the-same-game/5047152",
+      "published": "2026-12-24",
+      "excerpt": "My game Revolving Door (place ID 100597023199503) was removed on December 3 for discriminatory content. I believe this is a false positive. It’s a family-friendly idle game. You spin a shop’s revolving door and simple cartoon visitors walk in. If you spin too fast, they get flung like cartoon ragdol",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/game-still-removed-for-discriminatory-content-after-roblox-cleared-a-clip-of-the-same-game/5047152.rss",
+      "id": "7ca5e4abc3ea8ca94ff64717"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[Help] Communication Issues",
       "url": "https://devforum.roblox.com/t/help-communication-issues/5046411",
       "published": "2026-12-24",
@@ -4210,6 +4306,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "I don't know why my script cuts off the animations before they are done playing",
+      "url": "https://devforum.roblox.com/t/i-dont-know-why-my-script-cuts-off-the-animations-before-they-are-done-playing/5047116",
+      "published": "2026-12-24",
+      "excerpt": "local CA = script.CurrentAnim local Anim1 = script.Animation1 local Anim2 = script.Animation2 local Anim3 = script.Animation3 local controller = script.Parent.Humanoid local function PlayAnim2() controller:LoadAnimation(Anim2):play() CA.Value = 2 end local function PlayAnim3() controller:LoadAnimati",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/i-dont-know-why-my-script-cuts-off-the-animations-before-they-are-done-playing/5047116.rss",
+      "id": "727d6fe18d89cfe0b514d99e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Set of newly uploaded images not loading in live servers",
+      "url": "https://devforum.roblox.com/t/set-of-newly-uploaded-images-not-loading-in-live-servers/5046960",
+      "published": "2026-12-24",
+      "excerpt": "Hi Some images in our new release are not loading in live servers. There seems to be noted issues about this in the past few days on the dev forum These are normal images, not textures / PBR etc. The images were all uploaded at the same time, and it seems 99% of them do not show in-game, with no war",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/set-of-newly-uploaded-images-not-loading-in-live-servers/5046960.rss",
+      "id": "6c6aafa6ef7470f346f61cfb"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Roblox Studio flickers black on start page",
       "url": "https://devforum.roblox.com/t/roblox-studio-flickers-black-on-start-page/5046858",
       "published": "2026-12-24",
@@ -4217,6 +4337,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-studio-flickers-black-on-start-page/5046858.rss",
       "id": "5efb1a7028ff6efc962a4fb5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to animate just by dragging parts and recording it?",
+      "url": "https://devforum.roblox.com/t/how-to-animate-just-by-dragging-parts-and-recording-it/5047119",
+      "published": "2026-12-24",
+      "excerpt": "I want to animate by dragging something around manually with my mouse. and recording it. Live motion capture kind of. Like how the rigs move their root position at the beginning of this video: (0:25) (0:35) (0:59) THE ROBLOX NATURAL DISASTER CRISIS 4 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-animate-just-by-dragging-parts-and-recording-it/5047119.rss",
+      "id": "557f790293f25ac8212bd942"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4361,6 +4493,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/text-boiling-kinda/5046210.rss",
       "id": "1074f9f06a4b1429106617c8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Clips-Descendants-Supports-Rotation doesn't work on nested elements",
+      "url": "https://devforum.roblox.com/t/clips-descendants-supports-rotation-doesnt-work-on-nested-elements/5047224",
+      "published": "2026-12-24",
+      "excerpt": "Nesting a couple frames and rotating them proves the new opt-out property (which was supposed to be removed) that it doesn’t work great, if at all: (the frames are parented in ZIndex order) ClipsDescendantsNewBug.rbxl (96.4 KB) This is a MAJOR problem because if you’re going to attempt to fix this l",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/clips-descendants-supports-rotation-doesnt-work-on-nested-elements/5047224.rss",
+      "id": "102eeb73ef585f2b5f1c98e0"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11049,150 +11193,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/significant-decline-in-experience-discoverability-and-potential-recommendation-eligibility-issue/5031627.rss",
       "id": "391829a3995c992e208888b7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Need Help with Game Design for Disaster Game",
-      "url": "https://devforum.roblox.com/t/need-help-with-game-design-for-disaster-game/5032271",
-      "published": "2026-12-14",
-      "excerpt": "I’ve been working on this one game for a long while, titled Too Many Pancakes: Back For Seconds The whole point of the game is to survive disasters and get wins. Nothing too competitive, and it’s to be played for fun (Mostly on purpose). It’s basically a mix of Epic Minigames, Survive The Disasters,",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/need-help-with-game-design-for-disaster-game/5032271.rss",
-      "id": "2d6a1353f8200a6025285cc6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "100–117 ms client frame spikes during flight near streamed models, with ReadFileMesh activity in SlimLoaderImpl::workerStep",
-      "url": "https://devforum.roblox.com/t/100%E2%80%93117-ms-client-frame-spikes-during-flight-near-streamed-models-with-readfilemesh-activity-in-slimloaderimplworkerstep/5032420",
-      "published": "2026-12-14",
-      "excerpt": "I am developing a superhero training simulator that heavily relies on high-speed movement and flight across multiple islands. During playtesting, I discovered significant intermittent client-side stuttering when travelling through certain regions of the map, particularly around my volcano island. Pl",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/100%E2%80%93117-ms-client-frame-spikes-during-flight-near-streamed-models-with-readfilemesh-activity-in-slimloaderimplworkerstep/5032420.rss",
-      "id": "2d583b9485024e37560b231c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Realistic Nature & Forest Environments – 400+ Assets",
-      "url": "https://devforum.roblox.com/t/realistic-nature-forest-environments-%E2%80%93-400-assets/5031878",
-      "published": "2026-12-14",
-      "excerpt": "Hey everyone! Over the past year, I’ve been expanding my collection of realistic vegetation for Roblox under NordicCanopy™. The project has now grown to over 400 individual assets across 21 different packs, covering a wide range of tree species and ground vegetation. I’ve been focusing on natural tr",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/realistic-nature-forest-environments-%E2%80%93-400-assets/5031878.rss",
-      "id": "2d1590067fcaa875ab899d41"
-    },
-    {
-      "source": "automation",
-      "label": "Google News indexed: Claude Code Roblox automation workflow game agent when:7d",
-      "category": "workflows",
-      "title": "Epic Games Officially Releases Unreal Engine 5.9 - Inven Global",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmlxemJxY0p3c2YtZkIyWndmMkFRXzRNd2o0QllyXzhKaENSYTlGOTcyYko5U21Gb19CQlRHZWlqUHo4alR6MFZiZE1KUTczY3pDS3lXNWVWTVMwQWxMRF8xQ09MSFMxRms4QnVCQkRDS2ZRX2wwOE9WaG9lWDFERjg3bXZxTHhJUEdkdE1WWW82UWJW?oc=5",
-      "published": "2026-12-14",
-      "excerpt": "Epic Games Officially Releases Unreal Engine 5.9 Inven Global",
-      "creator": "",
-      "publisher": "https://www.invenglobal.com",
-      "id": "2c96d00a6d8def3cf801387b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Copy As JSON doesn't paste Size and Position properly",
-      "url": "https://devforum.roblox.com/t/copy-as-json-doesnt-paste-size-and-position-properly/5032716",
-      "published": "2026-12-14",
-      "excerpt": "Description I copied this { \"Size\": \"{0, 100}, {0, 100}\", \"ClassName\": \"Frame\", \"BackgroundColor3\": \"1, 1, 1\", \"BorderColor3\": \"0, 0, 0\", \"BorderSizePixel\": \"0\" } to change the ClassName But then I paste it and it doesn’t work. Re-production Steps Copy the above Go into Roblox Studio and CTRL + V it",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/copy-as-json-doesnt-paste-size-and-position-properly/5032716.rss",
-      "id": "275ee89bd7f95553036e8051"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Right arm on character twists and snaps abnormally when IKControl is active on it",
-      "url": "https://devforum.roblox.com/t/right-arm-on-character-twists-and-snaps-abnormally-when-ikcontrol-is-active-on-it/5031554",
-      "published": "2026-12-14",
-      "excerpt": "I can’t really find the exact issue here, the title only describes my observations to the right arm in more details what i observed is that when my ik control is active on my character’s right arm, it twists and snaps them abnormally, even if i changed the type property to ‘Position’ ive tried tweak",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/right-arm-on-character-twists-and-snaps-abnormally-when-ikcontrol-is-active-on-it/5031554.rss",
-      "id": "262be1cb2ba70327232e26d2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Huge CCU drop after Thumbnail Changes",
-      "url": "https://devforum.roblox.com/t/huge-ccu-drop-after-thumbnail-changes/5031352",
-      "published": "2026-12-14",
-      "excerpt": "Hi everyone, My game got picked up by Home recommendations around Dec 10–12 and was stable at 300–500 CCU (lowest point around 200). On Dec 13, during that wave, I added 3 new thumbnails next to my best one. Within about 30 minutes my CCU dropped by roughly 50% (300 → 155). The next day it climbed b",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/huge-ccu-drop-after-thumbnail-changes/5031352.rss",
-      "id": "22ffe8e68e083372863f2e35"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Shop button does not turn white during play testing",
-      "url": "https://devforum.roblox.com/t/shop-button-does-not-turn-white-during-play-testing/5032394",
-      "published": "2026-12-14",
-      "excerpt": "Visual Aids: 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/shop-button-does-not-turn-white-during-play-testing/5032394.rss",
-      "id": "227985e54e9c6737b84aaf41"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Roblox shows more robux earned on Safety-Anti-Cheat-Robux Earned tab then what I actually earned",
-      "url": "https://devforum.roblox.com/t/roblox-shows-more-robux-earned-on-safety-anti-cheat-robux-earned-tab-then-what-i-actually-earned/5032291",
-      "published": "2026-12-14",
-      "excerpt": "I was looking at the stats of my game and when I check the Safety-Anti-Cheat-Robux Earned tab I saw that it said that the game makes around 58k avg robux in the past 28 days but when I checked my mono I only saw around 33k (in game purchases and creator rewards, I dont make robux elsewhere). And fro",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/roblox-shows-more-robux-earned-on-safety-anti-cheat-robux-earned-tab-then-what-i-actually-earned/5032291.rss",
-      "id": "1c64de3fce38295805ff31f0"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[FOR HIRE] Arseni | Roblox Game Designer, Scripter & AI-Assisted Prototyper | Design · QA · LiveOps",
-      "url": "https://devforum.roblox.com/t/for-hire-arseni-roblox-game-designer-scripter-ai-assisted-prototyper-design-%C2%B7-qa-%C2%B7-liveops/5031526",
-      "published": "2026-12-14",
-      "excerpt": "About me Hi! I’m Arseni, a game designer and rapid prototyper from Belarus (UTC+3). I design Roblox games, script in Luau, and build playable prototypes fast with AI coding agents (Claude Code, Codex): I write the spec, split it into tasks, review every change, playtest and accept the result. I’m lo",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/for-hire-arseni-roblox-game-designer-scripter-ai-assisted-prototyper-design-%C2%B7-qa-%C2%B7-liveops/5031526.rss",
-      "id": "1c3ae8cac190c86219b816eb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Disable Water Physics",
-      "url": "https://devforum.roblox.com/t/disable-water-physics/5032406",
-      "published": "2026-12-14",
-      "excerpt": "Hello, We would like to know if we could obtain an option relating to disabling certain water physics as needed (for players/characters). The reasons for this being: We did tried this first as suggested in other forum: Humanoid:SetStateEnabled(Enum.HumanoidStateType.Swimming,false) what only works w",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/disable-water-physics/5032406.rss",
-      "id": "19671180336f4f62520d8436"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "The best secret admin today is happening in my game Steal an egg #roblox #robloxfyp #stealanegg #usa #robloxusa - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqbTFMbmRBdWxzbnd2ZXZsX2pEbGF6MnQzcmNWWHpjNnh6LVo4SDZIMXk2QmlPdGo2UGxuYVY4SGV5SkRNSWNlN0pySnAxSGpIZFM5UUpR?oc=5",
-      "published": "2026-12-14",
-      "excerpt": "The best secret admin today is happening in my game Steal an egg #roblox #robloxfyp #stealanegg #usa #robloxusa Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "1715534166f9aa1bbbfe3344"
     }
   ]
 }

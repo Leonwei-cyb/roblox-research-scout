@@ -105,11 +105,11 @@
       "url": "https://github.com/fagemx/gstack-game"
     },
     "huginn/huginn": {
-      "head": "eba077df696119076a5fa5c3f4b292333f7f97df",
-      "head_subject": "Record security fixes and upgrade steps",
+      "head": "03da4d9a668f624819cca7addbd34cb0f28dd5a9",
+      "head_subject": "Record the gem updates in the changelog",
       "name": "huginn/huginn",
-      "release_tag": "v2026.12.25",
-      "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.12.25",
+      "release_tag": "v2026.12.25.2",
+      "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.12.25.2",
       "url": "https://github.com/huginn/huginn"
     },
     "obra/superpowers": {
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "de7eabce72a0ecf4178a314d0a45967076088f80",
-      "head_subject": "refactor: magpie-admin's database checks are core commands (#271)",
+      "head": "c7687e40c95dcf8df1c2cdf996adb2cf93e2b2a1",
+      "head_subject": "feat: ENGINE_REASONING_EFFORT turns a local thinking model's thinking off (#272)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "e26e8ad74e547a85e3c723c7410cee2ffe87cedf",
-      "head_subject": "llama.cpp: link CoreGraphics so GGUF models load on macOS 14 (#20870)",
+      "head": "74d2531df97827c4dad9e3fd1d4954eadd41d9c4",
+      "head_subject": "anthropic: report context limits on /v1/messages (#20774)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.25",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
