@@ -7,46 +7,44 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Creator / Ai Development
 
-- **[\[2026 BEST!\] How To Make VIRAL STUD Models with AI! - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Fa1UwUHkzY2sxQ2VkSDV4aEhqRUpVSEJyaGR2ZGpkd1p3OHdjWWRzLWtLR2ItVlZueUVWdFB5VWJqdC1VOEZWTWVqTjFxMkVTb2hwbkxn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-22
-  - Feed excerpt: \[2026 BEST!\] How To Make VIRAL STUD Models with AI! YouTube
+- **[How to Make VIRAL UI in Roblox Studio with AI (9 Free Prompts) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQUmdVWDlqbEJ0cExIdU5XV0tjaC15SFlfT1ZZeC04WmVjMDd3NXpXUXV4bFpJRXFZM2F4ZHhDVU91Z3h2ZEVNcXdNZmNZWnhyZ05MSkJn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-21
+  - Feed excerpt: How to Make VIRAL UI in Roblox Studio with AI (9 Free Prompts) YouTube
 
 ## Roblox Creator / Steal An Egg
 
-- **[I Just added 3 Dragons into Steal an egg #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BSHV3b09ucUlzN0gxNUxmVTVvaThJYkNXeTYwZW56bDNqZGNBR05fMk5oN1ptYXNwbHVsOThLUnFObmxyZXBXVHJ6cE01SHFwY3ViSVJn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-11-29
-  - Feed excerpt: I Just added 3 Dragons into Steal an egg #roblox #stealanegg Instagram
-- **[CAN I BEAT THE FOREST GUARD😱 in Steal an Egg..?☠️ #roblox #stealanegg #usa #sayrblx - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlZ05zQVRZUGlVRmN3X1dYQmZJNHQxY0lzQkJYLWpoQzZBTGd0WDB6TERPMkhxakw4bnlGeHBrYVVUVDc5YThwMVJVUDFGMmFfMDByNEVB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-06
-  - Feed excerpt: CAN I BEAT THE FOREST GUARD😱 in Steal an Egg..?☠️ #roblox #stealanegg #usa #sayrblx Instagram
-- **[YOUR TRAIL IS CRAZY IF YOU…😱#roblox #stealanegg #usa #sayrblx - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OWM1THdLOXgxOTZXa2t5QmpKanRnOWhfM2ZESml0ZWk0NzdycFdrWWNYTlh0Q0k2SC15VkRfQ0pTamR6YlF4U1VZbUh6U1djRmlDcUxB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-13
-  - Feed excerpt: YOUR TRAIL IS CRAZY IF YOU…😱#roblox #stealanegg #usa #sayrblx Instagram
-- **[Admin Rarity in Steal an Egg 🐊 #roblox #stealanegg #robloxfyp - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlWlhreHljbVlheF9HejV1ZkRSYmRJTHM3VW05c2JKUGpzWGdMRVZIc01nUWZYeTVQLV8xd3ZpZHpSUnZjYkdtemh1dkRaRkd6cXVMWTd3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-24
-  - Feed excerpt: Admin Rarity in Steal an Egg 🐊 #roblox #stealanegg #robloxfyp Instagram
+- **[“Update” Trade mode in steal an egg #roblox #game #gaming #funny #robloxgame robloxedit memes - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjb0RSSkFWNU1QOE1RcmhxN1RpM3Y4NUxnbFhheWtUZHMtRXg0R0ZUa3J3cnlRNWNOaHl3cnNkQTR1dTg3eTVtSU9BRFV4Tm9adThGTVh3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-21
+  - Feed excerpt: “Update” Trade mode in steal an egg #roblox #game #gaming #funny #robloxgame robloxedit memes Instagram
+- **[New divine Royal egg in steal an egg 🤫🤯 #stealanegg #roblox #robloxgames - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VUWZDcWpqc3E3VkY5NFdjMlNheWdadE5uUDlOM093U25yR2pxTmhLWmYzSnJWN2ZMM28zZDMtNmNlYlc1cWFSckVIVm9Mbkp6YUI1bVhB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-11-25
+  - Feed excerpt: New divine Royal egg in steal an egg 🤫🤯 #stealanegg #roblox #robloxgames Instagram
+- **[Join Ben secret admin in Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wemNxb05fZk9GM1hGWW5qRzNzeFFwc3NGYXlaaElQSWM3UUVWMkVRbXN3ZnF2Rm1jRU04N3l0UUtLTDJrSUVzQ2NQSjRxV0RTVzhVYkh3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-20
+  - Feed excerpt: Join Ben secret admin in Steal an egg #roblox #robloxfyp #stealanegg Instagram
 
 ## Roblox Updates
 
-- **[Absolute Cinema plugin: rewind a playtest and take the perfect screenshot](https://devforum.roblox.com/t/absolute-cinema-plugin-rewind-a-playtest-and-take-the-perfect-screenshot/5046456)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: Quick demo: Absolute Cinema: rewind a playtest and take the perfect screenshot (Roblox Studio plugin) The best moment in a playtest is usually over before you can take a screenshot. The explosion is gone, the camera pointed the wrong way, a
-- **[Big update to my anime RPG, looking for feedback on the new attacks and the first fight](https://devforum.roblox.com/t/big-update-to-my-anime-rpg-looking-for-feedback-on-the-new-attacks-and-the-first-fight/5046311)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: Hey everyone, Yesterday I posted my anime action RPG Skybreaker when it was still gray boxes. It has a proper look now, so I’d love some fresh opinions. What’s new: All the attacks were redrawn. There are seven types of magic (water, fire, 
-- **[Passion Project that got players but then died off](https://devforum.roblox.com/t/passion-project-that-got-players-but-then-died-off/5046351)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: Hello, I work on a game called studrush(roguelike) It used to be popular getting around 100-200 peak ccu per day, but slowly died out due to big bug fixes and needed changes being put in a 4 month long big update. (I privated and unprivated
-- **[Text boiling (kinda)](https://devforum.roblox.com/t/text-boiling-kinda/5046210)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: i managed to make line boiling in roblox studio (again kinda) it’s actually pretty simple, we’ll use uistroke + uigradient and then change their Offset and Rotation every whatever seconds (i recommend keeping the the uistroke thickness arou
-- **[Wally inside Roblox Studio with manifest file](https://devforum.roblox.com/t/wally-inside-roblox-studio-with-manifest-file/5046414)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: Install: Creator Store autocompletion not show in this video you should try by yourself 1 post - 1 participant Read full topic
-- **[\[Help\] Communication Issues](https://devforum.roblox.com/t/help-communication-issues/5046411)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: Hey everyone, I make asset packs and maps for the Creator Store. I usually offer ~6 months of support for normal packs and update seasonal ones every festive season. My sales have gone up a lot lately, but I get almost no support requests a
-- **[\[OPEN\] Kisho \| Full-Stack Roblox Developer \| 10+ Years of Experience](https://devforum.roblox.com/t/open-kisho-full-stack-roblox-developer-10-years-of-experience/5046133)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: KISHO — Full-Stack Roblox Developer From concept to completion. Commission Status: OPEN About Me Hey there! I’m Kisho, a Full-Stack Roblox Developer with over 10 years of experience developing on the platform. My primary specialization is L
-- **[Animation Graph Editor: Unable to publish changes to an existing graph](https://devforum.roblox.com/t/animation-graph-editor-unable-to-publish-changes-to-an-existing-graph/5046198)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: While using the Animation Graph Editor, a small asterisk appears to indicate that there are unsaved changes in the graph currently being edited. Under the Graph dropdown, two options are provided for publishing, but as far as I can tell, th
-- **[Limited APIs for verified developers (starting with player gender)](https://devforum.roblox.com/t/limited-apis-for-verified-developers-starting-with-player-gender/5046200)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: As a Roblox developer, it is currently impossible to use an API that is useful but too sensitive to give to everyone. The answer is always “bad actors would abuse it”, so nobody gets it. My example is player gender. I asked for it in August
-- **[Option to disable "Stop! Only paste code you trust" when pasting code](https://devforum.roblox.com/t/option-to-disable-stop-only-paste-code-you-trust-when-pasting-code/5046452)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: I paste my own code and get this annoying window pop-up. I want an option to disable this. 1 post - 1 participant Read full topic
-- **[Third Rail, a New York subway simulator: please play it and tell me honestly what's bad](https://devforum.roblox.com/t/third-rail-a-new-york-subway-simulator-please-play-it-and-tell-me-honestly-whats-bad/5046099)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: I’ve been building Third Rail , a simulator of the whole 6 line in New York, from Pelham Bay Park in the Bronx to the old City Hall station in Manhattan. I’ve looked at it for so long that I can’t judge it anymore. I’d like people who have 
-- **[To Everyone Frustrated with Roblox Support/Bans](https://devforum.roblox.com/t/to-everyone-frustrated-with-roblox-supportbans/5046309)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: To everyone who has been locked out of their account, hit by false enforcement/ban waves, or stuck for weeks trying to get a single real human to read their support ticket, you are not alone. Right now, almost every normal support channel i
+- **[Need Playtesters and Feedback for speedy grappling shooter thing](https://devforum.roblox.com/t/need-playtesters-and-feedback-for-speedy-grappling-shooter-thing/5046690)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: Roblox FPS Playtest WASD to move left click to shoot CTRL to ground slam hold right click to grapple double right click to pull Please give feedback I need to know how the movement feels to a new player, or if there’s any game breaking bugs
+- **[Output Device stuck at "NoSound Driver" on Samsung Android devices](https://devforum.roblox.com/t/output-device-stuck-at-nosound-driver-on-samsung-android-devices/5046660)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: When playing any game on a Samsung Android device on the latest firmware update (One UI 9 as of writing) Roblox will report in the settings menu that the audio output is set to “NoSound Driver”. No audio can be heard at all. Reinstalling th
+- **[Roblox Studio flickers black on start page](https://devforum.roblox.com/t/roblox-studio-flickers-black-on-start-page/5046858)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: Ever since using a BRAND NEW Windows 11 laptop I’ve noticed that the start page of Roblox Studio often flickers black for seemingly no reason. I thought it was a driver issue, but I already updated my drivers and updated Studio to the lates
+- **[Distance Check Error](https://devforum.roblox.com/t/distance-check-error/5046711)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: Hello I’m currently trying to make a blue lock inspired game and I’m having issues doing distance checks with the ball and the player. As of right now I’m using client sided detection paired with server validation as the main way to interac
+- **[Feedback on Chess Roblox Game](https://devforum.roblox.com/t/feedback-on-chess-roblox-game/5046771)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: Hey! I made a chess 1v1 puzzle game. Two players race to complete the most amount of puzzles in 60 seconds. There is an Elo system and titles. I’d really appreciate any feedback. Here’s the link! Roblox 1v1 Puzzle Battle *CHESS* Welcome to 
+- **[Game got taken down for no reason, appeals rejected](https://devforum.roblox.com/t/game-got-taken-down-for-no-reason-appeals-rejected/5046852)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: My game got taken down for “sexual content” and I had no chance to access it again, nor got told what asset to delete to have my appeals accepted. Only answers I got from support was some generic AI answer which served no help at all. It ha
+- **[Help with weapon customization attachment "grip"](https://devforum.roblox.com/t/help-with-weapon-customization-attachment-grip/5046818)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: Hello people, I’m working on a grip attachment system for my Roblox game. I am trying trying to figure out how to make it work with my existing viewmodel animations. When there’s no grip attached, I want the left hand to hold the weapon’s r
+- **[Highly polished game not working and with trash stats](https://devforum.roblox.com/t/highly-polished-game-not-working-and-with-trash-stats/5046817)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: I’ve released my game exactly a week ago an ran ads for it, so far i’ve spent roughly $65 on play campaigns having thumbnails hitting around 6-7% CTR with a pretty low CPP ($0.015 - $0.009). I am also soon at the 100 Highly Engaged Player m
+- **[Increase the monthly experience video upload limit](https://devforum.roblox.com/t/increase-the-monthly-experience-video-upload-limit/5046775)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: I don’t really understand why we’re limited to only 3 video uploads per month. What’s even more frustrating is that if you accidentally refresh the page or your internet connection goes down during an upload, you lose one of your uploads wi
+- **[MIDR Does Not Get A Response - Even 60+ Days Later Even Though Stated In TOS Of A Response Time Of <60 Days](https://devforum.roblox.com/t/midr-does-not-get-a-response-even-60-days-later-even-though-stated-in-tos-of-a-response-time-of-60-days/5046896)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: I’m not sure where else to report this, but either way your guys’ terms of service is clearly wrong and should be updated. Section 11.2.1 (d) clearly states that we should get a response within 60 days, unless an extension is agreed upon by
+- **[Showcase and Feedback](https://devforum.roblox.com/t/showcase-and-feedback/5046615)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: Hello everyone, I’m selling one of my old unfinished game project and I need Feedback. Game: Mace FFA \| Play on Roblox I’m selling it because I’m working on a new game now, and I want to use the Robux to advertise my new project. Price (Rob
+- **[Texture reloading on color tint change](https://devforum.roblox.com/t/texture-reloading-on-color-tint-change/5046715)** · Roblox Developer Forum latest · 2026-12-24
+  - Feed excerpt: currently i’m working on a system for baked lighting and i’m implementing a baked probe system to allow dynamic objects to gain some baked information so dynamic objects wont look weird in a baked scene but it seems like if a texture gets t
 
 ---
 

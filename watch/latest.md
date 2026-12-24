@@ -2,12 +2,9 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [Roblox/creator-docs](https://github.com/Roblox/creator-docs) — update Open Source Docs from Roblox internal teams.
-- **Release:** [anthropics/claude-code](https://github.com/anthropics/claude-code) v2.1.357 → v2.1.358.
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — llama.cpp: link CoreGraphics so GGUF models load on macOS 14 (#20870).
-- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — Update CONTRIBUTING.md - Public Pull Requests are now CLOSED due to the flood of low quality LLM generated requests - Adding possibility to accept contributors.
-- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — refactor: magpie-admin's database checks are core commands (#271).
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Fever API: leave out articles of hidden feeds (#9940).
-- **Unreviewed lead:** [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) (21 stars). A curated list of apps built with Blood, plus libraries, developer tools and learning resources. Submit yours via issue or pull request.
+- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — API docs - Regenerated for the group processor option - "processor_group_mode" of a group was in the API spec but missing from the HTML docs, it is there now.
+- **Release:** [huginn/huginn](https://github.com/huginn/huginn) v2026.12.21 → v2026.12.25.
+- **Release:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) 1.31.0 → 1.31.1.
+- **Unreviewed lead:** [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) (6532 stars). Tutorials, Guides and Agent Skills Directories
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

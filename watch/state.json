@@ -17,11 +17,11 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "d06d6f06cbdd5e06f297a966fb5d938315c19b20",
-      "head_subject": "Fever API: leave out articles of hidden feeds (#9940)",
+      "head": "92f2fa3b733d564a8f42c011e30bc937747292db",
+      "head_subject": "Start nex 1.31.2-dev",
       "name": "FreshRSS/FreshRSS",
-      "release_tag": "1.31.0",
-      "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
+      "release_tag": "1.31.1",
+      "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
       "url": "https://github.com/FreshRSS/FreshRSS"
     },
     "PepeElToro41/ui-labs": {
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "2458dda677b0243e9a5274a0963596e8239f3e79",
-      "head_subject": "Update CONTRIBUTING.md - Public Pull Requests are now CLOSED due to the flood of low quality LLM generated requests - Adding possibility to accept contributors",
+      "head": "96f9be921a068642fba54c3087080b1d027a0b42",
+      "head_subject": "API docs - Regenerated for the group processor option - \"processor_group_mode\" of a group was in the API spec but missing from the HTML docs, it is there now",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.5",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5",
@@ -105,11 +105,11 @@
       "url": "https://github.com/fagemx/gstack-game"
     },
     "huginn/huginn": {
-      "head": "8ae044da1c350515781e7fa0e992761bf4fdc485",
-      "head_subject": "Merge pull request #3884 from huginn/automation/lockfile-maintenance",
+      "head": "eba077df696119076a5fa5c3f4b292333f7f97df",
+      "head_subject": "Record security fixes and upgrade steps",
       "name": "huginn/huginn",
-      "release_tag": "v2026.12.21",
-      "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.12.21",
+      "release_tag": "v2026.12.25",
+      "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.12.25",
       "url": "https://github.com/huginn/huginn"
     },
     "obra/superpowers": {
@@ -285,6 +285,7 @@
     "glitchless-gg/glitchless",
     "gmh5225/awesome-game-security",
     "gogolumo/rbsmithy-roblox-claude-skill",
+    "heilcheng/awesome-agent-skills",
     "hellogumbo/awesome-jev",
     "herdodp/snapgent-connector",
     "hoilc/scoop-lemon",
