@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "fb7d9e9999521b7b17ac3387b528611e1da56758",
-      "head_subject": "Changelog",
+      "head": "d06d6f06cbdd5e06f297a966fb5d938315c19b20",
+      "head_subject": "Fever API: leave out articles of hidden feeds (#9940)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.0",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0",
@@ -41,7 +41,7 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "e5efd264111baeacde11e80c8dff669768361fd7",
+      "head": "83b1fed70ebf486acd960b165257a8c8c3a22c4a",
       "head_subject": "update Open Source Docs from Roblox internal teams",
       "name": "Roblox/creator-docs",
       "release_tag": "",
@@ -73,11 +73,11 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "823e6c1cd42dd1fcc02f3656b6e5d9a584601d9e",
-      "head_subject": "chore: Update mods/",
+      "head": "ff48a07d3757af172f872b73df0d97143f0330d9",
+      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
       "name": "anthropics/claude-code",
-      "release_tag": "v2.1.357",
-      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "release_tag": "v2.1.358",
+      "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
       "url": "https://github.com/anthropics/claude-code"
     },
     "buriedsignals/scoutpost-os": {
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "acc653240b08f05532b7aad8fb610e36f0ec3e47",
-      "head_subject": "Watch list - The error of a 403 ended in a stray apostrophe after the proxies link, it ends at the link now (#5083)",
+      "head": "2458dda677b0243e9a5274a0963596e8239f3e79",
+      "head_subject": "Update CONTRIBUTING.md - Public Pull Requests are now CLOSED due to the flood of low quality LLM generated requests - Adding possibility to accept contributors",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.5",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "a167c77c394ab282b93379adbc4650267763dbad",
-      "head_subject": "feat: images for arm64 as well as amd64 (#270)",
+      "head": "de7eabce72a0ecf4178a314d0a45967076088f80",
+      "head_subject": "refactor: magpie-admin's database checks are core commands (#271)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "3446ba3fe637efbf449393ff65d6b4a3fe2568ca",
-      "head_subject": "parsers: new improved version of Muse Glimmer tool calling (#20855)",
+      "head": "e26e8ad74e547a85e3c723c7410cee2ffe87cedf",
+      "head_subject": "llama.cpp: link CoreGraphics so GGUF models load on macOS 14 (#20870)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.25",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
@@ -177,6 +177,7 @@
     "Emmanuel448/mcp-rojo-bridge",
     "Er2oneousbit/claude-code-game-kit",
     "EvoLinkAI/Awesome-Nano-Banana-3-usecases-library",
+    "ExtraBinoss/awesome-blood",
     "FigureSultanLast/roblox-ai-studio-agent",
     "Frank-ZY-Dou/awesome-ai-3d-modeling-robotics",
     "FreedomIntelligence/Awesome-Code-World-Model",

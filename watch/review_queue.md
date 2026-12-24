@@ -6,7 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[\[FEEDBACK NEEDED\] Third Rail: a New York subway simulator where you can drive, ride, or walk the tunnels. What should I improve?](https://devforum.roblox.com/t/feedback-needed-third-rail-a-new-york-subway-simulator-where-you-can-drive-ride-or-walk-the-tunnels-what-should-i-improve/5044581)** — Public text/page, video not confirmed
+- **[Third Rail, a New York subway simulator: please play it and tell me honestly what's bad](https://devforum.roblox.com/t/third-rail-a-new-york-subway-simulator-please-play-it-and-tell-me-honestly-whats-bad/5046099)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 
@@ -19,4 +19,4 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 ## Claude / automation / testing
 
 - **[\[Full Release\] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud](https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325)** — Public text/page, video not confirmed
-- **[GitSync Plugin - Big News for the Missing Link Between GitHub and Roblox Studio](https://devforum.roblox.com/t/gitsync-plugin-big-news-for-the-missing-link-between-github-and-roblox-studio/5043371)** — Public text/page, video not confirmed
+- **[Absolute Cinema plugin: rewind a playtest and take the perfect screenshot](https://devforum.roblox.com/t/absolute-cinema-plugin-rewind-a-playtest-and-take-the-perfect-screenshot/5046456)** — Public text/page, video not confirmed
