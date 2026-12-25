@@ -1,18 +1,5 @@
 {
   "seen": [
-    "6aeeae8fb18f1d378a405691",
-    "143fd1b034c70b796cb57168",
-    "cdf0d6ff5352d84119ccbe84",
-    "126332a2a8ed910b2bb7c20e",
-    "131f6a9310c93115494dcafe",
-    "4cf43bf935a695fe2bcc29e5",
-    "93cfdc643b3374b8807b7294",
-    "92a0c13cd4a40793a5910217",
-    "1b3e9be3fdf2879a31ed3df4",
-    "fb499ea31fbdb4b65b0a2d87",
-    "6ee2fcb3841c3fcddf61d4cb",
-    "8ce34baf7b111fff9fcc8980",
-    "c13f91bce1b3c64e6ed8e41d",
     "5e478646b3ae15f1b9e35e46",
     "960e53d895060b384af42c26",
     "8e1f2a70b2b424a70d902c4d",
@@ -3999,7 +3986,20 @@
     "274196629c2bfa44db80ab1d",
     "6bd22edbde1c6551b598879b",
     "fa8d8d248c98f25fee0421c8",
-    "8f100c3c39c4bf6e8b270dab"
+    "8f100c3c39c4bf6e8b270dab",
+    "cbaa57911b7844eca018f461",
+    "89cbf379c6cbddfc0e34d24f",
+    "e1c2bde41ebea45911abc804",
+    "28226d6142de280fd403a477",
+    "4d683fef4cd85526f2abd7a6",
+    "b7af1ba253557d6725061bcd",
+    "d86855b39f1b46929e19f945",
+    "176420c187394424e6e7f9cf",
+    "4f5f0c959c16cf8cf2560455",
+    "1980f28805203f90b4cb0e27",
+    "09ab3e3d59b976a6e4d52318",
+    "dfcd5b39bb03b427b412583d",
+    "b121f297fcbf579e36d7ca93"
   ],
   "items": [
     {
@@ -4078,6 +4078,54 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Gpu accelerated scripts to the engine",
+      "url": "https://devforum.roblox.com/t/gpu-accelerated-scripts-to-the-engine/5048037",
+      "published": "2026-12-25",
+      "excerpt": "I’m currently trying to make an advanced volumetric fog system that actually looks good and realistic. You could say I can fake it using a beam with some particles, but the problem with beams/particles is that it uses voxels to calculate light influence which looks incredibly ugly. This also causes ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/gpu-accelerated-scripts-to-the-engine/5048037.rss",
+      "id": "e1c2bde41ebea45911abc804"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Expedited review stuck on “Final review in progress” past 48 hours (Universe 10789779355)",
+      "url": "https://devforum.roblox.com/t/expedited-review-stuck-on-%E2%80%9Cfinal-review-in-progress%E2%80%9D-past-48-hours-universe-10789779355/5047818",
+      "published": "2026-12-25",
+      "excerpt": "Tags: @BetterHashbrowns @LuaCow My game Hoppo! Obby has been stuck on “Final review in progress” on the Manage Audience page for more than 48 hours. The page says this review can take up to 48 hours. Universe ID: 10789779355 Place ID: 99018608326089 Roblox username: VeloOnyx The 50,000 Robux expedit",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/expedited-review-stuck-on-%E2%80%9Cfinal-review-in-progress%E2%80%9D-past-48-hours-universe-10789779355/5047818.rss",
+      "id": "dfcd5b39bb03b427b412583d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Plugins not showing up correctly",
+      "url": "https://devforum.roblox.com/t/plugins-not-showing-up-correctly/5047918",
+      "published": "2026-12-25",
+      "excerpt": "I’ve been wondering where Moon Animator 2 is because I wanted to animate, but I couldn’t find it in my plugins so I checked if it was enabled or not and it was. Then I realized the plugins I uninstalled (Rojo) are also in my plugins. I have a lot of plugins enabled but it only shows four plugins, an",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/plugins-not-showing-up-correctly/5047918.rss",
+      "id": "d86855b39f1b46929e19f945"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Skybreaker, my low poly anime RPG",
+      "url": "https://devforum.roblox.com/t/skybreaker-my-low-poly-anime-rpg/5048117",
+      "published": "2026-12-25",
+      "excerpt": "Hey everyone, This is Skybreaker, the anime action RPG I’m making. It’s still early, but I’m happy with how it looks now, so I wanted to show it here. The start The first thing you do is fight a giant in the sky. After that you wake up in Marrow, a town built inside the ribs of a dead giant. That’s ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/skybreaker-my-low-poly-anime-rpg/5048117.rss",
+      "id": "cbaa57911b7844eca018f461"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Decals dragged in from toolbox parent previously selected decals",
       "url": "https://devforum.roblox.com/t/decals-dragged-in-from-toolbox-parent-previously-selected-decals/5047536",
       "published": "2026-12-25",
@@ -4138,6 +4186,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Map Showcase for Feedback",
+      "url": "https://devforum.roblox.com/t/map-showcase-for-feedback/5047919",
+      "published": "2026-12-25",
+      "excerpt": "Showcasing my map if what I have done good or bad and feedback me so I can change whats wrong. No hate pls im just learning (On mobile btw) 3 posts - 2 participants Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/map-showcase-for-feedback/5047919.rss",
+      "id": "b7af1ba253557d6725061bcd"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Just released my game, need some feedback!",
       "url": "https://devforum.roblox.com/t/just-released-my-game-need-some-feedback/5047409",
       "published": "2026-12-25",
@@ -4145,6 +4205,17 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/just-released-my-game-need-some-feedback/5047409.rss",
       "id": "b3adafb7d7e211915b3e8777"
+    },
+    {
+      "source": "youtube-UCl-BrQMfynC7mpPDsg6MqlQ",
+      "label": "YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade channel ID)",
+      "category": "Roblox build / 3D examples",
+      "title": "DESTROY an AI Game Trailer (Play Here!)",
+      "url": "https://www.youtube.com/watch?v=jC3Rwon3Lqo",
+      "published": "2026-12-25",
+      "excerpt": "",
+      "creator": "RoBuilder https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ",
+      "id": "b121f297fcbf579e36d7ca93"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4169,6 +4240,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/can-i-use-robloxs-mr-bling-bling-as-an-npc-in-a-monetized-game/5047762.rss",
       "id": "a1eaa59e47e400ed15e03e66"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Support tickets about a removed experience get a template about the account, not about the experience",
+      "url": "https://devforum.roblox.com/t/support-tickets-about-a-removed-experience-get-a-template-about-the-account-not-about-the-experience/5048078",
+      "published": "2026-12-25",
+      "excerpt": "I asked Support about my removed game and got an answer about my account. When I pointed that out, Support said they can’t tell me anything more. What I asked (Dec 23) Both of my appeals on the site were already used, so I sent a ticket through Roblox Support (“Appeal a Decision” > “I was moderated ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/support-tickets-about-a-removed-experience-get-a-template-about-the-account-not-about-the-experience/5048078.rss",
+      "id": "89cbf379c6cbddfc0e34d24f"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4246,6 +4329,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Feedback on my new animation pack",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-new-animation-pack/5047837",
+      "published": "2026-12-25",
+      "excerpt": "I made an R6 version of my J animation pack. Hope you like how it turned out Roblox J Murder Drones Cute | R6 Animated Pack Customize your avatar with the J Murder Drones Cute | R6 Animated Pack and millions of other items. Mix & match this bundle with other items to create an avatar that is unique ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/feedback-on-my-new-animation-pack/5047837.rss",
+      "id": "4f5f0c959c16cf8cf2560455"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "IDE can be more helpful",
       "url": "https://devforum.roblox.com/t/ide-can-be-more-helpful/5047378",
       "published": "2026-12-25",
@@ -4258,6 +4353,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Uncertain about review processes",
+      "url": "https://devforum.roblox.com/t/uncertain-about-review-processes/5048013",
+      "published": "2026-12-25",
+      "excerpt": "Hey, I am a developer for a game that maintains a constant CCU of younger players at all times. This game is currently rated minimal - suited for everyone. I plan to release an update that adds a small bit of very mild violence in a specific part of the game. In filling out the survey, this changes ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/uncertain-about-review-processes/5048013.rss",
+      "id": "4d683fef4cd85526f2abd7a6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "New Game need feedback",
       "url": "https://devforum.roblox.com/t/new-game-need-feedback/5047495",
       "published": "2026-12-25",
@@ -4265,6 +4372,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/new-game-need-feedback/5047495.rss",
       "id": "441b548919630ac9f029f8b5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Home impressions fell about 87% in two days, starting the night of Dec 22-23, no reduced exposure banner (Universe ID: 10771228461)",
+      "url": "https://devforum.roblox.com/t/home-impressions-fell-about-87-in-two-days-starting-the-night-of-dec-22-23-no-reduced-exposure-banner-universe-id-10771228461/5048020",
+      "published": "2026-12-25",
+      "excerpt": "Home stopped showing our game to most players overnight on Dec 22-23, and it has kept falling since. Peak Home impressions per hour each evening: Dec 22: about 8,200 (our highest ever) Dec 23: about 2,900 Dec 24: about 1,100 On the morning of Dec 25 we were under 400 an hour. The drop began between ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/home-impressions-fell-about-87-in-two-days-starting-the-night-of-dec-22-23-no-reduced-exposure-banner-universe-id-10771228461/5048020.rss",
+      "id": "28226d6142de280fd403a477"
     },
     {
       "source": "brock-ig-reels",
@@ -4289,6 +4408,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/silly-winking-face/5047427.rss",
       "id": "19a968e79cbd069d09eebb0a"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How do I get mitmproxy to work with the newer windows or android roblox client versions to intercept HTTPS requests made to Roblox Web APIs?",
+      "url": "https://devforum.roblox.com/t/how-do-i-get-mitmproxy-to-work-with-the-newer-windows-or-android-roblox-client-versions-to-intercept-https-requests-made-to-roblox-web-apis/5047835",
+      "published": "2026-12-25",
+      "excerpt": "hi, currently im trying to intercept the https requests that the client makes to roblox web apis with mitmproxy, an approach that used to work for years for the native windows client has been: modify roblox’s ssl/cacert.pem and add mitmproxy’s certificate launch mitmproxy in transparent mode mitmpro",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-do-i-get-mitmproxy-to-work-with-the-newer-windows-or-android-roblox-client-versions-to-intercept-https-requests-made-to-roblox-web-apis/5047835.rss",
+      "id": "1980f28805203f90b4cb0e27"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Volunteer] Playtesters wanted for an early-days combat game",
+      "url": "https://devforum.roblox.com/t/volunteer-playtesters-wanted-for-an-early-days-combat-game/5047901",
+      "published": "2026-12-25",
+      "excerpt": "Hi! I’m looking for a small group of people to try an early build of a game. What the game is about It’s a large-scale multiplayer war game, with planes and ships and the primary objective is to compete for capture points. What you’d be testing This build is very early. The map is plain grey blocks,",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/volunteer-playtesters-wanted-for-an-early-days-combat-game/5047901.rss",
+      "id": "176420c187394424e6e7f9cf"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4325,6 +4468,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/roblox-enforcement-banchild-endangerment-bans-bugissue/5047384.rss",
       "id": "0a4bbfedb81cd5a4b4db8c11"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "The best Curved Azure Hat for Forsaken",
+      "url": "https://devforum.roblox.com/t/the-best-curved-azure-hat-for-forsaken/5047829",
+      "published": "2026-12-25",
+      "excerpt": "Hello, guys! I want to represent you my new hat based on azure character. It has the face created with geometry, instead of textures. And I added an unique skull model on the center and so many other things. I want to pay a respect to my Curved Warlock Hat, which inspired me to create a new hat. My ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/the-best-curved-azure-hat-for-forsaken/5047829.rss",
+      "id": "09ab3e3d59b976a6e4d52318"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11037,162 +11192,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/remove-the-i-trust-this-code-prompt-from-the-command-bar/5033041.rss",
       "id": "0b704d41426e513032ced841"
-    },
-    {
-      "source": "roblox-devforum-updates",
-      "label": "Roblox updates category (availability may vary)",
-      "category": "roblox_updates",
-      "title": "Game Notifications: Scheduled Sends and New Analytics",
-      "url": "https://devforum.roblox.com/t/game-notifications-scheduled-sends-and-new-analytics/5033731",
-      "published": "2026-12-15",
-      "excerpt": "Key Takeaways You can now schedule notifications for a future time with a new optional scheduleTime field, and cancel them before they’re delivered. In Creator Hub > Notifications , you can see your full send funnel and what players do after they click. Hi Creators, Based on your feedback, we’re lau",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/game-notifications-scheduled-sends-and-new-analytics/5033731.rss",
-      "id": "0179de3d30f43ea5e1d89440"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Friends Endpoints URL",
-      "url": "https://devforum.roblox.com/t/friends-endpoints-url/5031261",
-      "published": "2026-12-14",
-      "excerpt": "Roblox’s recent privacy setting lets users hide their friend lists, which is a nice feature. However, there are endpoints that may still expose the hidden user’s friends even if you are in UK or Australia. The privacy setting may not be consistently enforced across all friend-list endpoints. Please ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/friends-endpoints-url/5031261.rss",
-      "id": "fcf348a98ee8b6bb53cb223f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[macOS] Previous Roblox instance doesn't close when launching another experience from the website",
-      "url": "https://devforum.roblox.com/t/macos-previous-roblox-instance-doesnt-close-when-launching-another-experience-from-the-website/5032283",
-      "published": "2026-12-14",
-      "excerpt": "When Roblox is already running on my Mac and I launch a different experience from roblox.com , a second Roblox client opens and the previous one stays running. Both Roblox icons show as running in the Dock. Steps to reproduce Join an experience in Roblox Player on macOS. Go back to roblox.com while ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/macos-previous-roblox-instance-doesnt-close-when-launching-another-experience-from-the-website/5032283.rss",
-      "id": "f75c153d4927773aab31253f"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Reimport dialog should use \"last imported\" by default",
-      "url": "https://devforum.roblox.com/t/reimport-dialog-should-use-last-imported-by-default/5032426",
-      "published": "2026-12-14",
-      "excerpt": "Why does this fill in studio default instead of last imported for import preset. Now I need to change this box every time it opens. I have to do literally hundreds of these kitbash pieces as I iterate. 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/reimport-dialog-should-use-last-imported-by-default/5032426.rss",
-      "id": "f11aaee8c3041675cb784ce5"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "How can I improve player retention and the overall experience of my downhill racing game?",
-      "url": "https://devforum.roblox.com/t/how-can-i-improve-player-retention-and-the-overall-experience-of-my-downhill-racing-game/5032256",
-      "published": "2026-12-14",
-      "excerpt": "Hello everyone! I’ve been developing a game called Downhill Rush , a fast-paced downhill cart racing game where players compete against other players and AI racers, navigate procedurally generated environments, use weapons, avoid obstacles and unlock new carts and cosmetics. Game link: Downhill Rush",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/how-can-i-improve-player-retention-and-the-overall-experience-of-my-downhill-racing-game/5032256.rss",
-      "id": "f030d4e17df8e2fdf96627e9"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Locked account stuck at liveness verification retry limit, Continue does nothing (also blocks publishing for the group it owns)",
-      "url": "https://devforum.roblox.com/t/locked-account-stuck-at-liveness-verification-retry-limit-continue-does-nothing-also-blocks-publishing-for-the-group-it-owns/5031570",
-      "published": "2026-12-14",
-      "excerpt": "My account tommy238 was locked on December 8, 2026 for “suspicious activity.” The lock screen asked me to complete a liveness (face) verification . It failed once, and now the lock screen says I reached the retry limit . Pressing Continue does nothing, so there is no way to unlock the account. It ha",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/locked-account-stuck-at-liveness-verification-retry-limit-continue-does-nothing-also-blocks-publishing-for-the-group-it-owns/5031570.rss",
-      "id": "eaf23e1c6ac34bdcd47491d6"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Train cars being teleported/displaced for a split second, causing issues",
-      "url": "https://devforum.roblox.com/t/train-cars-being-teleporteddisplaced-for-a-split-second-causing-issues/5031321",
-      "published": "2026-12-14",
-      "excerpt": "Details Players are reporting recent behavior in our train games where the auto delete system is detecting a specific condition and triggering the deletion. Replication attempts have captured footage showing the likely cause of this issue, which shows one car in a train being teleported or displaced",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/train-cars-being-teleporteddisplaced-for-a-split-second-causing-issues/5031321.rss",
-      "id": "e96ec93caa0487336101b2c8"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Farm Charm - Please Try My Game and Share Your Feedback!",
-      "url": "https://devforum.roblox.com/t/farm-charm-please-try-my-game-and-share-your-feedback/5032176",
-      "published": "2026-12-14",
-      "excerpt": "Hi, I want to ask you to play my game Farm Charm . Tell me your impressions of the game, suggest your ideas for improvements - what to remove, what to add. I’ll read everything and implement a good idea. I’ll be glad to receive any criticism or feedback about the game. 1 post - 1 participant Read fu",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/farm-charm-please-try-my-game-and-share-your-feedback/5032176.rss",
-      "id": "e4424f599d38f3b181096655"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Cannot bulk publish many changed packages",
-      "url": "https://devforum.roblox.com/t/cannot-bulk-publish-many-changed-packages/5032444",
-      "published": "2026-12-14",
-      "excerpt": "I have to publish 225 updated packages, manually. That means one at a time. Is there OpenCloud API for this? Studio API for this? Why has this been a problem since the year 2021 ? Hello??? Is the phone on? Crashing out as we speak. Is there genuinely no way to do this? Decrepit ignored other threads",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/cannot-bulk-publish-many-changed-packages/5032444.rss",
-      "id": "df65ea355a88314de4b6d883"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Private Alpha Testing | Looking for Playtesters URGENTLY",
-      "url": "https://devforum.roblox.com/t/private-alpha-testing-looking-for-playtesters-urgently/5031274",
-      "published": "2026-12-14",
-      "excerpt": "UNMASKED - hybrid social and conventional deduction game Hi, I am currently looking for playtesters for an upcoming Roblox Game. The purpose of this test is to check fun, engagement, and deduction. This game is meant to challenge the way you think, and sometimes you will have to read something twice",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/private-alpha-testing-looking-for-playtesters-urgently/5031274.rss",
-      "id": "daafe7f9ba34790570ca29be"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Sudden increase in (Private?) Server crashes on startup",
-      "url": "https://devforum.roblox.com/t/sudden-increase-in-private-server-crashes-on-startup/5032681",
-      "published": "2026-12-14",
-      "excerpt": "I first received a report from a player on 1 December that they were completely unable to join their private server in my game. Other players started reporting this same issue soon after that. I also experienced this issue after trying to join my own private server to see what could be going on, and",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/sudden-increase-in-private-server-crashes-on-startup/5032681.rss",
-      "id": "c8e96fd4dead4ab1aa9fa62d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Is emulating Super Mario inside Roblox against the rules?",
-      "url": "https://devforum.roblox.com/t/is-emulating-super-mario-inside-roblox-against-the-rules/5032359",
-      "published": "2026-12-14",
-      "excerpt": "If Emulating Super Mario Violates Roblox’s Rules, I Will Permanently Delete the Experience. Hello everyone! I have a question about Roblox’s rules and policies. Is it against Roblox’s Terms of Service or Community Standards to create an emulator inside a Roblox experience that allows players to emul",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/is-emulating-super-mario-inside-roblox-against-the-rules/5032359.rss",
-      "id": "c8d7e3229c25248b8abe7946"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Pre-Roll Ad Documentation incorrectly marked as CoreScript Only / Roblox Security Feature",
-      "url": "https://devforum.roblox.com/t/pre-roll-ad-documentation-incorrectly-marked-as-corescript-only-roblox-security-feature/5032575",
-      "published": "2026-12-14",
-      "excerpt": "Describe the issue Pre-Roll Ad update gives documentation and scripting methods that only CoreScripts can use according to the documentation. Pre-Roll Ads: A New Way to Earn on Roblox Playtest in Studio Today Pre-roll ad playtesting is live in Roblox Studio now via PlayerEmulator. It’s off by defaul",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/pre-roll-ad-documentation-incorrectly-marked-as-corescript-only-roblox-security-feature/5032575.rss",
-      "id": "c3add95a11497a3961ced2ba"
     }
   ]
 }

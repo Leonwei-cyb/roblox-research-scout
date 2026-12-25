@@ -5,46 +5,36 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Creator / Ai Development
+## Roblox Build / 3D Examples
 
-- **[\[NEW\] HOW TO CONNECT CLAUDE AI TO ROBLOX STUDIO! (2026 TUTORIAL!) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEdGVvblNldWVwR1k4WER5N295VDFfMzFBcjJFZzRlcmNDaG1kUU52LTEweVRtWFhtUDJydGNkMHNiTjhFbkliQ3RiejVBMm1ZenR1cnZB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-20
-  - Feed excerpt: \[NEW\] HOW TO CONNECT CLAUDE AI TO ROBLOX STUDIO! (2026 TUTORIAL!) YouTube
-
-## Roblox Creator / Steal An Egg
-
-- **[LIGHT V3 New All Skills ☠️ + This is Too OP! #bloxfruits #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xVXA5ZUFuN3hvUzdQMXNKcnlIUUp4YkNtME03Vi1CUmJXQ0Y4MWo5U21jb01nUTJiQk5uQTBqank2UHRVdEMtQ05La0lDUVBpSDhHX3J3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-25
-  - Feed excerpt: LIGHT V3 New All Skills ☠️ + This is Too OP! #bloxfruits #roblox Instagram
-- **[Light V3 New Dash Speed is TOO BROKEN..! ☠️ #bloxfruits #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OS3dCSFpwd2IzQ2RCTElvc1AxTFRiOW5VejRyeE5MQUI5Q0Q4bDJjMXpjaXF4TWU1XzJhVWszRGttSTVYSEhfbjFtRGxFRlBDdF9NY3F3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-25
-  - Feed excerpt: Light V3 New Dash Speed is TOO BROKEN..! ☠️ #bloxfruits #roblox Instagram
-- **[OMG! I Got 2 Mythical Fruit Same Time Presents Events..! ☠️ #bloxfruits #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE55Q0I1ZnYtOGhXa080VFdZQzRJWTB3ZWlWeHRHU081Q1VCSUV3eEo4N2Z1SXB5cTh6Nm1zeFF4ZWxPMDV0ZzRLVGVXQ2tKSERfbVRQaFd3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-25
-  - Feed excerpt: OMG! I Got 2 Mythical Fruit Same Time Presents Events..! ☠️ #bloxfruits #roblox Instagram
+- **[DESTROY an AI Game Trailer (Play Here!)](https://www.youtube.com/watch?v=jC3Rwon3Lqo)** · YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade · 2026-12-25
 
 ## Roblox Updates
 
-- **[Can I use Roblox's Mr. Bling Bling as an NPC in a monetized game?](https://devforum.roblox.com/t/can-i-use-robloxs-mr-bling-bling-as-an-npc-in-a-monetized-game/5047762)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: Hi! My tycoon has an NPC dressed as Mr. Bling Bling, using catalog items made by Roblox (Golden Suit of Bling Squared, Golden Top Hat of Bling Bling, Shiny Teeth). He appears in cutscenes and offers the player a rebirth. I’ve found older th
-- **[Replayability for a roguelike](https://devforum.roblox.com/t/replayability-for-a-roguelike/5047706)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: I’ve had generally positive reviews of my roguelike game, but i feel like the replayability and retention is kinda garbo over time past the first 1-2 wins, with only a few people playing the game past like 10 hours of playtime, due to home 
-- **[\[FOR HIRE\] Roblox-TS Developer \| Gameplay & Systems](https://devforum.roblox.com/t/for-hire-roblox-ts-developer-gameplay-systems/5047626)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: About Me Hi! I’m a Roblox developer looking for paid development opportunities. My primary stack is TypeScript and roblox-ts, and I’m familiar with the Roblox engine and its APIs. I enjoy working on gameplay systems, debugging, and improvin
-- **[Decals dragged in from toolbox parent previously selected decals](https://devforum.roblox.com/t/decals-dragged-in-from-toolbox-parent-previously-selected-decals/5047536)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: Some updates ago, I was able to drag decals from the toolbox into my game while having something with decals in it selected without any problems. When I dragged the new decal into the viewport, the other instance(s) would be deselected and 
-- **[Game taken down for inaccurate questionnaire, and I can't get the form to match the moderators' rating](https://devforum.roblox.com/t/game-taken-down-for-inaccurate-questionnaire-and-i-cant-get-the-form-to-match-the-moderators-rating/5047695)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: Hi everyone. I’m an older developer who came back to Roblox recently, and I could use some advice. My game, Ragdoll Destruction Sandbox, was taken down on December 23 for an inaccurate Maturity & Compliance Questionnaire. It was an honest m
-- **[Idea for my simulator game](https://devforum.roblox.com/t/idea-for-my-simulator-game/5047635)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: Im lazy because I have no Idea what to add. Titel: Be The Richest About: Its an idle game where time = $1 2 posts - 2 participants Read full topic
-- **[New Game need feedback](https://devforum.roblox.com/t/new-game-need-feedback/5047495)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: Just released my game, need some feedback! Game link: Fight Animals For Eggs \| Play on Roblox Hey everyone! We literally just finished making this game and I’m looking for people to try it out and give some feedback. I’m not gonna pretend i
-- **[Private Server Shutdown Button Missing since UI Re-design](https://devforum.roblox.com/t/private-server-shutdown-button-missing-since-ui-re-design/5047481)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: Earlier this year Private Servers were moved to their standalone tab in the server list with a togglable hide button likely to de-clutter the server list page. However in this process the Shutdown Server button was seemingly forgotten about
-- **[Roblox topbar suddenly in light mode?](https://devforum.roblox.com/t/roblox-topbar-suddenly-in-light-mode/5047559)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: What do you want to achieve? I would like to change the color of the topbar back to a dark theme. What is the issue? As seen here, the topbar buttons are white instead of the usual dark background. What solutions have you tried so far? I ha
-- **[Specific Scripts/Models suddenly Crashing Roblox](https://devforum.roblox.com/t/specific-scriptsmodels-suddenly-crashing-roblox/5047725)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: I’ve been making trains for my games with various scripts for years with no problems, then about a 6-8 months ago the game started crashing, sometimes it will completely freeze (no white windows overlay at all) for a few seconds, other time
-- **[Unable to Delete Avatar Looks Containing Moderated Items](https://devforum.roblox.com/t/unable-to-delete-avatar-looks-containing-moderated-items/5047708)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: Avatar Looks containing moderated items cannot be deleted. Attempting to delete one of these Looks briefly displays a “Delete Unsuccessful” error before the page automatically refreshes, leaving the Look in the user’s creations. Steps to Re
-- **[Which questionnaire answers give Violence (Repeated/Moderate)?](https://devforum.roblox.com/t/which-questionnaire-answers-give-violence-repeatedmoderate/5047693)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: Hi everyone! I’m redoing the content rating questionnaire for my ragdoll game, and I can’t get it to come out as Moderate. The rating I’m trying to match is Blood (Heavy/Unrealistic) and Violence (Repeated/Moderate), but I only get these: R
+- **[Uncertain about review processes](https://devforum.roblox.com/t/uncertain-about-review-processes/5048013)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Hey, I am a developer for a game that maintains a constant CCU of younger players at all times. This game is currently rated minimal - suited for everyone. I plan to release an update that adds a small bit of very mild violence in a specifi
+- **[\[Volunteer\] Playtesters wanted for an early-days combat game](https://devforum.roblox.com/t/volunteer-playtesters-wanted-for-an-early-days-combat-game/5047901)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Hi! I’m looking for a small group of people to try an early build of a game. What the game is about It’s a large-scale multiplayer war game, with planes and ships and the primary objective is to compete for capture points. What you’d be tes
+- **[Expedited review stuck on “Final review in progress” past 48 hours (Universe 10789779355)](https://devforum.roblox.com/t/expedited-review-stuck-on-%E2%80%9Cfinal-review-in-progress%E2%80%9D-past-48-hours-universe-10789779355/5047818)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Tags: @BetterHashbrowns @LuaCow My game Hoppo! Obby has been stuck on “Final review in progress” on the Manage Audience page for more than 48 hours. The page says this review can take up to 48 hours. Universe ID: 10789779355 Place ID: 99018
+- **[Feedback on my new animation pack](https://devforum.roblox.com/t/feedback-on-my-new-animation-pack/5047837)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: I made an R6 version of my J animation pack. Hope you like how it turned out Roblox J Murder Drones Cute \| R6 Animated Pack Customize your avatar with the J Murder Drones Cute \| R6 Animated Pack and millions of other items. Mix & match this
+- **[Gpu accelerated scripts to the engine](https://devforum.roblox.com/t/gpu-accelerated-scripts-to-the-engine/5048037)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: I’m currently trying to make an advanced volumetric fog system that actually looks good and realistic. You could say I can fake it using a beam with some particles, but the problem with beams/particles is that it uses voxels to calculate li
+- **[Home impressions fell about 87% in two days, starting the night of Dec 22-23, no reduced exposure banner (Universe ID: 10771228461)](https://devforum.roblox.com/t/home-impressions-fell-about-87-in-two-days-starting-the-night-of-dec-22-23-no-reduced-exposure-banner-universe-id-10771228461/5048020)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Home stopped showing our game to most players overnight on Dec 22-23, and it has kept falling since. Peak Home impressions per hour each evening: Dec 22: about 8,200 (our highest ever) Dec 23: about 2,900 Dec 24: about 1,100 On the morning 
+- **[How do I get mitmproxy to work with the newer windows or android roblox client versions to intercept HTTPS requests made to Roblox Web APIs?](https://devforum.roblox.com/t/how-do-i-get-mitmproxy-to-work-with-the-newer-windows-or-android-roblox-client-versions-to-intercept-https-requests-made-to-roblox-web-apis/5047835)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: hi, currently im trying to intercept the https requests that the client makes to roblox web apis with mitmproxy, an approach that used to work for years for the native windows client has been: modify roblox’s ssl/cacert.pem and add mitmprox
+- **[Map Showcase for Feedback](https://devforum.roblox.com/t/map-showcase-for-feedback/5047919)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Showcasing my map if what I have done good or bad and feedback me so I can change whats wrong. No hate pls im just learning (On mobile btw) 3 posts - 2 participants Read full topic
+- **[Plugins not showing up correctly](https://devforum.roblox.com/t/plugins-not-showing-up-correctly/5047918)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: I’ve been wondering where Moon Animator 2 is because I wanted to animate, but I couldn’t find it in my plugins so I checked if it was enabled or not and it was. Then I realized the plugins I uninstalled (Rojo) are also in my plugins. I have
+- **[Skybreaker, my low poly anime RPG](https://devforum.roblox.com/t/skybreaker-my-low-poly-anime-rpg/5048117)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Hey everyone, This is Skybreaker, the anime action RPG I’m making. It’s still early, but I’m happy with how it looks now, so I wanted to show it here. The start The first thing you do is fight a giant in the sky. After that you wake up in M
+- **[Support tickets about a removed experience get a template about the account, not about the experience](https://devforum.roblox.com/t/support-tickets-about-a-removed-experience-get-a-template-about-the-account-not-about-the-experience/5048078)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: I asked Support about my removed game and got an answer about my account. When I pointed that out, Support said they can’t tell me anything more. What I asked (Dec 23) Both of my appeals on the site were already used, so I sent a ticket thr
+- **[The best Curved Azure Hat for Forsaken](https://devforum.roblox.com/t/the-best-curved-azure-hat-for-forsaken/5047829)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Hello, guys! I want to represent you my new hat based on azure character. It has the face created with geometry, instead of textures. And I added an unique skull model on the center and so many other things. I want to pay a respect to my Cu
 
 ---
 

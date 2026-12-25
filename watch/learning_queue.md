@@ -10,9 +10,9 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 545
+- devforum: 544
 - index-only: 45
-- youtube: 8
+- youtube: 9
 
 ## First-Session And Mobile
 
@@ -31,7 +31,7 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 ## Economy And Income
 
 - [Your Pet Adventures - Share your Feedback!](https://devforum.roblox.com/t/your-pet-adventures-share-your-feedback/5038001) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [Pre-Roll Ad Documentation incorrectly marked as CoreScript Only / Roblox Security Feature](https://devforum.roblox.com/t/pre-roll-ad-documentation-incorrectly-marked-as-corescript-only-roblox-security-feature/5032575) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Are "play games, earn Robux" sites (like Earnaldo) allowed to promote my game?](https://devforum.roblox.com/t/are-play-games-earn-robux-sites-like-earnaldo-allowed-to-promote-my-game/5032999) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Ui And Menus
 

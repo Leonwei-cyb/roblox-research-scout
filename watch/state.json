@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "49394378c5431239292cd9091db22e319cd18b45",
+      "head": "9ec81ab821ef357344c499f9bdaa9d5b55e0950d",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "c7687e40c95dcf8df1c2cdf996adb2cf93e2b2a1",
-      "head_subject": "feat: ENGINE_REASONING_EFFORT turns a local thinking model's thinking off (#272)",
+      "head": "c48bdbc1144dbcbf26e7ff772e32dab8357e40f6",
+      "head_subject": "feat: a new feed's first poll can start up to a day back, and resync is one step from the feed's header (#273)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "74d2531df97827c4dad9e3fd1d4954eadd41d9c4",
-      "head_subject": "anthropic: report context limits on /v1/messages (#20774)",
+      "head": "c3313e994ca12597224665d8968bda30675e8fc5",
+      "head_subject": "parsers: handle standalone JSON tool calls from LFM2.5 (#20909)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
@@ -255,6 +255,7 @@
     "bgizdov/awesome-mcp-servers",
     "bishwajitiisc/rblx-core-utils",
     "bmad-code-org/bmad-module-game-dev-studio",
+    "bungrahman/muse-video-skills",
     "buriedsignals/scoutpost-os",
     "c78576331-art/auto-aim-heads-hub",
     "cccakeee/awesome-dsh-plugins",
