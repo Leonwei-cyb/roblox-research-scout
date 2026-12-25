@@ -10,8 +10,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 546
-- index-only: 44
+- devforum: 547
+- index-only: 43
 - youtube: 8
 
 ## First-Session And Mobile
@@ -35,8 +35,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Ui And Menus
 
-- [UI doesn't work on Player Emulator for Pre-Roll Ads Update](https://devforum.roblox.com/t/ui-doesnt-work-on-player-emulator-for-pre-roll-ads-update/5032541) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Future's Lighting - one-click high quality lighting presets for Studio](https://devforum.roblox.com/t/futures-lighting-one-click-high-quality-lighting-presets-for-studio/5040293) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [How to make a Main Menu sound](https://devforum.roblox.com/t/how-to-make-a-main-menu-sound/5041403) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Animation And Audio
 

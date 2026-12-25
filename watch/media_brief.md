@@ -5,32 +5,37 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Steal An Egg
+
+- **[Trade mode unlocked! #stealanegg #roblox #game #gaming #funny memes robloxgames - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE10eVpBdHR1QkFwZmVfeXRnb3EyUW5uamdWNTItbDMzd0h1NTNtOHVGQjhrc3AtV2QxNUx4Zlo4X00yZVVmOENfUjhXTE1Pb21DUThEUHZ3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-21
+  - Feed excerpt: Trade mode unlocked! #stealanegg #roblox #game #gaming #funny memes robloxgames Instagram
+
 ## Roblox Updates
 
-- **[Luablox – Learn Roblox Scripting with Interactive Luau Lessons and Coding Challenges](https://devforum.roblox.com/t/luablox-%E2%80%93-learn-roblox-scripting-with-interactive-luau-lessons-and-coding-challenges/5047182)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: Hey everyone! I’ve been working on Luablox , a website where you can learn Luau and practice Roblox scripting in your browser. It’s pretty easy to find a tutorial when you know what you want to build. But say you’ve just learned how to use 
-- **[Roblox Ratelimiting TeleportService When my Game Updates](https://devforum.roblox.com/t/roblox-ratelimiting-teleportservice-when-my-game-updates/5047155)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: My game, Refuse 2 Die , averages 100-300 ccu outside of active seasonal events. When my game receives a major seasonal update, it spikes to ~800 ccu. My game relies on memory stores for joining and creating lobbies. However, Roblox ratelimi
-- **[Set of newly uploaded images not loading in live servers](https://devforum.roblox.com/t/set-of-newly-uploaded-images-not-loading-in-live-servers/5046960)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: Hi Some images in our new release are not loading in live servers. There seems to be noted issues about this in the past few days on the dev forum These are normal images, not textures / PBR etc. The images were all uploaded at the same tim
-- **[\[FOR HIRE\] Roblox Luau Scripter \| Combat Systems, NPC AI & Gameplay Systems](https://devforum.roblox.com/t/for-hire-roblox-luau-scripter-combat-systems-npc-ai-gameplay-systems/5047099)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: \[FOR HIRE\] Roblox Luau Scripter \| Combat Systems, NPC AI & Gameplay Systems Hello! I’m QuikPin, a Roblox Luau scripter looking for freelance opportunities and development teams to work with. I focus on building gameplay systems with an emph
-- **[Check script for bugs or if it's unoptimized](https://devforum.roblox.com/t/check-script-for-bugs-or-if-its-unoptimized/5047052)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: This is my script for a randomized startercharacter. I would like to have feedback if it’s good or not local Players = game:GetService("Players") local ServerStorage = game:GetService("ServerStorage") local StarterPlayer = game:GetService("
-- **[Clips-Descendants-Supports-Rotation doesn't work on nested elements](https://devforum.roblox.com/t/clips-descendants-supports-rotation-doesnt-work-on-nested-elements/5047224)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: Nesting a couple frames and rotating them proves the new opt-out property (which was supposed to be removed) that it doesn’t work great, if at all: (the frames are parented in ZIndex order) ClipsDescendantsNewBug.rbxl (96.4 KB) This is a MA
-- **[Game still removed for "Discriminatory Content" after Roblox cleared a clip of the same game](https://devforum.roblox.com/t/game-still-removed-for-discriminatory-content-after-roblox-cleared-a-clip-of-the-same-game/5047152)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: My game Revolving Door (place ID 100597023199503) was removed on December 3 for discriminatory content. I believe this is a false positive. It’s a family-friendly idle game. You spin a shop’s revolving door and simple cartoon visitors walk 
-- **[How to animate just by dragging parts and recording it?](https://devforum.roblox.com/t/how-to-animate-just-by-dragging-parts-and-recording-it/5047119)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: I want to animate by dragging something around manually with my mouse. and recording it. Live motion capture kind of. Like how the rigs move their root position at the beginning of this video: (0:25) (0:35) (0:59) THE ROBLOX NATURAL DISASTE
-- **[I don't know why my script cuts off the animations before they are done playing](https://devforum.roblox.com/t/i-dont-know-why-my-script-cuts-off-the-animations-before-they-are-done-playing/5047116)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: local CA = script.CurrentAnim local Anim1 = script.Animation1 local Anim2 = script.Animation2 local Anim3 = script.Animation3 local controller = script.Parent.Humanoid local function PlayAnim2() controller:LoadAnimation(Anim2):play() CA.Val
-- **[I've been messing around with Build lately](https://devforum.roblox.com/t/ive-been-messing-around-with-build-lately/5047188)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: After Build was released, I figured I’d give it a test run with some simple puzzle games. Here are three games I created entirely using Build. Frutiger Aero Breakout In what seems to be a recurring trend, I started with a Breakout clone. Th
-- **[Maturity Labels on Game Pages Ignore Account Language and Follow Browser Language](https://devforum.roblox.com/t/maturity-labels-on-game-pages-ignore-account-language-and-follow-browser-language/5047001)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: The maturity rating and its associated content descriptors displayed underneath Roblox game pages appear to follow the browser’s language rather than the language configured in the user’s Roblox account settings. For example, my browser lan
-- **[Quick survey regarding a game being created. Please do!](https://devforum.roblox.com/t/quick-survey-regarding-a-game-being-created-please-do/5047233)** · Roblox Developer Forum latest · 2026-12-24
-  - Feed excerpt: Hey, I’m making a game where you climb real mountains with friends. Quick questions: Would you play it? Why or why not? What would make you come back the next day? What would make you quit? What’s the best co-op game you’ve played, and what
+- **[AFK kick Issue how to fix](https://devforum.roblox.com/t/afk-kick-issue-how-to-fix/5047418)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Im currently making an idle game where players AFK to get cash but when players try to farm cash players will disconnected when AFK 20 mins. How to make them reconnect after idle for 19 mins please make me a script. Thanks. 1 post - 1 parti
+- **[All Executors Are Detected, Seriously](https://devforum.roblox.com/t/all-executors-are-detected-seriously/5047358)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Well, I lied. Most of them are detected, many of the top usable ones will not be able to easily patch what we have found. This Anti-Cheat method to be discussed will instantly kick you upon inject. Included Tests/Confirmed Detects: (Include
+- **[Am I allowed to sample APM audio in my own music?](https://devforum.roblox.com/t/am-i-allowed-to-sample-apm-audio-in-my-own-music/5047424)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: On this article that talks about how APM music can be used , it states that “you can use the Studio sound properties to create derivative works of the Licensed Tracks solely within your game on Roblox.” Am I allowed to edit these songs in o
+- **[Faulty Moderation Flaws With European DSA](https://devforum.roblox.com/t/faulty-moderation-flaws-with-european-dsa/5047373)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Review the claims in private notes staff, thanks! A private message is associated with this bug report 1 post - 1 participant Read full topic
+- **[Feedback on my industrial trim sheet for Operation: SCP](https://devforum.roblox.com/t/feedback-on-my-industrial-trim-sheet-for-operation-scp/5047420)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Feedback on my industrial trim sheet for Operation: SCP Hey everyone! I’ve been working on an industrial trim sheet for my Roblox game, Operation: SCP , heavily inspired by the facility design in SCP: Secret Laboratory . The goal is to buil
+- **[IDE can be more helpful](https://devforum.roblox.com/t/ide-can-be-more-helpful/5047378)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: AI’s autocomplete is nice, but it’s not good enough. In scope of “helping” other IDEs ages ago without AI have provided: “fix this by” feature when toggled in underlined code (because of error or warning) “implement” feature if applicable T
+- **[Just released my game, need some feedback!](https://devforum.roblox.com/t/just-released-my-game-need-some-feedback/5047409)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Just released my game, need some feedback! Game link: https://www.roblox.com/games/130994923291116/Fight-Animals-For-Eggs Hey everyone! We literally just finished making this game and I’m looking for people to try it out and give some feedb
+- **[My first solo project, "Paranormal ScreenShot"](https://devforum.roblox.com/t/my-first-solo-project-paranormal-screenshot/5047449)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Im just a 16 year old russian guy trying to learn development little by little, so i made this puzzle game, inspired by Portal 1 and Portal 2 Early Development era, and my friend told me to post about it there, to make the project known. He
+- **[Roblox Enforcement Ban/Child Endangerment Bans Bug/Issue](https://devforum.roblox.com/t/roblox-enforcement-banchild-endangerment-bans-bugissue/5047384)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: My brother’s account was banned on March 25, 2026 for “Child Endangerment”. This ban also caused my other accounts, including this one I’m using to send this message, to be banned as well by “Enforcement Bans”. So far, this account I’m curr
+- **[Silly winking face](https://devforum.roblox.com/t/silly-winking-face/5047427)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: **Hello, guys! I am alive and full of motivation and inspiration. I created and designed a new dynamic head called silly winking face. Leave a feedback about it and also buy it if you want The face -** Silly Winking Face It realle matches w
+- **[Trusted Friend Requests error out when accepted?](https://devforum.roblox.com/t/trusted-friend-requests-error-out-when-accepted/5047394)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: I’ll get straight to the point, my account has recently turned 16+ and i am now allowed to accept trusted friend requests without having to have a guardian account tied to my account right? But when i go and try to accept my friend’s truste
+- **[\[Feedback Needed: Are you moved to tears?\] Island Cleaner](https://devforum.roblox.com/t/feedback-needed-are-you-moved-to-tears-island-cleaner/5047380)** · Roblox Developer Forum latest · 2026-12-25
+  - Feed excerpt: Hello fellow devs. I have created scores of games in recent 5 years. And I can say this is my best, although the current visit is just one. This is a story of a homeless cleaner’s success story. Roblox Island Cleaner --- The Story of Kai --
 
 ---
 

@@ -73,8 +73,8 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "ff48a07d3757af172f872b73df0d97143f0330d9",
-      "head_subject": "chore: Update CHANGELOG.md and feed.xml",
+      "head": "9ad4ed1ac70bf7f2569c45300b7312759e055d38",
+      "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
       "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "96f9be921a068642fba54c3087080b1d027a0b42",
-      "head_subject": "API docs - Regenerated for the group processor option - \"processor_group_mode\" of a group was in the API spec but missing from the HTML docs, it is there now",
+      "head": "2613fce20db5970cc1394f26042406d72876ffa0",
+      "head_subject": "Groups - Several URL patterns in \"Auto-apply\" - \"*a.com*, *b.com*\" was taken as one pattern and matched nothing, each is its own chip now and any of them can match (#5093)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.5",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5",
@@ -132,8 +132,8 @@
       "head": "74d2531df97827c4dad9e3fd1d4954eadd41d9c4",
       "head_subject": "anthropic: report context limits on /v1/messages (#20774)",
       "name": "ollama/ollama",
-      "release_tag": "v0.40.25",
-      "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "release_tag": "v0.40.26",
+      "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
       "url": "https://github.com/ollama/ollama"
     }
   },
@@ -201,6 +201,7 @@
     "PepeElToro41/ui-labs",
     "Pivxel/Pivxel",
     "RSSHub/RSSHub",
+    "Rare-Works/game-assets",
     "RidTheWann/RGblox",
     "RoDesignerAI/roblox-skills",
     "Roblox/creator-docs",
