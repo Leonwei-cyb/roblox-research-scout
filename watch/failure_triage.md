@@ -4,18 +4,10 @@ Counts only attempted feed failures. Deferred rate-limited sources retain their 
 
 | Source | Consecutive observed failures | What to do |
 |---|---:|---|
-| youtube-UC1g8RAPLVidtYUzZFFiX2GA (HTTP 404) | 605 | Investigate public URL and source schema. |
-| reddit-robloxstudio (HTTP 404) | 240 | Investigate public URL and source schema. |
-| reddit-robloxdev (HTTP 429) | 213 | Rate limited: reduce frequency; do not retry immediately. |
-| automation (HTTP 503) | 1 | Investigate public URL and source schema. |
-| brock-ig-reels (HTTP 503) | 1 | Investigate public URL and source schema. |
-| brock-tiktok (HTTP 503) | 1 | Investigate public URL and source schema. |
-| brock-x (HTTP 503) | 1 | Investigate public URL and source schema. |
-| roblox-animation-showcases (HTTP 503) | 1 | Investigate public URL and source schema. |
-| roblox-dev-scripts (HTTP 503) | 1 | Investigate public URL and source schema. |
-| roblox-news (HTTP 503) | 1 | Investigate public URL and source schema. |
-| syphodev-claude (HTTP 503) | 1 | Investigate public URL and source schema. |
-| tizzy-roblox-design (HTTP 503) | 1 | Investigate public URL and source schema. |
-| x-ui (HTTP 503) | 1 | Investigate public URL and source schema. |
+| youtube-UC1g8RAPLVidtYUzZFFiX2GA (HTTP 404) | 606 | Investigate public URL and source schema. |
+| reddit-robloxstudio (HTTP 404) | 241 | Investigate public URL and source schema. |
+| reddit-robloxdev [cooling down — not retried] (HTTP 429) | 213 | Rate limited: reduce frequency; do not retry immediately. |
+| roblox-dev-scripts (HTTP 429) | 2 | Rate limited: reduce frequency; do not retry immediately. |
+| roblox-news (HTTP 429) | 2 | Rate limited: reduce frequency; do not retry immediately. |
 
 Never assume a Google News result is original media or that a 200 response proves content quality.

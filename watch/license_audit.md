@@ -8,7 +8,7 @@ Metadata only, not legal advice or a security audit. Third-party models may have
 | [Roblox/creator-docs](https://github.com/Roblox/creator-docs) | CC-BY-4.0 — license present, inspect asset and dependency rights | 2026-12-24 | No |
 | [Roblox/luau](https://github.com/Roblox/luau) | MIT — license present, inspect asset and dependency rights | 2026-12-18 | No |
 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | No verified license — do NOT copy source/assets | 2026-12-25 | No |
-| [obra/superpowers](https://github.com/obra/superpowers) | MIT — license present, inspect asset and dependency rights | 2026-12-24 | No |
+| [obra/superpowers](https://github.com/obra/superpowers) | MIT — license present, inspect asset and dependency rights | 2026-12-25 | No |
 | [PepeElToro41/ui-labs](https://github.com/PepeElToro41/ui-labs) | GPL-3.0 — copyleft, review conditions | 2026-12-22 | No |
 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | MIT — license present, inspect asset and dependency rights | 2026-11-09 | No |
 | [CodePhobiia/claude-roblox-game-studio](https://github.com/CodePhobiia/claude-roblox-game-studio) | MIT — license present, inspect asset and dependency rights | 2026-04-16 | No |
@@ -19,7 +19,7 @@ Metadata only, not legal advice or a security audit. Third-party models may have
 | [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Apache-2.0 — license present, inspect asset and dependency rights | 2026-12-25 | No |
 | [huginn/huginn](https://github.com/huginn/huginn) | MIT — license present, inspect asset and dependency rights | 2026-12-25 | No |
 | [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) | No verified license — do NOT copy source/assets | 2026-12-25 | No |
-| [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | AGPL-3.0 — copyleft, review conditions | 2026-12-24 | No |
+| [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | AGPL-3.0 — copyleft, review conditions | 2026-12-25 | No |
 | [buriedsignals/scoutpost-os](https://github.com/buriedsignals/scoutpost-os) | AGPL-3.0 — copyleft, review conditions | 2026-12-10 | No |
 
 Before copying code/assets, inspect source safety, the complete license and dependency rights.

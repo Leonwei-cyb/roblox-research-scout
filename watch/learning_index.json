@@ -745,6 +745,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5048466:1",
+      "url": "https://devforum.roblox.com/t/animations-looking-weird-from-other-players-perspectives/5048466",
+      "title": "Animations looking weird from other players perspectives",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "player feedback and marketing"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5032999:1",
       "url": "https://devforum.roblox.com/t/are-play-games-earn-robux-sites-like-earnaldo-allowed-to-promote-my-game/5032999",
       "title": "Are \"play games, earn Robux\" sites (like Earnaldo) allowed to promote my game?",
@@ -974,20 +988,6 @@
       "kind": "devforum",
       "signals": [
         "first-session and mobile",
-        "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5033218:1",
-      "url": "https://devforum.roblox.com/t/experience-transferred-to-group-doesnt-show-in-group-creations-or-ads-manager/5033218",
-      "title": "Experience transferred to group doesn't show in group Creations or Ads Manager",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
         "player feedback and marketing"
       ],
       "score": 6,
@@ -1551,19 +1551,6 @@
         "player feedback and marketing"
       ],
       "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5032812:1",
-      "url": "https://devforum.roblox.com/t/studio-crashes-by-attempting-to-change-any-instance-property-while-in-vr-cursor-lock-mode/5032812",
-      "title": "Studio Crashes By Attempting to Change any Instance Property while in VR Cursor Lock Mode",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3332,6 +3319,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5048188:1",
+      "url": "https://devforum.roblox.com/t/feedback-on-glub/5048188",
+      "title": "Feedback on Glub",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5033276:1",
       "url": "https://devforum.roblox.com/t/wip-moderation-panel/5033276",
       "title": "WIP: Moderation Panel",
@@ -5071,28 +5071,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5033001:1",
-      "url": "https://devforum.roblox.com/t/my-little-character-wont-stop-falling-despite-me-forbidding-him/5033001",
-      "title": "My little character won't stop falling despite me forbidding him",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5033041:1",
-      "url": "https://devforum.roblox.com/t/remove-the-i-trust-this-code-prompt-from-the-command-bar/5033041",
-      "title": "Remove the \"i trust this code\" prompt from the command bar",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5033044:1",
       "url": "https://devforum.roblox.com/t/instancequerydescendants-is-not-safe-to-call-in-parallel-unlike-instancegetdescendants/5033044",
       "title": "Instance:QueryDescendants is not safe to call in parallel, unlike Instance:GetDescendants",
@@ -5137,17 +5115,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5033590:1",
-      "url": "https://devforum.roblox.com/t/is-roblox-plus-required-for-uploading-ugc-to-a-group-owned-account/5033590",
-      "title": "Is Roblox Plus Required for Uploading UGC to a Group-Owned Account?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5033627:1",
       "url": "https://devforum.roblox.com/t/creator-hub-reuquest/5033627",
       "title": "Creator Hub Reuquest",
@@ -5162,17 +5129,6 @@
       "key": "devforum:5033692:1",
       "url": "https://devforum.roblox.com/t/post-removal-notifications-contain-unfilled-template-placeholder-text/5033692",
       "title": "Post-Removal Notifications Contain Unfilled Template Placeholder Text",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5033701:1",
-      "url": "https://devforum.roblox.com/t/roblox-support-emails-never-arrive-at-proton-mail-addresses/5033701",
-      "title": "Roblox Support emails never arrive at Proton Mail addresses",
       "source": "roblox-devforum-latest",
       "published": "2026-12-15",
       "kind": "devforum",
@@ -5206,17 +5162,6 @@
       "key": "devforum:5033794:1",
       "url": "https://devforum.roblox.com/t/video-moderation-state-out-of-sync-with-creator-dashboard/5033794",
       "title": "Video Moderation State Out of Sync with Creator Dashboard",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5033851:1",
-      "url": "https://devforum.roblox.com/t/crown-of-winters-frost-and-blue-back-strapped-snowboard-went-limited-but-are-not-tradable/5033851",
-      "title": "Crown of Winter's Frost and Blue Back-Strapped Snowboard went Limited but are not tradable",
       "source": "roblox-devforum-latest",
       "published": "2026-12-15",
       "kind": "devforum",
@@ -7007,6 +6952,28 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5048275:1",
+      "url": "https://devforum.roblox.com/t/my-anime-rpg-starts-with-a-boss-fight-is-that-a-bad-idea/5048275",
+      "title": "My anime RPG starts with a boss fight, is that a bad idea?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5048432:1",
+      "url": "https://devforum.roblox.com/t/accepted-appeal-does-not-lift-account-ban-account-remains-account-deleted-after-appeal-acceptance/5048432",
+      "title": "Accepted appeal does not lift account ban: account remains \"Account Deleted\" after appeal acceptance",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0?oc=5",
       "title": "AKSMWORLD - X",
@@ -7506,6 +7473,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMibEFVX3lxTE02dHBNRDYtZ29VS1JETDRxR0d6ZHRaUWNQOERjTzlFd2E5cWdaQkRmbnhETGRIUXY2U1Z0YnIwSFl2Vk1SNUxaQTBLUHFnMlh5VkFCOC1fdVV1ZHZZalJuMy1TYnRrVXZfY2NaSg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02dHBNRDYtZ29VS1JETDRxR0d6ZHRaUWNQOERjTzlFd2E5cWdaQkRmbnhETGRIUXY2U1Z0YnIwSFl2Vk1SNUxaQTBLUHFnMlh5VkFCOC1fdVV1ZHZZalJuMy1TYnRrVXZfY2NaSg?oc=5",
+      "title": "How To Find The 2 Hidden Fusions in Steal An Egg #Roblox #StealanEgg - TikTok",
+      "source": "brock-tiktok",
+      "published": "2026-12-25",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMibEFVX3lxTE1GNk9xbE1QUzdUek5CbTZpQlZTUFF3MW9HMVRydmsxS3paT3ZGVUJ0T2dnNzlta0lQS3Z6cHhaVzZ1UVVDUHBvMEJ5VG9pYUFGM29aMmN5UFY3WDlHUXlLbmlEODkxbC1PREFnZQ",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNk9xbE1QUzdUek5CbTZpQlZTUFF3MW9HMVRydmsxS3paT3ZGVUJ0T2dnNzlta0lQS3Z6cHhaVzZ1UVVDUHBvMEJ5VG9pYUFGM29aMmN5UFY3WDlHUXlLbmlEODkxbC1PREFnZQ?oc=5",
       "title": "I Leaked The Krampus Castle in Steal An Egg #Roblox #StealanEgg - TikTok",
@@ -7549,6 +7529,30 @@
       "title": "Roblox Open Cloud APIs Expand - App Developer Magazine",
       "source": "roblox-news",
       "published": "2026-12-23",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMifEFVX3lxTE1OOXRNNGdqS011QUplOVVyYnVkUTR1SDFMdkFNcEZCUDNucjkzTWFrSmlibFRENEl3NjVVMEg1T3hJcXYxTkxWOEFxbVZ4TFYwVTJaQTNkM1hXMll1ZzFhLUE4cExFYUNUaTBCa0ItUU5lb2tyZVBOczNOeGc",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OOXRNNGdqS011QUplOVVyYnVkUTR1SDFMdkFNcEZCUDNucjkzTWFrSmlibFRENEl3NjVVMEg1T3hJcXYxTkxWOEFxbVZ4TFYwVTJaQTNkM1hXMll1ZzFhLUE4cExFYUNUaTBCa0ItUU5lb2tyZVBOczNOeGc?oc=5",
+      "title": "AI 3D Assets Roblox Acquires Customuse - App Developer Magazine",
+      "source": "automation",
+      "published": "2026-12-20",
+      "kind": "index-only",
+      "signals": [
+        "world and visual design"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiuwFBVV95cUxQUGhOdW5pNGpCZHRFRG81SVRKalVvUy1aN295cENhalNzUnpKMDFrZlNWYkdGZDFXbVYzVHowVWE3YnUwOVowSEZfOThIU09XWklRNUpPVlMzTjFUU3NwZ0xzWG5oMjNVSXNaVklFNk0zRHRsLW9jV2Ntc0hwbTdQWDNyNzFkZnV4a1VneTFVNnRqeElSMC1JSVgwU2U4cHJOSnBXOWg4M0lMdl9MRENsNUZEeFJLNW5oaHNJ",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGhOdW5pNGpCZHRFRG81SVRKalVvUy1aN295cENhalNzUnpKMDFrZlNWYkdGZDFXbVYzVHowVWE3YnUwOVowSEZfOThIU09XWklRNUpPVlMzTjFUU3NwZ0xzWG5oMjNVSXNaVklFNk0zRHRsLW9jV2Ntc0hwbTdQWDNyNzFkZnV4a1VneTFVNnRqeElSMC1JSVgwU2U4cHJOSnBXOWg4M0lMdl9MRENsNUZEeFJLNW5oaHNJ?oc=5",
+      "title": "Roblox buys AI asset creator Customuse and Flowstate technology for game-making tools - Superpower Daily",
+      "source": "automation",
+      "published": "2026-12-20",
       "kind": "index-only",
       "signals": [],
       "score": 0,

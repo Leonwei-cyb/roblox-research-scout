@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "92f2fa3b733d564a8f42c011e30bc937747292db",
-      "head_subject": "Start nex 1.31.2-dev",
+      "head": "fd51734ee311a69947ce316e8f0f75e7343b2451",
+      "head_subject": "Fix unread dates links to use the same feed scope as the counts (#9666)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "c3313e994ca12597224665d8968bda30675e8fc5",
-      "head_subject": "parsers: handle standalone JSON tool calls from LFM2.5 (#20909)",
+      "head": "f77dc46f08a2d91403c9f55e7e0db19cbc110cc6",
+      "head_subject": "app/updater: remove partial downloads at startup",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
