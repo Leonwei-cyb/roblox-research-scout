@@ -10,8 +10,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 547
-- index-only: 43
+- devforum: 545
+- index-only: 45
 - youtube: 8
 
 ## First-Session And Mobile
@@ -30,8 +30,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Economy And Income
 
-- [Pre-Roll Ads: A New Way to Earn on Roblox](https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Your Pet Adventures - Share your Feedback!](https://devforum.roblox.com/t/your-pet-adventures-share-your-feedback/5038001) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Pre-Roll Ad Documentation incorrectly marked as CoreScript Only / Roblox Security Feature](https://devforum.roblox.com/t/pre-roll-ad-documentation-incorrectly-marked-as-corescript-only-roblox-security-feature/5032575) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Ui And Menus
 
@@ -55,19 +55,19 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Player Feedback And Marketing
 
-- [Pre-Roll Ad Documentation incorrectly marked as CoreScript Only / Roblox Security Feature](https://devforum.roblox.com/t/pre-roll-ad-documentation-incorrectly-marked-as-corescript-only-roblox-security-feature/5032575) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Each player join leaks about 270 server instances](https://devforum.roblox.com/t/each-player-join-leaks-about-270-server-instances/5033922) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Star Prime (Stand Model) Feedback](https://devforum.roblox.com/t/star-prime-stand-model-feedback/5043318) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Tools And Performance
 
-- [Sci-Fi Interactivity Suite — 6 Modular Scripted Assets with custom meshes and audio](https://devforum.roblox.com/t/sci-fi-interactivity-suite-%E2%80%94-6-modular-scripted-assets-with-custom-meshes-and-audio/5032491) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Replicating AnimationConstraint Transform changes across client -> server and vice versa?](https://devforum.roblox.com/t/replicating-animationconstraint-transform-changes-across-client-server-and-vice-versa/5037406) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [\[Plugin\] Gradient Tools 3.0 - Smooth gradients for parts and UI](https://devforum.roblox.com/t/plugin-gradient-tools-30-smooth-gradients-for-parts-and-ui/5037944) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one Replicating AnimationConstraint Transform changes across client -> server and vice versa? test with measurable pass/fail.
+3. Explain WHY it matters and propose one \[Plugin\] Gradient Tools 3.0 - Smooth gradients for parts and UI test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 

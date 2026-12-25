@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "9ad4ed1ac70bf7f2569c45300b7312759e055d38",
+      "head": "49394378c5431239292cd9091db22e319cd18b45",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "2613fce20db5970cc1394f26042406d72876ffa0",
-      "head_subject": "Groups - Several URL patterns in \"Auto-apply\" - \"*a.com*, *b.com*\" was taken as one pattern and matched nothing, each is its own chip now and any of them can match (#5093)",
+      "head": "6cda2810063fe62c511d2e107fe4c129b7dc33d4",
+      "head_subject": "Update regex requirement from >=2026.12.10 to >=2026.12.19 (#5095)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.5",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5",
@@ -340,6 +340,7 @@
     "obris-dev/openmagpie",
     "ohzw/roblox-dev-skills",
     "ollama/ollama",
+    "osintario/osintario.github.io",
     "paralov/app-bloxbot-ai",
     "pogogt12/slime-tycoon-forge",
     "public-apis/public-apis",

@@ -6,11 +6,11 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[Third Rail, a New York subway simulator: please play it and tell me honestly what's bad](https://devforum.roblox.com/t/third-rail-a-new-york-subway-simulator-please-play-it-and-tell-me-honestly-whats-bad/5046099)** — Public text/page, video not confirmed
+- **[Idea for my simulator game](https://devforum.roblox.com/t/idea-for-my-simulator-game/5047635)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 
-- **[Move the Roblox menu's "Return" button](https://devforum.roblox.com/t/move-the-roblox-menus-return-button/5039383)** — Public text/page, video not confirmed
+- **[Private Server Shutdown Button Missing since UI Re-design](https://devforum.roblox.com/t/private-server-shutdown-button-missing-since-ui-re-design/5047481)** — Public text/page, video not confirmed
 
 ## 3D / models / environments
 

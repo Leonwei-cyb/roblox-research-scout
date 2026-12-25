@@ -67,22 +67,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5032249:1",
-      "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249",
-      "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-14",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "economy and income",
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 10,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5033178:1",
       "url": "https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178",
       "title": "Feedback on My Office Chairs & Table Build (With Custom Seat Rotation)",
@@ -305,22 +289,6 @@
       "signals": [
         "first-session and mobile",
         "player feedback and marketing"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5032491:1",
-      "url": "https://devforum.roblox.com/t/sci-fi-interactivity-suite-%E2%80%94-6-modular-scripted-assets-with-custom-meshes-and-audio/5032491",
-      "title": "Sci-Fi Interactivity Suite — 6 Modular Scripted Assets with custom meshes and audio",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio",
-        "world and visual design",
-        "player feedback and marketing",
-        "tools and performance"
       ],
       "score": 8,
       "evidence": "UNVIEWED_METADATA"
@@ -764,18 +732,31 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5032467:1",
-      "url": "https://devforum.roblox.com/t/animation-graph-is-choppy-any-solution/5032467",
-      "title": "Animation graph is choppy, any solution?",
+      "key": "devforum:5047481:1",
+      "url": "https://devforum.roblox.com/t/private-server-shutdown-button-missing-since-ui-re-design/5047481",
+      "title": "Private Server Shutdown Button Missing since UI Re-design",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
+      "published": "2026-12-25",
       "kind": "devforum",
       "signals": [
-        "animation and audio",
-        "player feedback and marketing",
+        "UI and menus",
         "tools and performance"
       ],
-      "score": 7,
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5047725:1",
+      "url": "https://devforum.roblox.com/t/specific-scriptsmodels-suddenly-crashing-roblox/5047725",
+      "title": "Specific Scripts/Models suddenly Crashing Roblox",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "tools and performance"
+      ],
+      "score": 8,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -972,51 +953,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5031415:1",
-      "url": "https://devforum.roblox.com/t/animationrig-r6-part-left-arm-looks-like-leftshoulder-but-its-parent-is-middle-expected-torso-skipping-label/5031415",
-      "title": "AnimationRig: R6 part 'Left Arm' looks like LeftShoulder but its parent is 'Middle' (expected 'Torso'); skipping label",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5032362:1",
-      "url": "https://devforum.roblox.com/t/add-custom-death-effects-and-sounds/5032362",
-      "title": "Add custom death effects and sounds",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio",
-        "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5032681:1",
       "url": "https://devforum.roblox.com/t/sudden-increase-in-private-server-crashes-on-startup/5032681",
       "title": "Sudden increase in (Private?) Server crashes on startup",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5032700:1",
-      "url": "https://devforum.roblox.com/t/for-hire-roblox-scripter-luau-realistic-vehicle-physics/5032700",
-      "title": "[FOR HIRE] Roblox Scripter | Luau | Realistic Vehicle Physics",
       "source": "roblox-devforum-latest",
       "published": "2026-12-14",
       "kind": "devforum",
@@ -1616,29 +1555,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5031675:1",
-      "url": "https://devforum.roblox.com/t/locked-experience-shows-no-issues-found-in-issues-appeals-%E2%80%93-support-appeals-get-an-instant-form-reply-no-review/5031675",
-      "title": "Locked experience shows \"No issues found\" in Issues & appeals – Support appeals get an instant form reply, no review",
+      "key": "devforum:5047635:1",
+      "url": "https://devforum.roblox.com/t/idea-for-my-simulator-game/5047635",
+      "title": "Idea for my simulator game",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
+      "published": "2026-12-25",
       "kind": "devforum",
       "signals": [
-        "player feedback and marketing"
+        "economy and income",
+        "genres and successful loops"
       ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5031786:1",
-      "url": "https://devforum.roblox.com/t/textures-with-pixelated-resamplingmode-invisible-on-phone/5031786",
-      "title": "Textures with \"Pixelated\" ResamplingMode Invisible on Phone",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile"
-      ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1650,32 +1577,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5032397:1",
-      "url": "https://devforum.roblox.com/t/would-love-some-feedback-on-my-game-jump-jump-jump/5032397",
-      "title": "Would love some feedback on my game JUMP JUMP JUMP",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5032741:1",
-      "url": "https://devforum.roblox.com/t/luau-waitforchilds-second-argument-can-break-the-type-on-old-and-new-solver/5032741",
-      "title": "Luau - WaitForChild's second argument can break the type on Old and New Solver",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3379,17 +3280,31 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5031560:1",
-      "url": "https://devforum.roblox.com/t/limited-items-voided-after-completing-a-trade/5031560",
-      "title": "Limited Items Voided After Completing a Trade",
+      "key": "devforum:5047495:1",
+      "url": "https://devforum.roblox.com/t/new-game-need-feedback/5047495",
+      "title": "New Game need feedback",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
+      "published": "2026-12-25",
       "kind": "devforum",
       "signals": [
-        "UI and menus",
         "player feedback and marketing"
       ],
-      "score": 4,
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5047762:1",
+      "url": "https://devforum.roblox.com/t/can-i-use-robloxs-mr-bling-bling-as-an-npc-in-a-monetized-game/5047762",
+      "title": "Can I use Roblox's Mr. Bling Bling as an NPC in a monetized game?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "genres and successful loops",
+        "player feedback and marketing"
+      ],
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3813,6 +3728,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5047706:1",
+      "url": "https://devforum.roblox.com/t/replayability-for-a-roguelike/5047706",
+      "title": "Replayability for a roguelike",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "player feedback and marketing"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:2eNtHHo7Lmg",
       "url": "https://www.youtube.com/shorts/2eNtHHo7Lmg",
       "title": "bring an umbrella. or don't. Giftsplosion starts Dec 17.",
@@ -3906,19 +3835,6 @@
       "key": "devforum:5032283:1",
       "url": "https://devforum.roblox.com/t/macos-previous-roblox-instance-doesnt-close-when-launching-another-experience-from-the-website/5032283",
       "title": "[macOS] Previous Roblox instance doesn't close when launching another experience from the website",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5032336:1",
-      "url": "https://devforum.roblox.com/t/i-think-i-made-the-worst-game-ever/5032336",
-      "title": "I think i made the worst game ever",
       "source": "roblox-devforum-latest",
       "published": "2026-12-14",
       "kind": "devforum",
@@ -5125,6 +5041,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5047708:1",
+      "url": "https://devforum.roblox.com/t/unable-to-delete-avatar-looks-containing-moderated-items/5047708",
+      "title": "Unable to Delete Avatar Looks Containing Moderated Items",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5031261:1",
       "url": "https://devforum.roblox.com/t/friends-endpoints-url/5031261",
       "title": "Friends Endpoints URL",
@@ -5147,31 +5076,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5031285:1",
-      "url": "https://devforum.roblox.com/t/optimising-extreme-amounts-of-textures-40000/5031285",
-      "title": "Optimising extreme amounts of Textures, 40,000+",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5031570:1",
       "url": "https://devforum.roblox.com/t/locked-account-stuck-at-liveness-verification-retry-limit-continue-does-nothing-also-blocks-publishing-for-the-group-it-owns/5031570",
       "title": "Locked account stuck at liveness verification retry limit, Continue does nothing (also blocks publishing for the group it owns)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-14",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5032374:1",
-      "url": "https://devforum.roblox.com/t/roblox-support-devex-problem/5032374",
-      "title": "Roblox Support Devex Problem",
       "source": "roblox-devforum-latest",
       "published": "2026-12-14",
       "kind": "devforum",
@@ -7050,6 +6957,61 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5047536:1",
+      "url": "https://devforum.roblox.com/t/decals-dragged-in-from-toolbox-parent-previously-selected-decals/5047536",
+      "title": "Decals dragged in from toolbox parent previously selected decals",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5047559:1",
+      "url": "https://devforum.roblox.com/t/roblox-topbar-suddenly-in-light-mode/5047559",
+      "title": "Roblox topbar suddenly in light mode?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5047626:1",
+      "url": "https://devforum.roblox.com/t/for-hire-roblox-ts-developer-gameplay-systems/5047626",
+      "title": "[FOR HIRE] Roblox-TS Developer | Gameplay & Systems",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5047693:1",
+      "url": "https://devforum.roblox.com/t/which-questionnaire-answers-give-violence-repeatedmoderate/5047693",
+      "title": "Which questionnaire answers give Violence (Repeated/Moderate)?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5047695:1",
+      "url": "https://devforum.roblox.com/t/game-taken-down-for-inaccurate-questionnaire-and-i-cant-get-the-form-to-match-the-moderators-rating/5047695",
+      "title": "Game taken down for inaccurate questionnaire, and I can't get the form to match the moderators' rating",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0?oc=5",
       "title": "AKSMWORLD - X",
@@ -7143,6 +7105,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE0xVXA5ZUFuN3hvUzdQMXNKcnlIUUp4YkNtME03Vi1CUmJXQ0Y4MWo5U21jb01nUTJiQk5uQTBqank2UHRVdEMtQ05La0lDUVBpSDhHX3J3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xVXA5ZUFuN3hvUzdQMXNKcnlIUUp4YkNtME03Vi1CUmJXQ0Y4MWo5U21jb01nUTJiQk5uQTBqank2UHRVdEMtQ05La0lDUVBpSDhHX3J3?oc=5",
+      "title": "LIGHT V3 New All Skills ☠️ + This is Too OP! #bloxfruits #roblox - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-25",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE10eVpBdHR1QkFwZmVfeXRnb3EyUW5uamdWNTItbDMzd0h1NTNtOHVGQjhrc3AtV2QxNUx4Zlo4X00yZVVmOENfUjhXTE1Pb21DUThEUHZ3",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10eVpBdHR1QkFwZmVfeXRnb3EyUW5uamdWNTItbDMzd0h1NTNtOHVGQjhrc3AtV2QxNUx4Zlo4X00yZVVmOENfUjhXTE1Pb21DUThEUHZ3?oc=5",
       "title": "Trade mode unlocked! #stealanegg #roblox #game #gaming #funny memes robloxgames - Instagram",
@@ -7163,17 +7136,6 @@
       "signals": [
         "genres and successful loops"
       ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE15d0pJSWlpaGk5cEhWdVNjTTJXdm5WeHJHckE5UGJpRXpYek1PSDBvX0hKUmJsWTFtaDJ5Zm14RXJ3dFhWNThqd0p5bjQwM0tmWWtObUN3",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15d0pJSWlpaGk5cEhWdVNjTTJXdm5WeHJHckE5UGJpRXpYek1PSDBvX0hKUmJsWTFtaDJ5Zm14RXJ3dFhWNThqd0p5bjQwM0tmWWtObUN3?oc=5",
-      "title": "Which Treadmill you Pick 😳 #roblox #StealAnEgg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-14",
-      "kind": "index-only",
-      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
@@ -7215,6 +7177,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE55Q0I1ZnYtOGhXa080VFdZQzRJWTB3ZWlWeHRHU081Q1VCSUV3eEo4N2Z1SXB5cTh6Nm1zeFF4ZWxPMDV0ZzRLVGVXQ2tKSERfbVRQaFd3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55Q0I1ZnYtOGhXa080VFdZQzRJWTB3ZWlWeHRHU081Q1VCSUV3eEo4N2Z1SXB5cTh6Nm1zeFF4ZWxPMDV0ZzRLVGVXQ2tKSERfbVRQaFd3?oc=5",
+      "title": "OMG! I Got 2 Mythical Fruit Same Time Presents Events..! ☠️ #bloxfruits #roblox - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-25",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5CNVZ2QW11QlQ5ODFMX2EzU3d0V1NGbXJ6Nm82SjloQk1qb1FOMTE3UlN3WGhGYldLdHlDSlJ6ZGltUi1ZZGUzRHU2UzdRY0tYRXdsV3hn",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CNVZ2QW11QlQ5ODFMX2EzU3d0V1NGbXJ6Nm82SjloQk1qb1FOMTE3UlN3WGhGYldLdHlDSlJ6ZGltUi1ZZGUzRHU2UzdRY0tYRXdsV3hn?oc=5",
       "title": "The NEW Krampus Divine Is INSANE in Steal an Egg! 😱#stealanegg #roblox - Instagram",
@@ -7249,6 +7222,17 @@
         "world and visual design",
         "genres and successful loops"
       ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE5OS3dCSFpwd2IzQ2RCTElvc1AxTFRiOW5VejRyeE5MQUI5Q0Q4bDJjMXpjaXF4TWU1XzJhVWszRGttSTVYSEhfbjFtRGxFRlBDdF9NY3F3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OS3dCSFpwd2IzQ2RCTElvc1AxTFRiOW5VejRyeE5MQUI5Q0Q4bDJjMXpjaXF4TWU1XzJhVWszRGttSTVYSEhfbjFtRGxFRlBDdF9NY3F3?oc=5",
+      "title": "Light V3 New Dash Speed is TOO BROKEN..! ☠️ #bloxfruits #roblox - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-25",
+      "kind": "index-only",
+      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
@@ -7374,6 +7358,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBEdGVvblNldWVwR1k4WER5N295VDFfMzFBcjJFZzRlcmNDaG1kUU52LTEweVRtWFhtUDJydGNkMHNiTjhFbkliQ3RiejVBMm1ZenR1cnZB",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEdGVvblNldWVwR1k4WER5N295VDFfMzFBcjJFZzRlcmNDaG1kUU52LTEweVRtWFhtUDJydGNkMHNiTjhFbkliQ3RiejVBMm1ZenR1cnZB?oc=5",
+      "title": "[NEW] HOW TO CONNECT CLAUDE AI TO ROBLOX STUDIO! (2026 TUTORIAL!) - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-12-20",
+      "kind": "index-only",
+      "signals": [
+        "first-session and mobile",
+        "tools and performance"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBIWTNlMTd0S0UzMS14ZHV3bzl3OFJLLW1leEJqM2JZaC1sMEtYRlV5bnRVSG8tSG9mMUJ5MDdETVpLNWRUVHFkTWxwY0dST2EyRUtpaFRn",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIWTNlMTd0S0UzMS14ZHV3bzl3OFJLLW1leEJqM2JZaC1sMEtYRlV5bnRVSG8tSG9mMUJ5MDdETVpLNWRUVHFkTWxwY0dST2EyRUtpaFRn?oc=5",
       "title": "BEN HELPED BACON IN DISGUISE🥹🥚 #stealaneggroblox #stealanegg #roblox - Instagram",
@@ -7408,19 +7406,6 @@
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBXdVE2XzhzYW5Tazk2cUtQMk83a2NTblR6WHBDRFRUQndVWWRSNGZyZ043Mmdka2lTTWxmWDZLZXptaFVzTi1WcXVRb2x5QWQyWGRGZmxn",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXdVE2XzhzYW5Tazk2cUtQMk83a2NTblR6WHBDRFRUQndVWWRSNGZyZ043Mmdka2lTTWxmWDZLZXptaFVzTi1WcXVRb2x5QWQyWGRGZmxn?oc=5",
-      "title": "Making a Roblox Game From Scratch With Claude AI (Step-by-Step) Tutorial - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-12-14",
-      "kind": "index-only",
-      "signals": [
-        "first-session and mobile"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
