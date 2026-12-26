@@ -115,21 +115,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5033922:1",
-      "url": "https://devforum.roblox.com/t/each-player-join-leaks-about-270-server-instances/5033922",
-      "title": "Each player join leaks about 270 server instances",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5035273:1",
       "url": "https://devforum.roblox.com/t/editorquality-should-be-editable-without-having-to-leave-the-device-simulator-open/5035273",
       "title": "EditorQuality should be editable without having to leave the Device Simulator open!",
@@ -774,36 +759,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5033386:1",
-      "url": "https://devforum.roblox.com/t/studio-0750-extremely-laggy-even-on-empty-baseplate/5033386",
-      "title": "Studio 0.750 extremely laggy even on empty Baseplate",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5034023:1",
-      "url": "https://devforum.roblox.com/t/inventory-privacy-update-for-marketplaceservice-bundle-ownership-checks/5034023",
-      "title": "Inventory Privacy Update for Marketplaceservice Bundle Ownership Checks",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "UI and menus",
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 7,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5035121:1",
       "url": "https://devforum.roblox.com/t/feedback-needed-draw-cart-combat/5035121",
       "title": "[FEEDBACK NEEDED] Draw Cart Combat",
@@ -934,6 +889,21 @@
         "first-session and mobile",
         "building and purchases",
         "tools and performance"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5048755:1",
+      "url": "https://devforum.roblox.com/t/wip-robot-cleanup-simulator-44-collectible-robots-with-their-own-personalities/5048755",
+      "title": "[WIP] Robot Cleanup Simulator, 44 collectible robots with their own personalities!",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-26",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "economy and income",
+        "genres and successful loops"
       ],
       "score": 7,
       "evidence": "UNVIEWED_METADATA"
@@ -1554,6 +1524,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5048729:1",
+      "url": "https://devforum.roblox.com/t/play-always-starts-a-new-server-instead-of-joining-a-running-one-with-open-slots/5048729",
+      "title": "Play always starts a new server instead of joining a running one with open slots",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-26",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5032924:1",
       "url": "https://devforum.roblox.com/t/tweening-transparency-of-a-large-amount-of-characters-at-once/5032924",
       "title": "Tweening Transparency of a large amount of Characters at Once",
@@ -1567,88 +1551,10 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5032981:1",
-      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-game/5032981",
-      "title": "Looking for feedback on my game",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5033043:1",
-      "url": "https://devforum.roblox.com/t/voxel-terrain-in-old-places-is-not-auto-converted-to-smooth-terrain-and-fails-to-load-when-terrain-data-uses-clustergrid-or-clustergridv2/5033043",
-      "title": "Voxel terrain in old places is not auto-converted to smooth terrain and fails to load when terrain data uses ClusterGrid or ClusterGridV2",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5033223:1",
-      "url": "https://devforum.roblox.com/t/experience-transferred-to-group-missing-from-group-creations-and-ads-manager/5033223",
-      "title": "Experience transferred to group missing from group Creations and Ads Manager",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5033505:1",
       "url": "https://devforum.roblox.com/t/feedback-on-this-cart-racing-game-it-has-250k-visits/5033505",
       "title": "Feedback on this cart racing game it has 250k visits",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5033771:1",
-      "url": "https://devforum.roblox.com/t/studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter/5033771",
-      "title": "[Studio Beta] Export Large Scenes to OBJ With the Revamped Exporter",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5033803:1",
-      "url": "https://devforum.roblox.com/t/video-trailer-dont-meet-the-video-quality-guidelines-no-clear-feedback/5033803",
-      "title": "Video trailer don't meet the Video Quality guidelines, no clear feedback",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5033807:1",
-      "url": "https://devforum.roblox.com/t/experiments-break-down-results-by-player-segments/5033807",
-      "title": "Experiments: Break Down Results by Player Segments",
-      "source": "roblox-devforum-updates",
       "published": "2026-12-15",
       "kind": "devforum",
       "signals": [
@@ -3332,6 +3238,34 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5048611:1",
+      "url": "https://devforum.roblox.com/t/introducing-neuroblox-an-ai-image-generator-entirely-in-roblox/5048611",
+      "title": "Introducing Neuroblox, an AI image generator entirely in Roblox",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5048702:1",
+      "url": "https://devforum.roblox.com/t/looking-for-map-builders-%E2%80%94-sonic-styled-zones/5048702",
+      "title": "Looking for Map Builders — Sonic-Styled Zones",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-26",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5033276:1",
       "url": "https://devforum.roblox.com/t/wip-moderation-panel/5033276",
       "title": "WIP: Moderation Panel",
@@ -3747,6 +3681,20 @@
       "signals": [
         "first-session and mobile",
         "player feedback and marketing"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5048764:1",
+      "url": "https://devforum.roblox.com/t/free-6-prop-packs-backrooms-town-street-library-dungeon-rooms-trees-car/5048764",
+      "title": "(FREE) 6 prop packs: backrooms, town street, library, dungeon rooms, trees, car",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-26",
+      "kind": "devforum",
+      "signals": [
+        "world and visual design",
+        "tools and performance"
       ],
       "score": 4,
       "evidence": "UNVIEWED_METADATA"
@@ -5071,17 +5019,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5033044:1",
-      "url": "https://devforum.roblox.com/t/instancequerydescendants-is-not-safe-to-call-in-parallel-unlike-instancegetdescendants/5033044",
-      "title": "Instance:QueryDescendants is not safe to call in parallel, unlike Instance:GetDescendants",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5033079:1",
       "url": "https://devforum.roblox.com/t/controller-emulator-for-vr-has-lots-of-gui-bugs/5033079",
       "title": "Controller Emulator for VR has lots of GUI bugs",
@@ -5107,17 +5044,6 @@
       "key": "devforum:5033548:1",
       "url": "https://devforum.roblox.com/t/video-trailer-never-meet-the-video-quality-guidelines/5033548",
       "title": "Video trailer never meet the \"Video Quality Guidelines.\"",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5033627:1",
-      "url": "https://devforum.roblox.com/t/creator-hub-reuquest/5033627",
-      "title": "Creator Hub Reuquest",
       "source": "roblox-devforum-latest",
       "published": "2026-12-15",
       "kind": "devforum",
@@ -5173,17 +5099,6 @@
       "key": "devforum:5033952:1",
       "url": "https://devforum.roblox.com/t/captchaservice-for-in-experience-human-verification/5033952",
       "title": "CaptchaService for in-experience human verification",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-15",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5034113:1",
-      "url": "https://devforum.roblox.com/t/there-are-2-creator-programs-pages-on-creator-hub/5034113",
-      "title": "There are 2 Creator Programs pages on Creator Hub",
       "source": "roblox-devforum-latest",
       "published": "2026-12-15",
       "kind": "devforum",
@@ -6974,6 +6889,61 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5048614:1",
+      "url": "https://devforum.roblox.com/t/can-a-roblox-game-make-you-forget-its-on-roblox/5048614",
+      "title": "Can a Roblox game make you forget it's on Roblox?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5048616:1",
+      "url": "https://devforum.roblox.com/t/game-restricted-for-textchatservice-violation-when-unrestricted-game-was-still-locked-16-waiting-more-than-48-hours-and-still-16-only/5048616",
+      "title": "Game restricted for TextChatService Violation, when unrestricted game was still locked 16+, waiting more than 48 Hours and still 16+ Only",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-25",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5048748:1",
+      "url": "https://devforum.roblox.com/t/descriptiong-moderated-idk-why/5048748",
+      "title": "Descriptiong moderated idk why",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-26",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5048782:1",
+      "url": "https://devforum.roblox.com/t/avatar-accessory-rules-dont-work-on-r6/5048782",
+      "title": "Avatar Accessory Rules Dont Work On R6",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-26",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5048798:1",
+      "url": "https://devforum.roblox.com/t/bug-my-account-still-terminated-6-days-after-accepted-appeal-backend-desync/5048798",
+      "title": "[BUG] My account still terminated 6 days after accepted appeal (Backend Desync?)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-26",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0?oc=5",
       "title": "AKSMWORLD - X",
@@ -6990,6 +6960,17 @@
       "title": "Samzy! (@samzy9wbg) - X",
       "source": "x-ui",
       "published": "2026-12-20",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiQEFVX3lxTE5Ub0xOR2pwWl84T3ZhNXdNZDlIaTktNGRPcUVTcjNGUkZuRFpqRVMtcDk2TmNid0dBemxVVndPckQ",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Ub0xOR2pwWl84T3ZhNXdNZDlIaTktNGRPcUVTcjNGUkZuRFpqRVMtcDk2TmNid0dBemxVVndPckQ?oc=5",
+      "title": "Grinch Drift (@NeutralDrift_) - X",
+      "source": "x-ui",
+      "published": "2026-12-23",
       "kind": "index-only",
       "signals": [],
       "score": 0,
@@ -7034,6 +7015,17 @@
       "title": "Replies by DERCHOA (@derchoatwo) - X",
       "source": "x-ui",
       "published": "2026-12-18",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVEFVX3lxTE9UOFV2aW5xS0N6LXFiUGRQNG9venlFV1lDcEZDYXgzN1Y3QXJCM3Q5YUdqUEZfTTdLMDZYUHFJb3pGQmZwRTNLcUhkMG1SbDEtOUtQUg",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UOFV2aW5xS0N6LXFiUGRQNG9venlFV1lDcEZDYXgzN1Y3QXJCM3Q5YUdqUEZfTTdLMDZYUHFJb3pGQmZwRTNLcUhkMG1SbDEtOUtQUg?oc=5",
+      "title": "7 Claude Skills That Turn 1 Sentence Into a Video Game - YouTube",
+      "source": "syphodev-claude",
+      "published": "2026-12-23",
       "kind": "index-only",
       "signals": [],
       "score": 0,
@@ -7236,6 +7228,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE90UEFrTWlpNnlrRXlrRlJ6b2FfZjQtbXk0SkVWRG50VWJLYUpDT0VsLVROQzZoX3BITEdlM1pPRExkZ1p1bDhoOUxWeVNkZUlkX0tKVnNB",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90UEFrTWlpNnlrRXlrRlJ6b2FfZjQtbXk0SkVWRG50VWJLYUpDT0VsLVROQzZoX3BITEdlM1pPRExkZ1p1bDhoOUxWeVNkZUlkX0tKVnNB?oc=5",
+      "title": "“New” Trade mode #stealanegg #roblox #robloxgames #funny #game gaming memes - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-21",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE92Ym5ZeWxCazYyTkZaSm5jUTlPUjJMN1JhRlhiSi01QVFZbTZ6b2VZNlhnaVdmR3Eyb3RaM3JYdThSb0tHekF1VS1vS1NLMlRYMWM2WUlB",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92Ym5ZeWxCazYyTkZaSm5jUTlPUjJMN1JhRlhiSi01QVFZbTZ6b2VZNlhnaVdmR3Eyb3RaM3JYdThSb0tHekF1VS1vS1NLMlRYMWM2WUlB?oc=5",
       "title": "Can I Trap The THREE GUARD😱 in STEAL AN EGG 😭#roblox #stealanegg #usa #sayrblx - Instagram",
@@ -7430,19 +7433,6 @@
       "published": "2026-12-22",
       "kind": "index-only",
       "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBqNmJJMXNLNkVwSlFoZ3JZck95eGY2QlVnVjNOZTJPT0hWNU45a081WFY0YnR1NE5wZWdrZGlWa3JDSXBqYTRIczFNSVVaQVltbFV4ZjVB",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqNmJJMXNLNkVwSlFoZ3JZck95eGY2QlVnVjNOZTJPT0hWNU45a081WFY0YnR1NE5wZWdrZGlWa3JDSXBqYTRIczFNSVVaQVltbFV4ZjVB?oc=5",
-      "title": "Best Claude Skills for Roblox Studio (Top 10) - YouTube",
-      "source": "syphodev-claude",
-      "published": "2026-12-15",
-      "kind": "index-only",
-      "signals": [
-        "tools and performance"
-      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

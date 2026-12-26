@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "fd51734ee311a69947ce316e8f0f75e7343b2451",
-      "head_subject": "Fix unread dates links to use the same feed scope as the counts (#9666)",
+      "head": "5cfc7af666af14473620a221a84fe1480cebbbcf",
+      "head_subject": "Remove dead code (#9892)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "9ec81ab821ef357344c499f9bdaa9d5b55e0950d",
+      "head": "12922d7e5f82e34763a16a680690f654dc9ac214",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "f77dc46f08a2d91403c9f55e7e0db19cbc110cc6",
-      "head_subject": "app/updater: remove partial downloads at startup",
+      "head": "8fa434fadb4748be20cd46e109f0e10dfbb4fa1b",
+      "head_subject": "llm: fix memory undercounting in ollama ps (#20886)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
@@ -140,6 +140,7 @@
   "seen": [
     "0neShot101/rbxdev-ls",
     "0xBlxck/fs-cli",
+    "0xNyk/awesome-hermes-agent",
     "1c7/chinese-independent-developer",
     "AI-Atlaas/AI-Atlaas",
     "AIshihzong/awesome-reverse-engineer-anything",

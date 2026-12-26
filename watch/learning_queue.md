@@ -10,8 +10,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 541
-- index-only: 48
+- devforum: 539
+- index-only: 50
 - youtube: 9
 
 ## First-Session And Mobile
@@ -55,8 +55,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Player Feedback And Marketing
 
-- [Each player join leaks about 270 server instances](https://devforum.roblox.com/t/each-player-join-leaks-about-270-server-instances/5033922) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Star Prime (Stand Model) Feedback](https://devforum.roblox.com/t/star-prime-stand-model-feedback/5043318) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Does a browser for player-made brick builds count as "Media sharing" (16+)?](https://devforum.roblox.com/t/does-a-browser-for-player-made-brick-builds-count-as-media-sharing-16/5043940) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Tools And Performance
 

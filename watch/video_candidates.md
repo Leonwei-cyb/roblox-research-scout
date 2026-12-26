@@ -8,6 +8,6 @@ No source-confirmed media links passed the filters.
 
 ## Coverage gap
 
-7 indexed or general showcase leads were **not** promoted because a verified original video/post URL was missing. TikTok/Instagram/X URL restrictions remain; this number isn't a count of videos watched.
+8 indexed or general showcase leads were **not** promoted because a verified original video/post URL was missing. TikTok/Instagram/X URL restrictions remain; this number isn't a count of videos watched.
 
 For actual game/UI/3D quality, a reviewer must open the source and examine the footage. The no-AI scout is only the discovery stage.
