@@ -12,7 +12,7 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 - roblox-devforum-updates: 12
 - roblox-ui-showcase: 1
 - roblox-wip-2026: 4
-- roblox-news: 0
+- roblox-news: 1
 - roblox-dev-scripts: 0
 - automation: 1
 - x-ui: 2

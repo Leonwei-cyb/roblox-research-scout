@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "f90b58eb95599445acd8388db477991344504760",
-      "head_subject": "Precisions in prefered PR policy to reduce overhead (#9976)",
+      "head": "63fb5be5d5188dc11ef714287ae23c1dbb47b6f1",
+      "head_subject": "Refuse switching to form login when the admin has no password (#9988)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -121,8 +121,8 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "c48bdbc1144dbcbf26e7ff772e32dab8357e40f6",
-      "head_subject": "feat: a new feed's first poll can start up to a day back, and resync is one step from the feed's header (#273)",
+      "head": "b891bac7a5f8e74bd5f37dcb4cba26e04c9409f1",
+      "head_subject": "ci: core tests pull Postgres from Google's mirror, pinned by digest (#277)",
       "name": "obris-dev/openmagpie",
       "release_tag": "v0.13.0",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
