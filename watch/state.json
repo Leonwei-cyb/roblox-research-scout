@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "5cfc7af666af14473620a221a84fe1480cebbbcf",
-      "head_subject": "Remove dead code (#9892)",
+      "head": "3df84ae1488577da6c44ca9bfa61aa64255fc1f8",
+      "head_subject": "Ask how a bug was found and whether it was reproduced (#9978)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -41,7 +41,7 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "83b1fed70ebf486acd960b165257a8c8c3a22c4a",
+      "head": "c8bbcdb645a1c1530019f35c33c5dcc8d6668d81",
       "head_subject": "update Open Source Docs from Roblox internal teams",
       "name": "Roblox/creator-docs",
       "release_tag": "",
@@ -105,8 +105,8 @@
       "url": "https://github.com/fagemx/gstack-game"
     },
     "huginn/huginn": {
-      "head": "03da4d9a668f624819cca7addbd34cb0f28dd5a9",
-      "head_subject": "Record the gem updates in the changelog",
+      "head": "973d0faabfd03fa7a129e169e5e4d937b554afe5",
+      "head_subject": "Merge pull request #3889 from ryrk1020/fix/csv-agent-columns",
       "name": "huginn/huginn",
       "release_tag": "v2026.12.25.2",
       "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.12.25.2",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "8fa434fadb4748be20cd46e109f0e10dfbb4fa1b",
-      "head_subject": "llm: fix memory undercounting in ollama ps (#20886)",
+      "head": "09eb4b80afb0ea8b8cb321362421c0c16d0451f9",
+      "head_subject": "anthropic: use end_turn for unknown stop reasons (#20588)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",

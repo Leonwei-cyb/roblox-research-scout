@@ -7,41 +7,35 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Creator / Ai Development
 
-- **[7 Claude Skills That Turn 1 Sentence Into a Video Game - YouTube](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UOFV2aW5xS0N6LXFiUGRQNG9venlFV1lDcEZDYXgzN1Y3QXJCM3Q5YUdqUEZfTTdLMDZYUHFJb3pGQmZwRTNLcUhkMG1SbDEtOUtQUg?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-23
-  - Feed excerpt: 7 Claude Skills That Turn 1 Sentence Into a Video Game YouTube
-
-## Roblox Creator / Steal An Egg
-
-- **[“New” Trade mode #stealanegg #roblox #robloxgames #funny #game gaming memes - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE90UEFrTWlpNnlrRXlrRlJ6b2FfZjQtbXk0SkVWRG50VWJLYUpDT0VsLVROQzZoX3BITEdlM1pPRExkZ1p1bDhoOUxWeVNkZUlkX0tKVnNB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-21
-  - Feed excerpt: “New” Trade mode #stealanegg #roblox #robloxgames #funny #game gaming memes Instagram
-
-## Ui Showcases
-
-- **[Grinch Drift (@NeutralDrift_) - X](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Ub0xOR2pwWl84T3ZhNXdNZDlIaTktNGRPcUVTcjNGUkZuRFpqRVMtcDk2TmNid0dBemxVVndPckQ?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2026-12-23
-  - Feed excerpt: Grinch Drift (@NeutralDrift_) X
+- **[Roblox AI Helper AI Helper 2026 \| Luau Code Suggestions, Game Design & Testing \| Full Feature Overview - YouTube](https://news.google.com/rss/articles/CBMiYEFVX3lxTE53UnY5Z2xEN0RWMjQ3OXpETUpwZEUtMm9GME03OUtXT3ZZdm4xQjU3eHpuaXhndGdxSlcxZWVLamJuY1ZhQXkwVjlFakZQTGR1TE83LUVLZHl4NHVSSm40ag?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-20
+  - Feed excerpt: Roblox AI Helper AI Helper 2026 \| Luau Code Suggestions, Game Design & Testing \| Full Feature Overview YouTube
 
 ## Roblox Updates
 
-- **[Can a Roblox game make you forget it's on Roblox?](https://devforum.roblox.com/t/can-a-roblox-game-make-you-forget-its-on-roblox/5048614)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: I think roblox games can be so much more than what most of us settle for. so with my anime rpg Skybreaker I’m trying to make the kind of game I think roblox should be heading towards. it opens with a fight against a giant in the sky. the st
-- **[Game restricted for TextChatService Violation, when unrestricted game was still locked 16+, waiting more than 48 Hours and still 16+ Only](https://devforum.roblox.com/t/game-restricted-for-textchatservice-violation-when-unrestricted-game-was-still-locked-16-waiting-more-than-48-hours-and-still-16-only/5048616)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: This happened to 2 of my Games: 18+ Meet People Across The World \| Play on Roblox (Universe ID: 6690355795) VERSUS \| Play on Roblox (Universe ID: 10311371843) For both games (Although initially the message I got for Meet People Across The W
-- **[Introducing Neuroblox, an AI image generator entirely in Roblox](https://devforum.roblox.com/t/introducing-neuroblox-an-ai-image-generator-entirely-in-roblox/5048611)** · Roblox Developer Forum latest · 2026-12-25
-  - Feed excerpt: https://create.roblox.com/store/asset/109879267996595 I’ve just created an AI image generator in Roblox with a combination of Pollinations, Rosetta, and PNG. What do you guys think about the plugin? Could y’all also leave a review on the as
-- **[(FREE) 6 prop packs: backrooms, town street, library, dungeon rooms, trees, car](https://devforum.roblox.com/t/free-6-prop-packs-backrooms-town-street-library-dungeon-rooms-trees-car/5048764)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: Hi everyone, Here are six free packs taken from my maps and kits. You can use them in any game. No scripts inside, every part is anchored, and every object is its own model, so you can copy only the pieces you need. Backrooms wall, floor an
-- **[Avatar Accessory Rules Dont Work On R6](https://devforum.roblox.com/t/avatar-accessory-rules-dont-work-on-r6/5048782)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: i dont know why roblox wants to kill R6 so badly but please stop there is no reason avatar accessory rules cant work on R6 Expected behavior avatar accessory rules should work on both R6 and R15 instead of me having to make my own implement
-- **[Descriptiong moderated idk why](https://devforum.roblox.com/t/descriptiong-moderated-idk-why/5048748)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: Hii, my description is moderated on roblox group even tho it was previously approved I cannot change 1 single detail otherwise its moderated… and I cannot change it as its being used in many other communities & etc… like in advertising way…
-- **[Looking for Map Builders — Sonic-Styled Zones](https://devforum.roblox.com/t/looking-for-map-builders-%E2%80%94-sonic-styled-zones/5048702)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: Looking for experienced builders and map makers to make Sonic zones for a long-term project. I want people who know what they’re doing and are interested for the long run. Fair pay and benefits depending on what you bring to the table. What
-- **[Play always starts a new server instead of joining a running one with open slots](https://devforum.roblox.com/t/play-always-starts-a-new-server-instead-of-joining-a-running-one-with-open-slots/5048729)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: Two accounts on the same Wi-Fi never end up in the same public server when both press Play. The second account always gets a different server, even when the first one is in a public server with only 1 player in it. Happens every time, no ma
-- **[\[BUG\] My account still terminated 6 days after accepted appeal (Backend Desync?)](https://devforum.roblox.com/t/bug-my-account-still-terminated-6-days-after-accepted-appeal-backend-desync/5048798)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: Hi everyone, I’m posting here to see if anyone has experienced this or if a Roblox Staff member could take a look, because I am stuck in an automated support loop regarding a backend synchronization issue on my main account 15jz . Ticket ID
-- **[\[WIP\] Robot Cleanup Simulator, 44 collectible robots with their own personalities!](https://devforum.roblox.com/t/wip-robot-cleanup-simulator-44-collectible-robots-with-their-own-personalities/5048755)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: Hey everyone! So i been making a project called Robot Cleanup Simulator , The idea is very simple. Robots with personality > Cleans rubbish > get rewarded As you clean up the area, you’ll earn Scrap, upgrade your team and gradually restore 
+- **[How can I encrypt my localscripts to avoid exploiters taking over the script and start messing with it?](https://devforum.roblox.com/t/how-can-i-encrypt-my-localscripts-to-avoid-exploiters-taking-over-the-script-and-start-messing-with-it/5049119)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: What do you want to achieve? Keep it simple and clear I want to encrypt my localscript code. What is the issue? Include screenshots / videos if possible! N/A What solutions have you tried so far? Did you look for solutions on the Creator Hu
+- **[Liquid Haulers — Looking for Feedback & Playtesters!](https://devforum.roblox.com/t/liquid-haulers-%E2%80%94-looking-for-feedback-playtesters/5049116)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: Hey, opening a playtest for Liquid Haulers. It’s a liquid transport game with supply-and-demand pricing and contracts, built around a custom chassis and realistic suspension I made myself. Game: https://www.roblox.com/games/130634003269277/
+- **[Age-Based violence filtering within a singe game](https://devforum.roblox.com/t/age-based-violence-filtering-within-a-singe-game/5049189)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: Hey! I’m currently in the early development of an open-world game inspired by GTA. Since the game features crime, combat and other action-related mechanics, I want to understand how Roblox handles age ratings and whether the following appro
+- **[Beam position wont work](https://devforum.roblox.com/t/beam-position-wont-work/5049018)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: yo so im making a wcti fangamea i need to code a guy who points you with his laser then dashes at you this is my current code. Im still not doing the dashing part, but im doing the targeting thing local Players = game:GetService("Players") 
+- **[Can't submit ban appeal: Violations & Appeals returns 500 error](https://devforum.roblox.com/t/cant-submit-ban-appeal-violations-appeals-returns-500-error/5049005)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: Hi, my friend can’t submit an appeal, and we would like help from Support or staff because we don’t know what else to do.When she tries to send it, the Violations & Appeals page shows “An unexpected error occurred. Please try again later.” 
+- **[Community still locked and UGC unavailable after account termination was reversed](https://devforum.roblox.com/t/community-still-locked-and-ugc-unavailable-after-account-termination-was-reversed/5049036)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: My account, Tykusmart, was compromised on December 19, 2026, and terminated over images I did not upload. Appeals reversed the termination on December 20, and my account is active again. The other communities owned by this account have sinc
+- **[Dragon Breeding & Racing Game](https://devforum.roblox.com/t/dragon-breeding-racing-game/5049164)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: I’m working on a Dragon Racing game. The game features randomly generated Dragons. You can Bond with wild Dragons or Breed & Train new ones up. Parts of how you interact and bond with dragons is based off their personality. I plan to flesh 
+- **[Giftsplosion presents displaying incorrect numbers](https://devforum.roblox.com/t/giftsplosion-presents-displaying-incorrect-numbers/5048947)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: Heya, I was playing Giftsplosion on my phone earlier to ensure I didn’t miss any presents and was pretty confused to see that I had gotten the 9th present (indicating I was missing the 8th). I rejoined and it still appeared as such, so I wa
+- **[How do I make this less cartoony?](https://devforum.roblox.com/t/how-do-i-make-this-less-cartoony/5049184)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: I made this UI like a year ago in attempt to revise the old ui from its previous game which I discontinued. however i feel like this style looks way too cartoony for a tower defense game. I’ve even received AI allegations so I’m wondering h
+- **[Making a car game](https://devforum.roblox.com/t/making-a-car-game/5049098)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: Help me how to make a car game I can script a bit but I still need help and I dont trust on AI it destroys my last project please suggest an idea or help me with scripts. Thank you. 1 post - 1 participant Read full topic
+- **[Ragdoll not working properly](https://devforum.roblox.com/t/ragdoll-not-working-properly/5048907)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: I found this ragdoll system: ( RagdollService - All in one high quality ragdoll solution! ) and I’m trying to add it to my game but it’s making my character stand up while ragdolled how do i fix this? 2 posts - 2 participants Read full topi
+- **[Studio terrible RAM usage](https://devforum.roblox.com/t/studio-terrible-ram-usage/5048999)** · Roblox Developer Forum latest · 2026-12-26
+  - Feed excerpt: Has anyone else been having problems with Studio’s performance ?? Recently, after the few Studio updates, it takes a few seconds to open, many times it won’t even respond for like 10 seconds, and just by being idle (not editing any game, ju
 
 ---
 
