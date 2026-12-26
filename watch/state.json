@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "3df84ae1488577da6c44ca9bfa61aa64255fc1f8",
-      "head_subject": "Ask how a bug was found and whether it was reproduced (#9978)",
+      "head": "f90b58eb95599445acd8388db477991344504760",
+      "head_subject": "Precisions in prefered PR policy to reduce overhead (#9976)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -89,27 +89,27 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "6cda2810063fe62c511d2e107fe4c129b7dc33d4",
-      "head_subject": "Update regex requirement from >=2026.12.10 to >=2026.12.19 (#5095)",
+      "head": "6ddfe02ff30ff0f5761d22c2baa7ad2d911f8fc1",
+      "head_subject": "Groups - Watch count in the list - \"# Watches\" left out watches matched by URL pattern, it now counts the same watches as the group's watch list (#5104)",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.5",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5",
       "url": "https://github.com/dgtlmoon/changedetection.io"
     },
     "fagemx/gstack-game": {
-      "head": "7259ab9782fa9c17e45c16f1fb8347823ddb4379",
-      "head_subject": "add p0 game hardening guards (#46)",
+      "head": "68d27e9ff0a2fa5b08fa848ce4042eec7964bd97",
+      "head_subject": "Merge #47: honor review thresholds and separate playtest plans from evidence",
       "name": "fagemx/gstack-game",
       "release_tag": "",
       "release_url": "",
       "url": "https://github.com/fagemx/gstack-game"
     },
     "huginn/huginn": {
-      "head": "973d0faabfd03fa7a129e169e5e4d937b554afe5",
-      "head_subject": "Merge pull request #3889 from ryrk1020/fix/csv-agent-columns",
+      "head": "9f081676314b1c3d89d536b6901e31a1f711c347",
+      "head_subject": "Use packaged Chrome for Docker release specs",
       "name": "huginn/huginn",
-      "release_tag": "v2026.12.25.2",
-      "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.12.25.2",
+      "release_tag": "v2026.12.26",
+      "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.12.26",
       "url": "https://github.com/huginn/huginn"
     },
     "obra/superpowers": {

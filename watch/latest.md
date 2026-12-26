@@ -2,9 +2,9 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [Roblox/creator-docs](https://github.com/Roblox/creator-docs) — update Open Source Docs from Roblox internal teams.
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — anthropic: use end_turn for unknown stop reasons (#20588).
-- **Source updated:** [huginn/huginn](https://github.com/huginn/huginn) — Merge pull request #3889 from ryrk1020/fix/csv-agent-columns.
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Ask how a bug was found and whether it was reproduced (#9978).
+- **Source updated:** [fagemx/gstack-game](https://github.com/fagemx/gstack-game) — Merge #47: honor review thresholds and separate playtest plans from evidence.
+- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — Groups - Watch count in the list - "# Watches" left out watches matched by URL pattern, it now counts the same watches as the group's watch list (#5104).
+- **Release:** [huginn/huginn](https://github.com/huginn/huginn) v2026.12.25.2 → v2026.12.26.
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Precisions in prefered PR policy to reduce overhead (#9976).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

@@ -10,9 +10,9 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 540
-- index-only: 49
-- youtube: 9
+- devforum: 543
+- index-only: 47
+- youtube: 8
 
 ## First-Session And Mobile
 
@@ -31,12 +31,12 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 ## Economy And Income
 
 - [Your Pet Adventures - Share your Feedback!](https://devforum.roblox.com/t/your-pet-adventures-share-your-feedback/5038001) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [Are "play games, earn Robux" sites (like Earnaldo) allowed to promote my game?](https://devforum.roblox.com/t/are-play-games-earn-robux-sites-like-earnaldo-allowed-to-promote-my-game/5032999) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [\[WIP\] Robot Cleanup Simulator, 44 collectible robots with their own personalities!](https://devforum.roblox.com/t/wip-robot-cleanup-simulator-44-collectible-robots-with-their-own-personalities/5048755) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Ui And Menus
 
+- [Run a Cat Laundry - Feedback please!](https://devforum.roblox.com/t/run-a-cat-laundry-feedback-please/5049540) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Future's Lighting - one-click high quality lighting presets for Studio](https://devforum.roblox.com/t/futures-lighting-one-click-high-quality-lighting-presets-for-studio/5040293) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [How to make a Main Menu sound](https://devforum.roblox.com/t/how-to-make-a-main-menu-sound/5041403) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Animation And Audio
 
@@ -45,8 +45,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## World And Visual Design
 
-- [Feedback on My Office Chairs & Table Build (With Custom Seat Rotation)](https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [\[Feedback needed\] How to increase retention?](https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Star Prime (Stand Model) Feedback](https://devforum.roblox.com/t/star-prime-stand-model-feedback/5043318) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Genres And Successful Loops
 
@@ -55,8 +55,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Player Feedback And Marketing
 
-- [Star Prime (Stand Model) Feedback](https://devforum.roblox.com/t/star-prime-stand-model-feedback/5043318) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Does a browser for player-made brick builds count as "Media sharing" (16+)?](https://devforum.roblox.com/t/does-a-browser-for-player-made-brick-builds-count-as-media-sharing-16/5043940) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Looking for feedback on the combat in my anime RPG (very early build)](https://devforum.roblox.com/t/looking-for-feedback-on-the-combat-in-my-anime-rpg-very-early-build/5045209) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Tools And Performance
 

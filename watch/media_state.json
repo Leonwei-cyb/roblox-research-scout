@@ -1,17 +1,5 @@
 {
   "seen": [
-    "d0a1135917eb337e398de02b",
-    "3629f5dd98789c965c3758df",
-    "6a5a9d75b5b1e83ee5ab14de",
-    "cd1eeead20752e5bd8744c46",
-    "fdea007657e5aadf45ef05cd",
-    "7f87fc9a0c32e770951cf7b7",
-    "74066936ca61a4dc4b3260ff",
-    "beef94d5b6f4e54021ee4e91",
-    "10f860c58db8e89a5913b04b",
-    "1623d79330b2bd0ed0309840",
-    "d71edd498b7dea6409e2dd29",
-    "af2e5b103d9b33a4ca1e31c2",
     "695ed325aa92ae2ab28c53b4",
     "5b21708917fb8ba9967d809a",
     "133d2f24e05303d18dcb7a72",
@@ -3999,7 +3987,19 @@
     "8d5c19f28c12c292c7d7187d",
     "f5d6bcf644a9b2cd520877bd",
     "a8410bc926a4ff4e340e555c",
-    "9bf14a8bf98b4b4e27e2261d"
+    "9bf14a8bf98b4b4e27e2261d",
+    "9638cd748c92019cf5b90554",
+    "6dc2b2a3a5209715e34c0b46",
+    "538dc6a03971b9d62bcb0e16",
+    "eb846e0b093587fe4779b28c",
+    "5ed6f35722bba9f7091698da",
+    "b9f81e8658b95f389cb3efa5",
+    "d0561cbeb0465cf8ff86b46c",
+    "957dba9cab73190aa79e9b79",
+    "f624ee469ab22b4d2d990d7c",
+    "544fc5b7847a86d20a847ac9",
+    "f4f3f4abd7e7999bc143caf4",
+    "101509304fa63175045a7470"
   ],
   "items": [
     {
@@ -4030,6 +4030,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Need help with an UIDragDetector issue",
+      "url": "https://devforum.roblox.com/t/need-help-with-an-uidragdetector-issue/5049405",
+      "published": "2026-12-26",
+      "excerpt": "I’m trying to make an inventory system with draggable UI. But it’s fighting back and I don’t know how to fix it. PLEASE keep in mind that this is my UI structure: The code as of currently: if CheckIfButtonHasDragObject() == true then for i, button in InventoryItems:GetChildren() do if i > 0 then loc",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/need-help-with-an-uidragdetector-issue/5049405.rss",
+      "id": "f624ee469ab22b4d2d990d7c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Giftsplosion presents displaying incorrect numbers",
       "url": "https://devforum.roblox.com/t/giftsplosion-presents-displaying-incorrect-numbers/5048947",
       "published": "2026-12-26",
@@ -4037,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/giftsplosion-presents-displaying-incorrect-numbers/5048947.rss",
       "id": "f5d6bcf644a9b2cd520877bd"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Received the November Amazon gift card item instead of the December item",
+      "url": "https://devforum.roblox.com/t/received-the-november-amazon-gift-card-item-instead-of-the-december-item/5049370",
+      "published": "2026-12-26",
+      "excerpt": "On December 25th, I redeemed a 5,250 Robux Amazon gift card (equivalent to $50). I received all my Robux, but for some reason I got the November item “Neon Vector Hat” instead of the December item “Snowbazooka 3000”. I expected to receive Snowbazooka 3000 since I redeemed the gift card in December. ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/received-the-november-amazon-gift-card-item-instead-of-the-december-item/5049370.rss",
+      "id": "f4f3f4abd7e7999bc143caf4"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4066,6 +4090,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Proper baked lighting (showcase)",
+      "url": "https://devforum.roblox.com/t/proper-baked-lighting-showcase/5049531",
+      "published": "2026-12-26",
+      "excerpt": "Light Bounces (Fake Global Illumination) Creations Feedback using a voxel grid to figure out the room and place lights where they would look good, pretty neat imo. lights bounce off of surfaces in realtime aswell so if the part color changes it also changes hope ya find this to be interesting aswell",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/proper-baked-lighting-showcase/5049531.rss",
+      "id": "eb846e0b093587fe4779b28c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Play always starts a new server instead of joining a running one with open slots",
       "url": "https://devforum.roblox.com/t/play-always-starts-a-new-server-instead-of-joining-a-running-one-with-open-slots/5048729",
       "published": "2026-12-26",
@@ -4090,6 +4126,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Newly released experience received Reduced Exposure, got removed two times and now is restricted again",
+      "url": "https://devforum.roblox.com/t/newly-released-experience-received-reduced-exposure-got-removed-two-times-and-now-is-restricted-again/5049448",
+      "published": "2026-12-26",
+      "excerpt": "Hello, my experience, Climb Squish Dumpling Stairs (ID: 10792100779), received the “Reduced Exposure across Home, Search, and Charts” warning shortly after its release. Screenshot: I have reviewed Roblox’s Discovery guidelines and Community Standards, and I could not identify anything that was again",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/newly-released-experience-received-reduced-exposure-got-removed-two-times-and-now-is-restricted-again/5049448.rss",
+      "id": "d0561cbeb0465cf8ff86b46c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Age-Based violence filtering within a singe game",
       "url": "https://devforum.roblox.com/t/age-based-violence-filtering-within-a-singe-game/5049189",
       "published": "2026-12-26",
@@ -4109,6 +4157,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/free-6-prop-packs-backrooms-town-street-library-dungeon-rooms-trees-car/5048764.rss",
       "id": "bd222c7b82a96f4fa5706b09"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Studio Window always starts not fullscreened",
+      "url": "https://devforum.roblox.com/t/studio-window-always-starts-not-fullscreened/5049470",
+      "published": "2026-12-26",
+      "excerpt": "When Roblox Studio loads up with the new WindowGui (different from the default WinAPI), it’s always in Windowed Mode. I am assuming this is a bug as this didn’t happen before the switch. Example of bug, notice how the Studio isn’t fullscreen: Expected behavior Roblox Studio should be Fullscreen if t",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/studio-window-always-starts-not-fullscreened/5049470.rss",
+      "id": "b9f81e8658b95f389cb3efa5"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4150,6 +4210,30 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Why is nobody playing my game?",
+      "url": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5049555",
+      "published": "2026-12-26",
+      "excerpt": "ok so I’m honestly confused and I want to know what other devs think. my game is called Skybreaker, it’s a super polished action rpg. I published about 4 days ago and it has 13 likes and 0 dislikes, but only around 290 visits, and right now there are 3 people in it. so the few people who find it see",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5049555.rss",
+      "id": "9638cd748c92019cf5b90554"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How to prevent pushing other players when dashing while keeping the collisions",
+      "url": "https://devforum.roblox.com/t/how-to-prevent-pushing-other-players-when-dashing-while-keeping-the-collisions/5049446",
+      "published": "2026-12-26",
+      "excerpt": "What do you want to achieve? I want a player who dashes directly into another player to continue moving forward, as if “sliding” off the opponent. If they do end up completely blocked by the opponent, the opponent shouldn’t be pushed significantly, they shouldn’t go flying along with the attacker, a",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-to-prevent-pushing-other-players-when-dashing-while-keeping-the-collisions/5049446.rss",
+      "id": "957dba9cab73190aa79e9b79"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Studio terrible RAM usage",
       "url": "https://devforum.roblox.com/t/studio-terrible-ram-usage/5048999",
       "published": "2026-12-26",
@@ -4157,6 +4241,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/studio-terrible-ram-usage/5048999.rss",
       "id": "8d5c19f28c12c292c7d7187d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Experienced Builder | Custom Maps, Lobbies & Assets (100 - 10.000 Robux)",
+      "url": "https://devforum.roblox.com/t/experienced-builder-custom-maps-lobbies-assets-100-10000-robux/5049553",
+      "published": "2026-12-26",
+      "excerpt": "Hi everyone! I’m enenbatu00 , a dedicated Roblox builder with experience working on many different games. I am very passionate about what I do and always put a lot of hard work and care into every project. Currently, I am actively working on a large, realistic Roleplay (RP) game. Whether your game n",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/experienced-builder-custom-maps-lobbies-assets-100-10000-robux/5049553.rss",
+      "id": "6dc2b2a3a5209715e34c0b46"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4174,6 +4270,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Hearbeat:Wait() behaving strangely after being declared",
+      "url": "https://devforum.roblox.com/t/hearbeatwait-behaving-strangely-after-being-declared/5049481",
+      "published": "2026-12-26",
+      "excerpt": "So im currently making a move function for enemies in my tower defense game. It works fine for the most part but now i need to find the delta time of the movement [Hearbeat:Wait()] for another mechanic. Before that my code for actually moving the enemy from waypoint to waypoint looked like this: loc",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/hearbeatwait-behaving-strangely-after-being-declared/5049481.rss",
+      "id": "5ed6f35722bba9f7091698da"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Can't submit ban appeal: Violations & Appeals returns 500 error",
       "url": "https://devforum.roblox.com/t/cant-submit-ban-appeal-violations-appeals-returns-500-error/5049005",
       "published": "2026-12-26",
@@ -4181,6 +4289,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/cant-submit-ban-appeal-violations-appeals-returns-500-error/5049005.rss",
       "id": "5b7a885691a85430ab31f8a0"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "[Headless] Saving a place in headless Studio deletes the contents of some packages",
+      "url": "https://devforum.roblox.com/t/headless-saving-a-place-in-headless-studio-deletes-the-contents-of-some-packages/5049379",
+      "published": "2026-12-26",
+      "excerpt": "When I open my place in headless Studio, some of my packages are missing most of their parts. If I then save, those parts are gone from the saved place for good. There’s no warning, it just says Saved . Steps Open a place that has linked packages with --headless . Add any part. Run save_place , then",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/headless-saving-a-place-in-headless-studio-deletes-the-contents-of-some-packages/5049379.rss",
+      "id": "544fc5b7847a86d20a847ac9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Run a Cat Laundry - Feedback please!",
+      "url": "https://devforum.roblox.com/t/run-a-cat-laundry-feedback-please/5049540",
+      "published": "2026-12-26",
+      "excerpt": "Hi everyone! I’ve been working on Run a Cat Laundry , a cozy tycoon where you start with a tiny laundry shop and grow it into a huge one. All of your customers and staff are kittens. The game is in beta, and I’d love your honest feedback. Play here: Run a Cat Laundry | Play on Roblox What you do Run",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/run-a-cat-laundry-feedback-please/5049540.rss",
+      "id": "538dc6a03971b9d62bcb0e16"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4205,6 +4337,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/looking-for-map-builders-%E2%80%94-sonic-styled-zones/5048702.rss",
       "id": "4791a1cc7ef22894a1f8bc18"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Content questionnaire: \"Realistic\" reactions to violence triggers Community Standards warning for non-graphic injuries",
+      "url": "https://devforum.roblox.com/t/content-questionnaire-realistic-reactions-to-violence-triggers-community-standards-warning-for-non-graphic-injuries/5049358",
+      "published": "2026-12-26",
+      "excerpt": "When I choose “Realistic” for “How do characters react to violence?”, the content questionnaire blocks me with: “Based on your responses, your game doesn’t follow our Community Standards. Update your game before you continue.” My game is a realistic city game with police, fire and medical jobs. Play",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/content-questionnaire-realistic-reactions-to-violence-triggers-community-standards-warning-for-non-graphic-injuries/5049358.rss",
+      "id": "101509304fa63175045a7470"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11049,149 +11193,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/luau-cloud-execution-uses-the-api-key-users-beta-program-channel-instead-of-live-or-allowing-it-to-be-specified/5032757.rss",
       "id": "d5582db48889433150021842"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Profile cannot be found when searching",
-      "url": "https://devforum.roblox.com/t/profile-cannot-be-found-when-searching/5033780",
-      "published": "2026-12-15",
-      "excerpt": "recently i noticed that for some reason i cannot find my profile by searching my username and also it happened to some of my friends 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/profile-cannot-be-found-when-searching/5033780.rss",
-      "id": "cf6824bd1212a7e2c4af7dcc"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Studio keeps crashing during playtest",
-      "url": "https://devforum.roblox.com/t/studio-keeps-crashing-during-playtest/5034095",
-      "published": "2026-12-15",
-      "excerpt": "So i was working on my game Operation: SCP but studio keeps constantly crashing during playtest I attached logs A private message is associated with this bug report 2 posts - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-keeps-crashing-during-playtest/5034095.rss",
-      "id": "ce29bf3cfe972ac06106b9b7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Cannot make games public?",
-      "url": "https://devforum.roblox.com/t/cannot-make-games-public/5032840",
-      "published": "2026-12-15",
-      "excerpt": "I am attempting to make a game public. I cannot not, I check console and it says its 403 Forbidden. This has happened with another game. Expected behavior Game goes public with no problems Page URL: https://create.roblox.com/dashboard/creations/experiences/1---------5/manage-audience A private messa",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/cannot-make-games-public/5032840.rss",
-      "id": "caba13f6e6f9cc451f7f2668"
-    },
-    {
-      "source": "syphodev-claude",
-      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
-      "category": "Roblox creator / AI development",
-      "title": "18 Free Claude Code Skills That Build Your Roblox Game From Idea to Launch #Shorts - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0TEVlM3hyMUpYU0pnVV9FWnF0b2FjNFh5eXN5Z3ktOUJ2NXo2SDlOWHQ3X21za3NCT0I3RGZBSEhjc2pmWFN3ODZreDlNZDY0LUkyOQ?oc=5",
-      "published": "2026-12-15",
-      "excerpt": "18 Free Claude Code Skills That Build Your Roblox Game From Idea to Launch #Shorts YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "b983d7d546b6d81a36b1b533"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Issues with MeshContentProvider - could not fetch",
-      "url": "https://devforum.roblox.com/t/issues-with-meshcontentprovider-could-not-fetch/5033769",
-      "published": "2026-12-15",
-      "excerpt": "We’ve been seeing elevated occurances of the MeshContentProvider - ‘could not fetch’ issue, but rather than affecting a large range of meshes, we see it occur repeatedly with a handful. What’s odd is that these meshes show fine for some players - but then others see them invisible. It appears to be ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/issues-with-meshcontentprovider-could-not-fetch/5033769.rss",
-      "id": "a748a4c48f08d01924e2fd5b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Are \"play games, earn Robux\" sites (like Earnaldo) allowed to promote my game?",
-      "url": "https://devforum.roblox.com/t/are-play-games-earn-robux-sites-like-earnaldo-allowed-to-promote-my-game/5032999",
-      "published": "2026-12-15",
-      "excerpt": "Hey everyone, I’ve been looking into sites like Earnaldo, where you pay for a campaign and their users get Robux for playing your game for a while. It sounds like an easy way to get some early players, but I’m not sure it’s allowed, so I wanted to ask before spending anything. A couple of things wor",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/are-play-games-earn-robux-sites-like-earnaldo-allowed-to-promote-my-game/5032999.rss",
-      "id": "a4e1961d0a0ffef798f05a23"
-    },
-    {
-      "source": "youtube-UCjiPEaapiHbJMoAdi_L8fNA",
-      "label": "YouTube direct channel: Roblox official YouTube (verified channel ID)",
-      "category": "youtube",
-      "title": "Team up fast with Quick Words!",
-      "url": "https://www.youtube.com/watch?v=g6Ldh7QTSOI",
-      "published": "2026-12-15",
-      "excerpt": "",
-      "creator": "Roblox https://www.youtube.com/channel/UCjiPEaapiHbJMoAdi_L8fNA",
-      "id": "a4ad3075c2bf9f12bedf10de"
-    },
-    {
-      "source": "roblox-animation-showcases",
-      "label": "Google News indexed: Roblox devlog animation VFX model UI showcase site:youtube.com 2026 when:30d",
-      "category": "Animations and VFX",
-      "title": "This studio update FINALLY added UI Blur. - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZGhUb1RMd015SzlrREVuLVBWV0hWY0NEVThzVzdNcFRwR1dMbjZOODRzLWdseHdGMWxNQ3MwV2VkQUdnSEZfUEN4bF9LUVZqRE5GMnV3?oc=5",
-      "published": "2026-12-15",
-      "excerpt": "This studio update FINALLY added UI Blur. YouTube",
-      "creator": "",
-      "publisher": "https://www.youtube.com",
-      "id": "a258750d72597980996bd130"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Free] Operation SCP — Humanoidless 2D/3D Clothing Rig + First-Person Viewmodel",
-      "url": "https://devforum.roblox.com/t/free-operation-scp-%E2%80%94-humanoidless-2d3d-clothing-rig-first-person-viewmodel/5032865",
-      "published": "2026-12-15",
-      "excerpt": "[Free] Operation SCP — Humanoidless 2D/3D Clothing Rig + First-Person Viewmodel I originally just wanted better characters for my SCP game. I love the recognizable Roblox look, but the usual blocky bodies weren’t what I wanted for Operation SCP. For the kind of first-person game I was building, stif",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/free-operation-scp-%E2%80%94-humanoidless-2d3d-clothing-rig-first-person-viewmodel/5032865.rss",
-      "id": "9e92b0697f1c88e786798d6b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Post-Removal Notifications Contain Unfilled Template Placeholder Text",
-      "url": "https://devforum.roblox.com/t/post-removal-notifications-contain-unfilled-template-placeholder-text/5033692",
-      "published": "2026-12-15",
-      "excerpt": "Visual Aids: Description: Instead of saying the reason, moderators are saying “[insert reason here]”. I even replied to one and asked what it was, got no response. Expected behavior I expecft the reason to be displayed or a response saying the reason if this was sent in error with the format thing t",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/post-removal-notifications-contain-unfilled-template-placeholder-text/5033692.rss",
-      "id": "9d355140c6664ed09a6554c2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Tweening Transparency of a large amount of Characters at Once",
-      "url": "https://devforum.roblox.com/t/tweening-transparency-of-a-large-amount-of-characters-at-once/5032924",
-      "published": "2026-12-15",
-      "excerpt": "I’m making a of Cone of Vision system similar to Project Zomboid, and I’m trying to achieve the effect of zombies being faded out once they’re out of the cone. The issue is that i’m trying to aim for stability atleast up to 50-100 zombies. My current method is inefficient where I’m just caching each",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/tweening-transparency-of-a-large-amount-of-characters-at-once/5032924.rss",
-      "id": "9b32390619b70061e6dc7d7b"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feedback on My Office Chairs & Table Build (With Custom Seat Rotation)",
-      "url": "https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178",
-      "published": "2026-12-15",
-      "excerpt": "Hey everyone! I recently built a set of 4 swivel office chairs and a metal table, paired with a custom SeatManager module script that tilts the player’s Neck.C0 orientation by 10° when seated. What I’d Love Feedback On: • The 3D Models: How do the proportions, shading, and overall look of the chairs",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-on-my-office-chairs-table-build-with-custom-seat-rotation/5033178.rss",
-      "id": "943974a36826db70267d34be"
     }
   ]
 }
