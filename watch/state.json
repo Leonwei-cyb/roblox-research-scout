@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "077956b3526cdaf334faf5aec8ddb768fa9d77a3",
+      "head": "31efb8eb37ffc7b2539f508ff5acb7f89f4ae754",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "09eb4b80afb0ea8b8cb321362421c0c16d0451f9",
-      "head_subject": "anthropic: use end_turn for unknown stop reasons (#20588)",
+      "head": "fc2281e105ac9bb0f130240329bf5640bc7f934e",
+      "head_subject": "cmd: list every step in ollama run -x",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",

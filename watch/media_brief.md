@@ -7,40 +7,37 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Creator / Ai Development
 
-- **[How Much Did My AI-Built Roblox Game Actually Make? #shorts - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKNjgwMFZGc3IzblVZWW1hVGNGSGdPdlJtSFFOR1ozWlB6VHhhbnU3U3JVNHkzTHk1ZjgwOHNFSzdjNWhIQnViVDRILXlkN1dEdzJFdlNR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-12
-  - Feed excerpt: How Much Did My AI-Built Roblox Game Actually Make? #shorts YouTube
-
-## Roblox Creator / Steal An Egg
-
-- **[Top 3 Wraps you NEED in Rivals..🤯 #roblox #robloxrivals #robloxreels #robloxfyp #robloxedit Top 3 Wraps you NEED in Rivals..Pt16 (Crystallized, Midnight Wrappin](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ab0J2LUV6MXJabmU2TEQxRFozb0EtZmJ4UDREQmJ6TUE3N3JDOHJIRnBkeXNtSlc1RURMVkNLU0Exc2hoV2VFRks0Tk1Sek9UTU10R1ZB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-26
-  - Feed excerpt: Top 3 Wraps you NEED in Rivals..🤯 #roblox #robloxrivals #robloxreels #robloxfyp #robloxedit Top 3 Wraps you NEED in Rivals..Pt16 (Crystallized, Midnight Wrapping, Snowfall) Instagram
+- **[Roblox Studio + Claude AI: Build LAVA Games Without Coding! - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Kb3dwRHdBdzlsSXUwRlFUbVYxNW42ckttYkFSMzdyNkY2THh0S3ZLREhQdG5sTUNzd3BxRDZNcnBrM3VJMV9pb1d6dzdsUU9wRllDQThR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-26
+  - Feed excerpt: Roblox Studio + Claude AI: Build LAVA Games Without Coding! YouTube
+- **[How To Connect Obsidian to Claude for Roblox (2026) – EASY GUIDE! - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yMFlrS0ZhTzZRNU9hSVQ1d3RvVEpYdXNKUjRJeTl2OGJEOEJkbUx2NVIzb2ZqSlM1VGZkVVFISWh0RmdFQ085SUpzMXBsQmNkRS1aMjF3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-10
+  - Feed excerpt: How To Connect Obsidian to Claude for Roblox (2026) – EASY GUIDE! YouTube
 
 ## Roblox Updates
 
-- **[Mouse acting weird in Roblox studio when moving](https://devforum.roblox.com/t/mouse-acting-weird-in-roblox-studio-when-moving/5050095)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: When moving the mouse in Roblox Studio on macOS, the cursor randomly switches to the hand/pan icon even though I am not holding any mouse buttons. When this happens, the camera begins panning on its own. This also occurs when scrolling the 
-- **["Enable Mesh / Image APIs" is greyed out if I am not game owner even if I have permission to change it](https://devforum.roblox.com/t/enable-mesh-image-apis-is-greyed-out-if-i-am-not-game-owner-even-if-i-have-permission-to-change-it/5050191)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: The option “Enable Mesh / Image APIs” is greyed out on the configure page if I’m not the game’s owner, even if I have access to change it. This means I can only enable it in-studio through experience settings which is very inconvenient for 
-- **[Account stays banned even after Support accepted the appeal](https://devforum.roblox.com/t/account-stays-banned-even-after-support-accepted-the-appeal/5050107)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: On December 20, 2026, a Roblox Support agent (Martin) reviewed my appeal under ticket \[K05G5K-DX475\] and confirmed via email that the moderation consequence on my account 15jz was removed and the account was unbanned. However, despite this 
-- **[Bottom Half of Game Icon gets cut off if I do not have analytics perms](https://devforum.roblox.com/t/bottom-half-of-game-icon-gets-cut-off-if-i-do-not-have-analytics-perms/5050136)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: Visual Aids: Page URL: https://create.roblox.com/dashboard/creations/experiences/10794127893/overview 2 posts - 2 participants Read full topic
-- **[Font.new() and Font.Family expect strings despite being documented as Content](https://devforum.roblox.com/t/fontnew-and-fontfamily-expect-strings-despite-being-documented-as-content/5050031)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: Font documentation states that Font.new() accepts Content and Font.Family is of type Content. However, both only accept strings. const content = Content.fromUri("rbxasset://fonts/families/BuilderSans.json") Font.new(content) -- invalid argu
-- **[HEP / 100 HEP players](https://devforum.roblox.com/t/hep-100-hep-players/5050090)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: Only Developer Forum feature requests should be posted here. Use Feature Requests for Roblox-related feature requests. Be as specific as possible, give your post a clear and descriptive title, and focus on problems and use cases, rather tha
-- **[I spent a year building a Battlefield-style FPS in Roblox — What do you think of the trailer?](https://devforum.roblox.com/t/i-spent-a-year-building-a-battlefield-style-fps-in-roblox-%E2%80%94-what-do-you-think-of-the-trailer/5050029)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: Hey everyone! After a year of development, I finally released the first trailer for Tacpoly, a low-poly combined arms FPS inspired by Battlefield. My goal was to bring large-scale warfare to Roblox, with infantry, tanks and fighter jets all
-- **[Need some feedback on my dynamic fps game](https://devforum.roblox.com/t/need-some-feedback-on-my-dynamic-fps-game/5050043)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: Hey everyone. After 6 month my newest game called Headshot III was finally released. It’s a FPS game that includes parkour mechanics and overall pretty chaotic ( I think ) when playing with other players, however since there are currently n
-- **[Some accounts stay banned after Roblox accepts their appeal, and Support can't fix it](https://devforum.roblox.com/t/some-accounts-stay-banned-after-roblox-accepts-their-appeal-and-support-cant-fix-it/5050059)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: I’m posting for a friend, because his ban prevents him from accessing the DevForum. On some accounts, Roblox accepts the appeal but the ban is never removed. It doesn’t happen to everyone, and we don’t know what triggers it, so I can’t give
-- **[\[FOR HIRE\] 3D Modeler \| Props, Weapons, Characters & More](https://devforum.roblox.com/t/for-hire-3d-modeler-props-weapons-characters-more/5050122)** · Roblox Developer Forum latest · 2026-12-26
-  - Feed excerpt: \[FOR HIRE\] 3D Modeler \| Props, Weapons, Characters & More Hello! I’m QuikPin, a Roblox 3D Modeler offering custom modeling services. I focus on creating high-quality, optimized 3D models that fit your game’s art style and requirements. What
-- **[How to do Mewgenics-like Clothing Mutations?](https://devforum.roblox.com/t/how-to-do-mewgenics-like-clothing-mutations/5050248)** · Roblox Developer Forum latest · 2026-12-27
-  - Feed excerpt: Hey, I’m considering a bigger subsystem for my game and need some help where to start. Are there any games in which outfits and body parts are visually altered and recombined? Something similar to Bind of Isaac or Mewgenics. So in order to 
-- **[I tried building an AI-powered Avatar Creator – Looking for feedback!](https://devforum.roblox.com/t/i-tried-building-an-ai-powered-avatar-creator-%E2%80%93-looking-for-feedback/5050209)** · Roblox Developer Forum latest · 2026-12-27
-  - Feed excerpt: Hey everyone! I’ve been working on a little experiment: an AI-powered Avatar Creator on Roblox! The idea is pretty simple. Instead of manually searching through the catalog for items, you can describe what you want your avatar to look like,
+- **[Roblox Studio Bootstrapper \| Port of Roblox Studio Mod Manager in Luau](https://devforum.roblox.com/t/roblox-studio-bootstrapper-port-of-roblox-studio-mod-manager-in-luau/5050552)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: Latest Update: None Hello! I recently made a new Bootstrapper app for Roblox Studio which is a Luau port of MaximumADHD’s Roblox Studio Mod Manager. It has pretty much all of its features and a couple of extras: Modern UI (made by Fusion Fo
+- **[All-ages experience removed for "Misusing Roblox Systems" with no specific reason. Appeals denied twice](https://devforum.roblox.com/t/all-ages-experience-removed-for-misusing-roblox-systems-with-no-specific-reason-appeals-denied-twice/5050493)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: I am begging someone to help me figure out why my experience got removed despite breaking no rules. Place ID: 139635836757454. Universe ID is 10790542740 What do you want to achieve? Get my experience reinstated or find out exactly what was
+- **[Games page shows updated when opening Roblox Studio game place](https://devforum.roblox.com/t/games-page-shows-updated-when-opening-roblox-studio-game-place/5050509)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: Opening Roblox Studio place of your game updates the “Updated” date on your games page. Before opening Roblox Studio place: After opening: Expected behavior Rather than the Updated date being changed when opening the place in Roblox Studio.
+- **[Sink input at the plugin level before reaching studio world-edit level](https://devforum.roblox.com/t/sink-input-at-the-plugin-level-before-reaching-studio-world-edit-level/5050400)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: Problem As a Roblox plugin user and developer, it’s intuitive for me to often use standard universal hotkeys like ctrl + z, ctrl + c/v, delete, etc. during my workflow. My case is that currently, I have a movie director plugin that allows m
+- **[What is wrong with our onboarding/tutorial?](https://devforum.roblox.com/t/what-is-wrong-with-our-onboardingtutorial/5050337)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: We made a magicka-like competitive PvPvE action-RPG and extraction dungeon crawler. Gamepad, mobile and keyboard support. HERE Recently we unlocked under 16 access. We thought it would be especially nice for younger audience but seems like 
+- **[Does a preset-tile 2D level editor count as Free-form User Creation?](https://devforum.roblox.com/t/does-a-preset-tile-2d-level-editor-count-as-free-form-user-creation/5050436)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: Im working on a game which has a 2D level editor where players place preset gameplay tiles on a grid, such as walls, hazards, checkpoints, spawn points, and endpoints. They must complete the map before submitting it. Other players can’t see
+- **[How do I test plane intersection with rotation](https://devforum.roblox.com/t/how-do-i-test-plane-intersection-with-rotation/5050507)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: if this is more expensive than just spatial queries let me know I want something like a bounds check, where you test position.X Xbound1 and position.Z Zbound1 but I want the ability to test bounds with yaw rotation. This is because I’d rath
+- **[How do animations know what parts to use when animating?](https://devforum.roblox.com/t/how-do-animations-know-what-parts-to-use-when-animating/5050454)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: I am very inexperienced in animation on Roblox, so maybe this is a stupid question; I don’t really know. How do animations know what parts to use when animating? For example: But Handle is inside a tool. Does it just search another layer de
+- **[How to animate by dragging rigs around like puppets?](https://devforum.roblox.com/t/how-to-animate-by-dragging-rigs-around-like-puppets/5050364)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: I want to figure out the method of animation done here. I’m not even sure if this is a keyframe animation or just a studio drag feature where perhaps the rig locks onto your mouse. It looks easy to do but I’m not sure how 6 posts - 2 partic
+- **[United: A classic inspired RPG game](https://devforum.roblox.com/t/united-a-classic-inspired-rpg-game/5050517)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: Been working on this game for the past week, looking for some people to play it and give me some constructive criticism on the concept. It’s nowhere close to done but it has enough content to give some good play time. The link is below Robl
+- **[Why do my games window bloodstains look so fake?](https://devforum.roblox.com/t/why-do-my-games-window-bloodstains-look-so-fake/5050581)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: When I shine the guns flashlights at the blood stain it looks fake, any suggestions? (It’s a part with a decal, what material should I use on the part, since part materials effect lighting of the decals in it, like glass will make the blood
+- **[\[WIP\] Pseudo Remotes Module -- Code Review](https://devforum.roblox.com/t/wip-pseudo-remotes-module-code-review/5050523)** · Roblox Developer Forum latest · 2026-12-27
+  - Feed excerpt: Hey! I’ve started work on my own lightweight module for remotes, and I was hoping to see if anyone could review the basic code for it so far. I’m only just getting started into development (~0.5 hours making this) so the Signal module may b
 
 ---
 

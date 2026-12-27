@@ -3,6 +3,6 @@
 Automated GitHub metadata observations, **not** verified recommendations.
 
 - **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Fix adaptive view and unread count for get=A and get=Z (#9994).
+- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — cmd: list every step in ollama run -x.
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.
