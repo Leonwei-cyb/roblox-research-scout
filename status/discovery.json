@@ -9,11 +9,11 @@
     "rate": {
       "code_search": {
         "remaining": 10,
-        "reset_at": "2026-12-28T07:27:08Z"
+        "reset_at": "2026-12-28T23:01:07Z"
       },
       "search": {
         "remaining": 1,
-        "reset_at": "2026-12-28T07:26:50Z"
+        "reset_at": "2026-12-28T23:00:48Z"
       }
     }
   },
@@ -362,10 +362,10 @@
     "stale_after_hours": 13
   },
   "last_run": {
-    "finished_at": "2026-12-28T07:26:08Z",
+    "finished_at": "2026-12-28T23:00:07Z",
     "outcome": "partial",
-    "run_url": "https://github.com/Leonwei-cyb/roblox-research-scout/actions/runs/52247679924",
-    "started_at": "2026-12-28T07:25:49Z",
+    "run_url": "https://github.com/Leonwei-cyb/roblox-research-scout/actions/runs/52404054298",
+    "started_at": "2026-12-28T22:59:48Z",
     "trigger": "schedule"
   },
   "schema": 1
