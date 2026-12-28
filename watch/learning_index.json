@@ -217,20 +217,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5036466:1",
-      "url": "https://devforum.roblox.com/t/help-identifying-players-leaving-quickly/5036466",
-      "title": "Help identifying players leaving quickly",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "player feedback and marketing"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5037319:1",
       "url": "https://devforum.roblox.com/t/allow-custom-character-cleanup-when-a-player-leaves-the-game/5037319",
       "title": "Allow custom character cleanup when a player leaves the game",
@@ -917,34 +903,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5036446:1",
-      "url": "https://devforum.roblox.com/t/need-honest-feedback-on-this-game/5036446",
-      "title": "Need honest feedback on this game",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5036549:1",
-      "url": "https://devforum.roblox.com/t/how-do-i-get-my-script-to-work/5036549",
-      "title": "How do I get my script to work",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5036604:1",
       "url": "https://devforum.roblox.com/t/network-simulation-animation-jitter-bug/5036604",
       "title": "Network Simulation Animation Jitter Bug",
@@ -1532,19 +1490,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5035788:1",
-      "url": "https://devforum.roblox.com/t/beta-game-server-apis-for-team-test-and-team-create/5035788",
-      "title": "[Beta] Game Server APIs for Team Test and Team Create",
-      "source": "roblox-devforum-updates",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5035808:1",
       "url": "https://devforum.roblox.com/t/studio-options-under-file-are-missing/5035808",
       "title": "Studio options under File are missing",
@@ -1597,19 +1542,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5036080:1",
-      "url": "https://devforum.roblox.com/t/error-with-roblox-studio-cant-open-project/5036080",
-      "title": "Error with Roblox Studio, can't open project",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5036156:1",
       "url": "https://devforum.roblox.com/t/edit-datamodel-is-not-available-in-play-mode-studio-mcp/5036156",
       "title": "Edit datamodel is not available in Play mode (Studio MCP)",
@@ -1631,19 +1563,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5036381:1",
-      "url": "https://devforum.roblox.com/t/ads-manager-no-all-experiences-option-when-viewing-as-a-group/5036381",
-      "title": "Ads Manager: no \"All experiences\" option when viewing as a group",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3364,6 +3283,51 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5051577:1",
+      "url": "https://devforum.roblox.com/t/stop-defaulting-to-running-in-the-background-starting-at-launch/5051577",
+      "title": "Stop defaulting to running in the background / starting at launch",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-27",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5051669:1",
+      "url": "https://devforum.roblox.com/t/how-can-i-silence-or-respond-to-this-warning/5051669",
+      "title": "How can I silence or respond to this warning?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-27",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "world and visual design",
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5051844:1",
+      "url": "https://devforum.roblox.com/t/question-about-paid-random-items-restrictions/5051844",
+      "title": "Question about Paid Random Items restrictions",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-28",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "economy and income",
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5035761:1",
       "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
       "title": "New Open Cloud APIs for Automating Your Game Workflows",
@@ -3714,6 +3678,34 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5051727:1",
+      "url": "https://devforum.roblox.com/t/accessories-stay-too-big-in-edit-mode-team-create-if-another-attachment-comes-before-hatattachment/5051727",
+      "title": "Accessories stay too big in Edit mode (Team Create) if another Attachment comes before HatAttachment",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-27",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5051741:1",
+      "url": "https://devforum.roblox.com/t/half-life-2-ravenholm-gameplay-in-roblox/5051741",
+      "title": "Half Life 2: Ravenholm gameplay in Roblox",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-27",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "tools and performance"
+      ],
+      "score": 4,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "youtube:N0YCzeq58GQ",
       "url": "https://www.youtube.com/watch?v=N0YCzeq58GQ",
       "title": "Boxing, Coding, and a Street Fighter 6 Update: The Story Behind Untitled Boxing Game",
@@ -3761,32 +3753,6 @@
       "key": "devforum:5035769:1",
       "url": "https://devforum.roblox.com/t/ragdoll-being-glitchy-and-shaking/5035769",
       "title": "Ragdoll being glitchy and shaking",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5036125:1",
-      "url": "https://devforum.roblox.com/t/not-connecting-to-localhost/5036125",
-      "title": "Not Connecting to localhost",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5036361:1",
-      "url": "https://devforum.roblox.com/t/roblox-denied-my-appeal-the-same-minute-i-sent-it/5036361",
-      "title": "Roblox Denied My Appeal the Same Minute I Sent It",
       "source": "roblox-devforum-latest",
       "published": "2026-12-17",
       "kind": "devforum",
@@ -4993,6 +4959,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5051646:1",
+      "url": "https://devforum.roblox.com/t/avatar-look-thumbnails-appear-broken-in-creator-hub/5051646",
+      "title": "Avatar Look thumbnails appear broken in Creator Hub",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-27",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5051774:1",
+      "url": "https://devforum.roblox.com/t/include-standard-library-formalization/5051774",
+      "title": "#Include Standard Library Formalization",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-28",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5035739:1",
       "url": "https://devforum.roblox.com/t/5k-ccu-game-removed-without-any-notice-and-issues-appeals-shows-no-violations/5035739",
       "title": "5K+ CCU Game removed without any notice, and Issues & appeals shows no violations",
@@ -5029,17 +5021,6 @@
       "key": "devforum:5036127:1",
       "url": "https://devforum.roblox.com/t/samurai-era-battlefields-pvp-clan-war-is-my-game-boring-or-interesting/5036127",
       "title": "Samurai Era Battlefields PvP clan war Is my game boring or interesting?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5036133:1",
-      "url": "https://devforum.roblox.com/t/island-cleaner-the-story-of-kai/5036133",
-      "title": "Island Cleaner -- The Story of Kai --",
       "source": "roblox-devforum-latest",
       "published": "2026-12-17",
       "kind": "devforum",
@@ -5125,17 +5106,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5036598:1",
-      "url": "https://devforum.roblox.com/t/working-on-a-early-2015-late-2015-revival-game/5036598",
-      "title": "Working on a [ Early 2015 - Late 2015 ] revival game",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5036623:1",
       "url": "https://devforum.roblox.com/t/roblox-support-the-email-you-are-currently-contacting-us-from-is-not-a-valid-email-for-the-account/5036623",
       "title": "Roblox Support / / \"The email you are currently contacting us from is not a valid email for the account\"",
@@ -5183,17 +5153,6 @@
       "key": "devforum:5036992:1",
       "url": "https://devforum.roblox.com/t/questionnaire-stuck-16-pending/5036992",
       "title": "Questionnaire Stuck 16+ pending",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5037054:1",
-      "url": "https://devforum.roblox.com/t/add-an-option-to-disable-the-i-trust-this-code-command-bar-prompt/5037054",
-      "title": "Add an option to disable the \"I trust this code\" command bar prompt",
       "source": "roblox-devforum-latest",
       "published": "2026-12-17",
       "kind": "devforum",
@@ -6962,6 +6921,61 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5051690:1",
+      "url": "https://devforum.roblox.com/t/brazil-eca-appeal-form-inaccessible-via-email-link/5051690",
+      "title": "Brazil ECA Appeal form inaccessible via email link",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-27",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5051712:1",
+      "url": "https://devforum.roblox.com/t/imagecache-delays-even-with-images-already-loaded/5051712",
+      "title": "ImageCache delays even with images already loaded",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-27",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5051773:1",
+      "url": "https://devforum.roblox.com/t/excessive-text-filtering-can-get-a-game-taken-without-any-means-of-appealing/5051773",
+      "title": "Excessive text filtering can get a game taken without any means of appealing",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-28",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5051823:1",
+      "url": "https://devforum.roblox.com/t/canvasgroups-fail-to-re-render-text-after-the-font-used-is-cleard-from-cache/5051823",
+      "title": "CanvasGroups fail to re-render text after the font used is cleard from cache",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-28",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5051835:1",
+      "url": "https://devforum.roblox.com/t/you-need-to-refresh-the-page-to-see-the-updated-bio-after-you-change-it/5051835",
+      "title": "You need to refresh the page to see the updated bio after you change it",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-28",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0?oc=5",
       "title": "AKSMWORLD - X",
@@ -7348,19 +7362,6 @@
         "UI and menus",
         "genres and successful loops",
         "tools and performance"
-      ],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBReFFhcW1kWjZibm5tOXkwYVA3eUZpcTg2SE45dm56WWh4c1JuUGxUQjJLV2Ftd1gyY1pfV2dkOS1DQ0s5c0tXV1A0ZE1KNlowVHh2dUJ3",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBReFFhcW1kWjZibm5tOXkwYVA3eUZpcTg2SE45dm56WWh4c1JuUGxUQjJLV2Ftd1gyY1pfV2dkOS1DQ0s5c0tXV1A0ZE1KNlowVHh2dUJ3?oc=5",
-      "title": "I leaked The krampus Castle in Steal An Egg #roblox #stealanegg - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-17",
-      "kind": "index-only",
-      "signals": [
-        "genres and successful loops"
       ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"

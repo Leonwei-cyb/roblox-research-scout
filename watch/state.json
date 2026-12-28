@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "82f8785c6ebbb8b766826362633ddf2ce1b251a7",
+      "head": "83819c4d3b6d1bb188b5056a7e06dd41c49e0fdf",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "f975dd3e1720dd402a830f1a2d0f3de60ff6ac37",
-      "head_subject": "docs: README, CONTRIBUTING and the CLI README checked for 0.20.0 (#275)",
+      "head": "49764f123dec68c17f5e95dc2e34027350ed5f2d",
+      "head_subject": "feat: the website gives the install command in place of the waitlist (#290)",
       "name": "obris-dev/openmagpie",
-      "release_tag": "v0.13.0",
-      "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/v0.13.0",
+      "release_tag": "cli-v0.20.1",
+      "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/cli-v0.20.1",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "fc2281e105ac9bb0f130240329bf5640bc7f934e",
-      "head_subject": "cmd: list every step in ollama run -x",
+      "head": "f8dcd58bbef027f35af96677eda20d4620dab3b1",
+      "head_subject": "cmd: show the mode, model and context use together in ollama run -x",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
