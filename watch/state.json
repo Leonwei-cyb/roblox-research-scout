@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "cbd7b625996c9a8c693b8b339e3d426e989862b3",
-      "head_subject": "GReader API: Remove the user queries of a deleted label or category (#10008)",
+      "head": "0f92cb9ac260e70878dcb2216d06810cdb35d159",
+      "head_subject": "Reject non-HTTP(S) schemes in checkUrl() instead of prepending https:// (#10016)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -73,8 +73,8 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "83819c4d3b6d1bb188b5056a7e06dd41c49e0fdf",
-      "head_subject": "chore: Update mods/",
+      "head": "eef0ea50ba15195df025f50daacd2101719483bf",
+      "head_subject": "Check flag values in gh.sh (#116004)",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
       "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "6ddfe02ff30ff0f5761d22c2baa7ad2d911f8fc1",
-      "head_subject": "Groups - Watch count in the list - \"# Watches\" left out watches matched by URL pattern, it now counts the same watches as the group's watch list (#5104)",
+      "head": "5d405fbb6175d2f514746047d817b951ba95d105",
+      "head_subject": "Import - Sitemap by robots.txt, \"Only URLs containing\" - The whole sitemap was imported and you had to know its URL, it can now be limited to some pages and found from the robots.t",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.5",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5",
@@ -121,8 +121,8 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "49764f123dec68c17f5e95dc2e34027350ed5f2d",
-      "head_subject": "feat: the website gives the install command in place of the waitlist (#290)",
+      "head": "c3b2d2d90bf4c843ab55aa2920367708671bcc4b",
+      "head_subject": "feat: each account's LLM is a connection it can change (#294)",
       "name": "obris-dev/openmagpie",
       "release_tag": "cli-v0.20.1",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/cli-v0.20.1",
@@ -323,6 +323,7 @@
     "krishna3163/best-root-apps-for-android",
     "krishna3163/best_shizuku_apps_for_android_no_root",
     "kumarsohitcate98-debug/kazehaya-luau-lab",
+    "laolaoshiren/claude-code-skills-zh",
     "leomaurodesenv/game-datasets",
     "linny006/awesome-agent-skills",
     "linny006/mcp-servers-live",

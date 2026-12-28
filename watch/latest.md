@@ -2,8 +2,10 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — cmd: use larger icons for auto and full in ollama run -x (#20996).
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — GReader API: Remove the user queries of a deleted label or category (#10008).
-- **Unreviewed lead:** [asamassekou10/ship-safe](https://github.com/asamassekou10/ship-safe) (882 stars). The independent security agent for AI-written software. Finds issues, investigates whether they are real, and shows you the evidence. Deterministic core, no API key needed, JSON an
+- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — Check flag values in gh.sh (#116004).
+- **Source updated:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — Import - Sitemap by robots.txt, "Only URLs containing" - The whole sitemap was imported and you had to know its URL, it can now be limited to some pages and found from the robots.t.
+- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat: each account's LLM is a connection it can change (#294).
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Reject non-HTTP(S) schemes in checkUrl() instead of prepending https:// (#10016).
+- **Unreviewed lead:** [laolaoshiren/claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) (955 stars). 中文开发者首选 Claude Code / Codex / Cursor / Gemini CLI Skills 精选集：452+ 核验资源（含公众号/小红书/飞书/企微）+ 22 个一键安装原创中文技能
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

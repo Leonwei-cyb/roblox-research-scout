@@ -5,9 +5,9 @@
 | Classification | Entries |
 |---|---:|
 | original video/post URL (unwatched) | 5 |
-| public metadata / page | 549 |
+| public metadata / page | 548 |
 | indexed redirect (not original) | 45 |
-| promotional / risky title | 1 |
+| promotional / risky title | 2 |
 | invalid | 0 |
 
 Total sampled entries: **600**.
@@ -28,8 +28,8 @@ Google News redirect links are not resolved: the current article format needs Go
 
 | Publisher | Redirects |
 |---|---:|
-| www.instagram.com | 22 |
-| www.youtube.com | 9 |
+| www.instagram.com | 21 |
+| www.youtube.com | 10 |
 | x.com | 7 |
 | www.tiktok.com | 3 |
 | appdevelopermagazine.com | 2 |

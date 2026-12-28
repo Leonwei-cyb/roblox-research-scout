@@ -6,7 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[\[WIP\] Robot Cleanup Simulator, 44 collectible robots with their own personalities!](https://devforum.roblox.com/t/wip-robot-cleanup-simulator-44-collectible-robots-with-their-own-personalities/5048755)** — Public text/page, video not confirmed
+- **[Need help in designing tycoon gameplay](https://devforum.roblox.com/t/need-help-in-designing-tycoon-gameplay/5053057)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 
