@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "7d561938b2acade14f36fd96166c0ac17deaeadb",
-      "head_subject": "No byte order mark in plain text fetched with httpGet() (#10019)",
+      "head": "e70791fc0f99de8a90ba2cbd2e2b243de3f8ac79",
+      "head_subject": "Translate the Arabic warning for switching to web form authentication (#10030)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -121,8 +121,8 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "98f7577e0662873171784e33ecac563839397729",
-      "head_subject": "feat: magpie connection creates, edits and checks LLM connections, and magpie llm list shows what a step can run on (#301)",
+      "head": "bf8a84118e5ea45d89f1f640b18ca2cd9ac69afd",
+      "head_subject": "fix: check an Anthropic LLM connection, and say why an LLM refused a check (#305)",
       "name": "obris-dev/openmagpie",
       "release_tag": "cli-v0.20.1",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/cli-v0.20.1",
@@ -291,6 +291,7 @@
     "glitchless-gg/glitchless",
     "gmh5225/awesome-game-security",
     "gogolumo/rbsmithy-roblox-claude-skill",
+    "govard108/awesome-blood",
     "heilcheng/awesome-agent-skills",
     "hellogumbo/awesome-jev",
     "herdodp/snapgent-connector",

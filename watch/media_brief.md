@@ -5,39 +5,48 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Ai Development
+
+- **[5 GitHub repos every Roblox developer should use #roblox - YouTube](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OWm5QcTRHR2k2dmx2Sy04V1E5dTQtYkpnd3M2dXpQSFFtVlkyU2xKaHEwWldKUnp0NEZEWGl5OUJucTlpSEJhcjg1M2xvUWRlQy0yRg?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-29
+  - Feed excerpt: 5 GitHub repos every Roblox developer should use #roblox YouTube
+- **[How to Make Roblox UI With AI (Menus That Fit Every Screen) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZcVRWWG0xdGcxV2w0MVh5Z3hoVHd6WHkwenhuX2FDSjcwYVI2X2xjRWJLd1BuQkZWdzBYNHZtV3VVcjF6aDhPYzc1VDNGVWJuSWphNXl3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-08
+  - Feed excerpt: How to Make Roblox UI With AI (Menus That Fit Every Screen) YouTube
+
 ## Roblox Creator / Steal An Egg
 
-- **[Today with brockodile in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkYnNUeENTZTcyTjRGOGRjSFZKT0Jzdm54NXdMcXEtV3JPeFd6bUpQWThENzJjdWxkZm1QY3FwbXI2OHZkR1NmaHRIaXVNOGV3Q0R1ZC1R?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-27
-  - Feed excerpt: Today with brockodile in my game Steal an egg #roblox #robloxfyp #stealanegg Instagram
-- **[steal an egg 🤑 #stealaneggroblox #stealanegg #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wRHNUc2hBakhabU4zY3ZQT1RobmdwQ1RyVGQwWS13NTZ1cU8zck1McExYMDF1V3d3OVBKZVV2MUZIQ1JYUlZiYW5wWVFwQ0JIZVh2Q3JB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-27
-  - Feed excerpt: steal an egg 🤑 #stealaneggroblox #stealanegg #roblox Instagram
+- **[How to get the Divine king Prismtusk in Steal an Egg❄️ #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JRDMtTzdOZDVBVVFTcjZIUjNGQklfZ1d2dDAxeGZHWUFmMEpVZmxDazlGMXZ2eG5yQTVWX29oSm1ZS0xYWGZEYUtMWGFldld5WkVmTkFB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-02
+  - Feed excerpt: How to get the Divine king Prismtusk in Steal an Egg❄️ #roblox #stealanegg Instagram
+- **[YOUR ADMIN TREADMILL IS CRAZY IF YOU… 🤩#roblox #stealanegg #usa #sayrblx - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tc3dDY2pYZVZRTXQ1WHBxU0cyUzAtQ2VsQ2N5Ynp0YkpGaFZTN2k3ME00QV91T204SnJ2b1FLZTZpeEcwWUF5QV9wWHJ5ck5sd0hadjJR?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-28
+  - Feed excerpt: YOUR ADMIN TREADMILL IS CRAZY IF YOU… 🤩#roblox #stealanegg #usa #sayrblx Instagram
+- **[Best owner ben and brockodile in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBOFdVUWt5UDNjQjhlcnJmalE0bGlQS2N4SlVEa196TGJBT0NoVGlCaTB3YkliYjQ5enYxR3JoUUlfeGhpelpuU0tXcGl4eC1RSVZXRFhB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-29
+  - Feed excerpt: Best owner ben and brockodile in my game Steal an egg #roblox #robloxfyp #stealanegg Instagram
 
 ## Roblox Updates
 
-- **[Built-in 3D Modeling Editor](https://devforum.roblox.com/t/built-in-3d-modeling-editor/5054158)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Problem As a Roblox developer, it is currently too difficult to create and edit custom 3D models entirely within Roblox Studio. While Studio provides tools for building environments using Parts, Unions, and other built-in features, creating
-- **[Custom events still reach "View events" but stopped appearing in charts and the Analytics API after 25 December 2026, 04:00 UTC](https://devforum.roblox.com/t/custom-events-still-reach-view-events-but-stopped-appearing-in-charts-and-the-analytics-api-after-25-december-2026-0400-utc/5054180)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Custom events our game logs with AnalyticsService:LogCustomEvent still arrive: Creator Hub’s View events list showed new ones from 10:07 UTC on 29 December. But no custom event from after the 04:00 UTC hour of 25 December is in the Explore 
-- **[Issues & appeals shows "No issues found" while the game is removed for violating Roblox policies (Universe 9272395657)](https://devforum.roblox.com/t/issues-appeals-shows-no-issues-found-while-the-game-is-removed-for-violating-roblox-policies-universe-9272395657/5054334)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Our experience was removed on December 26, 2026 at 11:58 UTC, but no violation is shown anywhere. We can’t see the reason or send an appeal from Creator Hub. Game: https://www.roblox.com/games/129305872972839 Universe ID: 9272395657 Group: 
-- **[Universe.analytics:read is missing](https://devforum.roblox.com/t/universeanalyticsread-is-missing/5054290)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Not even granting full access to the MCP works. System Info: Windows 11 GTX 1060 3GB 16GB Ram Intel I5-8300H 1 post - 1 participant Read full topic
-- **[Can I ask for some game ideas please?](https://devforum.roblox.com/t/can-i-ask-for-some-game-ideas-please/5054320)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Hello everyone, I hope you’re all doing well. I’ve been trying to think of a new game to make on Roblox, but I’m having a hard time coming up with an idea that I really want to stick with. I’ve already scrapped a few ideas. Could you please
-- **[Dynamic Water and Boat System](https://devforum.roblox.com/t/dynamic-water-and-boat-system/5054280)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: https://cdn.discordapp.com/attachments/715686966821126176/1587397022217150514/1229.mp4?ex=6b34ca2e&is=6b3378ae&hm=6ee4c300c4f5f03543d9cc2f27bcc376f49642d88b55b5845a4e2a033b0352df& any suggestions what i can add? lmk 1 post - 1 participant R
-- **[Feedback on my new animation pack](https://devforum.roblox.com/t/feedback-on-my-new-animation-pack/5054197)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: I made an R6 version of my Cyn animation pack. Hope you like how it turned out Roblox Cyn Murder Drones Cute \| R6 Animated Pack Customize your avatar with the Cyn Murder Drones Cute \| R6 Animated Pack and millions of other items. Mix & matc
-- **[Macos studio really laggy on fullscreen](https://devforum.roblox.com/t/macos-studio-really-laggy-on-fullscreen/5054341)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: not sure what to say here exactly i think this might be related to this thread MacOS client now renders at near-native Retina resolution - #47 by uhKenobi games IN EDIT MODE that ran perfectly fine for me are now crashing the app because of
-- **[Party icon remains in mobile top bar pill when not in a party](https://devforum.roblox.com/t/party-icon-remains-in-mobile-top-bar-pill-when-not-in-a-party/5054294)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: On mobile landscape, the Roblox top bar pill now includes an extra item: the party icon, even when no party is active. The pill normally contains three items, and developers already design around that footprint. The additional party item wi
-- **[RCE Vulnerability?](https://devforum.roblox.com/t/rce-vulnerability/5054273)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: A recent bug was sent to roblox by a user, talkking about the new AuthService vulnerability. I dont have much infos on this but you can check it for yourselves. This targets the 0.751 versions of studio and roblox 2 posts - 2 participants R
-- **[Thumbnails Translation Error](https://devforum.roblox.com/t/thumbnails-translation-error/5054202)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Hello , I ran into a problem while trying to add a translated thumbnail for Arabic. It keeps happening over and over. There is no error number or explanation, it just shows “Error.” I don’t know whether it is now waiting for moderator revie
-- **[Video Thumbnail Upload Issues](https://devforum.roblox.com/t/video-thumbnail-upload-issues/5054143)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: I’m having issues with uploading a video thumbnail to my game. I uploaded the video and was met with a screen that said it may take up to 48 hours to upload. Hours later I look on that same page and all it says is to “upload video”. I got N
+- **[Studio MCP: 25 Open Cloud scopes stay denied although they are allowed in Permissions (including universe.analytics:read)](https://devforum.roblox.com/t/studio-mcp-25-open-cloud-scopes-stay-denied-although-they-are-allowed-in-permissions-including-universeanalyticsread/5054758)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Summary I have the permissions enabled in Assistant Settings > MCP Permissions, but the Studio MCP server still treats 25 scopes as denied. Enabling those scopes individually doesn’t help either. It happens in every project, both group-owne
+- **[Can't refund expedited review fee lmao](https://devforum.roblox.com/t/cant-refund-expedited-review-fee-lmao/5055057)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: trying to refund expedited review fee fails with “Refund request failed. Please check your connection and try again.” and firing the request manually through curl returns {“code”:“InternalError”,“message”:“An internal error occurred: {0}”},
+- **[Content Ratings Questionnaire: "Realistic" reactions always gives Violence (Strong) / Restricted](https://devforum.roblox.com/t/content-ratings-questionnaire-realistic-reactions-always-gives-violence-strong-restricted/5055039)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: As soon as “How would you describe the reactions to violence?” is set to Realistic, the preview says Violence (Strong) and Restricted. No other answer changes that. There seems to be no way to disclose realistic but non-graphic violence as 
+- **[Feedback needed \| Zombie topdown view game EVAC](https://devforum.roblox.com/t/feedback-needed-zombie-topdown-view-game-evac/5055021)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Hey, I put my game into beta yesterday and I’d really like some outside opinions, because at this point me and my cousin played it way too many times to judge it. It’s called EVAC. Top-down zombie survival for 1-4 players. It’s a mix of Pro
+- **[Game “Murderthon” accessible only for 16+ (again) after text chat service rule break](https://devforum.roblox.com/t/game-%E2%80%9Cmurderthon%E2%80%9D-accessible-only-for-16-again-after-text-chat-service-rule-break/5055027)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Recently my game was restricted to 16+ due to a communication wheel system in my game. In which, changes have been made to make up for it. And it has remained 16+ for a bit now. Something similair like this has happened before ( https://dev
+- **[Infinitely connecting to my game](https://devforum.roblox.com/t/infinitely-connecting-to-my-game/5055014)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Whenever I click on the game I’d like to edit on the studio start page, it results in an infinite connecting to server pop up, only sometimes successfully connecting to it after 10 minutes or eventually failing or persisting to attempt to c
+- **[Looking for feedback on my mech game – is the first mission confusing? Hi everyone,](https://devforum.roblox.com/t/looking-for-feedback-on-my-mech-game-%E2%80%93-is-the-first-mission-confusing-hi-everyone/5054828)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Hi everyone, I’m a solo dev and just released Kaiju City: Mech Wars, a game where you pilot giant mechs against monster swarms and build up your own base. I’d really appreciate it if you could play the first mission (it starts as soon as yo
+- **[No option to save game](https://devforum.roblox.com/t/no-option-to-save-game/5054815)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: All of a sudden in the file menu, much of the options suddenly dissapear. ive fixed it before by restarting studio however now that is not working. 1 post - 1 participant Read full topic
+- **[Questionnaire stuck "Final review in progress" for 2+ weeks](https://devforum.roblox.com/t/questionnaire-stuck-final-review-in-progress-for-2-weeks/5054738)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Questionnaire has been stuck “Final review in progress” for 2+ weeks. Despite it saying it will only take 48 hours to review. Page URL: https://www.roblox.com/games/7422332971/Middle-School 2 posts - 2 participants Read full topic
+- **[Solarix // An All New Space MMORPG Roblox Game](https://devforum.roblox.com/t/solarix-an-all-new-space-mmorpg-roblox-game/5054992)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: The galaxy is yours to claim. https://youtu.be/kRxHGptMifs?si=96vS6plMPPi5S3OW Hi everyone! I’m T0XIC0NIX, lead developer of Solarix , a space sandbox set in a galaxy of around 10,000 star systems. Our Alpha opens on January 1, 2027 , and I
+- **[Windows client cant open passkey prompt for ingame purchases with enhanced protection on](https://devforum.roblox.com/t/windows-client-cant-open-passkey-prompt-for-ingame-purchases-with-enhanced-protection-on/5054762)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: buying anything ingame in the windows client is blocked when enhanced protection is on. it happens with gamepasses, developer products and avatar items sold inside games like avatar catalog creator the security check opens inside the client
+- **[\[RECRUITING\] TrueRole Network — Day Zero Early Testers Wanted!](https://devforum.roblox.com/t/recruiting-truerole-network-%E2%80%94-day-zero-early-testers-wanted/5054866)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Discover. Recruit. Create. Finding reliable developers, discovering new talent, recruiting for studios, and connecting with other Roblox creators shouldn’t be complicated. That’s why we’re building TrueRole Network , an independent creator 
 
 ---
 
