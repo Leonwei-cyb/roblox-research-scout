@@ -7,37 +7,37 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Creator / Steal An Egg
 
-- **[The Chicken Helped Techy but…😭in steal an egg roblox #stealaneggroblox #roblox #robloxgames - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoTHU2UTlQSS1WZDVKX29hTDE4SHJWZDhKTnh6a2p6cFh1VjBiMEtuT04zMWtsaDVvX0U1VU5BRDNnNFU4T1MtcHBRRjhqQzFEWGJhSGV3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-28
-  - Feed excerpt: The Chicken Helped Techy but…😭in steal an egg roblox #stealaneggroblox #roblox #robloxgames Instagram
-- **[max speed in steal an egg 🤑 #stealamegg #roblox #robloxgames - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hLVdabndhdTFFc3dYRUc2OVU5RDN4cGZaODUxdVRBQ2hnSDVLX2F0eS1yLUdzV2t3cTUyR3pZazlDQ0xOVDBpaXJTaDFFVlliSnpXSE5B?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-28
-  - Feed excerpt: max speed in steal an egg 🤑 #stealamegg #roblox #robloxgames Instagram
+- **[Today with brockodile in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkYnNUeENTZTcyTjRGOGRjSFZKT0Jzdm54NXdMcXEtV3JPeFd6bUpQWThENzJjdWxkZm1QY3FwbXI2OHZkR1NmaHRIaXVNOGV3Q0R1ZC1R?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-27
+  - Feed excerpt: Today with brockodile in my game Steal an egg #roblox #robloxfyp #stealanegg Instagram
+- **[steal an egg 🤑 #stealaneggroblox #stealanegg #roblox - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wRHNUc2hBakhabU4zY3ZQT1RobmdwQ1RyVGQwWS13NTZ1cU8zck1McExYMDF1V3d3OVBKZVV2MUZIQ1JYUlZiYW5wWVFwQ0JIZVh2Q3JB?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-27
+  - Feed excerpt: steal an egg 🤑 #stealaneggroblox #stealanegg #roblox Instagram
 
 ## Roblox Updates
 
-- **[\[Open Source\] Luau: Window Manager, DeclarativeUI, Blink Networking, Seeded Generators & Strict OOP Framework](https://devforum.roblox.com/t/open-source-luau-window-manager-declarativeui-blink-networking-seeded-generators-strict-oop-framework/5053720)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Hey everyone, I pulled together, cleaned up, and expanded the systems I originally wrote across my Roblox projects into one standalone --!strict Luau architecture exported in Silicon DataModel format ( Game/ , Creator Store plugin 130303466
-- **[\[Open Source\] Silicon: Lightweight Two-Way HTTP Sync Daemon for Roblox Studio (Python + Luau)](https://devforum.roblox.com/t/open-source-silicon-lightweight-two-way-http-sync-daemon-for-roblox-studio-python-luau/5053727)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Hey everyone, sharing Silicon , a lightweight two-way sync tool I built between Roblox Studio and local editors using a Python HTTP long-polling daemon and a companion Studio plugin. Links Roblox Creator Store Plugin: https://create.roblox.
-- **[5k+ CCU game stuck on "Final review in progress" for 8 days, still locked to 16+](https://devforum.roblox.com/t/5k-ccu-game-stuck-on-final-review-in-progress-for-8-days-still-locked-to-16/5053795)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: My game has been stuck on “Final review in progress” for about 8 days, even though the page says it can take up to 48 hours. It’s still only available to players ages 16+. Experience Name: Party Assassin Game link: Party Assassin \| Play on 
-- **[Brickyard - Simple building software. Looking for feedback](https://devforum.roblox.com/t/brickyard-simple-building-software-looking-for-feedback/5053639)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Hey guys, I’ve been working on a building software for roblox. I’m focusing on simplicity and it isn’t competing with Blender for professional/advanced building and modelling. Studio consumes resources like RAM and it’s slow, so I decided t
-- **[Feedback on My Zombie Game Please!](https://devforum.roblox.com/t/feedback-on-my-zombie-game-please/5053599)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Hey! I’ve been working on a game inspired by Left 4 Dead 2 and Hades for a while now, and I’d love some feedback. It’s like a horde shooter game with a bit of roguelike and extraction elements in it. Its art style and gameplay are quite uno
-- **[Issue with bulk Asset import](https://devforum.roblox.com/t/issue-with-bulk-asset-import/5053698)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: I am currently attempting to bulk add a map that I have made in blender. However it is only coming back with the following error. “PublishService AssetUpload failed. Info: single part asset create call failed HTTP StatusCode: 100” I am unaw
-- **[Laced GFX Studio — An all-in-one outfit, animation and thumbnail editor \| Free during Alpha](https://devforum.roblox.com/t/laced-gfx-studio-%E2%80%94-an-all-in-one-outfit-animation-and-thumbnail-editor-free-during-alpha/5053573)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Laced GFX Studio — An all-in-one outfit, animation and thumbnail editor \| Free during Alpha Hey everyone! Around three weeks ago, I started working on a small plugin to help a friend create outfits for her Roblox game. At the time, creating
-- **[Low average playtime: HELP!](https://devforum.roblox.com/t/low-average-playtime-help/5053626)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Ive created a game that is kinda like a satisfying tower obby, not too hard, not too easy, but satisfying enough that you can play it while talking to your friends, something to relax and kind of doze off into. Ive ran ads for the past coup
-- **[Roblox Player repeatedly crashes with EXCEPTION_ACCESS_VIOLATION after joining a specific experience](https://devforum.roblox.com/t/roblox-player-repeatedly-crashes-with-exceptionaccessviolation-after-joining-a-specific-experience/5053735)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Yesterday, I was invited by another Roblox user to test an experience. I joined them through my Roblox friends list, and approximately six seconds after joining, my entire Roblox client unexpectedly closed. I initially assumed this was a no
-- **[TTK - Holiday Devlog](https://devforum.roblox.com/t/ttk-holiday-devlog/5053575)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: **Hello devforum, we’ve been hard at work and have made more progress than I really know how to unpack or show. So here’s a loosely structured devlog. ** TTK Roblox - Holiday Devlog (100M PLAYS) 2 posts - 2 participants Read full topic
-- **[The better way to calculate ping](https://devforum.roblox.com/t/the-better-way-to-calculate-ping/5053605)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: What’s the better or more reliable way to calculate the player’s ping in game? Is it by using :GetNetworkPing() * 1000 or doing a round-trip/ping-pong with a RemoteFunction between server and client? If there’s a third better way, please le
-- **[The right way to make Enums on Roblox](https://devforum.roblox.com/t/the-right-way-to-make-enums-on-roblox/5053696)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: The right way to make Enums on Roblox An enum is a number with a good name. The name is for you. The number is for the game. So why are we building tables, proxies and fake Enum APIs at runtime to remember that a broken door is 0 ? The orig
+- **[Built-in 3D Modeling Editor](https://devforum.roblox.com/t/built-in-3d-modeling-editor/5054158)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Problem As a Roblox developer, it is currently too difficult to create and edit custom 3D models entirely within Roblox Studio. While Studio provides tools for building environments using Parts, Unions, and other built-in features, creating
+- **[Custom events still reach "View events" but stopped appearing in charts and the Analytics API after 25 December 2026, 04:00 UTC](https://devforum.roblox.com/t/custom-events-still-reach-view-events-but-stopped-appearing-in-charts-and-the-analytics-api-after-25-december-2026-0400-utc/5054180)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Custom events our game logs with AnalyticsService:LogCustomEvent still arrive: Creator Hub’s View events list showed new ones from 10:07 UTC on 29 December. But no custom event from after the 04:00 UTC hour of 25 December is in the Explore 
+- **[Issues & appeals shows "No issues found" while the game is removed for violating Roblox policies (Universe 9272395657)](https://devforum.roblox.com/t/issues-appeals-shows-no-issues-found-while-the-game-is-removed-for-violating-roblox-policies-universe-9272395657/5054334)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Our experience was removed on December 26, 2026 at 11:58 UTC, but no violation is shown anywhere. We can’t see the reason or send an appeal from Creator Hub. Game: https://www.roblox.com/games/129305872972839 Universe ID: 9272395657 Group: 
+- **[Universe.analytics:read is missing](https://devforum.roblox.com/t/universeanalyticsread-is-missing/5054290)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Not even granting full access to the MCP works. System Info: Windows 11 GTX 1060 3GB 16GB Ram Intel I5-8300H 1 post - 1 participant Read full topic
+- **[Can I ask for some game ideas please?](https://devforum.roblox.com/t/can-i-ask-for-some-game-ideas-please/5054320)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Hello everyone, I hope you’re all doing well. I’ve been trying to think of a new game to make on Roblox, but I’m having a hard time coming up with an idea that I really want to stick with. I’ve already scrapped a few ideas. Could you please
+- **[Dynamic Water and Boat System](https://devforum.roblox.com/t/dynamic-water-and-boat-system/5054280)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: https://cdn.discordapp.com/attachments/715686966821126176/1587397022217150514/1229.mp4?ex=6b34ca2e&is=6b3378ae&hm=6ee4c300c4f5f03543d9cc2f27bcc376f49642d88b55b5845a4e2a033b0352df& any suggestions what i can add? lmk 1 post - 1 participant R
+- **[Feedback on my new animation pack](https://devforum.roblox.com/t/feedback-on-my-new-animation-pack/5054197)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: I made an R6 version of my Cyn animation pack. Hope you like how it turned out Roblox Cyn Murder Drones Cute \| R6 Animated Pack Customize your avatar with the Cyn Murder Drones Cute \| R6 Animated Pack and millions of other items. Mix & matc
+- **[Macos studio really laggy on fullscreen](https://devforum.roblox.com/t/macos-studio-really-laggy-on-fullscreen/5054341)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: not sure what to say here exactly i think this might be related to this thread MacOS client now renders at near-native Retina resolution - #47 by uhKenobi games IN EDIT MODE that ran perfectly fine for me are now crashing the app because of
+- **[Party icon remains in mobile top bar pill when not in a party](https://devforum.roblox.com/t/party-icon-remains-in-mobile-top-bar-pill-when-not-in-a-party/5054294)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: On mobile landscape, the Roblox top bar pill now includes an extra item: the party icon, even when no party is active. The pill normally contains three items, and developers already design around that footprint. The additional party item wi
+- **[RCE Vulnerability?](https://devforum.roblox.com/t/rce-vulnerability/5054273)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: A recent bug was sent to roblox by a user, talkking about the new AuthService vulnerability. I dont have much infos on this but you can check it for yourselves. This targets the 0.751 versions of studio and roblox 2 posts - 2 participants R
+- **[Thumbnails Translation Error](https://devforum.roblox.com/t/thumbnails-translation-error/5054202)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: Hello , I ran into a problem while trying to add a translated thumbnail for Arabic. It keeps happening over and over. There is no error number or explanation, it just shows “Error.” I don’t know whether it is now waiting for moderator revie
+- **[Video Thumbnail Upload Issues](https://devforum.roblox.com/t/video-thumbnail-upload-issues/5054143)** · Roblox Developer Forum latest · 2026-12-29
+  - Feed excerpt: I’m having issues with uploading a video thumbnail to my game. I uploaded the video and was met with a screen that said it may take up to 48 hours to upload. Hours later I look on that same page and all it says is to “upload video”. I got N
 
 ---
 

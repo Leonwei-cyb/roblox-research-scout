@@ -233,34 +233,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5036022:1",
-      "url": "https://devforum.roblox.com/t/large-spike-in-mobile-crashes-following-pre-roll-ad-rollout/5036022",
-      "title": "Large spike in mobile crashes following pre-roll ad rollout",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "player feedback and marketing"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5037319:1",
-      "url": "https://devforum.roblox.com/t/allow-custom-character-cleanup-when-a-player-leaves-the-game/5037319",
-      "title": "Allow custom character cleanup when a player leaves the game",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "player feedback and marketing"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5037406:1",
       "url": "https://devforum.roblox.com/t/replicating-animationconstraint-transform-changes-across-client-server-and-vice-versa/5037406",
       "title": "Replicating AnimationConstraint Transform changes across client -> server and vice versa?",
@@ -270,20 +242,6 @@
       "signals": [
         "animation and audio",
         "tools and performance"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5037837:1",
-      "url": "https://devforum.roblox.com/t/keyboard-party-is-live-%E2%80%94-looking-for-feedback-on-the-first-round-and-mobile-controls/5037837",
-      "title": "Keyboard Party is live — looking for feedback on the first round and mobile controls",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "player feedback and marketing"
       ],
       "score": 8,
       "evidence": "UNVIEWED_METADATA"
@@ -783,6 +741,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5054197:1",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-new-animation-pack/5054197",
+      "title": "Feedback on my new animation pack",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "player feedback and marketing"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5038915:1",
       "url": "https://devforum.roblox.com/t/tree-grass-painter-paint-forests-meadows-deserts-and-snow-with-one-brush-17-items-7-biomes/5038915",
       "title": "Tree & Grass Painter - paint forests, meadows, deserts and snow with one brush (17 items, 7 biomes)",
@@ -957,6 +929,21 @@
       "signals": [
         "building and purchases",
         "player feedback and marketing",
+        "tools and performance"
+      ],
+      "score": 7,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5054158:1",
+      "url": "https://devforum.roblox.com/t/built-in-3d-modeling-editor/5054158",
+      "title": "Built-in 3D Modeling Editor",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "world and visual design",
         "tools and performance"
       ],
       "score": 7,
@@ -1578,6 +1565,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5054294:1",
+      "url": "https://devforum.roblox.com/t/party-icon-remains-in-mobile-top-bar-pill-when-not-in-a-party/5054294",
+      "title": "Party icon remains in mobile top bar pill when not in a party",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [
+        "first-session and mobile",
+        "UI and menus"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5037308:1",
       "url": "https://devforum.roblox.com/t/feedback-on-my-game-4cast/5037308",
       "title": "Feedback on my game (4CAST)",
@@ -1599,19 +1600,6 @@
       "kind": "devforum",
       "signals": [
         "building and purchases"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5037583:1",
-      "url": "https://devforum.roblox.com/t/i-saw-avengers-doomday-movie-it-revived-negative-reviews-from-critics/5037583",
-      "title": "I saw Avengers Doomday Movie it revived negative reviews from critics!",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -1664,19 +1652,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5038006:1",
-      "url": "https://devforum.roblox.com/t/feedback-new-game-smash-to-space/5038006",
-      "title": "Feedback - New Game Smash To Space",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3377,6 +3352,32 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5054143:1",
+      "url": "https://devforum.roblox.com/t/video-thumbnail-upload-issues/5054143",
+      "title": "Video Thumbnail Upload Issues",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5054341:1",
+      "url": "https://devforum.roblox.com/t/macos-studio-really-laggy-on-fullscreen/5054341",
+      "title": "Macos studio really laggy on fullscreen",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5037184:1",
       "url": "https://devforum.roblox.com/t/preset-questions-with-yes-and-no-answer-system-would-this-be-allowed/5037184",
       "title": "Preset Questions with Yes and No Answer system. Would this be allowed?",
@@ -3855,19 +3856,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5035769:1",
-      "url": "https://devforum.roblox.com/t/ragdoll-being-glitchy-and-shaking/5035769",
-      "title": "Ragdoll being glitchy and shaking",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-17",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5037275:1",
       "url": "https://devforum.roblox.com/t/verified-badge-does-not-display-on-most-pages/5037275",
       "title": "Verified badge does not display on most pages",
@@ -3902,19 +3890,6 @@
       "kind": "devforum",
       "signals": [
         "UI and menus"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5037536:1",
-      "url": "https://devforum.roblox.com/t/rant-against-roblox-moderation/5037536",
-      "title": "Rant against Roblox moderation",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -3985,19 +3960,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5038106:1",
-      "url": "https://devforum.roblox.com/t/hiring-game-scouts/5038106",
-      "title": "Hiring game scouts",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5038278:1",
       "url": "https://devforum.roblox.com/t/physics-eap-not-disabling-properly/5038278",
       "title": "Physics EAP not disabling properly",
@@ -4006,19 +3968,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5038353:1",
-      "url": "https://devforum.roblox.com/t/save-button-is-cut-off-because-of-windows-own-toolbar-and-tool-select-glitched/5038353",
-      "title": "Save button is cut off because of Windows own toolbar and tool select glitched",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -5116,6 +5065,45 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5054202:1",
+      "url": "https://devforum.roblox.com/t/thumbnails-translation-error/5054202",
+      "title": "Thumbnails Translation Error",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5054273:1",
+      "url": "https://devforum.roblox.com/t/rce-vulnerability/5054273",
+      "title": "RCE Vulnerability?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5054334:1",
+      "url": "https://devforum.roblox.com/t/issues-appeals-shows-no-issues-found-while-the-game-is-removed-for-violating-roblox-policies-universe-9272395657/5054334",
+      "title": "Issues & appeals shows \"No issues found\" while the game is removed for violating Roblox policies (Universe 9272395657)",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5037431:1",
       "url": "https://devforum.roblox.com/t/collectionservicecreatecollection-tools-unequipped-event-not-working/5037431",
       "title": "CollectionService:CreateCollection Tools Unequipped Event not working",
@@ -5204,17 +5192,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5037757:1",
-      "url": "https://devforum.roblox.com/t/game-keeps-getting-taken-down-even-after-textchatservice-api-has-been-uplifted-before-and-complied/5037757",
-      "title": "Game Keeps getting taken down even after TextChatService API has been uplifted before and complied",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5037790:1",
       "url": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790",
       "title": "[Free included] Modular Pipe and Ladder pack V1.5 update",
@@ -5270,17 +5247,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5037996:1",
-      "url": "https://devforum.roblox.com/t/httpswwwrobloxcomdownload-windows-download-incorrectly-flagged-as-unsafe/5037996",
-      "title": "Https://www.roblox.com/download windows download incorrectly flagged as unsafe",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5038063:1",
       "url": "https://devforum.roblox.com/t/incorrect-regional-pricing-after-redeeming-a-gift-card-from-another-region/5038063",
       "title": "Incorrect Regional Pricing After Redeeming a Gift Card From Another Region",
@@ -5295,17 +5261,6 @@
       "key": "devforum:5038110:1",
       "url": "https://devforum.roblox.com/t/mcp-full-access-breaks-every-opencloudinvoke-call-x-api-key-too-long/5038110",
       "title": "MCP \"Full access\" breaks every open_cloud_invoke call (x-api-key too long)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5038226:1",
-      "url": "https://devforum.roblox.com/t/guibutton-keeps-guistate-press-after-its-screengui-is-disabled-while-the-button-is-held/5038226",
-      "title": "GuiButton keeps GuiState = Press after its ScreenGui is disabled while the button is held",
       "source": "roblox-devforum-latest",
       "published": "2026-12-18",
       "kind": "devforum",
@@ -6997,6 +6952,50 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5054180:1",
+      "url": "https://devforum.roblox.com/t/custom-events-still-reach-view-events-but-stopped-appearing-in-charts-and-the-analytics-api-after-25-december-2026-0400-utc/5054180",
+      "title": "Custom events still reach \"View events\" but stopped appearing in charts and the Analytics API after 25 December 2026, 04:00 UTC",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5054280:1",
+      "url": "https://devforum.roblox.com/t/dynamic-water-and-boat-system/5054280",
+      "title": "Dynamic Water and Boat System",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5054290:1",
+      "url": "https://devforum.roblox.com/t/universeanalyticsread-is-missing/5054290",
+      "title": "Universe.analytics:read is missing",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5054320:1",
+      "url": "https://devforum.roblox.com/t/can-i-ask-for-some-game-ideas-please/5054320",
+      "title": "Can I ask for some game ideas please?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-29",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0?oc=5",
       "title": "AKSMWORLD - X",
@@ -7046,28 +7045,6 @@
       "title": "Replies by Preston (@metapreston) - X",
       "source": "x-ui",
       "published": "2026-12-19",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiTEFVX3lxTE4tUEJpODhyVVVEeFYwMzhPUi02MGhZdi1LZzgtYmkwekV3Zm1TUkFqcFZwd1pHcG9UMTNoUURxZzh5SDNfZ0kyZ2ZDaV8",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tUEJpODhyVVVEeFYwMzhPUi02MGhZdi1LZzgtYmkwekV3Zm1TUkFqcFZwd1pHcG9UMTNoUURxZzh5SDNfZ0kyZ2ZDaV8?oc=5",
-      "title": "Replies by Bylocks (@Bylocks52) - X",
-      "source": "x-ui",
-      "published": "2026-12-18",
-      "kind": "index-only",
-      "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiTkFVX3lxTE5KZGNqcGwybDZpOEVwRmVSZ3dOM0RXWUJaclhRVWIzcndNR0xOSDA3MUl4dnFFQVNvZGRVX1Fya2NOeFlITm9Dd0dCRzhzZw",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KZGNqcGwybDZpOEVwRmVSZ3dOM0RXWUJaclhRVWIzcndNR0xOSDA3MUl4dnFFQVNvZGRVX1Fya2NOeFlITm9Dd0dCRzhzZw?oc=5",
-      "title": "Replies by DERCHOA (@derchoatwo) - X",
-      "source": "x-ui",
-      "published": "2026-12-18",
       "kind": "index-only",
       "signals": [],
       "score": 0,
@@ -7280,6 +7257,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE8wRHNUc2hBakhabU4zY3ZQT1RobmdwQ1RyVGQwWS13NTZ1cU8zck1McExYMDF1V3d3OVBKZVV2MUZIQ1JYUlZiYW5wWVFwQ0JIZVh2Q3JB",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wRHNUc2hBakhabU4zY3ZQT1RobmdwQ1RyVGQwWS13NTZ1cU8zck1McExYMDF1V3d3OVBKZVV2MUZIQ1JYUlZiYW5wWVFwQ0JIZVh2Q3JB?oc=5",
+      "title": "steal an egg 🤑 #stealaneggroblox #stealanegg #roblox - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-27",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE90SmxVUUhuVE9LMGZKRHNtWld0c0otTWV6M0NRdmEyaXFFelNlRTB3VVp2bmFoUFdlbDZzcFZnR252Wmw0Tjk3alNkRXZoMmdtRmtiZlNn",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90SmxVUUhuVE9LMGZKRHNtWld0c0otTWV6M0NRdmEyaXFFelNlRTB3VVp2bmFoUFdlbDZzcFZnR252Wmw0Tjk3alNkRXZoMmdtRmtiZlNn?oc=5",
       "title": "Chicken Beat ALL Guards...☠️ #roblox #stealanegg #usa #sayrblx - Instagram",
@@ -7417,6 +7407,19 @@
       "title": "“Update” Trade mode in steal an egg #roblox #game #gaming #funny #robloxgame robloxedit memes - Instagram",
       "source": "brock-ig-reels",
       "published": "2026-12-21",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTFBkYnNUeENTZTcyTjRGOGRjSFZKT0Jzdm54NXdMcXEtV3JPeFd6bUpQWThENzJjdWxkZm1QY3FwbXI2OHZkR1NmaHRIaXVNOGV3Q0R1ZC1R",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkYnNUeENTZTcyTjRGOGRjSFZKT0Jzdm54NXdMcXEtV3JPeFd6bUpQWThENzJjdWxkZm1QY3FwbXI2OHZkR1NmaHRIaXVNOGV3Q0R1ZC1R?oc=5",
+      "title": "Today with brockodile in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-27",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"

@@ -2,9 +2,8 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
-- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — middleware: report final prompt size as responses web search input usage (#20163).
-- **Source updated:** [obris-dev/openmagpie](https://github.com/obris-dev/openmagpie) — feat: magpie connection creates, edits and checks LLM connections, and magpie llm list shows what a step can run on (#301).
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Mirror the repository to Framagit (#9993).
+- **Source updated:** [Roblox/creator-docs](https://github.com/Roblox/creator-docs) — update Open Source Docs from Roblox internal teams.
+- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — cmd: load the model when ollama run -x starts.
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — No byte order mark in plain text fetched with httpGet() (#10019).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

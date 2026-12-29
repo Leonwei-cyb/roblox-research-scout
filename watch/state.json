@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "e3af6240befd1ab2b55b38e31b1296793d89e0e0",
-      "head_subject": "Mirror the repository to Framagit (#9993)",
+      "head": "7d561938b2acade14f36fd96166c0ac17deaeadb",
+      "head_subject": "No byte order mark in plain text fetched with httpGet() (#10019)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -41,7 +41,7 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "c8bbcdb645a1c1530019f35c33c5dcc8d6668d81",
+      "head": "544668251d730af4b3898bb2e384b21d9bfd8cb7",
       "head_subject": "update Open Source Docs from Roblox internal teams",
       "name": "Roblox/creator-docs",
       "release_tag": "",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "58d821d7b20f41fdc3f53c5e80f0d0eb7f8c4258",
-      "head_subject": "middleware: report final prompt size as responses web search input usage (#20163)",
+      "head": "7da54c38045dcf2113f5f97f639d78d302b15311",
+      "head_subject": "cmd: load the model when ollama run -x starts",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
