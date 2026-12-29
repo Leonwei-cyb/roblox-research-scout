@@ -10,8 +10,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 547
-- index-only: 46
+- devforum: 545
+- index-only: 48
 - youtube: 5
 
 ## First-Session And Mobile
@@ -21,7 +21,7 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Board Game And Turn Flow
 
-- [JSON Paste feature blocks me from pasting into color widget](https://devforum.roblox.com/t/json-paste-feature-blocks-me-from-pasting-into-color-widget/5036620) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- No relevant direct candidate in stored leads.
 
 ## Building And Purchases
 
@@ -40,8 +40,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Animation And Audio
 
+- [Laced GFX Studio — An all-in-one outfit, animation and thumbnail editor | Free during Alpha](https://devforum.roblox.com/t/laced-gfx-studio-%E2%80%94-an-all-in-one-outfit-animation-and-thumbnail-editor-free-during-alpha/5053573) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Server Authority: AnimationTrack state is sent to clients for characters outside their streaming radius](https://devforum.roblox.com/t/server-authority-animationtrack-state-is-sent-to-clients-for-characters-outside-their-streaming-radius/5041295) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [Replicating AnimationConstraint Transform changes across client -> server and vice versa?](https://devforum.roblox.com/t/replicating-animationconstraint-transform-changes-across-client-server-and-vice-versa/5037406) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## World And Visual Design
 
@@ -60,14 +60,14 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Tools And Performance
 
-- [\[Plugin\] Gradient Tools 3.0 - Smooth gradients for parts and UI](https://devforum.roblox.com/t/plugin-gradient-tools-30-smooth-gradients-for-parts-and-ui/5037944) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [\[Server Authority\] a UIButton InputBinding in an InputContext under the Player drops clicks pressed and released within one frame](https://devforum.roblox.com/t/server-authority-a-uibutton-inputbinding-in-an-inputcontext-under-the-player-drops-clicks-pressed-and-released-within-one-frame/5038192) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Brickyard - Simple building software. Looking for feedback](https://devforum.roblox.com/t/brickyard-simple-building-software-looking-for-feedback/5053639) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Replicating AnimationConstraint Transform changes across client -> server and vice versa?](https://devforum.roblox.com/t/replicating-animationconstraint-transform-changes-across-client-server-and-vice-versa/5037406) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one \[Server Authority\] a UIButton InputBinding in an InputContext under the Player drops clicks pressed and released within one frame test with measurable pass/fail.
+3. Explain WHY it matters and propose one Replicating AnimationConstraint Transform changes across client -> server and vice versa? test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 

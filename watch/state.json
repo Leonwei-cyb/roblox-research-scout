@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "0f92cb9ac260e70878dcb2216d06810cdb35d159",
-      "head_subject": "Reject non-HTTP(S) schemes in checkUrl() instead of prepending https:// (#10016)",
+      "head": "e3af6240befd1ab2b55b38e31b1296793d89e0e0",
+      "head_subject": "Mirror the repository to Framagit (#9993)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -73,8 +73,8 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "eef0ea50ba15195df025f50daacd2101719483bf",
-      "head_subject": "Check flag values in gh.sh (#116004)",
+      "head": "08bd28b3ed83384be527538d2451e99cdc5db250",
+      "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
       "release_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "c3b2d2d90bf4c843ab55aa2920367708671bcc4b",
-      "head_subject": "feat: each account's LLM is a connection it can change (#294)",
+      "head": "98f7577e0662873171784e33ecac563839397729",
+      "head_subject": "feat: magpie connection creates, edits and checks LLM connections, and magpie llm list shows what a step can run on (#301)",
       "name": "obris-dev/openmagpie",
       "release_tag": "cli-v0.20.1",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/cli-v0.20.1",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "6f1fe30200629b1fe58bd3307e698ba2cfef65da",
-      "head_subject": "cmd: use larger icons for auto and full in ollama run -x (#20996)",
+      "head": "58d821d7b20f41fdc3f53c5e80f0d0eb7f8c4258",
+      "head_subject": "middleware: report final prompt size as responses web search input usage (#20163)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
