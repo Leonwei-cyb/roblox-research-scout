@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "d1e93adb89914ab78d98f12b145fbc887f0567ad",
-      "head_subject": "Keep dynamic OPML categories without feeds when importing an OPML (#10039)",
+      "head": "5007a0aaf303ced388bbe939c848946bc49f784e",
+      "head_subject": "Accept a bracket index at the start of a JSON path (#10048)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -105,8 +105,8 @@
       "url": "https://github.com/fagemx/gstack-game"
     },
     "huginn/huginn": {
-      "head": "b2795f3766e02038cee5444549bd813f262099ab",
-      "head_subject": "Update OpenAI image and transcription defaults",
+      "head": "58a01bc0bd649b4c5b1448235b53de514103903d",
+      "head_subject": "Record changes since v2026.12.26",
       "name": "huginn/huginn",
       "release_tag": "v2026.12.26",
       "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.12.26",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "c44b46e94beb49d3ae9af74687623d2827a3771c",
-      "head_subject": "feat: setup checks the LLM with core's check and offers where it answers (#308)",
+      "head": "b07da5c00fd526f676747b115ed1c1a323597149",
+      "head_subject": "feat: manage Slack connections in Settings (#310)",
       "name": "obris-dev/openmagpie",
       "release_tag": "cli-v0.20.1",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/cli-v0.20.1",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "16d307bab08134bb7c56d7b13aee7c225b4172b7",
-      "head_subject": "parsers: repair Gemma 4 strings that start like JSON literals (#21103)",
+      "head": "21bd9615e6079ce4325217650ee3537eeef00e16",
+      "head_subject": "app: upgrade the desktop UI build to Vite 8 (#21137)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
@@ -339,6 +339,7 @@
     "medhiclb/HelixAI",
     "mifsopo1/MifBlender",
     "mlightcad/awesome-cad-agent",
+    "monikalnbo/awesome-blood",
     "msitarzewski/agency-agents",
     "mvanhorn/printing-press-library",
     "nishaj0/claude-for-everything",

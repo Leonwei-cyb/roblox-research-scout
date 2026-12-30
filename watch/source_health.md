@@ -14,7 +14,7 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 - roblox-wip-2026: 4
 - roblox-news: 0
 - roblox-dev-scripts: 0
-- automation: 1
+- automation: 0
 - x-ui: 2
 - brock-ig-reels: 12
 - brock-x: 0
@@ -26,10 +26,10 @@ Availability is not guaranteed for public Reddit, third-party indexed searches o
 
 ## Deferred feeds — retry after temporary cooldown
 
-- reddit-robloxdev: HTTP 429
+- brock-tiktok: HTTP 429
 
 ## Failures (not silently skipped)
 
-- brock-tiktok: HTTP 429
+- reddit-robloxdev: HTTP 429
 - reddit-robloxstudio: HTTP 404
 - youtube-UC1g8RAPLVidtYUzZFFiX2GA: HTTP 404
