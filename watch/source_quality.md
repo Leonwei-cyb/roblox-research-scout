@@ -4,22 +4,22 @@
 
 | Classification | Entries |
 |---|---:|
-| original video/post URL (unwatched) | 5 |
-| public metadata / page | 544 |
-| indexed redirect (not original) | 49 |
+| original video/post URL (unwatched) | 4 |
+| public metadata / page | 541 |
+| indexed redirect (not original) | 53 |
 | promotional / risky title | 2 |
 | invalid | 0 |
 
 Total sampled entries: **600**.
-Direct-original share: **0.8%** (still unwatched).
-Indexed redirects: **49**. They require primary-source verification.
+Direct-original share: **0.7%** (still unwatched).
+Indexed redirects: **53**. They require primary-source verification.
 
 ## Active configured sources
 
 The store keeps history from feeds that are no longer polled; this section counts only feeds in watch/feeds.json today.
 
-Active-source entries: **600**; direct originals **5**; indexed redirects **49**.
-Active-source direct-original share: **0.8%** (still unwatched).
+Active-source entries: **600**; direct originals **4**; indexed redirects **53**.
+Active-source direct-original share: **0.7%** (still unwatched).
 Entries from paused/unconfigured sources: **0**.
 
 ## Indexed redirects by publisher
@@ -28,9 +28,9 @@ Google News redirect links are not resolved: the current article format needs Go
 
 | Publisher | Redirects |
 |---|---:|
-| www.instagram.com | 27 |
-| www.youtube.com | 11 |
-| x.com | 4 |
+| www.instagram.com | 29 |
+| www.youtube.com | 12 |
+| x.com | 5 |
 | www.tiktok.com | 3 |
 | appdevelopermagazine.com | 2 |
 | pasqualepillitteri.it | 1 |

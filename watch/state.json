@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "e266afdac4b15ab80d02fbb97deb1622a41f1656",
+      "head": "705f5bd48dadf27760f57b10db3c4b70f8691dc7",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "213dce9551b99ccf679f8b31fb5c095c3a46ae50",
-      "head_subject": "docs: update desktop development and app connection instructions",
+      "head": "16d307bab08134bb7c56d7b13aee7c225b4172b7",
+      "head_subject": "parsers: repair Gemma 4 strings that start like JSON literals (#21103)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
@@ -230,6 +230,7 @@
     "Xuchen-Li/cv-arxiv-daily",
     "YamilAyma/enlaces-para-desarrolladores",
     "Yuan-ManX/ai-game-devtools",
+    "ZSeven-W/dsh-game-studio",
     "Zaid-maker/my-awesome-stars-list",
     "Zijian-Ni/awesome-ai-agents-2026",
     "ZonghaoLi777/githubTrending",
@@ -357,6 +358,7 @@
     "re4/Odex",
     "reacher-z/Awesome-REA",
     "rippelz/rustudio",
+    "rix4uni/medium-writeups",
     "rodeo-rbx/rodeo",
     "rodrigo-guerraa/roblox-hub",
     "rust-unofficial/awesome-rust",

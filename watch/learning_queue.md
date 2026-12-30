@@ -6,13 +6,13 @@ Active game: **UNKNOWN**. No game-specific tests are proposed.
 Every captured public lead was triaged and deduplicated; this is NOT every post
 on X, Instagram, TikTok or the wider internet. Inaccessible sources stay UNKNOWN.
 
-Records processed: 600; unique posts: 599; fully reviewed: 0.
+Records processed: 600; unique posts: 600; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 544
-- index-only: 50
-- youtube: 5
+- devforum: 542
+- index-only: 54
+- youtube: 4
 
 ## First-Session And Mobile
 
@@ -25,8 +25,8 @@ Records processed: 600; unique posts: 599; fully reviewed: 0.
 
 ## Building And Purchases
 
-- [\[Plugin + Free Tool\] Economy Lab — Balancing Roblox upgrade prices with 7,000 simulated players](https://devforum.roblox.com/t/plugin-free-tool-economy-lab-%E2%80%94-balancing-roblox-upgrade-prices-with-7000-simulated-players/5037597) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Run a Cat Laundry - Feedback please!](https://devforum.roblox.com/t/run-a-cat-laundry-feedback-please/5049540) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Klosmith — Record a Game You Play, Get Your Own Version Built in Studio (AI Builder)](https://devforum.roblox.com/t/klosmith-%E2%80%94-record-a-game-you-play-get-your-own-version-built-in-studio-ai-builder/5038772) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Economy And Income
 
@@ -50,8 +50,8 @@ Records processed: 600; unique posts: 599; fully reviewed: 0.
 
 ## Genres And Successful Loops
 
-- [Klosmith — Record a Game You Play, Get Your Own Version Built in Studio (AI Builder)](https://devforum.roblox.com/t/klosmith-%E2%80%94-record-a-game-you-play-get-your-own-version-built-in-studio-ai-builder/5038772) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [\[FEEDBACK NEEDED\] Third Rail: a New York subway simulator where you can drive, ride, or walk the tunnels. What should I improve?](https://devforum.roblox.com/t/feedback-needed-third-rail-a-new-york-subway-simulator-where-you-can-drive-ride-or-walk-the-tunnels-what-should-i-improve/5044581) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Unable to hide Party Chat core gui on mobile/phone](https://devforum.roblox.com/t/unable-to-hide-party-chat-core-gui-on-mobilephone/5041385) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Player Feedback And Marketing
 

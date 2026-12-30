@@ -5,37 +5,51 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Ai Development
+
+- **[You Can Now Build Roblox Games With FREE AI?! - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DbXBjU3Z4Uy1XRU82bTI1TnVqdVNqdjFpV2poS3Y5TnlvSWw3cjMtUTAxY2dWVU1SMlVvME5Bam5wcl92ZmVIVTY2ZkdYb3JBaWdXQ0VR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-16
+  - Feed excerpt: You Can Now Build Roblox Games With FREE AI?! YouTube
+- **[Claude Opus 5.6 Just Changed Roblox Development Forever - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RbFNFcmdTY2FqVzJGYnNycldEZERnSGRXYldCYTlDZXlwem5Ma3l2d0hxNVBkNnhFQkMyR0tWT3lpNEEzNmdubmxfSWR1bUJOSmNnOEZ3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-23
+  - Feed excerpt: Claude Opus 5.6 Just Changed Roblox Development Forever YouTube
+
 ## Roblox Creator / Steal An Egg
 
-- **[WHAT TITANIC PET WILL I GET?! 😱🎯#roblox #stealanegg #usa #sayrblx - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PYUF5dUVhdGtfXzdUb3JuTlpfY3RhNXFmdXRmRUNvVXh3a1EyX2pDQUVKRE4zYURpQjZvWU13SFl1ZDZDalc4cHdTVHVLRE1qY09lUDh3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-25
-  - Feed excerpt: WHAT TITANIC PET WILL I GET?! 😱🎯#roblox #stealanegg #usa #sayrblx Instagram
+- **[Best owners in secret admin in my game Steal an egg #roblox #robloxfyp #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ENExmZk8zLWpQdkYtLWtfZFhCX2tRSmVxQmdvVXFRRnFBYkVUX3BIS1hlT1ZnNi1xZGdVS2UtSno5V09rSG8tWUZfbjhBR0xrSGxaeW13?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-27
+  - Feed excerpt: Best owners in secret admin in my game Steal an egg #roblox #robloxfyp #stealanegg Instagram
+- **[Incursion in Roblox 🤧 - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJNDc5YWdJX0Y5TEtuQkp4WlpiQlpXVTZjYlJVcVUzT2FLS3lGNEwwT1hXNHppVHZmUHIxWjBJOVlpSUlDOWRFWGRTbmZDeEEyWllwUDln?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-29
+  - Feed excerpt: Incursion in Roblox 🤧 Instagram
+
+## Ui Showcases
+
+- **[Jujutsu: Forsaken (@PolzunokHub) - X](https://news.google.com/rss/articles/CBMiPkFVX3lxTE1VVm04MHlKSi1NeERFekl3NDFvcEFGdm5fazVpY1d2b0F4WEZxTkk5dkNuTEIta3hmQTlWMExR?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2026-12-29
+  - Feed excerpt: Jujutsu: Forsaken (@PolzunokHub) X
 
 ## Roblox Updates
 
-- **[\[FREE PLUGIN\] Coaster Tool Pack – The All-in-One Roller Coaster Building Plugin for Roblox Studio](https://devforum.roblox.com/t/free-plugin-coaster-tool-pack-%E2%80%93-the-all-in-one-roller-coaster-building-plugin-for-roblox-studio/5055369)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: Coaster Tool Pack – The All-in-One Roller Coaster Building Plugin for Roblox Studio Download the Coaster Tool Pack on the Creator Store What is the Coaster Tool Pack? The Coaster Tool Pack is a free Roblox Studio plugin by TeamTBM for build
-- **[Introducing My Second Official Game, KEIS](https://devforum.roblox.com/t/introducing-my-second-official-game-keis/5055291)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Last year, I released my first official game (under my studio HenryBenry Games), SCP-067, which went to gain 800k+ visits since release. Although I was happy with the game, I knew I could do better. That’s why I started work on this game, K
-- **[Camera Jitters with Shiftlock + Camera Follow Head Script](https://devforum.roblox.com/t/camera-jitters-with-shiftlock-camera-follow-head-script/5055287)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: I’m aiming for something like the strongest battlegrounds, or jump showdown. Where the camera lerps to the head. This part is just fine, but I can’t seem to make it work with shiftlock. All the times I’ve tried, the camera just “jitters” if
-- **[Does the expedited review fee refund count as Earned Robux for DevEx?](https://devforum.roblox.com/t/does-the-expedited-review-fee-refund-count-as-earned-robux-for-devex/5055262)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: I’m thinking of paying the refundable 50,000 Robux expedited review fee with earned Robux. When it’s refunded, does it come back as Earned Robux that I can cash out, or as regular Robux? The support bot couldn’t confirm it and said no human
-- **[My wizard duel game has no players yet. What would make you quit in the first 5 minutes?](https://devforum.roblox.com/t/my-wizard-duel-game-has-no-players-yet-what-would-make-you-quit-in-the-first-5-minutes/5055298)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Hi, Wandborn is a 1v1 wizard dueling game. I opened it to the public a couple of days ago and only a few friends and I have played it, so I don’t know how the start feels to someone new. Roblox Wandborn: Wizard Duels 🪄 Cast, dodge and parry
-- **[Random persons attacking me](https://devforum.roblox.com/t/random-persons-attacking-me/5055307)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: Sorry if not right topic, but i rebrand stuff on roblox (free stuff) and i keep getting attacked and threatened by other people because i rebrand fire alarm panels, how to styop this from going on? 2 posts - 1 participant Read full topic
-- **[Roblox Crashing and Data Issues on Mac](https://devforum.roblox.com/t/roblox-crashing-and-data-issues-on-mac/5055283)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: I’ve run into issues with Roblox constantly crashing or outright refusing to connect to games, citing error code 262 - problem with sending data. When I do manage to get into a game it crashes a few minutes later. I’ve tried closing all app
-- **[Unable to buy Plus (button not present)](https://devforum.roblox.com/t/unable-to-buy-plus-button-not-present/5055292)** · Roblox Developer Forum latest · 2026-12-29
-  - Feed excerpt: I am on the Roblox app version 2.751.0.1608 (8103ba) on a Windows PC and I cannot buy Plus; as you can see, the button is not present in the menu. Furthermore, if I try to trigger the purchase dialog from a game with Plus benefits, this mes
-- **[Experience set to unavailable after users mass reported our experience](https://devforum.roblox.com/t/experience-set-to-unavailable-after-users-mass-reported-our-experience/5055350)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: I am one of the owners of our experience and we’ve recently had our experience taken down due to “Your experience has failed to properly implement Roblox’s TextChatService API” which we’ve already recieved a warning and patched this issue t
-- **[Game Age Restrictions](https://devforum.roblox.com/t/game-age-restrictions/5055376)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: Hello, I’m here to report an issue I’ve come across: I recently tried to publish a climbing game i’ve been working on, and took the age-related questionnaire, after i took the questionnaire, Roblox said the game would be available to all ag
-- **[Game removed but the violation doesn't appear in Issues & appeals (Universe ID 10792009029)](https://devforum.roblox.com/t/game-removed-but-the-violation-doesnt-appear-in-issues-appeals-universe-id-10792009029/5055354)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: My game Dress Your Nation (Universe ID: 10792009029) was removed for “Misusing Roblox Systems”, but the removal doesn’t appear in Issues & appeals. I can’t see which feature was flagged, so I don’t know if I’ve fixed the right thing. Game: 
-- **[Rimefang – Ice Dragon Boss Fight stuff](https://devforum.roblox.com/t/rimefang-%E2%80%93-ice-dragon-boss-fight-stuff/5055324)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: Hey everyone, I’ve been experimenting with a dragon boss fight for a little RPG project I’m currently working on, which, knowing my attention span, will probably last another week before I inevitably move on to something else. Regardless, I
+- **[Iron Corner: MMA gym tycoon, looking for honest feedback](https://devforum.roblox.com/t/iron-corner-mma-gym-tycoon-looking-for-honest-feedback/5055888)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: Hi everyone! I just released Iron Corner , a game where you run your own MMA gym, and I’d love your honest feedback. Play it here: MMA Manager \| Play on Roblox What is it? You start with an empty garage and one fighter. Buy machines, train 
+- **[Ad campaign active for 3 hours with only 1 impression](https://devforum.roblox.com/t/ad-campaign-active-for-3-hours-with-only-1-impression/5055730)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: Hi, our campaign started on Dec 30, 12:00 PM (GMT+9). After about 3 hours it has 1 impression and $0.01 spent. Goal: Roblox Kids and Select, All Players Budget: $16/day, paid by card Status: Learning (campaign and all 10 thumbnails are on) 
+- **[Are 2x Luck Gamepasses allowed?](https://devforum.roblox.com/t/are-2x-luck-gamepasses-allowed/5055738)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: I know in countries like Australia you cannot have paid random items. My game consists of fishing for a random fish, and I want to introduce a 2x luck gamepass, is this allowed for everyone or not? Same goes for a triple fish, can I have a 
+- **[Dropping tools too fast causes a discrepancy between the server and client](https://devforum.roblox.com/t/dropping-tools-too-fast-causes-a-discrepancy-between-the-server-and-client/5055711)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: Hello! So I was testing out some tools and realized sometimes when you drop them, they drop on the client but not in the server. The tool is also visibly in your hand. Here’s how it looks like. Here’s on the server: And the client: CPU 11th
+- **[How to "pause" shiftlock](https://devforum.roblox.com/t/how-to-pause-shiftlock/5055778)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: so I’m doing this system where when you enter a menu it disables the option to shiftlock through player.DevEnableMouseLock and when you exit it reenables it but my problem is that i want it to check if you had shiftlock enabled before enter
+- **[Include OP link in bug report private messages](https://devforum.roblox.com/t/include-op-link-in-bug-report-private-messages/5055828)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: As a Roblox developer, it is currently too hard to find what Private Message is linked to what Bug report If Roblox is able to address this issue, it would improve my experience using the forum because I would be able to more easily find wh
+- **[Increase 10MB upload limit](https://devforum.roblox.com/t/increase-10mb-upload-limit/5055786)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: As a Roblox developer, it is currently too hard to upload any video for bug reports when recording from a 2k monitor or higher. The 10MB is easily busted in barely couple seconds of videos If Roblox is able to address this issue, it would i
+- **[Terrain badly deformed while using ExpandedTerrain](https://devforum.roblox.com/t/terrain-badly-deformed-while-using-expandedterrain/5055805)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: In-game, the terrain is really badly deformed despite having the new “ExpandedTerrain” which should improve it. I’ve attacked a place with the map for reproduction A private message is associated with this bug report 1 post - 1 participant 
+- **[UGC sale revenue deducted without a clear transaction explanation](https://devforum.roblox.com/t/ugc-sale-revenue-deducted-without-a-clear-transaction-explanation/5055793)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: I recently downloaded my Roblox transaction history and noticed that 5,849 Robux were deducted from my account across 386 UGC sale transactions on August 15, 2026. All of these deductions are listed as negative ItemSale transactions with no
+- **[ULTRA EPIC boss fight you have to see before you sleep (feedback plz)](https://devforum.roblox.com/t/ultra-epic-boss-fight-you-have-to-see-before-you-sleep-feedback-plz/5055747)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: Making a game where i am the villian and ok everything else idk, made this boss fight, is it bad? (not finished but the prototype) i gotta improve them, please let me know how to and whats good about it? 2 posts - 2 participants Read full t
+- **[Unable to upload .rbx files](https://devforum.roblox.com/t/unable-to-upload-rbx-files/5055781)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: Expected behavior Allow the new place format upload on the devforum Page URL: https://devforum.roblox.com/w/bug-report/steps/step_2 1 post - 1 participant Read full topic
+- **[Unlabeled Write Marshalled job stalls the client for 20 to 85 ms exactly every 180 seconds](https://devforum.roblox.com/t/unlabeled-write-marshalled-job-stalls-the-client-for-20-to-85-ms-exactly-every-180-seconds/5055775)** · Roblox Developer Forum latest · 2026-12-30
+  - Feed excerpt: The live client has a noticeable stutter exactly every 3 minutes. In the MicroProfiler it’s always one long Write Marshalled with nothing labeled inside it. It’s on a fixed 180 second timer that restarts every time you join a server. This w
 
 ---
 
