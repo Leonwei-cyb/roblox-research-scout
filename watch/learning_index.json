@@ -34,22 +34,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5038001:1",
-      "url": "https://devforum.roblox.com/t/your-pet-adventures-share-your-feedback/5038001",
-      "title": "Your Pet Adventures - Share your Feedback!",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "economy and income",
-        "animation and audio",
-        "genres and successful loops",
-        "player feedback and marketing"
-      ],
-      "score": 10,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5049540:1",
       "url": "https://devforum.roblox.com/t/run-a-cat-laundry-feedback-please/5049540",
       "title": "Run a Cat Laundry - Feedback please!",
@@ -198,20 +182,6 @@
         "tools and performance"
       ],
       "score": 9,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5037406:1",
-      "url": "https://devforum.roblox.com/t/replicating-animationconstraint-transform-changes-across-client-server-and-vice-versa/5037406",
-      "title": "Replicating AnimationConstraint Transform changes across client -> server and vice versa?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio",
-        "tools and performance"
-      ],
-      "score": 8,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -932,20 +902,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5038027:1",
-      "url": "https://devforum.roblox.com/t/looking-for-long-term-jobs-for-our-up-and-coming-studio/5038027",
-      "title": "Looking for long term jobs for our up and coming studio",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design",
-        "tools and performance"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5039014:1",
       "url": "https://devforum.roblox.com/t/help-feedback-on-new-game/5039014",
       "title": "Help & Feedback on new game",
@@ -1562,6 +1518,20 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5056199:1",
+      "url": "https://devforum.roblox.com/t/studio-asset-library-free-find-where-an-asset-id-is-used-in-your-place/5056199",
+      "title": "Studio Asset Library Free | Find where an asset ID is used in your place",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-30",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio",
+        "tools and performance"
+      ],
+      "score": 6,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5037308:1",
       "url": "https://devforum.roblox.com/t/feedback-on-my-game-4cast/5037308",
       "title": "Feedback on my game (4CAST)",
@@ -1583,71 +1553,6 @@
       "kind": "devforum",
       "signals": [
         "building and purchases"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5038030:1",
-      "url": "https://devforum.roblox.com/t/model-icon-in-explorer/5038030",
-      "title": "Model icon in explorer",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "world and visual design"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5038104:1",
-      "url": "https://devforum.roblox.com/t/studio-mcp-cant-upload-assets-to-a-group-even-with-assetwrite-allowed/5038104",
-      "title": "Studio MCP can't upload assets to a group, even with asset:write allowed",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5038532:1",
-      "url": "https://devforum.roblox.com/t/gleam-luau-write-roblox-games-in-gleam-a-typed-option-besides-typescript/5038532",
-      "title": "Gleam-luau: write Roblox games in Gleam, a typed option besides TypeScript",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5038583:1",
-      "url": "https://devforum.roblox.com/t/conflicting-maturity-review-game-unplayable-status-with-empty-issues-appeals-tab/5038583",
-      "title": "Conflicting maturity review & \"Game unplayable\" status with empty Issues & Appeals tab",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5038644:1",
-      "url": "https://devforum.roblox.com/t/world-zero-platform-server-crash-spike/5038644",
-      "title": "World Zero Platform Server Crash Spike",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3402,17 +3307,81 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5038426:1",
-      "url": "https://devforum.roblox.com/t/missing-elements-on-the-new-random-game-showcase-features/5038426",
-      "title": "Missing elements on the new random game showcase features",
+      "key": "devforum:5056198:1",
+      "url": "https://devforum.roblox.com/t/moderated-for-bypassing-roblox-security-systems/5056198",
+      "title": "Moderated for bypassing Roblox security systems",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
+      "published": "2026-12-30",
       "kind": "devforum",
       "signals": [
-        "genres and successful loops",
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5056200:1",
+      "url": "https://devforum.roblox.com/t/for-hire-skyelar-builder/5056200",
+      "title": "[FOR HIRE] skyelar_ [Builder]",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-30",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5056396:1",
+      "url": "https://devforum.roblox.com/t/security-notification-%E2%80%93-account-recovery-fails-to-deliver-verification-codes-resulting-in-permanent-account-lockout/5056396",
+      "title": "Security Notification – Account Recovery Fails to Deliver Verification Codes, Resulting in Permanent Account Lockout",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-30",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5056467:1",
+      "url": "https://devforum.roblox.com/t/never-in-my-life-have-i-seen-an-ad-campaign-perform-so-bad/5056467",
+      "title": "NEVER In My Life Have I Seen an Ad Campaign perform so BAD",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-30",
+      "kind": "devforum",
+      "signals": [
         "player feedback and marketing"
       ],
-      "score": 4,
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5056475:1",
+      "url": "https://devforum.roblox.com/t/heyyyaa-im-a-beginner-composer-and-i-want-some-feedback/5056475",
+      "title": "Heyyyaa! Im a beginner composer, and i want some feedback",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-30",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5056483:1",
+      "url": "https://devforum.roblox.com/t/ad-campaign-hosting-issue/5056483",
+      "title": "Ad Campaign Hosting Issue",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-30",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -3846,19 +3815,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5037897:1",
-      "url": "https://devforum.roblox.com/t/mindlab-iq-test-iq-test-for-roblox/5037897",
-      "title": "MindLab IQ Test: IQ Test for Roblox",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -5047,36 +5003,16 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5037431:1",
-      "url": "https://devforum.roblox.com/t/collectionservicecreatecollection-tools-unequipped-event-not-working/5037431",
-      "title": "CollectionService:CreateCollection Tools Unequipped Event not working",
+      "key": "devforum:5056481:1",
+      "url": "https://devforum.roblox.com/t/clarification-on-content-policy-for-a-18-psychological-horror-game/5056481",
+      "title": "Clarification on Content Policy for a 18+ Psychological Horror Game",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
+      "published": "2026-12-30",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5037790:1",
-      "url": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790",
-      "title": "[Free included] Modular Pipe and Ladder pack V1.5 update",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5037970:1",
-      "url": "https://devforum.roblox.com/t/open-source-textfx/5037970",
-      "title": "Open-source TextFX",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5094,17 +5030,6 @@
       "key": "devforum:5038323:1",
       "url": "https://devforum.roblox.com/t/testttttttfffff/5038323",
       "title": "Testttttttfffff",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-18",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5038573:1",
-      "url": "https://devforum.roblox.com/t/does-httpservice-support-ipv6-destinations-getting-http-503-squid-error-on-live-servers/5038573",
-      "title": "Does HttpService support IPv6 destinations? Getting HTTP 503 (Squid error) on live servers",
       "source": "roblox-devforum-latest",
       "published": "2026-12-18",
       "kind": "devforum",
@@ -6939,11 +6864,66 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5056381:1",
+      "url": "https://devforum.roblox.com/t/my-game-has-unfairly-been-afflicted-with-reduced-exposure/5056381",
+      "title": "My game has unfairly been afflicted with reduced exposure",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5056439:1",
+      "url": "https://devforum.roblox.com/t/game-still-unplayable-after-accepted-questionnaire-appeal-removal-not-listed-in-violations-appeals/5056439",
+      "title": "Game still unplayable after accepted questionnaire appeal, removal not listed in Violations & Appeals",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5056440:1",
+      "url": "https://devforum.roblox.com/t/midr-response-times-what-have-others-experienced/5056440",
+      "title": "MIDR response times: what have others experienced?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5056466:1",
+      "url": "https://devforum.roblox.com/t/looking-for-people-to-playtest-big-cars/5056466",
+      "title": "Looking for people to playtest Big Cars",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-30",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE5PR0F6SUw4eHFzcGV3Uy1JRVVSN1BqVENpbjgyVUFWc1JhaHV6VHcyakFwNFU1Rnhfdi0w",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5PR0F6SUw4eHFzcGV3Uy1JRVVSN1BqVENpbjgyVUFWc1JhaHV6VHcyakFwNFU1Rnhfdi0w?oc=5",
       "title": "Samzy! (@samzy9wbg) - X",
       "source": "x-ui",
       "published": "2026-12-20",
+      "kind": "index-only",
+      "signals": [],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiP0FVX3lxTFBHV1I3bTl3dGM0WjctejFFRzFxUDZ0NndPT3hKeWJDeWRWYnBQWVhheC1HektLM3JQSmdPMExscw",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBHV1I3bTl3dGM0WjctejFFRzFxUDZ0NndPT3hKeWJDeWRWYnBQWVhheC1HektLM3JQSmdPMExscw?oc=5",
+      "title": "Fazie (@FazieFunbear) - X",
+      "source": "x-ui",
+      "published": "2026-12-28",
       "kind": "index-only",
       "signals": [],
       "score": 0,
@@ -7303,6 +7283,17 @@
       "signals": [
         "genres and successful loops"
       ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE9ESnUtbENpRjNpZmpfMzRpZnotaGQySWJ2VjJJZ0EzS3hZcU1YMlBOakFoLTUyZFIwUDM4R0JudzlUQkVIZExaUG1mclQxMktSMER3c0NB",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ESnUtbENpRjNpZmpfMzRpZnotaGQySWJ2VjJJZ0EzS3hZcU1YMlBOakFoLTUyZFIwUDM4R0JudzlUQkVIZExaUG1mclQxMktSMER3c0NB?oc=5",
+      "title": "Divine Gift…! #stealanegg #roblox #game #gaming #funny robloxgame robloxedit memes - Instagram",
+      "source": "brock-ig-reels",
+      "published": "2026-12-30",
+      "kind": "index-only",
+      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },

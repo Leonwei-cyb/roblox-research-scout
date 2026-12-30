@@ -10,8 +10,8 @@ Records processed: 600; unique posts: 600; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 542
-- index-only: 54
+- devforum: 540
+- index-only: 56
 - youtube: 4
 
 ## First-Session And Mobile
@@ -30,8 +30,8 @@ Records processed: 600; unique posts: 600; fully reviewed: 0.
 
 ## Economy And Income
 
-- [Your Pet Adventures - Share your Feedback!](https://devforum.roblox.com/t/your-pet-adventures-share-your-feedback/5038001) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Does the expedited review fee refund count as Earned Robux for DevEx?](https://devforum.roblox.com/t/does-the-expedited-review-fee-refund-count-as-earned-robux-for-devex/5055262) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [\[WIP\] Robot Cleanup Simulator, 44 collectible robots with their own personalities!](https://devforum.roblox.com/t/wip-robot-cleanup-simulator-44-collectible-robots-with-their-own-personalities/5048755) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Ui And Menus
 
@@ -60,14 +60,14 @@ Records processed: 600; unique posts: 600; fully reviewed: 0.
 
 ## Tools And Performance
 
-- [Replicating AnimationConstraint Transform changes across client -> server and vice versa?](https://devforum.roblox.com/t/replicating-animationconstraint-transform-changes-across-client-server-and-vice-versa/5037406) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Kanır RBX Face Animator — 2D Face Animation Tool for Blender & Roblox Studio (R6 & R15)](https://devforum.roblox.com/t/kan%C4%B1r-rbx-face-animator-%E2%80%94-2d-face-animation-tool-for-blender-roblox-studio-r6-r15/5039580) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Accord: player data with autosaving, session locking and crash-safe cross-server trades \[Beta\]](https://devforum.roblox.com/t/accord-player-data-with-autosaving-session-locking-and-crash-safe-cross-server-trades-beta/5039803) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one Kanır RBX Face Animator — 2D Face Animation Tool for Blender & Roblox Studio (R6 & R15) test with measurable pass/fail.
+3. Explain WHY it matters and propose one Accord: player data with autosaving, session locking and crash-safe cross-server trades \[Beta\] test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 
