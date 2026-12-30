@@ -18,5 +18,4 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Claude / automation / testing
 
-- **[Absolute Cinema plugin: rewind a playtest and take the perfect screenshot](https://devforum.roblox.com/t/absolute-cinema-plugin-rewind-a-playtest-and-take-the-perfect-screenshot/5046456)** — Public text/page, video not confirmed
-- **[\[Early Access Program\] Headless Roblox Studio MCP](https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555)** — Public text/page, video not confirmed
+- **[\[FREE PLUGIN\] Coaster Tool Pack – The All-in-One Roller Coaster Building Plugin for Roblox Studio](https://devforum.roblox.com/t/free-plugin-coaster-tool-pack-%E2%80%93-the-all-in-one-roller-coaster-building-plugin-for-roblox-studio/5055369)** — Public text/page, video not confirmed

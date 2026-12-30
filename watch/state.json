@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "e70791fc0f99de8a90ba2cbd2e2b243de3f8ac79",
-      "head_subject": "Translate the Arabic warning for switching to web form authentication (#10030)",
+      "head": "11dadc6c661421c266ca3270b42fb968675d344f",
+      "head_subject": "Links to Alpine Linux, NixOS packages (#10029)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "08bd28b3ed83384be527538d2451e99cdc5db250",
+      "head": "e266afdac4b15ab80d02fbb97deb1622a41f1656",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "bf8a84118e5ea45d89f1f640b18ca2cd9ac69afd",
-      "head_subject": "fix: check an Anthropic LLM connection, and say why an LLM refused a check (#305)",
+      "head": "c44b46e94beb49d3ae9af74687623d2827a3771c",
+      "head_subject": "feat: setup checks the LLM with core's check and offers where it answers (#308)",
       "name": "obris-dev/openmagpie",
       "release_tag": "cli-v0.20.1",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/cli-v0.20.1",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "7da54c38045dcf2113f5f97f639d78d302b15311",
-      "head_subject": "cmd: load the model when ollama run -x starts",
+      "head": "213dce9551b99ccf679f8b31fb5c095c3a46ae50",
+      "head_subject": "docs: update desktop development and app connection instructions",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
@@ -248,6 +248,7 @@
     "andrian-syh/roblox-best-practices-skill",
     "aneasystone/github-trending",
     "animeshsingh3434/roblox-ui-component-foundry",
+    "anomixer/openclaw-news",
     "anthropics/claude-code",
     "arielshakaramiro/trending-ai-repos",
     "asamassekou10/ship-safe",

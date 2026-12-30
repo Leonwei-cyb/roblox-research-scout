@@ -6,18 +6,18 @@ Active game: **UNKNOWN**. No game-specific tests are proposed.
 Every captured public lead was triaged and deduplicated; this is NOT every post
 on X, Instagram, TikTok or the wider internet. Inaccessible sources stay UNKNOWN.
 
-Records processed: 600; unique posts: 598; fully reviewed: 0.
+Records processed: 600; unique posts: 599; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 543
+- devforum: 544
 - index-only: 50
 - youtube: 5
 
 ## First-Session And Mobile
 
-- [Game UI/UX Designer — Solys Design | Registered studio (USA LLC)](https://devforum.roblox.com/t/game-uiux-designer-%E2%80%94-solys-design-registered-studio-usa-llc/5038489) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Server Stats.Network keeps ~273 ServerStatsItems per player after they leave, so InstanceCount grows all day](https://devforum.roblox.com/t/server-statsnetwork-keeps-273-serverstatsitems-per-player-after-they-leave-so-instancecount-grows-all-day/5042369) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [\[Feedback needed\] How to increase retention?](https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Board Game And Turn Flow
 
@@ -31,7 +31,7 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 ## Economy And Income
 
 - [Your Pet Adventures - Share your Feedback!](https://devforum.roblox.com/t/your-pet-adventures-share-your-feedback/5038001) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [\[WIP\] Robot Cleanup Simulator, 44 collectible robots with their own personalities!](https://devforum.roblox.com/t/wip-robot-cleanup-simulator-44-collectible-robots-with-their-own-personalities/5048755) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Does the expedited review fee refund count as Earned Robux for DevEx?](https://devforum.roblox.com/t/does-the-expedited-review-fee-refund-count-as-earned-robux-for-devex/5055262) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Ui And Menus
 
@@ -45,8 +45,8 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## World And Visual Design
 
-- [\[Feedback needed\] How to increase retention?](https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Star Prime (Stand Model) Feedback](https://devforum.roblox.com/t/star-prime-stand-model-feedback/5043318) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Does a browser for player-made brick builds count as "Media sharing" (16+)?](https://devforum.roblox.com/t/does-a-browser-for-player-made-brick-builds-count-as-media-sharing-16/5043940) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Genres And Successful Loops
 
@@ -55,19 +55,19 @@ Records processed: 600; unique posts: 598; fully reviewed: 0.
 
 ## Player Feedback And Marketing
 
-- [Does a browser for player-made brick builds count as "Media sharing" (16+)?](https://devforum.roblox.com/t/does-a-browser-for-player-made-brick-builds-count-as-media-sharing-16/5043940) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Looking for feedback on the combat in my anime RPG (very early build)](https://devforum.roblox.com/t/looking-for-feedback-on-the-combat-in-my-anime-rpg-very-early-build/5045209) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Brickyard - Simple building software. Looking for feedback](https://devforum.roblox.com/t/brickyard-simple-building-software-looking-for-feedback/5053639) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Tools And Performance
 
-- [Brickyard - Simple building software. Looking for feedback](https://devforum.roblox.com/t/brickyard-simple-building-software-looking-for-feedback/5053639) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Replicating AnimationConstraint Transform changes across client -> server and vice versa?](https://devforum.roblox.com/t/replicating-animationconstraint-transform-changes-across-client-server-and-vice-versa/5037406) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Kanır RBX Face Animator — 2D Face Animation Tool for Blender & Roblox Studio (R6 & R15)](https://devforum.roblox.com/t/kan%C4%B1r-rbx-face-animator-%E2%80%94-2d-face-animation-tool-for-blender-roblox-studio-r6-r15/5039580) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one Replicating AnimationConstraint Transform changes across client -> server and vice versa? test with measurable pass/fail.
+3. Explain WHY it matters and propose one Kanır RBX Face Animator — 2D Face Animation Tool for Blender & Roblox Studio (R6 & R15) test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 
