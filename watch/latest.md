@@ -2,9 +2,9 @@
 
 Automated GitHub metadata observations, **not** verified recommendations.
 
-- **Source updated:** [Roblox/creator-docs](https://github.com/Roblox/creator-docs) — update Open Source Docs from Roblox internal teams.
 - **Source updated:** [anthropics/claude-code](https://github.com/anthropics/claude-code) — chore: Update mods/.
-- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Keep the owner's article states out of shared GReader JSON (#10067).
-- **Unreviewed lead:** [RealtimeAgents/awesome-skydive-agents](https://github.com/RealtimeAgents/awesome-skydive-agents) (65 stars). A curated list of open-source Skydive agents.
+- **Source updated:** [ollama/ollama](https://github.com/ollama/ollama) — app/ui: show diffs for approved edits outside the chat folder (#21175).
+- **Source updated:** [huginn/huginn](https://github.com/huginn/huginn) — Merge pull request #3903 from farisbasha/fix-dedup-lookback-lowered.
+- **Source updated:** [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — Safer lazyimg (#10075).
 
 For any candidate: inspect its actual source, permissions/license, gameplay fit, and a real task before adopting.

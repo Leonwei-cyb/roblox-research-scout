@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "58977be3d9fd11fbf8d1bcd4a97ca6d4eee01325",
-      "head_subject": "Keep the owner's article states out of shared GReader JSON (#10067)",
+      "head": "926e1864a809168b2f4fedc055b81c04f02a3c5f",
+      "head_subject": "Safer lazyimg (#10075)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "61e218495f78cdec575191107a6e0478d56b6d37",
+      "head": "7fcd2e10cd586aede1a7ac1920927d3bb52e178c",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
@@ -105,8 +105,8 @@
       "url": "https://github.com/fagemx/gstack-game"
     },
     "huginn/huginn": {
-      "head": "58a01bc0bd649b4c5b1448235b53de514103903d",
-      "head_subject": "Record changes since v2026.12.26",
+      "head": "a03e95b6074714a13a4af6ed3859d0ccb00b0096",
+      "head_subject": "Merge pull request #3903 from farisbasha/fix-dedup-lookback-lowered",
       "name": "huginn/huginn",
       "release_tag": "v2026.12.26",
       "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.12.26",
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "41fe6e017997178532a0ff4420bdc93f1cf95f7f",
-      "head_subject": "app/ui: support right-to-left messages and Markdown (#21102)",
+      "head": "a89900997afd4ff7cef4747a13e17eb2b0e557c4",
+      "head_subject": "app/ui: show diffs for approved edits outside the chat folder (#21175)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
