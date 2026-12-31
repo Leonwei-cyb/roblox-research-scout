@@ -28,9 +28,9 @@ Google News redirect links are not resolved: the current article format needs Go
 
 | Publisher | Redirects |
 |---|---:|
-| www.instagram.com | 32 |
+| www.instagram.com | 33 |
 | www.youtube.com | 13 |
-| x.com | 6 |
+| x.com | 5 |
 | www.tiktok.com | 3 |
 | appdevelopermagazine.com | 2 |
 | pasqualepillitteri.it | 1 |
