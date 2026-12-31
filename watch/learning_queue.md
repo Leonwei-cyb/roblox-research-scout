@@ -10,8 +10,8 @@ Records processed: 600; unique posts: 600; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 538
-- index-only: 58
+- devforum: 537
+- index-only: 59
 - youtube: 4
 
 ## First-Session And Mobile
@@ -26,7 +26,7 @@ Records processed: 600; unique posts: 600; fully reviewed: 0.
 ## Building And Purchases
 
 - [Run a Cat Laundry - Feedback please!](https://devforum.roblox.com/t/run-a-cat-laundry-feedback-please/5049540) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [Klosmith — Record a Game You Play, Get Your Own Version Built in Studio (AI Builder)](https://devforum.roblox.com/t/klosmith-%E2%80%94-record-a-game-you-play-get-your-own-version-built-in-studio-ai-builder/5038772) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Does a browser for player-made brick builds count as "Media sharing" (16+)?](https://devforum.roblox.com/t/does-a-browser-for-player-made-brick-builds-count-as-media-sharing-16/5043940) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Economy And Income
 
@@ -46,7 +46,7 @@ Records processed: 600; unique posts: 600; fully reviewed: 0.
 ## World And Visual Design
 
 - [Star Prime (Stand Model) Feedback](https://devforum.roblox.com/t/star-prime-stand-model-feedback/5043318) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [Does a browser for player-made brick builds count as "Media sharing" (16+)?](https://devforum.roblox.com/t/does-a-browser-for-player-made-brick-builds-count-as-media-sharing-16/5043940) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Starxy | Building & 3D Modeling Portfolio](https://devforum.roblox.com/t/starxy-building-3d-modeling-portfolio/5039757) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Genres And Successful Loops
 

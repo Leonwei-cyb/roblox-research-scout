@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "21bd9615e6079ce4325217650ee3537eeef00e16",
-      "head_subject": "app: upgrade the desktop UI build to Vite 8 (#21137)",
+      "head": "41fe6e017997178532a0ff4420bdc93f1cf95f7f",
+      "head_subject": "app/ui: support right-to-left messages and Markdown (#21102)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",

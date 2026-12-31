@@ -7,44 +7,42 @@ X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube tran
 
 ## Roblox Creator / Ai Development
 
-- **[I Made a Viral Roblox Game From Scratch Using Claude AI (Step by Step Tutorial) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzTTlGY2dIUlExQkhnSmh4TVFwai1KS0FwX1RIVk9MSEo0eS1sbUdrUmQ1UWhUN2JwWEk1MTcwVkNkMXEyZ1hISFdLR25XQ2stLURHcS13?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-09
-  - Feed excerpt: I Made a Viral Roblox Game From Scratch Using Claude AI (Step by Step Tutorial) YouTube
-- **[How to Make Roblox UI With AI (Free Skill) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wRVJKVUFtbGNCQ2xFTUlXZ2pmZTVsemlJdDBtQUpUaFhfOUlwUzU4WHowa2dlYXdQUzBFUUY0c29xZV94T1lxd3p1R2Q4anRtclN2ZTdn?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-30
-  - Feed excerpt: How to Make Roblox UI With AI (Free Skill) YouTube
+- **[How I Made a Viral Roblox Game Using Only Claude (FREE Skill) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80bWEtZ1RIYmpUREJtYzhKaUYxWnFMbDlkOFF1OGRFRGZYeDZ6SWV0SDNtbDRHb0pYOHZ3Z01ncHV3aEpnRU0zQkZ2akRNaUlvTkdkcFdR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-10
+  - Feed excerpt: How I Made a Viral Roblox Game Using Only Claude (FREE Skill) YouTube
 
 ## Roblox Creator / Steal An Egg
 
-- **[Every player loves this Pet in Steal an Egg #roblox #stealanegg #robloxfyp #reel #entertainment - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wbzBXQjBEWFpvaVl1eEt6OXBaaFFJaXhvZXVtVWtsaUFSSmxJeUp3Qzh2ZDJjR0x5dnZUQnBmQk85YmEzcm1DUjVoNWdyQXR3ZUwxa0h3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-29
-  - Feed excerpt: Every player loves this Pet in Steal an Egg #roblox #stealanegg #robloxfyp #reel #entertainment Instagram
-- **[OMG! I GOT IT #stealanegg #roblox #game #gaming #funny robloxgames memes - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zV1F4Sm1FWjBCSkZmdGtHTGFIck41MkNiRlVwQ0VJREN1LW5SQ0hOencyRnU1enJxMGFaWmt2bnl3ZFdMcWI0bzZvV2JjSmNJZG1OOHVR?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-30
-  - Feed excerpt: OMG! I GOT IT #stealanegg #roblox #game #gaming #funny robloxgames memes Instagram
+- **[I'm hosting a New Year's Event in Steal an Egg #Roblox #StealanEgg - TikTok](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZXRwcFZneUZoM29iZlQzODJGYkhMN3ZpYWt4QmRwQ0dSTHNjOHZIRjJJbzdwUnBxLXdyQmJsUUFuMklvWGF6NnpjUWFLTmUtNURjUmVIemhyLWdscllYZG5aSHdOdEhCY05OOQ?oc=5)** · Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d · 2026-12-31
+  - Feed excerpt: I'm hosting a New Year's Event in Steal an Egg #Roblox #StealanEgg TikTok
+- **[Should we Buff the Divine Kraken 👀 #roblox #stealanegg #robloxfyp - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PaFM0Ukd2WHpNaWNVUG9uRVJlY2NuQXRYM21KNnlwMklVT0J1T1diaTlBZ004Mm1OU1ZEUzRzNW83Y3lqc1hzaUFmRk12U3ZibW9ZMkNn?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2026-12-31
+  - Feed excerpt: Should we Buff the Divine Kraken 👀 #roblox #stealanegg #robloxfyp Instagram
 
 ## Roblox Updates
 
-- **[InkBit - Animated Pixel Text](https://devforum.roblox.com/t/inkbit-animated-pixel-text/5056887)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: Inkbit is a Roblox Studio plugin that converts .ttf and .otf fonts into animated pixel text for game UI. It is designed for titles, counters, damage numbers, buttons and other short display text. Creator Store: https://create.roblox.com/sto
-- **[Weird Studio interface bug](https://devforum.roblox.com/t/weird-studio-interface-bug/5056869)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: Every time i leave the Playtest. my entire interface jsut completely breaks. i cant press anything in the game but i can click only in the interface and if i try to drag a window it creates like clones of the window i cant even explain it y
-- **[650 CCU game randomly put back to 16+, stuck on "Final review in progress" for 8 days](https://devforum.roblox.com/t/650-ccu-game-randomly-put-back-to-16-stuck-on-final-review-in-progress-for-8-days/5057038)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: What do you want to achieve? I want the review on my game Kick the Ragdoll to get finished so players under 16 can get back in. What is the issue? On December 22 my game suddenly went from all ages to 16+, and the Manage Audience page has s
-- **[ALL IN! my first fully fledged 'game'](https://devforum.roblox.com/t/all-in-my-first-fully-fledged-game/5056983)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: Try “ ALL IN” on ROBLOX Background So, I started this project near Sat, Dec 19, 2026 10:00 PM UTC . I’m honestly not great at making games alone so I knew this was going to be abit of a hassle however the progress of the game honestly flew,
-- **[Consequences of making a horror game](https://devforum.roblox.com/t/consequences-of-making-a-horror-game/5056927)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: Recently I made a horror game and its been doing alright, it has decent playtime and d1, but I have to say the monetization is pretty terrible. How do these larger horror games do monetization? Is it even possible to monetize a horror game 
-- **[Decent metrics but unusually low like ratio](https://devforum.roblox.com/t/decent-metrics-but-unusually-low-like-ratio/5056962)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: Hello! Experiencing low like like/dislike ratio ~38% (103 vs 168) despite having 100+ CCU regularly, almost 250K visits, getting home recs, and other metrics are all performing about average/above average. My own working theory was that it’
-- **[Game repeatedly taken down by AI detection despite appeals being accepted](https://devforum.roblox.com/t/game-repeatedly-taken-down-by-ai-detection-despite-appeals-being-accepted/5056846)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: My experience Once Upon a Dress repeatedly loses its place on Home, Search and Charts and has its ads blocked, while it stays public and playable. I have not been given a reason and have found no moderation notice for the experience. By my 
-- **[New Spy Game, Play-testers Requested](https://devforum.roblox.com/t/new-spy-game-play-testers-requested/5057002)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: Hello Forum, I have recently solo-developed and published a new multiplayer shooter/mystery game (under the name of my Group Jackworks) and would like some feedback on whether or not you like the game or think it is seriously flawed or bugg
-- **[Select Ads Not Switching to All Plays After Meeting 100 HEP Req](https://devforum.roblox.com/t/select-ads-not-switching-to-all-plays-after-meeting-100-hep-req/5056834)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: My select ads on my game TIGER \| Play on Roblox have not automatically switched to All Plays after reaching the 100 HEP requirement 1 post - 1 participant Read full topic
-- **[What/Why is function(player) selective in localscripts?](https://devforum.roblox.com/t/whatwhy-is-functionplayer-selective-in-localscripts/5056881)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: I’ve been trying to run some local scripts using player as a parameter but it returns nil every now and then. AI told me local scripts that use player as a parameter in the function must pass an object. I don’t understand this, could someon
-- **[\[HIRING\] Roblox Rumble - Programmer / Scripter](https://devforum.roblox.com/t/hiring-roblox-rumble-programmer-scripter/5056919)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: About Us Roblox Rumble is upcoming 6v6 Team Hero Shooter being developed for the Roblox platform. Roblox Rumble is a 6v6, team vs team format drawing inspiration from games like Marvel Rivals, Overwatch and Phighting. The inspiration behind
-- **[\[OPEN\] UGC accessory maker \| hats, headphones, bags](https://devforum.roblox.com/t/open-ugc-accessory-maker-hats-headphones-bags/5057033)** · Roblox Developer Forum latest · 2026-12-30
-  - Feed excerpt: About me Hi, I’m Aposels. I run Apostles’ Clothing, a Roblox group with 170 members, and I make UGC accessories for it. I make them in Blender, then check them in Studio before upload. What I’ve made UGC: 2027 New Year’s Party Hat, Sparkle 
+- **["+1 Speed Keyboard Escape" Giftsplosion Quest Gone before the event ended](https://devforum.roblox.com/t/1-speed-keyboard-escape-giftsplosion-quest-gone-before-the-event-ended/5057443)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: The quest is no longer active even tho the event hasn’t ended yet, resulting in soft locking players who wants to complete the event. Game link : +1 Speed Keyboard Escape \| Candy & Chocolate \| Play on Roblox Expected behavior Shown in this 
+- **[119 Days Without a Response from Roblox Support – Where Are Developers Supposed to Turn?](https://devforum.roblox.com/t/119-days-without-a-response-from-roblox-support-%E2%80%93-where-are-developers-supposed-to-turn/5057431)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: I’m a Roblox developer with a game that currently has around 2,000–3,000 concurrent players. For several months now, I’ve been trying to get help from Roblox Support, but it feels like my requests are being almost completely ignored. On Aug
+- **[Cross-Platform OS Quick Attention for Important Events](https://devforum.roblox.com/t/cross-platform-os-quick-attention-for-important-events/5057423)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: Problem As a Roblox developer myself, it is currently too hard to quickly notify players about important events when they have Roblox running in the background or when their game window is unfocused. Currently, developers are largely limite
+- **[Enabling "Strong Language" can get your 18+ game banned for TextChatService noncompliance](https://devforum.roblox.com/t/enabling-strong-language-can-get-your-18-game-banned-for-textchatservice-noncompliance/5057381)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: This is the last series of messages I received in my game before being told that, and I quote, my game has “\[unfilteredelement\]” Now, I expect that what happened was that the reviewer is trained to say SHIT and FUCK in order to see if I hav
+- **[I'm building a 2D pixel-art sports festival on Roblox! \| UNDOKAI RUSH (WIP)](https://devforum.roblox.com/t/im-building-a-2d-pixel-art-sports-festival-on-roblox-undokai-rush-wip/5057457)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: Hi everyone! I’m developing UNDOKAI RUSH, a 2D pixel-art sports festival game on Roblox, inspired by Japanese school sports days (undokai). Many schools in Japan hold an undokai: a festival where students split into red and white teams, rac
+- **[Lean the Whale: a co-op game where up to 6 players steer a flying whale by where they stand](https://devforum.roblox.com/t/lean-the-whale-a-co-op-game-where-up-to-6-players-steer-a-flying-whale-by-where-they-stand/5057317)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: Hi everyone! I just released my co-op game Lean the Whale and I’d love some honest feedback. The idea: you and up to 5 friends stand on the back of a giant flying whale. There is no steering wheel. Run left and the whale leans left, run rig
+- **[My Experience Was Deleted for TextChatService Non-Compliance Despite Not Having Player-to-Player Chat Features](https://devforum.roblox.com/t/my-experience-was-deleted-for-textchatservice-non-compliance-despite-not-having-player-to-player-chat-features/5057452)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: The experience in question is Kim’s RPG . Around December 18, 2026, I received a moderation warning from Roblox under the reason “Misusing Roblox Systems.” More details can be found in the screenshot below. (My region is UTC+9) As you can s
+- **[Paid expedited review stuck on "Final review in progress" after game was restored (Universe 10786739896)](https://devforum.roblox.com/t/paid-expedited-review-stuck-on-final-review-in-progress-after-game-was-restored-universe-10786739896/5057384)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: Hello, Our game Destroy Buildings For Animals is still restricted to ages 16+ even though every requirement on the Manage Audience page shows as complete. Universe ID: 10786739896 Place ID: 126300992852745 Game: Destroy Buildings For Animal
+- **[Ragdoll Anime stuck in "Final review in progress" for under-16 since Dec 24 (Mild rating, IARC assigned)](https://devforum.roblox.com/t/ragdoll-anime-stuck-in-final-review-in-progress-for-under-16-since-dec-24-mild-rating-iarc-assigned/5057505)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: My experience has been stuck in “Final review in progress” on Manage Audience since Dec 24, so it is still only available to players 16+. I also added it to the existing report “Questionnaire Stuck 16+ pending” ( Questionnaire Stuck 16+ pen
+- **[Sponsored ads almost stopped on Dec 28, then returned twice for 1-2 hours (campaign active, nothing changed)](https://devforum.roblox.com/t/sponsored-ads-almost-stopped-on-dec-28-then-returned-twice-for-1-2-hours-campaign-active-nothing-changed/5057416)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: Since December 28, 2026, 01:27 UTC, the sponsored ads for my experience have almost stopped being shown. I changed nothing in the campaign. Impressions per hour (UTC): Dec 28, 00:00: 12,114 Dec 28, 02:00: 1,853 Dec 28, 03:00: 167 Dec 29, 17
+- **[Tiny & Titan: 2-player co-op obby where you throw your friend \[Feedback wanted\]](https://devforum.roblox.com/t/tiny-titan-2-player-co-op-obby-where-you-throw-your-friend-feedback-wanted/5057345)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: Hi! I just finished the first version of Tiny & Titan, a co-op puzzle obby for two players. One of you is tiny, the other is huge, and you can only escape together. There are 7 rooms, 3 hidden gears and a finale where you keep swapping size
+- **[\[LONG-TERM\] Hiring a scripter for a Restaurant Game](https://devforum.roblox.com/t/long-term-hiring-a-scripter-for-a-restaurant-game/5057477)** · Roblox Developer Forum latest · 2026-12-31
+  - Feed excerpt: Looking for Long-Term Work? About Us Hello, we are looking for a professional full-stack programmer to join our development team for our new studio, Firesphere Studios. We are working on our first game, and would like to offer a permanent p
 
 ---
 
