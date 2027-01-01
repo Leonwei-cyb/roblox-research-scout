@@ -5,28 +5,36 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
+## Roblox Creator / Ai Development
+
+- **[I Built a Roblox Game With Just 4 AI Prompts (Here’s How) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OaTRMRkFPUXZvRVltOE9BdjN3ZnlZaC1MeEhQVVNoejE0eEJEQjNhRDVMZ3NYSXNHdkpCVGI0bWdYYl9JQWhIM1h4X2IzUF8tN2RBNHNB?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-20
+  - Feed excerpt: I Built a Roblox Game With Just 4 AI Prompts (Here’s How) YouTube
+
+## Roblox Creator / Steal An Egg
+
+- **[Is Steal an Egg Actually Gone Bad?! 😱🥚 #roblox #stealanegg #playwithradhuu #editz #gaming - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xckpMZjdmMWRLVmJIYXR0RjA3c1hmNEc5ZHRHYTRBQW02eTM4MW40ZFdoR3FPMG9rM01UZHdoYkNyMEc0RGxWanB3Vnc4YjVpaV9iaC1B?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2027-01-01
+  - Feed excerpt: Is Steal an Egg Actually Gone Bad?! 😱🥚 #roblox #stealanegg #playwithradhuu #editz #gaming Instagram
+
 ## Roblox Updates
 
-- **[Wonderworks: a cozy invention tycoon, looking for feedback](https://devforum.roblox.com/t/wonderworks-a-cozy-invention-tycoon-looking-for-feedback/5058550)** · Roblox Developer Forum latest · 2026-12-31
-  - Feed excerpt: Hi everyone! I just released Wonderworks , a cozy tycoon where you build an invention workshop and mix creations to discover new ones. Play: Wonderworks \| Play on Roblox (Currently 16+ while it goes through Roblox’s evaluation.) I’d love to
-- **[Banned for the same icon that was accepted and wasnt changed at all?](https://devforum.roblox.com/t/banned-for-the-same-icon-that-was-accepted-and-wasnt-changed-at-all/5058571)** · Roblox Developer Forum latest · 2026-12-31
-  - Feed excerpt: like I dont even know what to say, why is this happening? I got banned again for the same image that was accepted and appealed??? Expected behavior I expect to never have a issue with any assets that already been appealed and accepted befor
-- **[Error returned: CSG Code -6](https://devforum.roblox.com/t/error-returned-csg-code-6/5058492)** · Roblox Developer Forum latest · 2026-12-31
-  - Feed excerpt: I have no idea what this error means and I have found no luck searching for it. This model was made by the Roblox AI model and I wasn’t satisfied with the end result so I made my own changes. After realizing I botched it, I tried to seperat
-- **[PublishService AssetUpload failing! HTTP Status code 429](https://devforum.roblox.com/t/publishservice-assetupload-failing-http-status-code-429/5058483)** · Roblox Developer Forum latest · 2026-12-31
-  - Feed excerpt: This error code has been happening consistently for more than 4 hours. I am unable to publish my game without the textures failing to appear. This seemed to be an outage on Christmas day but I did not hear about anything today. 1 post - 1 p
-- **[Reduced Exposure keeps returning after Support lifts it, even without any changes (Universe ID: 10793565260)](https://devforum.roblox.com/t/reduced-exposure-keeps-returning-after-support-lifts-it-even-without-any-changes-universe-id-10793565260/5058423)** · Roblox Developer Forum latest · 2026-12-31
-  - Feed excerpt: My experience “\[NEW\] Farm for Rare Crops” gets the “reduced exposure across Home, Search, and Charts” banner every time I change its thumbnails, even after Support reviewed it and lifted the restriction. Timeline: Dec 27, 2026: banner appea
-- **[Sudden drop in home recommendations + possible dislike botting?](https://devforum.roblox.com/t/sudden-drop-in-home-recommendations-possible-dislike-botting/5058507)** · Roblox Developer Forum latest · 2026-12-31
-  - Feed excerpt: im not someone who freaks out over dislikes or a game underperforming. but there are a couple things happening with this game that i genuinely cant explain. most of our metrics have been improving, yet a few days ago our home recommendation
-- **[Appeals denied in under a minute, then support sends me to a closed appeal page](https://devforum.roblox.com/t/appeals-denied-in-under-a-minute-then-support-sends-me-to-a-closed-appeal-page/5058607)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: I’ve been publishing UGC for about 3 years. On December 24 a drawing of my own avatar was removed for “Sexual Content” (image ID 106094520907009). The character is standing alone and fully clothed. I really don’t think anyone has looked at 
-- **[Backrooms game comeback](https://devforum.roblox.com/t/backrooms-game-comeback/5058716)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Heya, i’ve been making a project for a while now, i’ve upgraded a lot since then and i’d like to receive feedbacks on my builds. I made the lighting and stuff and ima put the reference image with the build in studio and lemme know what u th
-- **[Group Payout Menu gets rate limited on VPN](https://devforum.roblox.com/t/group-payout-menu-gets-rate-limited-on-vpn/5058738)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: On the group payout page, when you are typing the username it searches each incomplete untyped version of the username. If you want to type “username123” for example, it will search for u, us, use, etc on the autocomplete section. If you ar
-- **[How should I make a weapon system?](https://devforum.roblox.com/t/how-should-i-make-a-weapon-system/5058700)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: I’m thinking about developing a weapon framework again after taking a break from scripting. Would FastCast still be a good option for handling bullet drop, projectile velocity, travel time, and distance, or are there better alternatives now
+- **[Button doesnt show up](https://devforum.roblox.com/t/button-doesnt-show-up/5059101)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: Im in roblox studio and the minimize, maximize ,and close button arent showing up \[Uploading: Screenshot 2026-12-31 224655.png…\] Expected behavior this to be fixed and everything become normal 8 posts - 2 participants Read full topic
+- **[\[Retention Feedback\] Draw Cart Combat](https://devforum.roblox.com/t/retention-feedback-draw-cart-combat/5059022)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: Please drop any feedback on how to improve retention or anything you find in the game! Thank you! Roblox \[DUNGEON\] Draw Cart Combat Check out \[DUNGEON\] Draw Cart Combat. It’s one of the millions of unique, user-generated 3D experiences crea
+- **[Camera & voice chat timeout](https://devforum.roblox.com/t/camera-voice-chat-timeout/5059204)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: past few months any game with camera or voice chat enabled will throttle (script timeout) the game on character spawn/reset. happens on both studio and client error: 03:17:12.285 \[Roblox\]\[CorePackages.Packages._Index.Promise.Promise\] CorePa
+- **[Errors Not Appearing in Output on MacOS (including error())](https://devforum.roblox.com/t/errors-not-appearing-in-output-on-macos-including-error/5059245)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: Errors do not print in output whatsoever. All boxes were checked in output. Errors were not related to user error/unintended bugs born from bad syntax. error() does not print properly Attempting an impossible statement (e.g. print(os.clock(
+- **[Expanded Terrain failing to load terrain](https://devforum.roblox.com/t/expanded-terrain-failing-to-load-terrain/5059023)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: Terrain should load normally ingame when you teleport to a different location instead of needing me to go around the map to make terrain load. It’s inconsistent, and by this I just mean once it loads it’ll work normally when you rejoin. I’m
+- **[Perma-Death Games](https://devforum.roblox.com/t/perma-death-games/5058904)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: I am making a Perma-Death demon slayer game… At its current state the game is pretty hard which I enjoy. But a character death is so common in the game that I think it would be tedious to just make players create new characters over and ove
+- **[Roblox Moments tab missing for some age-verified 16+ users in the United States](https://devforum.roblox.com/t/roblox-moments-tab-missing-for-some-age-verified-16-users-in-the-united-states/5058959)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: i’m filing this bug report on behalf of @JxstKilo following a discussion in Platform Usage Support , as they’re currently unable to file a bug report themselves. the user is unable to access the Roblox Moments tab despite seemingly meeting 
+- **[Tax Form not going through, its been over a month](https://devforum.roblox.com/t/tax-form-not-going-through-its-been-over-a-month/5059158)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: For over a month I have been trying to sort out my tax info on Roblox and it’s just been “under review” for what feels like an indefinite amount of time, I can’t even withdraw with the backup withholding rate Page URL: https://create.roblox
+- **[\[FOR HIRE\] Bap \| Roblox Developer: Builder & Scripter](https://devforum.roblox.com/t/for-hire-bap-roblox-developer-builder-scripter/5059218)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: Hello, I’m Bap, a Roblox developer specializing in building and scripting, with over 9-10 years of experience in game development. I’m currently looking for long-term employment opportunities with established teams or developers. I’m intere
 
 ---
 

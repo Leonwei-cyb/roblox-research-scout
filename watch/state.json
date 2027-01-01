@@ -41,7 +41,7 @@
       "url": "https://github.com/RSSHub/RSSHub"
     },
     "Roblox/creator-docs": {
-      "head": "589c6d4227f1c89145ba8735f279362ae51233cc",
+      "head": "5ed90bf4acbcb49909df8471e15f7bb12870fe37",
       "head_subject": "update Open Source Docs from Roblox internal teams",
       "name": "Roblox/creator-docs",
       "release_tag": "",
@@ -105,11 +105,11 @@
       "url": "https://github.com/fagemx/gstack-game"
     },
     "huginn/huginn": {
-      "head": "a03e95b6074714a13a4af6ed3859d0ccb00b0096",
-      "head_subject": "Merge pull request #3903 from farisbasha/fix-dedup-lookback-lowered",
+      "head": "ab96e590b89b7d2bbfd9b26bc6534cc0e32a9671",
+      "head_subject": "Complete the v2027.01.01 changelog",
       "name": "huginn/huginn",
-      "release_tag": "v2026.12.26",
-      "release_url": "https://github.com/huginn/huginn/releases/tag/v2026.12.26",
+      "release_tag": "v2027.01.01",
+      "release_url": "https://github.com/huginn/huginn/releases/tag/v2027.01.01",
       "url": "https://github.com/huginn/huginn"
     },
     "obra/superpowers": {
@@ -129,8 +129,8 @@
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "f612236ef1493d313f1b44c3107ce43fbf87407e",
-      "head_subject": "agent: keep finished tool results when a run stops early (#21166)",
+      "head": "be38911b99a0b56b94728463d3b5e36dc92f11e8",
+      "head_subject": "app: fix upgrades with Move to Applications on macOS (#21183)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
@@ -322,6 +322,7 @@
     "jxzzlfh/awesome-stars",
     "jyyang621/DailyArXiv",
     "kaixinbaba/awesome-rea",
+    "kantiai/kanti-sdk",
     "killop/anything_about_game",
     "komako-workshop/awesome-tested-design-skills",
     "korchasa/awesome-mcp",
