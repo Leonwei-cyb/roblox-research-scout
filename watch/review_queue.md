@@ -14,8 +14,9 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## 3D / models / environments
 
-- **[Starxy \| Building & 3D Modeling Portfolio](https://devforum.roblox.com/t/starxy-building-3d-modeling-portfolio/5039759)** — Public text/page, video not confirmed
+- **[ABSOLUTE Beginner Basics.. Blender For Noobs 2027](https://www.youtube.com/watch?v=UXfGdvWmFJk)** — Original media link, not watched
+- **[Built-in 3D Modeling Editor](https://devforum.roblox.com/t/built-in-3d-modeling-editor/5054158)** — Public text/page, video not confirmed
 
 ## Claude / automation / testing
 
-- **[\[FREE PLUGIN\] Coaster Tool Pack – The All-in-One Roller Coaster Building Plugin for Roblox Studio](https://devforum.roblox.com/t/free-plugin-coaster-tool-pack-%E2%80%93-the-all-in-one-roller-coaster-building-plugin-for-roblox-studio/5055369)** — Public text/page, video not confirmed
+- **[ClipClip: thumbnails, TikToks and Roblox ads for your game, with an MCP for Claude](https://devforum.roblox.com/t/clipclip-thumbnails-tiktoks-and-roblox-ads-for-your-game-with-an-mcp-for-claude/5059781)** — Public text/page, video not confirmed

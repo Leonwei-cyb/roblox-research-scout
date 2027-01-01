@@ -54,7 +54,8 @@ Account provenance: [https://socialblade.com/youtube/channel/UCl-BrQMfynC7mpPDsg
 **Account links** (public profile URLs, not guaranteed feed access):
 - [youtube](https://www.youtube.com/channel/UCl-BrQMfynC7mpPDsg6MqlQ) — channel ID in public channel stats; direct posts: YouTube RSS
 
-**Collected media leads:** 2 matched metadata records.
+**Collected media leads:** 3 matched metadata records.
+- [ABSOLUTE Beginner Basics.. Blender For Noobs 2027](https://www.youtube.com/watch?v=UXfGdvWmFJk) — verified channel upload · 2027-01-01
 - [I Made Your WEIRDEST Roblox Game Idea...](https://www.youtube.com/watch?v=MdeJMcqCl94) — verified channel upload · 2026-12-31
 - [DESTROY an AI Game Trailer (Play Here!)](https://www.youtube.com/watch?v=jC3Rwon3Lqo) — verified channel upload · 2026-12-25
 
