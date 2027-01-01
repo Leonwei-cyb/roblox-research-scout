@@ -6,12 +6,12 @@ Active game: **UNKNOWN**. No game-specific tests are proposed.
 Every captured public lead was triaged and deduplicated; this is NOT every post
 on X, Instagram, TikTok or the wider internet. Inaccessible sources stay UNKNOWN.
 
-Records processed: 600; unique posts: 600; fully reviewed: 0.
+Records processed: 600; unique posts: 599; fully reviewed: 0.
 
 ## Saved source coverage
 
 - devforum: 537
-- index-only: 57
+- index-only: 56
 - youtube: 6
 
 ## First-Session And Mobile
@@ -60,14 +60,14 @@ Records processed: 600; unique posts: 600; fully reviewed: 0.
 
 ## Tools And Performance
 
-- [Kanır RBX Face Animator — 2D Face Animation Tool for Blender & Roblox Studio (R6 & R15)](https://devforum.roblox.com/t/kan%C4%B1r-rbx-face-animator-%E2%80%94-2d-face-animation-tool-for-blender-roblox-studio-r6-r15/5039580) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Server no longer receiving the same AnimationTrack in AnimationPlayed event when playing the same AnimationTrack on the client](https://devforum.roblox.com/t/server-no-longer-receiving-the-same-animationtrack-in-animationplayed-event-when-playing-the-same-animationtrack-on-the-client/5041477) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Motion | An All-in-One Animation Plugin](https://devforum.roblox.com/t/motion-an-all-in-one-animation-plugin/5041580) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Evidence required to turn a candidate into learning
 
 1. Open original source with creator/date; for gameplay video, record actually viewed timestamps.
 2. Note specific observed UI, mechanics, animation and audio; flag each missing or inferred element.
-3. Explain WHY it matters and propose one Server no longer receiving the same AnimationTrack in AnimationPlayed event when playing the same AnimationTrack on the client test with measurable pass/fail.
+3. Explain WHY it matters and propose one Motion | An All-in-One Animation Plugin test with measurable pass/fail.
 4. Track ADOPT / TEST / REJECT only after source review and in-game evidence.
 5. Respect licenses and platform access; do not automate signed-in Chrome, download unpermitted media or bypass restrictions.
 

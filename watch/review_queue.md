@@ -6,7 +6,7 @@ Only inspect one lead when it unlocks a concrete fix in an existing game; this l
 
 ## Game loops / progression
 
-- **[Iron Corner: MMA gym tycoon, looking for honest feedback](https://devforum.roblox.com/t/iron-corner-mma-gym-tycoon-looking-for-honest-feedback/5055888)** — Public text/page, video not confirmed
+- **[Wonderworks: a cozy invention tycoon, looking for feedback](https://devforum.roblox.com/t/wonderworks-a-cozy-invention-tycoon-looking-for-feedback/5058550)** — Public text/page, video not confirmed
 
 ## UI / menus / effects
 

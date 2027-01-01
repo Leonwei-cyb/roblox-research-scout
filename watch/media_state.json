@@ -1,15 +1,5 @@
 {
   "seen": [
-    "b5cc9d2612e937fc346935dd",
-    "01148c0f2ce2e8213802ba45",
-    "31b8012480dbe892d7ed2e8d",
-    "b77312b758b9937756fa242b",
-    "6628073b6bfcb271f54f30f3",
-    "6a5fbf709c56f203810fe74f",
-    "8eaca9e3158b47afb56c5d1f",
-    "0ef94f6c1c9bf30ea0766e05",
-    "75341a87615cc7216273bbf5",
-    "0c2baf24bb842fc3d0b7db67",
     "9dfc72350945188fb5c285dd",
     "698620667fac719d0c725c16",
     "7d5ab1c480afe4f8834503fe",
@@ -3999,9 +3989,67 @@
     "9257bea732629a728615f205",
     "ea41bee16b004ad71df9906b",
     "6f642efa0209a50ef46b7402",
-    "40f4752f6bcf1c096c20fc4c"
+    "40f4752f6bcf1c096c20fc4c",
+    "d40134d284f58481271105bd",
+    "bb0fb776f6082263e56fc13f",
+    "f10fb5765de1f9a6d36bfa2e",
+    "7cc75de711fcf20e898fc0d5",
+    "8ef9dec419ae0439e59408d5",
+    "2b60a704c35c540476c82c55",
+    "dd4f063e47b21275711d3a60",
+    "13ed7b7d01f9478d9cc9e7db",
+    "e8579e7d795e4dd1eb21d7b5",
+    "bcb86435172cdd9d355f7ef5"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "How should I make a weapon system?",
+      "url": "https://devforum.roblox.com/t/how-should-i-make-a-weapon-system/5058700",
+      "published": "2027-01-01",
+      "excerpt": "I’m thinking about developing a weapon framework again after taking a break from scripting. Would FastCast still be a good option for handling bullet drop, projectile velocity, travel time, and distance, or are there better alternatives nowadays? Delete if not allowed. 1 post - 1 participant Read fu",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/how-should-i-make-a-weapon-system/5058700.rss",
+      "id": "f10fb5765de1f9a6d36bfa2e"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Group Payout Menu gets rate limited on VPN",
+      "url": "https://devforum.roblox.com/t/group-payout-menu-gets-rate-limited-on-vpn/5058738",
+      "published": "2027-01-01",
+      "excerpt": "On the group payout page, when you are typing the username it searches each incomplete untyped version of the username. If you want to type “username123” for example, it will search for u, us, use, etc on the autocomplete section. If you are on a VPN, this makes it so you get rate limited before you",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/group-payout-menu-gets-rate-limited-on-vpn/5058738.rss",
+      "id": "d40134d284f58481271105bd"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Backrooms game comeback",
+      "url": "https://devforum.roblox.com/t/backrooms-game-comeback/5058716",
+      "published": "2027-01-01",
+      "excerpt": "Heya, i’ve been making a project for a while now, i’ve upgraded a lot since then and i’d like to receive feedbacks on my builds. I made the lighting and stuff and ima put the reference image with the build in studio and lemme know what u think. THE END Reference: Studio recreation: Liminal House Ref",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/backrooms-game-comeback/5058716.rss",
+      "id": "bb0fb776f6082263e56fc13f"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Appeals denied in under a minute, then support sends me to a closed appeal page",
+      "url": "https://devforum.roblox.com/t/appeals-denied-in-under-a-minute-then-support-sends-me-to-a-closed-appeal-page/5058607",
+      "published": "2027-01-01",
+      "excerpt": "I’ve been publishing UGC for about 3 years. On December 24 a drawing of my own avatar was removed for “Sexual Content” (image ID 106094520907009). The character is standing alone and fully clothed. I really don’t think anyone has looked at it: Both of my appeals were denied within the same minute I ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/appeals-denied-in-under-a-minute-then-support-sends-me-to-a-closed-appeal-page/5058607.rss",
+      "id": "7cc75de711fcf20e898fc0d5"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4030,6 +4078,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "PublishService AssetUpload failing! HTTP Status code 429",
+      "url": "https://devforum.roblox.com/t/publishservice-assetupload-failing-http-status-code-429/5058483",
+      "published": "2026-12-31",
+      "excerpt": "This error code has been happening consistently for more than 4 hours. I am unable to publish my game without the textures failing to appear. This seemed to be an outage on Christmas day but I did not hear about anything today. 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/publishservice-assetupload-failing-http-status-code-429/5058483.rss",
+      "id": "e8579e7d795e4dd1eb21d7b5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "UGC Kit: free Blender add-on that checks, bakes and exports Roblox accessories",
       "url": "https://devforum.roblox.com/t/ugc-kit-free-blender-add-on-that-checks-bakes-and-exports-roblox-accessories/5058318",
       "published": "2026-12-31",
@@ -4037,6 +4097,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/ugc-kit-free-blender-add-on-that-checks-bakes-and-exports-roblox-accessories/5058318.rss",
       "id": "e273e47a0f4746bede4d11d8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Sudden drop in home recommendations + possible dislike botting?",
+      "url": "https://devforum.roblox.com/t/sudden-drop-in-home-recommendations-possible-dislike-botting/5058507",
+      "published": "2026-12-31",
+      "excerpt": "im not someone who freaks out over dislikes or a game underperforming. but there are a couple things happening with this game that i genuinely cant explain. most of our metrics have been improving, yet a few days ago our home recommendations seemingly got cut off and never recovered. we lost 94% of ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/sudden-drop-in-home-recommendations-possible-dislike-botting/5058507.rss",
+      "id": "dd4f063e47b21275711d3a60"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4061,6 +4133,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/feedback-on-my-new-animation-pack/5057675.rss",
       "id": "c4a1b032219da0f8e429c8e8"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Reduced Exposure keeps returning after Support lifts it, even without any changes (Universe ID: 10793565260)",
+      "url": "https://devforum.roblox.com/t/reduced-exposure-keeps-returning-after-support-lifts-it-even-without-any-changes-universe-id-10793565260/5058423",
+      "published": "2026-12-31",
+      "excerpt": "My experience “[NEW] Farm for Rare Crops” gets the “reduced exposure across Home, Search, and Charts” banner every time I change its thumbnails, even after Support reviewed it and lifted the restriction. Timeline: Dec 27, 2026: banner appears after I add the first icon and thumbnails. Support lifts ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/reduced-exposure-keeps-returning-after-support-lifts-it-even-without-any-changes-universe-id-10793565260/5058423.rss",
+      "id": "bcb86435172cdd9d355f7ef5"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4183,16 +4267,16 @@
       "id": "8ff0cce8f7df8d4d79f7e542"
     },
     {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "OMG! I GOT IT #stealanegg #roblox #game #gaming #funny robloxgames memes - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zV1F4Sm1FWjBCSkZmdGtHTGFIck41MkNiRlVwQ0VJREN1LW5SQ0hOencyRnU1enJxMGFaWmt2bnl3ZFdMcWI0bzZvV2JjSmNJZG1OOHVR?oc=5",
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Banned for the same icon that was accepted and wasnt changed at all?",
+      "url": "https://devforum.roblox.com/t/banned-for-the-same-icon-that-was-accepted-and-wasnt-changed-at-all/5058571",
       "published": "2026-12-31",
-      "excerpt": "OMG! I GOT IT #stealanegg #roblox #game #gaming #funny robloxgames memes Instagram",
+      "excerpt": "like I dont even know what to say, why is this happening? I got banned again for the same image that was accepted and appealed??? Expected behavior I expect to never have a issue with any assets that already been appealed and accepted before, the same exact icon I never touched or changed got me ban",
       "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "8d9b15380da93e8ff3af69fa"
+      "publisher": "https://devforum.roblox.com/t/banned-for-the-same-icon-that-was-accepted-and-wasnt-changed-at-all/5058571.rss",
+      "id": "8ef9dec419ae0439e59408d5"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4436,6 +4520,18 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Wonderworks: a cozy invention tycoon, looking for feedback",
+      "url": "https://devforum.roblox.com/t/wonderworks-a-cozy-invention-tycoon-looking-for-feedback/5058550",
+      "published": "2026-12-31",
+      "excerpt": "Hi everyone! I just released Wonderworks , a cozy tycoon where you build an invention workshop and mix creations to discover new ones. Play: Wonderworks | Play on Roblox (Currently 16+ while it goes through Roblox’s evaluation.) I’d love to know: Did you understand what to do in the first few minute",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/wonderworks-a-cozy-invention-tycoon-looking-for-feedback/5058550.rss",
+      "id": "2b60a704c35c540476c82c55"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "[Volunteer] Playtesters wanted for Survive or Destroy (PC, mobile, console & VR)",
       "url": "https://devforum.roblox.com/t/volunteer-playtesters-wanted-for-survive-or-destroy-pc-mobile-console-vr/5057909",
       "published": "2026-12-31",
@@ -4455,6 +4551,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/exploiters-can-lag-live-servers-by-flooding-core-remoteevents-serversocialscript605/5057726.rss",
       "id": "1cbb242a2418d1123a536a5c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Error returned: CSG Code -6",
+      "url": "https://devforum.roblox.com/t/error-returned-csg-code-6/5058492",
+      "published": "2026-12-31",
+      "excerpt": "I have no idea what this error means and I have found no luck searching for it. This model was made by the Roblox AI model and I wasn’t satisfied with the end result so I made my own changes. After realizing I botched it, I tried to seperate the model but it will not seperate, throwing me this code.",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/error-returned-csg-code-6/5058492.rss",
+      "id": "13ed7b7d01f9478d9cc9e7db"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4719,6 +4827,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/hiring-roblox-rumble-programmer-scripter/5056919.rss",
       "id": "9e149829878b9cc3c6df9132"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "OMG! I GOT IT #stealanegg #roblox #game #gaming #funny robloxgames memes - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zV1F4Sm1FWjBCSkZmdGtHTGFIck41MkNiRlVwQ0VJREN1LW5SQ0hOencyRnU1enJxMGFaWmt2bnl3ZFdMcWI0bzZvV2JjSmNJZG1OOHVR?oc=5",
+      "published": "2026-12-30",
+      "excerpt": "OMG! I GOT IT #stealanegg #roblox #game #gaming #funny robloxgames memes Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "8d9b15380da93e8ff3af69fa"
     },
     {
       "source": "brock-ig-reels",
@@ -11075,126 +11195,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/experience-stuck-in-final-review-for-2-weeks/5039512.rss",
       "id": "d860497d702c5e89f4d2fce2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Starxy | Building & 3D Modeling Portfolio",
-      "url": "https://devforum.roblox.com/t/starxy-building-3d-modeling-portfolio/5039757",
-      "published": "2026-12-19",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/starxy-building-3d-modeling-portfolio/5039757.rss",
-      "id": "ccac060bc561663907b86dc7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Feedback Wanted On My Obby - Clone Obby",
-      "url": "https://devforum.roblox.com/t/feedback-wanted-on-my-obby-clone-obby/5039953",
-      "published": "2026-12-19",
-      "excerpt": "Hello, I’m in the final stages before releasing my game and purchasing ads and would like your honest opinion before publishing. Game link: Clone Obby | Play on Roblox It works on both pc and mobile (yet to test it on ipad so if anyone could please tell me how the UI scales). The premise of the game",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-wanted-on-my-obby-clone-obby/5039953.rss",
-      "id": "ca9597493854547bc26429ac"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "New Developer - Looking for Starting Advice",
-      "url": "https://devforum.roblox.com/t/new-developer-looking-for-starting-advice/5038842",
-      "published": "2026-12-19",
-      "excerpt": "Hey Devforum! I’m Loco, and I’ve been trying to get access to the forum for about a week at this point to ask a few questions about scripting from you guys which I assume are pretty advanced and knowledged in LuaU. What advice would you give to a new developer like me in regard to starting to code? ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/new-developer-looking-for-starting-advice/5038842.rss",
-      "id": "c7752864f52557be0c07f9c6"
-    },
-    {
-      "source": "brock-ig-reels",
-      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
-      "category": "Roblox creator / Steal An Egg",
-      "title": "The Tundra Biome is leaving Steal an Egg 💔 - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04QTdRcGRuaVFRcGQxTGE1WjhLMTR3QXZVWTlxNy04YUc4SDB6Qi00S1htVGF2V2RMdFRXRUF1TXMyT1JnZ09zVkpiOFJ1Rzc4VVBFZDdB?oc=5",
-      "published": "2026-12-19",
-      "excerpt": "The Tundra Biome is leaving Steal an Egg 💔 Instagram",
-      "creator": "",
-      "publisher": "https://www.instagram.com",
-      "id": "c7704cdac66cac741547309c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "I need to know, how's my game?",
-      "url": "https://devforum.roblox.com/t/i-need-to-know-hows-my-game/5038702",
-      "published": "2026-12-19",
-      "excerpt": "Howdy! I’m Nautilus, the developer of Tower Defense Initiative! My game’s just released today, and I’d love to know how I could improve! Roblox Tower Defense Initiative The TDI Experience!!!!!!!!! 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/i-need-to-know-hows-my-game/5038702.rss",
-      "id": "c531ae34f46feafebbd3484c"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Kanır RBX Face Animator — 2D Face Animation Tool for Blender & Roblox Studio (R6 & R15)",
-      "url": "https://devforum.roblox.com/t/kan%C4%B1r-rbx-face-animator-%E2%80%94-2d-face-animation-tool-for-blender-roblox-studio-r6-r15/5039580",
-      "published": "2026-12-19",
-      "excerpt": "Kanır RBX Face Animator & Importer Blender Add-on v3.18.4 (Blender 4.2+ & 5.x) • Roblox Studio Plugin v5.16 • Runtime RBXFacePlayer v4.13 Roblox Creator Store (1-Click Plugin) | GitHub Releases ( v3.18.4 ) | Visual Button Guide (9 Slides / PDF) | Source Code BETA NOTICE — PLEASE READ FIRST This proj",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/kan%C4%B1r-rbx-face-animator-%E2%80%94-2d-face-animation-tool-for-blender-roblox-studio-r6-r15/5039580.rss",
-      "id": "c492d627fb328a67d839b646"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "My Roblox Account Was Terminated After I Reported an Experience Through the EU Digital Services Act Reporting System",
-      "url": "https://devforum.roblox.com/t/my-roblox-account-was-terminated-after-i-reported-an-experience-through-the-eu-digital-services-act-reporting-system/5039641",
-      "published": "2026-12-19",
-      "excerpt": "Hello everyone, I’m looking for help understanding and resolving a rather unusual moderation situation involving my Roblox account. What do I want to achieve? I want my account termination to be reviewed and, if possible, reversed. I also want to understand why my account was terminated for an exper",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/my-roblox-account-was-terminated-after-i-reported-an-experience-through-the-eu-digital-services-act-reporting-system/5039641.rss",
-      "id": "c37131125554ba5d925c8fd7"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "CFrame.angles makes rotation weird",
-      "url": "https://devforum.roblox.com/t/cframeangles-makes-rotation-weird/5039155",
-      "published": "2026-12-19",
-      "excerpt": "Hey everyone, I am making a fake billboard using parts (don’t ask why its a long story), and it works great but its not rotating on its pivot point, I tried using PivotTo, but when using cframe.angles its really weird here: here’s my code: local Collectionservice = game:GetService(‘CollectionService",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/cframeangles-makes-rotation-weird/5039155.rss",
-      "id": "c1a96e4dd3af3cd8f34e97d4"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Some sword and bow",
-      "url": "https://devforum.roblox.com/t/some-sword-and-bow/5039543",
-      "published": "2026-12-19",
-      "excerpt": "ordinary weapons (bottom) and their rare variant (top) 2 posts - 2 participants Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/some-sword-and-bow/5039543.rss",
-      "id": "bd84f536ab03b16c7ebb2daa"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "My attempt to uhh emulate ROBLOX Plugin in ROBLOX",
-      "url": "https://devforum.roblox.com/t/my-attempt-to-uhh-emulate-roblox-plugin-in-roblox/5039907",
-      "published": "2026-12-19",
-      "excerpt": "hi robloxians, i just finished prototype #1 my new project. it allow to emulate ROBLOX Plugin enviroment, thanks to @Humanagon (again) with his RBXLuaJailer tool, also with vLuau working stuff: plugin plugin:CreateToolbar() toolbar:CreateButton (buttonId: string, tooltip: string, icon: string, text:",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/my-attempt-to-uhh-emulate-roblox-plugin-in-roblox/5039907.rss",
-      "id": "bbed179ef9783c098a0c9635"
     }
   ]
 }

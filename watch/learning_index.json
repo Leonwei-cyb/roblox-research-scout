@@ -1,6 +1,6 @@
 {
   "records_read": 600,
-  "unique_posts": 600,
+  "unique_posts": 599,
   "reviewed_posts": 0,
   "posts": [
     {
@@ -185,34 +185,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5039580:1",
-      "url": "https://devforum.roblox.com/t/kan%C4%B1r-rbx-face-animator-%E2%80%94-2d-face-animation-tool-for-blender-roblox-studio-r6-r15/5039580",
-      "title": "Kanır RBX Face Animator — 2D Face Animation Tool for Blender & Roblox Studio (R6 & R15)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-19",
-      "kind": "devforum",
-      "signals": [
-        "animation and audio",
-        "tools and performance"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5039757:1",
-      "url": "https://devforum.roblox.com/t/starxy-building-3d-modeling-portfolio/5039757",
-      "title": "Starxy | Building & 3D Modeling Portfolio",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-19",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "world and visual design"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5039759:1",
       "url": "https://devforum.roblox.com/t/starxy-building-3d-modeling-portfolio/5039759",
       "title": "Starxy | Building & 3D Modeling Portfolio",
@@ -222,22 +194,6 @@
       "signals": [
         "building and purchases",
         "world and visual design"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5039953:1",
-      "url": "https://devforum.roblox.com/t/feedback-wanted-on-my-obby-clone-obby/5039953",
-      "title": "Feedback Wanted On My Obby - Clone Obby",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-19",
-      "kind": "devforum",
-      "signals": [
-        "first-session and mobile",
-        "building and purchases",
-        "UI and menus",
-        "player feedback and marketing"
       ],
       "score": 8,
       "evidence": "UNVIEWED_METADATA"
@@ -700,6 +656,20 @@
       "signals": [
         "world and visual design",
         "tools and performance"
+      ],
+      "score": 8,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5058550:1",
+      "url": "https://devforum.roblox.com/t/wonderworks-a-cozy-invention-tycoon-looking-for-feedback/5058550",
+      "title": "Wonderworks: a cozy invention tycoon, looking for feedback",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-31",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "player feedback and marketing"
       ],
       "score": 8,
       "evidence": "UNVIEWED_METADATA"
@@ -1655,19 +1625,6 @@
       "key": "devforum:5039850:1",
       "url": "https://devforum.roblox.com/t/roblox-studio-publish-failed-50k-ccu-game-cant-update/5039850",
       "title": "Roblox Studio - Publish Failed (50K CCU game can't update)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-19",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5039907:1",
-      "url": "https://devforum.roblox.com/t/my-attempt-to-uhh-emulate-roblox-plugin-in-roblox/5039907",
-      "title": "My attempt to uhh emulate ROBLOX Plugin in ROBLOX",
       "source": "roblox-devforum-latest",
       "published": "2026-12-19",
       "kind": "devforum",
@@ -3518,6 +3475,34 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5058716:1",
+      "url": "https://devforum.roblox.com/t/backrooms-game-comeback/5058716",
+      "title": "Backrooms game comeback",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [
+        "building and purchases",
+        "world and visual design",
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5058738:1",
+      "url": "https://devforum.roblox.com/t/group-payout-menu-gets-rate-limited-on-vpn/5058738",
+      "title": "Group Payout Menu gets rate limited on VPN",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [
+        "UI and menus"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5038928:1",
       "url": "https://devforum.roblox.com/t/best-way-to-tackle-dynamic-dialogue-box/5038928",
       "title": "Best way to tackle dynamic dialogue box?",
@@ -3990,19 +3975,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5038842:1",
-      "url": "https://devforum.roblox.com/t/new-developer-looking-for-starting-advice/5038842",
-      "title": "New Developer - Looking for Starting Advice",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-19",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5039389:1",
       "url": "https://devforum.roblox.com/t/huge-lag-spikes-during-playtesting-even-on-baseplate/5039389",
       "title": "Huge lag spikes during playtesting even on baseplate",
@@ -4011,19 +3983,6 @@
       "kind": "devforum",
       "signals": [
         "tools and performance"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5039543:1",
-      "url": "https://devforum.roblox.com/t/some-sword-and-bow/5039543",
-      "title": "Some sword and bow",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-19",
-      "kind": "devforum",
-      "signals": [
-        "genres and successful loops"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -5095,14 +5054,29 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5038702:1",
-      "url": "https://devforum.roblox.com/t/i-need-to-know-hows-my-game/5038702",
-      "title": "I need to know, how's my game?",
+      "key": "devforum:5058492:1",
+      "url": "https://devforum.roblox.com/t/error-returned-csg-code-6/5058492",
+      "title": "Error returned: CSG Code -6",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-19",
+      "published": "2026-12-31",
       "kind": "devforum",
-      "signals": [],
-      "score": 2,
+      "signals": [
+        "world and visual design"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5058700:1",
+      "url": "https://devforum.roblox.com/t/how-should-i-make-a-weapon-system/5058700",
+      "title": "How should I make a weapon system?",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 3,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -5139,31 +5113,9 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5039155:1",
-      "url": "https://devforum.roblox.com/t/cframeangles-makes-rotation-weird/5039155",
-      "title": "CFrame.angles makes rotation weird",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-19",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5039368:1",
       "url": "https://devforum.roblox.com/t/child-safety-terminations-continue-%E2%80%94-when-will-we-receive-an-official-update/5039368",
       "title": "Child Safety Terminations Continue — When Will We Receive an Official Update?",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-19",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5039641:1",
-      "url": "https://devforum.roblox.com/t/my-roblox-account-was-terminated-after-i-reported-an-experience-through-the-eu-digital-services-act-reporting-system/5039641",
-      "title": "My Roblox Account Was Terminated After I Reported an Experience Through the EU Digital Services Act Reporting System",
       "source": "roblox-devforum-latest",
       "published": "2026-12-19",
       "kind": "devforum",
@@ -6910,6 +6862,50 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5058483:1",
+      "url": "https://devforum.roblox.com/t/publishservice-assetupload-failing-http-status-code-429/5058483",
+      "title": "PublishService AssetUpload failing! HTTP Status code 429",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-31",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5058507:1",
+      "url": "https://devforum.roblox.com/t/sudden-drop-in-home-recommendations-possible-dislike-botting/5058507",
+      "title": "Sudden drop in home recommendations + possible dislike botting?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-31",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5058571:1",
+      "url": "https://devforum.roblox.com/t/banned-for-the-same-icon-that-was-accepted-and-wasnt-changed-at-all/5058571",
+      "title": "Banned for the same icon that was accepted and wasnt changed at all?",
+      "source": "roblox-devforum-latest",
+      "published": "2026-12-31",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5058607:1",
+      "url": "https://devforum.roblox.com/t/appeals-denied-in-under-a-minute-then-support-sends-me-to-a-closed-appeal-page/5058607",
+      "title": "Appeals denied in under a minute, then support sends me to a closed appeal page",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE5PR0F6SUw4eHFzcGV3Uy1JRVVSN1BqVENpbjgyVUFWc1JhaHV6VHcyakFwNFU1Rnhfdi0w",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5PR0F6SUw4eHFzcGV3Uy1JRVVSN1BqVENpbjgyVUFWc1JhaHV6VHcyakFwNFU1Rnhfdi0w?oc=5",
       "title": "Samzy! (@samzy9wbg) - X",
@@ -6983,20 +6979,6 @@
       "published": "2026-12-26",
       "kind": "index-only",
       "signals": [],
-      "score": 0,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE04QTdRcGRuaVFRcGQxTGE1WjhLMTR3QXZVWTlxNy04YUc4SDB6Qi00S1htVGF2V2RMdFRXRUF1TXMyT1JnZ09zVkpiOFJ1Rzc4VVBFZDdB",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04QTdRcGRuaVFRcGQxTGE1WjhLMTR3QXZVWTlxNy04YUc4SDB6Qi00S1htVGF2V2RMdFRXRUF1TXMyT1JnZ09zVkpiOFJ1Rzc4VVBFZDdB?oc=5",
-      "title": "The Tundra Biome is leaving Steal an Egg 💔 - Instagram",
-      "source": "brock-ig-reels",
-      "published": "2026-12-19",
-      "kind": "index-only",
-      "signals": [
-        "first-session and mobile",
-        "genres and successful loops"
-      ],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
@@ -7345,7 +7327,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zV1F4Sm1FWjBCSkZmdGtHTGFIck41MkNiRlVwQ0VJREN1LW5SQ0hOencyRnU1enJxMGFaWmt2bnl3ZFdMcWI0bzZvV2JjSmNJZG1OOHVR?oc=5",
       "title": "OMG! I GOT IT #stealanegg #roblox #game #gaming #funny robloxgames memes - Instagram",
       "source": "brock-ig-reels",
-      "published": "2026-12-31",
+      "published": "2026-12-30",
       "kind": "index-only",
       "signals": [],
       "score": 0,
