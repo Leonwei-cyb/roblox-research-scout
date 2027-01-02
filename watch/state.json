@@ -17,8 +17,8 @@
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     "FreshRSS/FreshRSS": {
-      "head": "08ae388faec882f5b33d803ff8801c0854379b24",
-      "head_subject": "Bump markdownlint-cli2 (#10093)",
+      "head": "94bd737979d18a4da1a6129ad4afd44ac2104ed8",
+      "head_subject": "Skip hidden feeds when jumping to the next unread feed (#10052)",
       "name": "FreshRSS/FreshRSS",
       "release_tag": "1.31.1",
       "release_url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1",
@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "7fcd2e10cd586aede1a7ac1920927d3bb52e178c",
+      "head": "85cf2d5c2128fa88f1887ff127b8abe533ac6860",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
@@ -89,8 +89,8 @@
       "url": "https://github.com/buriedsignals/scoutpost-os"
     },
     "dgtlmoon/changedetection.io": {
-      "head": "5d405fbb6175d2f514746047d817b951ba95d105",
-      "head_subject": "Import - Sitemap by robots.txt, \"Only URLs containing\" - The whole sitemap was imported and you had to know its URL, it can now be limited to some pages and found from the robots.t",
+      "head": "1100968e9abaffc98df47efcf6005b6b87d5717c",
+      "head_subject": "Translations - Rebuilt for 2027 - The year in the header of messages.pot was out of date and failed the translation check of every PR, it is now 2027",
       "name": "dgtlmoon/changedetection.io",
       "release_tag": "0.71.5",
       "release_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "3e082f7f8738c05f3fd762a9563e3167d5c2909d",
-      "head_subject": "refactor: one table entry per step kind (ACTION_KINDS) (#313)",
+      "head": "45bf8dbca8273d1d761f2f7ff1bbdb4bb09aeabe",
+      "head_subject": "refactor: one web Settings page for connection kinds (RESOURCE_KINDS) (#315)",
       "name": "obris-dev/openmagpie",
       "release_tag": "cli-v0.20.1",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/cli-v0.20.1",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "be38911b99a0b56b94728463d3b5e36dc92f11e8",
-      "head_subject": "app: fix upgrades with Move to Applications on macOS (#21183)",
+      "head": "f83228c8e5b774502cbdbcaa78d930473e7d3441",
+      "head_subject": "server: preserve chat logprobs across split thinking tags (#21209)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",

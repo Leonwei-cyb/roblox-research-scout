@@ -5,48 +5,42 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Roblox Build / 3D Examples
+## Animations And Vfx
 
-- **[ABSOLUTE Beginner Basics.. Blender For Noobs 2027](https://www.youtube.com/watch?v=UXfGdvWmFJk)** · YouTube direct channel: RoBuilder Roblox game-building and Studio models (SocialBlade · 2027-01-01
+- **[This New Obsidian Vault Is Breaking Roblox Development - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hWXkwelBXMGVURHdZUk5ucnc5V3o2aWxqZHBzbm92SG1CWmc0b1BSanU5enFHYmJsdkZjOU5iYVlFcEJ0RUVFdVFRRkZFcXVfZ1VoQUx3?oc=5)** · Google News indexed: Roblox devlog animation VFX model UI showcase site:youtube.com 2 · 2027-01-01
+  - Feed excerpt: This New Obsidian Vault Is Breaking Roblox Development YouTube
 
-## Roblox Creator / Ai Development
+## Roblox Creator / Steal An Egg
 
-- **[How to Make a Roblox Game with AI - Step by Step Guide✅ - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE10TTJibjAzUElrbkE3MGU1RGFqQ0lvMGY0aXVtekhkbEQybXRZamhsQm9WVE44Z2djMFZiQWN0ZXVPc3VzemV3MGxWVTZNdjdDSE9jUTZ3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-12
-  - Feed excerpt: How to Make a Roblox Game with AI - Step by Step Guide✅ YouTube
-- **[The Right Way to Make Roblox Games With AI - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mV19QdzYwdjkxcHl1T0MwdEtMQXFJRGxrdTVLWjJpSlprbkxvR2txSDBXYlZzbmJYWkdER3RiaDREUGQ2R1JVdzd0d2xCVkw5T29uY0NR?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-22
-  - Feed excerpt: The Right Way to Make Roblox Games With AI YouTube
-
-## Ui Showcases
-
-- **[Reverse_Polarity - X](https://news.google.com/rss/articles/CBMiPkFVX3lxTE44VXBTaTZPbWNYVldURURBeGVGQjB2bVZpX25uMEd0VGxNNnRUQ2swazRvODZ1d1lJd2NXZHFB?oc=5)** · Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d · 2027-01-01
-  - Feed excerpt: Reverse_Polarity X
+- **[I'm adding the Crystal Cavern Biome into Steal an Egg #Roblox #StealanEgg - TikTok](https://news.google.com/rss/articles/CBMibEFVX3lxTE5QNEtXSVZNMDBjdGZTU2lyaWhhUGdFTlJLODdlbV9UXzg3cFhqUXByaURpeC1yTXAxVVE4LS1PNW9pU1pMYS1MTWl0OFJUQUlSNi15QnhYVnBNcjlMTDhoNWtNSkIwNmllazg4dg?oc=5)** · Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d · 2027-01-01
+  - Feed excerpt: I'm adding the Crystal Cavern Biome into Steal an Egg #Roblox #StealanEgg TikTok
 
 ## Roblox Updates
 
-- **[Approved 4 times, hidden again: our game keeps losing discovery and Support won't say why](https://devforum.roblox.com/t/approved-4-times-hidden-again-our-game-keeps-losing-discovery-and-support-wont-say-why/5059761)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Our game Dig the Glacier! (Universe ID 10787599084) keeps getting “reduced exposure across Home, Search, and Charts”. December 26 to 31: Support approved our request 4 times. Each time the warning cleared, then came back, once with no updat
-- **[ClipClip: thumbnails, TikToks and Roblox ads for your game, with an MCP for Claude](https://devforum.roblox.com/t/clipclip-thumbnails-tiktoks-and-roblox-ads-for-your-game-with-an-mcp-for-claude/5059781)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Hi all! I’m making ClipClip , a website that helps Roblox games get more players. You record a few minutes of your game, and it makes your thumbnails, TikToks, Shorts and the video for your game’s page. It can run your Roblox ads too. These
-- **[How could I improve retention?](https://devforum.roblox.com/t/how-could-i-improve-retention/5059629)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Hey so I recently released my game and did some ads, and currently no one had stayed around for longer than one round. I would like to see if anyone has any feedback I could do to make it better before I cut my loses and move to the next pr
-- **[SINNER'S GRACE NIGHTMARE SCENE (roblox studio)](https://devforum.roblox.com/t/sinners-grace-nightmare-scene-roblox-studio/5059684)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: I worked on this for 12 hours straight (ai also helped me), wanna see your feedback! This is actual scene from game, recorded in studio not just render ROBLOX SINNER'S GRACE NIGHTMARE SCENE 5 posts - 2 participants Read full topic
-- **[Experience Still Removed After Successful Moderation Appeal – The Inky Reels](https://devforum.roblox.com/t/experience-still-removed-after-successful-moderation-appeal-%E2%80%93-the-inky-reels/5059660)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: I’m currently experiencing an issue with The Inky Reels (Place ID: 6910349443). The experience remains unavailable to the public despite the moderation issue seemingly being resolved. Given that multiple developers are experiencing similar 
-- **[Feedback on my co-op anomaly game, Notice or Restart](https://devforum.roblox.com/t/feedback-on-my-co-op-anomaly-game-notice-or-restart/5059852)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Hey everyone! I’ve been working on a co-op horror game called Notice or Restart and I’d love some honest feedback. You’re stuck in a corridor that keeps repeating, alone or with up to 2 friends. If everything looks normal, you press green. 
-- **[Handmade Blender renders vs AI-stylized thumbnails: which reads better?](https://devforum.roblox.com/t/handmade-blender-renders-vs-ai-stylized-thumbnails-which-reads-better/5059690)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Hey! I’ve been making some Blender renders for my round-based destruction game. I wanted to see whether a more cartoon-like style would make the thumbnail easier to read on Roblox, so I asked AI to make a variation of one of my renders. I’m
-- **[I need help desiging my movement-shooter](https://devforum.roblox.com/t/i-need-help-desiging-my-movement-shooter/5059673)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: I’m not sure how many of you would remember my shooter, JETSTRIKE (may the original rest in peace) , but after nearly 2 years from abandoning the project, me and my friend have decided to revisit it, starting over from scratch and making th
-- **[Still major problems with Reserved Server Region Allocation](https://devforum.roblox.com/t/still-major-problems-with-reserved-server-region-allocation/5059854)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Hello! Our game, Volleyball Legends , is heavily dependent on ping; this is something we manage actively in matchmaking, we do a lot of work to try and make sure players are matched with players in their own region in Ranked. However, whene
-- **[Surfaced: Use the 2006, Early 2009, 2009, 2013, 2017, and present day studs and surfaces](https://devforum.roblox.com/t/surfaced-use-the-2006-early-2009-2009-2013-2017-and-present-day-studs-and-surfaces/5059876)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Get Surfaced now! Hello everyone, and happy new year! For those who don’t know, back in April 2026 I made a plugin by the name of Restuds. I remade it since I wasn’t proud of it and didn’t think it was all that accurate. Which is why, Restu
-- **[The Hollow app theme background image is missing on the website](https://devforum.roblox.com/t/the-hollow-app-theme-background-image-is-missing-on-the-website/5059870)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: System Information: CPU: 13th Gen Intel(R) Core™ i3-13100 RAM: 16GB DDR4 GPU: Intel(R) UHD Graphics 730 (Integrated Graphics) Browser Information: Brave 1.101 on Windows 11 Issue: There’s this app theme called The Hollow that adds a backgro
-- **[Why @ is red? Why @ is red?](https://devforum.roblox.com/t/why-is-red-why-is-red/5059886)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: why @ is red (15 characters) 5 posts - 4 participants Read full topic
+- **[Studio running at 10 fps. Please help](https://devforum.roblox.com/t/studio-running-at-10-fps-please-help/5060194)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: When I open studio, it always runs at about 10 fps while editing or on the homepage, and anywhere else except playtesting, which runs at about 40 fps. I reset my settings twice, reinstalled my graphics driver, reseated my GPU, and closed ev
+- **[Experience stuck awaiting re-review after TextChatService compliance fixes (Dec 8 suspension)](https://devforum.roblox.com/t/experience-stuck-awaiting-re-review-after-textchatservice-compliance-fixes-dec-8-suspension/5060179)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: Experience: Below Decks 2 Place ID: 102871007982781 Roblox Group: Sunset Studios Games Support Ticket Number: 189876554 Date of Suspension: 8 December 2026 Support Ticket Submitted: 9 December 2026 Compliance Fixes Published: 10 December 20
+- **[Fastflag 'FIntMetalDrawableCountOverride' fixes input lag on Apple machines running Silicon](https://devforum.roblox.com/t/fastflag-fintmetaldrawablecountoverride-fixes-input-lag-on-apple-machines-running-silicon/5060151)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: I wasn’t too sure what category I should’ve put this on but, using the FastFlag FIntMetalDrawableCountOverride and using a value best for your machine (for me both on my iMac 2021 M1 and my Macbook Pro M1 was the value 2 ) The input lag has
+- **[Feedback Needed, Avatar The last Airbender Game](https://devforum.roblox.com/t/feedback-needed-avatar-the-last-airbender-game/5060244)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: Hey everyone! I’ve been developing a 1v1 / 2v2 Avatar -inspired arena fighter for about a month now and am looking for honest feedback to help improve and expand on it. The goal is to knock opponents off the platform using show ATLA inspire
+- **[I have 26 UGC accessories on sale and can't get past 3 sales a day. What am I doing wrong?](https://devforum.roblox.com/t/i-have-26-ugc-accessories-on-sale-and-cant-get-past-3-sales-a-day-what-am-i-doing-wrong/5060190)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: Hi everyone! I make UGC accessories under my group MR LABS, and I need honest feedback. I have 26 accessories on sale, but my best month was 83 sales, less than 3 a day. That’s about 3 sales per item per month, and in December 10 of my item
+- **[ID verification fails with InvalidDocument after Persona completes successfully](https://devforum.roblox.com/t/id-verification-fails-with-invaliddocument-after-persona-completes-successfully/5060140)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: This is about my other account. I’ve put the username in the staff-only section. Persona accepts my ID and selfie and says my age is verified. After I click OK, Roblox shows “Verification Failed. The document provided could not be verified.
+- **[Is it possible to get information regarding the "Party Chat" feature?](https://devforum.roblox.com/t/is-it-possible-to-get-information-regarding-the-party-chat-feature/5060191)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: Hello, I recently wanted to try getting the exact timestamps of a ton of old “Party Chat” (formerly “Friends Chat”) messages due to the fact that Roblox only displays the date that messages were sent without specifying the year. I’m assumin
+- **[New game, is it good?](https://devforum.roblox.com/t/new-game-is-it-good/5060248)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: Roblox Zombiekingpie10's House But It's 3 AM And Storming At June 8th, 2026, at 3 amits raining hard with strong thunderstorms along a line coming to you and an EAS pops up to shelter now . You can do weather radios and eas in this game Tag
+- **[Still haven't received the Crown of O's after hitting 770k+ and 360k+ MAU](https://devforum.roblox.com/t/still-havent-received-the-crown-of-os-after-hitting-770k-and-360k-mau/5060125)** · Roblox Developer Forum latest · 2027-01-01
+  - Feed excerpt: Hey everyone, I wanted to ask about the Crown of O’s because I’m a bit confused about how the distribution works right now. I have two experiences that both hit the MAU milestones back in November 2026: Experience 1 peaked at 771,436 monthl
+- **[Banned for blood flipbook VFX even though game is 18+](https://devforum.roblox.com/t/banned-for-blood-flipbook-vfx-even-though-game-is-18/5060293)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: Roblox says they don’t allow blood and gore in the moderation message that gave me a suspension for 1 day, yet they say they allow heavy blood for Restricted and 18+ content. So how are we supposed to make these 18+ games when we’re not all
+- **[Card wont authenticate on ads manager](https://devforum.roblox.com/t/card-wont-authenticate-on-ads-manager/5060355)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: Trying to buy Ad Credits with USD I add my card as payment method, I do the bank’s verification but then Roblox sends me back to home page, theres no $1 fine from roblox for authentication The URL also says CARD_AUTHENTICATION_FAILED I chec
+- **[Does temporarily losing access to a UGC group permanently affect Marketplace discoverability?](https://devforum.roblox.com/t/does-temporarily-losing-access-to-a-ugc-group-permanently-affect-marketplace-discoverability/5060340)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: Hey everyone! I wanted to share my recent experience as a UGC emote creator and see if anyone else has experienced something similar. Around December 19th, my Roblox account was compromised, resulting in my account temporarily being deleted
 
 ---
 

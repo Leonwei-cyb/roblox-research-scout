@@ -214,20 +214,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5041201:1",
-      "url": "https://devforum.roblox.com/t/find-the-golden-present-pick-presents-by-hand-build-machines-find-the-one-golden-gift-feedback-wanted/5041201",
-      "title": "Find the Golden Present: pick presents by hand, build machines, find the one golden gift (feedback wanted)",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases",
-        "player feedback and marketing"
-      ],
-      "score": 8,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5041477:1",
       "url": "https://devforum.roblox.com/t/server-no-longer-receiving-the-same-animationtrack-in-animationplayed-event-when-playing-the-same-animationtrack-on-the-client/5041477",
       "title": "Server no longer receiving the same AnimationTrack in AnimationPlayed event when playing the same AnimationTrack on the client",
@@ -893,20 +879,6 @@
       "signals": [
         "UI and menus",
         "player feedback and marketing"
-      ],
-      "score": 6,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5041578:1",
-      "url": "https://devforum.roblox.com/t/new-game-planning-a-lot-of-robux-into-advertising-need-feedback/5041578",
-      "title": "New Game; Planning a lot of Robux into advertising; need feedback",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing",
-        "tools and performance"
       ],
       "score": 6,
       "evidence": "UNVIEWED_METADATA"
@@ -1584,16 +1556,17 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5040361:1",
-      "url": "https://devforum.roblox.com/t/feedback-on-studiotestserviceexecuteplaymodeasync/5040361",
-      "title": "Feedback on \"StudioTestService:ExecutePlayModeAsync\"",
+      "key": "devforum:5060355:1",
+      "url": "https://devforum.roblox.com/t/card-wont-authenticate-on-ads-manager/5060355",
+      "title": "Card wont authenticate on ads manager",
       "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
+      "published": "2027-01-02",
       "kind": "devforum",
       "signals": [
+        "building and purchases",
         "player feedback and marketing"
       ],
-      "score": 5,
+      "score": 6,
       "evidence": "UNVIEWED_METADATA"
     },
     {
@@ -1662,19 +1635,6 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
-      "key": "devforum:5040742:1",
-      "url": "https://devforum.roblox.com/t/pay-with-group-funds-is-locked-on-for-non-owners-in-the-speed-up-your-review-window/5040742",
-      "title": "\"Pay with group funds\" is locked on for non-owners in the \"Speed up your review\" window",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
       "key": "devforum:5040783:1",
       "url": "https://devforum.roblox.com/t/studio-crashing-on-launching-a-place/5040783",
       "title": "Studio Crashing on launching a place",
@@ -1696,45 +1656,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5040977:1",
-      "url": "https://devforum.roblox.com/t/rbxtest-run-roblox-luau-tests-from-the-terminal-without-studio/5040977",
-      "title": "Rbxtest - Run Roblox Luau tests from the terminal without Studio",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5041120:1",
-      "url": "https://devforum.roblox.com/t/filtering-method-for-player-written-source-code/5041120",
-      "title": "Filtering method for player written source code",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [
-        "player feedback and marketing"
-      ],
-      "score": 5,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5041251:1",
-      "url": "https://devforum.roblox.com/t/problems-with-my-drift-turn-script/5041251",
-      "title": "Problems with my 'drift' turn script",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [
-        "tools and performance"
       ],
       "score": 5,
       "evidence": "UNVIEWED_METADATA"
@@ -3452,6 +3373,58 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5060179:1",
+      "url": "https://devforum.roblox.com/t/experience-stuck-awaiting-re-review-after-textchatservice-compliance-fixes-dec-8-suspension/5060179",
+      "title": "Experience stuck awaiting re-review after TextChatService compliance fixes (Dec 8 suspension)",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5060194:1",
+      "url": "https://devforum.roblox.com/t/studio-running-at-10-fps-please-help/5060194",
+      "title": "Studio running at 10 fps. Please help",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [
+        "tools and performance"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5060244:1",
+      "url": "https://devforum.roblox.com/t/feedback-needed-avatar-the-last-airbender-game/5060244",
+      "title": "Feedback Needed, Avatar The last Airbender Game",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5060293:1",
+      "url": "https://devforum.roblox.com/t/banned-for-blood-flipbook-vfx-even-though-game-is-18/5060293",
+      "title": "Banned for blood flipbook VFX even though game is 18+",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-02",
+      "kind": "devforum",
+      "signals": [
+        "animation and audio"
+      ],
+      "score": 5,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5044414:1",
       "url": "https://devforum.roblox.com/t/npc-separation-with-simplepath/5044414",
       "title": "NPC Separation with SimplePath",
@@ -3941,32 +3914,6 @@
       "kind": "devforum",
       "signals": [
         "player feedback and marketing"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5040477:1",
-      "url": "https://devforum.roblox.com/t/dawnfall-lane-legends-one-lane-moba-alpha-testers-wanted/5040477",
-      "title": "Dawnfall: Lane Legends | One-lane MOBA, Alpha testers wanted",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [
-        "building and purchases"
-      ],
-      "score": 3,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5040619:1",
-      "url": "https://devforum.roblox.com/t/difficulty-operating-non-commercial-experiences-due-to-automatic-creator-rewards/5040619",
-      "title": "Difficulty Operating Non-Commercial Experiences Due to Automatic Creator Rewards",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [
-        "economy and income"
       ],
       "score": 3,
       "evidence": "UNVIEWED_METADATA"
@@ -5064,6 +5011,19 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5060190:1",
+      "url": "https://devforum.roblox.com/t/i-have-26-ugc-accessories-on-sale-and-cant-get-past-3-sales-a-day-what-am-i-doing-wrong/5060190",
+      "title": "I have 26 UGC accessories on sale and can't get past 3 sales a day. What am I doing wrong?",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [
+        "player feedback and marketing"
+      ],
+      "score": 3,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "devforum:5040300:1",
       "url": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300",
       "title": "Collision Groups for Camera",
@@ -5078,50 +5038,6 @@
       "key": "devforum:5040383:1",
       "url": "https://devforum.roblox.com/t/i-cant-get-this-to-work-anymore-for-some-reason/5040383",
       "title": "I can't get this to work anymore for some reason",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5040425:1",
-      "url": "https://devforum.roblox.com/t/dark-and-darker-inspired-escape-portal/5040425",
-      "title": "Dark and Darker Inspired Escape Portal",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5040444:1",
-      "url": "https://devforum.roblox.com/t/question-on-roblox-tos-technicality-regarding-item-power-ups/5040444",
-      "title": "Question on Roblox TOS technicality regarding Item power ups",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5040534:1",
-      "url": "https://devforum.roblox.com/t/fade-out-not-working/5040534",
-      "title": "Fade out not working",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5040769:1",
-      "url": "https://devforum.roblox.com/t/bowline-ropes-cables-chains-and-bridges-click-two-points/5040769",
-      "title": "[Bowline] Ropes, cables, chains and bridges: click two points",
       "source": "roblox-devforum-latest",
       "published": "2026-12-20",
       "kind": "devforum",
@@ -5155,17 +5071,6 @@
       "key": "devforum:5041061:1",
       "url": "https://devforum.roblox.com/t/ruiguang-inspired-tower/5041061",
       "title": "Ruiguang-Inspired Tower",
-      "source": "roblox-devforum-latest",
-      "published": "2026-12-20",
-      "kind": "devforum",
-      "signals": [],
-      "score": 2,
-      "evidence": "UNVIEWED_METADATA"
-    },
-    {
-      "key": "devforum:5041148:1",
-      "url": "https://devforum.roblox.com/t/support-form-my-experiences-genre-changed-by-roblox-appeal-fails-with-something-went-wrong/5041148",
-      "title": "Support form: \"My experience's genre changed by Roblox\" appeal fails with \"Something went wrong\"",
       "source": "roblox-devforum-latest",
       "published": "2026-12-20",
       "kind": "devforum",
@@ -6879,6 +6784,72 @@
       "evidence": "UNVIEWED_METADATA"
     },
     {
+      "key": "devforum:5060125:1",
+      "url": "https://devforum.roblox.com/t/still-havent-received-the-crown-of-os-after-hitting-770k-and-360k-mau/5060125",
+      "title": "Still haven't received the Crown of O's after hitting 770k+ and 360k+ MAU",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5060140:1",
+      "url": "https://devforum.roblox.com/t/id-verification-fails-with-invaliddocument-after-persona-completes-successfully/5060140",
+      "title": "ID verification fails with InvalidDocument after Persona completes successfully",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5060151:1",
+      "url": "https://devforum.roblox.com/t/fastflag-fintmetaldrawablecountoverride-fixes-input-lag-on-apple-machines-running-silicon/5060151",
+      "title": "Fastflag 'FIntMetalDrawableCountOverride' fixes input lag on Apple machines running Silicon",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5060191:1",
+      "url": "https://devforum.roblox.com/t/is-it-possible-to-get-information-regarding-the-party-chat-feature/5060191",
+      "title": "Is it possible to get information regarding the \"Party Chat\" feature?",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5060248:1",
+      "url": "https://devforum.roblox.com/t/new-game-is-it-good/5060248",
+      "title": "New game, is it good?",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-01",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "devforum:5060340:1",
+      "url": "https://devforum.roblox.com/t/does-temporarily-losing-access-to-a-ugc-group-permanently-affect-marketplace-discoverability/5060340",
+      "title": "Does temporarily losing access to a UGC group permanently affect Marketplace discoverability?",
+      "source": "roblox-devforum-latest",
+      "published": "2027-01-02",
+      "kind": "devforum",
+      "signals": [],
+      "score": 2,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
       "key": "news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12NDlDT1FFQTlnbkpIZ1FaVzhtQUk0Q3BrcDVBNkJjY2stS0Z0anZ2SkNfMTZzem1SeTE0?oc=5",
       "title": "AKSMWORLD - X",
@@ -7036,6 +7007,17 @@
       "signals": [
         "genres and successful loops"
       ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMiVkFVX3lxTE1hWXkwelBXMGVURHdZUk5ucnc5V3o2aWxqZHBzbm92SG1CWmc0b1BSanU5enFHYmJsdkZjOU5iYVlFcEJ0RUVFdVFRRkZFcXVfZ1VoQUx3",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hWXkwelBXMGVURHdZUk5ucnc5V3o2aWxqZHBzbm92SG1CWmc0b1BSanU5enFHYmJsdkZjOU5iYVlFcEJ0RUVFdVFRRkZFcXVfZ1VoQUx3?oc=5",
+      "title": "This New Obsidian Vault Is Breaking Roblox Development - YouTube",
+      "source": "roblox-animation-showcases",
+      "published": "2027-01-01",
+      "kind": "index-only",
+      "signals": [],
       "score": 0,
       "evidence": "UNVIEWED_METADATA"
     },
@@ -7498,6 +7480,19 @@
       "title": "How To Find The 2 Hidden Fusions in Steal An Egg #Roblox #StealanEgg - TikTok",
       "source": "brock-tiktok",
       "published": "2026-12-25",
+      "kind": "index-only",
+      "signals": [
+        "genres and successful loops"
+      ],
+      "score": 0,
+      "evidence": "UNVIEWED_METADATA"
+    },
+    {
+      "key": "news.google.com/rss/articles/CBMibEFVX3lxTE5QNEtXSVZNMDBjdGZTU2lyaWhhUGdFTlJLODdlbV9UXzg3cFhqUXByaURpeC1yTXAxVVE4LS1PNW9pU1pMYS1MTWl0OFJUQUlSNi15QnhYVnBNcjlMTDhoNWtNSkIwNmllazg4dg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QNEtXSVZNMDBjdGZTU2lyaWhhUGdFTlJLODdlbV9UXzg3cFhqUXByaURpeC1yTXAxVVE4LS1PNW9pU1pMYS1MTWl0OFJUQUlSNi15QnhYVnBNcjlMTDhoNWtNSkIwNmllazg4dg?oc=5",
+      "title": "I'm adding the Crystal Cavern Biome into Steal an Egg #Roblox #StealanEgg - TikTok",
+      "source": "brock-tiktok",
+      "published": "2027-01-01",
       "kind": "index-only",
       "signals": [
         "genres and successful loops"
