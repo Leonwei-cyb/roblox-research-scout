@@ -73,7 +73,7 @@
       "url": "https://github.com/Roblox/roblox-studio-agent-plugin"
     },
     "anthropics/claude-code": {
-      "head": "85cf2d5c2128fa88f1887ff127b8abe533ac6860",
+      "head": "d4c2149e65a3f91d8e270bdc7981359f825899bb",
       "head_subject": "chore: Update mods/",
       "name": "anthropics/claude-code",
       "release_tag": "v2.1.358",
@@ -121,16 +121,16 @@
       "url": "https://github.com/obra/superpowers"
     },
     "obris-dev/openmagpie": {
-      "head": "45bf8dbca8273d1d761f2f7ff1bbdb4bb09aeabe",
-      "head_subject": "refactor: one web Settings page for connection kinds (RESOURCE_KINDS) (#315)",
+      "head": "b35d258b578156de8928cfadc3a02cfabb5bf7bb",
+      "head_subject": "feat: add and edit a Slack step in the web (#317)",
       "name": "obris-dev/openmagpie",
       "release_tag": "cli-v0.20.1",
       "release_url": "https://github.com/obris-dev/openmagpie/releases/tag/cli-v0.20.1",
       "url": "https://github.com/obris-dev/openmagpie"
     },
     "ollama/ollama": {
-      "head": "f83228c8e5b774502cbdbcaa78d930473e7d3441",
-      "head_subject": "server: preserve chat logprobs across split thinking tags (#21209)",
+      "head": "400c7780492f248c72e400800e0b2b8ce58d0905",
+      "head_subject": "llama.cpp: version bump b13895 (#21242)",
       "name": "ollama/ollama",
       "release_tag": "v0.40.26",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",

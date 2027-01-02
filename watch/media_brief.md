@@ -5,42 +5,40 @@ Automatic feed metadata, not firsthand gameplay or verified advice. No AI model 
 Coverage: GitHub releases/source in the existing scout, RSS/Atom here, public YouTube channels if configured.
 X/Instagram are **indexed leads only**, not direct full feeds. Full YouTube transcripts/videos were not analyzed.
 
-## Animations And Vfx
+## Roblox Creator / Ai Development
 
-- **[This New Obsidian Vault Is Breaking Roblox Development - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hWXkwelBXMGVURHdZUk5ucnc5V3o2aWxqZHBzbm92SG1CWmc0b1BSanU5enFHYmJsdkZjOU5iYVlFcEJ0RUVFdVFRRkZFcXVfZ1VoQUx3?oc=5)** · Google News indexed: Roblox devlog animation VFX model UI showcase site:youtube.com 2 · 2027-01-01
-  - Feed excerpt: This New Obsidian Vault Is Breaking Roblox Development YouTube
+- **[How I Make Roblox VFX With AI (Full Workflow) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NcnB1VmhiazZpR3J3NFJzZDZDT3FWdEliUUtlUEg3R3NvZVZpTlVCLVVzYW83X2FfYTBRU2VTa3l1M244bFdPRW5BdnBoZWhxNVBfTE9R?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-27
+  - Feed excerpt: How I Make Roblox VFX With AI (Full Workflow) YouTube
+- **[How to Make a Roblox Game with Claude AI for FREE (Step-by-Step) - YouTube](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjOEpTRWh0Zm5fMWlQT3FEZnRpT2tpS2k4c0ZjWlAzeHJyWUdMdnBDR1RNQlZmRlZ3S2NSWmFSbFIxcTEyUGtxU005b3FBRnN6dHlXaWN3?oc=5)** · Google News indexed: site:youtube.com "SyphoDev" Roblox Claude game development when: · 2026-12-25
+  - Feed excerpt: How to Make a Roblox Game with Claude AI for FREE (Step-by-Step) YouTube
 
 ## Roblox Creator / Steal An Egg
 
-- **[I'm adding the Crystal Cavern Biome into Steal an Egg #Roblox #StealanEgg - TikTok](https://news.google.com/rss/articles/CBMibEFVX3lxTE5QNEtXSVZNMDBjdGZTU2lyaWhhUGdFTlJLODdlbV9UXzg3cFhqUXByaURpeC1yTXAxVVE4LS1PNW9pU1pMYS1MTWl0OFJUQUlSNi15QnhYVnBNcjlMTDhoNWtNSkIwNmllazg4dg?oc=5)** · Google News indexed: site:tiktok.com/@brockodile Roblox Steal An Egg when:30d · 2027-01-01
-  - Feed excerpt: I'm adding the Crystal Cavern Biome into Steal an Egg #Roblox #StealanEgg TikTok
+- **[What Mutation should return in Steal an Egg #roblox #stealanegg - Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZVJnWERUb0oxbExzYUJJS21ZTHpnaFl5SldWSExya1ZPeW10UUpMSFZadG01YjB3bm5KWWVfWjd2S3gybU8tanR1dFVjbGJLVWtvZUN3?oc=5)** · Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d · 2027-01-02
+  - Feed excerpt: What Mutation should return in Steal an Egg #roblox #stealanegg Instagram
 
 ## Roblox Updates
 
-- **[Studio running at 10 fps. Please help](https://devforum.roblox.com/t/studio-running-at-10-fps-please-help/5060194)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: When I open studio, it always runs at about 10 fps while editing or on the homepage, and anywhere else except playtesting, which runs at about 40 fps. I reset my settings twice, reinstalled my graphics driver, reseated my GPU, and closed ev
-- **[Experience stuck awaiting re-review after TextChatService compliance fixes (Dec 8 suspension)](https://devforum.roblox.com/t/experience-stuck-awaiting-re-review-after-textchatservice-compliance-fixes-dec-8-suspension/5060179)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Experience: Below Decks 2 Place ID: 102871007982781 Roblox Group: Sunset Studios Games Support Ticket Number: 189876554 Date of Suspension: 8 December 2026 Support Ticket Submitted: 9 December 2026 Compliance Fixes Published: 10 December 20
-- **[Fastflag 'FIntMetalDrawableCountOverride' fixes input lag on Apple machines running Silicon](https://devforum.roblox.com/t/fastflag-fintmetaldrawablecountoverride-fixes-input-lag-on-apple-machines-running-silicon/5060151)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: I wasn’t too sure what category I should’ve put this on but, using the FastFlag FIntMetalDrawableCountOverride and using a value best for your machine (for me both on my iMac 2021 M1 and my Macbook Pro M1 was the value 2 ) The input lag has
-- **[Feedback Needed, Avatar The last Airbender Game](https://devforum.roblox.com/t/feedback-needed-avatar-the-last-airbender-game/5060244)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Hey everyone! I’ve been developing a 1v1 / 2v2 Avatar -inspired arena fighter for about a month now and am looking for honest feedback to help improve and expand on it. The goal is to knock opponents off the platform using show ATLA inspire
-- **[I have 26 UGC accessories on sale and can't get past 3 sales a day. What am I doing wrong?](https://devforum.roblox.com/t/i-have-26-ugc-accessories-on-sale-and-cant-get-past-3-sales-a-day-what-am-i-doing-wrong/5060190)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Hi everyone! I make UGC accessories under my group MR LABS, and I need honest feedback. I have 26 accessories on sale, but my best month was 83 sales, less than 3 a day. That’s about 3 sales per item per month, and in December 10 of my item
-- **[ID verification fails with InvalidDocument after Persona completes successfully](https://devforum.roblox.com/t/id-verification-fails-with-invaliddocument-after-persona-completes-successfully/5060140)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: This is about my other account. I’ve put the username in the staff-only section. Persona accepts my ID and selfie and says my age is verified. After I click OK, Roblox shows “Verification Failed. The document provided could not be verified.
-- **[Is it possible to get information regarding the "Party Chat" feature?](https://devforum.roblox.com/t/is-it-possible-to-get-information-regarding-the-party-chat-feature/5060191)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Hello, I recently wanted to try getting the exact timestamps of a ton of old “Party Chat” (formerly “Friends Chat”) messages due to the fact that Roblox only displays the date that messages were sent without specifying the year. I’m assumin
-- **[New game, is it good?](https://devforum.roblox.com/t/new-game-is-it-good/5060248)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Roblox Zombiekingpie10's House But It's 3 AM And Storming At June 8th, 2026, at 3 amits raining hard with strong thunderstorms along a line coming to you and an EAS pops up to shelter now . You can do weather radios and eas in this game Tag
-- **[Still haven't received the Crown of O's after hitting 770k+ and 360k+ MAU](https://devforum.roblox.com/t/still-havent-received-the-crown-of-os-after-hitting-770k-and-360k-mau/5060125)** · Roblox Developer Forum latest · 2027-01-01
-  - Feed excerpt: Hey everyone, I wanted to ask about the Crown of O’s because I’m a bit confused about how the distribution works right now. I have two experiences that both hit the MAU milestones back in November 2026: Experience 1 peaked at 771,436 monthl
-- **[Banned for blood flipbook VFX even though game is 18+](https://devforum.roblox.com/t/banned-for-blood-flipbook-vfx-even-though-game-is-18/5060293)** · Roblox Developer Forum latest · 2027-01-02
-  - Feed excerpt: Roblox says they don’t allow blood and gore in the moderation message that gave me a suspension for 1 day, yet they say they allow heavy blood for Restricted and 18+ content. So how are we supposed to make these 18+ games when we’re not all
-- **[Card wont authenticate on ads manager](https://devforum.roblox.com/t/card-wont-authenticate-on-ads-manager/5060355)** · Roblox Developer Forum latest · 2027-01-02
-  - Feed excerpt: Trying to buy Ad Credits with USD I add my card as payment method, I do the bank’s verification but then Roblox sends me back to home page, theres no $1 fine from roblox for authentication The URL also says CARD_AUTHENTICATION_FAILED I chec
-- **[Does temporarily losing access to a UGC group permanently affect Marketplace discoverability?](https://devforum.roblox.com/t/does-temporarily-losing-access-to-a-ugc-group-permanently-affect-marketplace-discoverability/5060340)** · Roblox Developer Forum latest · 2027-01-02
-  - Feed excerpt: Hey everyone! I wanted to share my recent experience as a UGC emote creator and see if anyone else has experienced something similar. Around December 19th, my Roblox account was compromised, resulting in my account temporarily being deleted
+- **["Open on Roblox" on the Avatar Look details page opens a non-existent Look due to an invalid ID](https://devforum.roblox.com/t/open-on-roblox-on-the-avatar-look-details-page-opens-a-non-existent-look-due-to-an-invalid-id/5060712)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: The Open on Roblox link uses an incorrect ID instead of the selected Avatar Look’s actual one. Strangely, it seems to use a rounded-up version of the last few digits, causing it to open a non-existent Avatar Look and resulting in a 404 erro
+- **[Characters spawning invisible or without meshes](https://devforum.roblox.com/t/characters-spawning-invisible-or-without-meshes/5060831)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: So I have been recently experiencing this issue where my characters are spawning either fully invisible with no parts showing, only the character meshes showing, or a little bit of both. This happens about 50% of the time. Here’s the kinda 
+- **[Cool rainbow cube (& custom surface textures)](https://devforum.roblox.com/t/cool-rainbow-cube-custom-surface-textures/5060629)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: Flashing imagery warning! (First time to put an actual warning on a post, also its around 0:28 Timestamp) idk why I like looking at this 1 post - 1 participant Read full topic
+- **[Granular Paid Access for Local Currency / USD](https://devforum.roblox.com/t/granular-paid-access-for-local-currency-usd/5060564)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: It is currently too hard to sell premium model games to players on Roblox at the current Paid Access local currency price points \[$9.99, $29.99, $49.99\]. Background On another topic Consider the following: ‘Game A’: single-player, one-time 
+- **[Memory Store broke randomly](https://devforum.roblox.com/t/memory-store-broke-randomly/5060813)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: Not sure what happened, but quota seems inconsistent, I’ve started receiving many reports at around the time the quota spiked, so I’m thinking something broke there, it still happening as of the time of this post, players can’t get into mat
+- **[Next Gen Draggers - Rotate Tool: Disappears or Errors When Dragging](https://devforum.roblox.com/t/next-gen-draggers-rotate-tool-disappears-or-errors-when-dragging/5060408)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: When any tool is selected, you are able to click on a part, and drag it wherever you want, and it will align its face to the object your dragging it over. I am talking about NOT clicking on the draggers that appear, but instead the part. I 
+- **[Paid expedited review stuck on “Final review in progress” for 13+ days despite Kids & Select eligibility notification](https://devforum.roblox.com/t/paid-expedited-review-stuck-on-%E2%80%9Cfinal-review-in-progress%E2%80%9D-for-13-days-despite-kids-select-eligibility-notification/5060557)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: Hello Roblox Team, Our experience Slap For Eggs has been stuck on “Final review in progress” for over 13 days, despite paying 50,000 robux for expedited review and receiving a notification confirming our eligibility for Kids & Select. Exper
+- **[Tired of AI slop? I've made my own chess bot, and game, come check it out](https://devforum.roblox.com/t/tired-of-ai-slop-ive-made-my-own-chess-bot-and-game-come-check-it-out/5060614)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: -----------DISCORD SERVER------------------------ROBLOX GAME-----------------------------LICHESS BOT------------- See the YouTube trailer here. Happy New Year, developers I’ve been spending the last long while making a chess game, but a com
+- **[Toolbox imports fail, dependency grants time out](https://devforum.roblox.com/t/toolbox-imports-fail-dependency-grants-time-out/5060666)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: Every time I try and import something from toolbox (public or inventory asset) I get this warning message in console \[Roblox\]\[builtin_Toolbox.rbxm.Toolbox.Src.Util.InsertAsset\] Dependency grants timed out after 40 seconds for asset IDNumber
+- **[UGC Verified Badge](https://devforum.roblox.com/t/ugc-verified-badge/5060664)** · Roblox Developer Forum latest · 2027-01-02
+  - Feed excerpt: Hey all, i have a question. I have a group where me and my buddy create UGC on Roblox, and i was wondering how the verified badge distributes? Is it like game development where its 10% revshare or is there no way for more than one person to
 
 ---
 

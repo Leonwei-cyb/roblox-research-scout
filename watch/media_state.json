@@ -1,18 +1,5 @@
 {
   "seen": [
-    "49bef2cb3b9a0c85ad1e9684",
-    "a169cb942743fb1b6644276b",
-    "cd09028d5860a3aecdf37c20",
-    "c2b481a98a7308119105b3e4",
-    "49e1ae6dafa1cf7236cfdb6e",
-    "87f91f04fc443958ec4c2bd0",
-    "24be7508100b4a8ec7b542b4",
-    "2fd0d11109a100cf5a02844c",
-    "ae88fca9e1be9d2fb0b7ab36",
-    "213da70d803f231882436398",
-    "a96ceaa70ef326f7ee3daa5a",
-    "294a3bc6a7fac39557cebc1b",
-    "8ddc3fa46c16a6a6825722b7",
     "ab6cbb868fb71cafe7f90ce9",
     "e733500fdc5c12161ae3ab0f",
     "048ebbde93059b638a8bd971",
@@ -3999,9 +3986,58 @@
     "6af55c6099786eb922f47515",
     "b523b30c3c6e2e4c70886e93",
     "f4a7d53077e9ee9cc6f4ae0d",
-    "afb802c88e4fc6983ede1912"
+    "afb802c88e4fc6983ede1912",
+    "6eb860d45414a66d66f258d7",
+    "cfd7f7c089798eafc302a2b1",
+    "15c7ac3ca1f380622dc680b2",
+    "92ce44d40b989151e8b525fc",
+    "3043ec82ab8aeebe36c28429",
+    "f949147fd5f4d2390ccaff25",
+    "e430eb9cfe4f1c08e290abf5",
+    "0a9513f1e8a19d3530bbe763",
+    "415bbcb28b43223cc8285f1d",
+    "72c82655f26ef554c47110ac",
+    "6161214a34e1074a769f5df6",
+    "6effa659c6826ceab58d7d34",
+    "3d69e06a89c508853750b8e7"
   ],
   "items": [
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Cool rainbow cube (& custom surface textures)",
+      "url": "https://devforum.roblox.com/t/cool-rainbow-cube-custom-surface-textures/5060629",
+      "published": "2027-01-02",
+      "excerpt": "Flashing imagery warning! (First time to put an actual warning on a post, also its around 0:28 Timestamp) idk why I like looking at this 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/cool-rainbow-cube-custom-surface-textures/5060629.rss",
+      "id": "f949147fd5f4d2390ccaff25"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Tired of AI slop? I've made my own chess bot, and game, come check it out",
+      "url": "https://devforum.roblox.com/t/tired-of-ai-slop-ive-made-my-own-chess-bot-and-game-come-check-it-out/5060614",
+      "published": "2027-01-02",
+      "excerpt": "-----------DISCORD SERVER------------------------ROBLOX GAME-----------------------------LICHESS BOT------------- See the YouTube trailer here. Happy New Year, developers I’ve been spending the last long while making a chess game, but a common theme I’ve seen all over Roblox is people copying games ",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/tired-of-ai-slop-ive-made-my-own-chess-bot-and-game-come-check-it-out/5060614.rss",
+      "id": "e430eb9cfe4f1c08e290abf5"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Memory Store broke randomly",
+      "url": "https://devforum.roblox.com/t/memory-store-broke-randomly/5060813",
+      "published": "2027-01-02",
+      "excerpt": "Not sure what happened, but quota seems inconsistent, I’ve started receiving many reports at around the time the quota spiked, so I’m thinking something broke there, it still happening as of the time of this post, players can’t get into matches. Game: Operation One 1 post - 1 participant Read full t",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/memory-store-broke-randomly/5060813.rss",
+      "id": "cfd7f7c089798eafc302a2b1"
+    },
     {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
@@ -4013,6 +4049,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/banned-for-blood-flipbook-vfx-even-though-game-is-18/5060293.rss",
       "id": "c6ed6f855f307f7f056923b9"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Toolbox imports fail, dependency grants time out",
+      "url": "https://devforum.roblox.com/t/toolbox-imports-fail-dependency-grants-time-out/5060666",
+      "published": "2027-01-02",
+      "excerpt": "Every time I try and import something from toolbox (public or inventory asset) I get this warning message in console [Roblox][builtin_Toolbox.rbxm.Toolbox.Src.Util.InsertAsset] Dependency grants timed out after 40 seconds for asset IDNumber; continuing with insertion. Sometimes it works after a minu",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/toolbox-imports-fail-dependency-grants-time-out/5060666.rss",
+      "id": "92ce44d40b989151e8b525fc"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4030,6 +4078,66 @@
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
+      "title": "Next Gen Draggers - Rotate Tool: Disappears or Errors When Dragging",
+      "url": "https://devforum.roblox.com/t/next-gen-draggers-rotate-tool-disappears-or-errors-when-dragging/5060408",
+      "published": "2027-01-02",
+      "excerpt": "When any tool is selected, you are able to click on a part, and drag it wherever you want, and it will align its face to the object your dragging it over. I am talking about NOT clicking on the draggers that appear, but instead the part. I receive no errors in the Output. If I try and do this with t",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/next-gen-draggers-rotate-tool-disappears-or-errors-when-dragging/5060408.rss",
+      "id": "72c82655f26ef554c47110ac"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Characters spawning invisible or without meshes",
+      "url": "https://devforum.roblox.com/t/characters-spawning-invisible-or-without-meshes/5060831",
+      "published": "2027-01-02",
+      "excerpt": "So I have been recently experiencing this issue where my characters are spawning either fully invisible with no parts showing, only the character meshes showing, or a little bit of both. This happens about 50% of the time. Here’s the kinda stuff that’s been happening: My suspicions are on my charact",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/characters-spawning-invisible-or-without-meshes/5060831.rss",
+      "id": "6eb860d45414a66d66f258d7"
+    },
+    {
+      "source": "brock-ig-reels",
+      "label": "Google News indexed: site:instagram.com/reel/ brockkodile Roblox when:30d",
+      "category": "Roblox creator / Steal An Egg",
+      "title": "What Mutation should return in Steal an Egg #roblox #stealanegg - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZVJnWERUb0oxbExzYUJJS21ZTHpnaFl5SldWSExya1ZPeW10UUpMSFZadG01YjB3bm5KWWVfWjd2S3gybU8tanR1dFVjbGJLVWtvZUN3?oc=5",
+      "published": "2027-01-02",
+      "excerpt": "What Mutation should return in Steal an Egg #roblox #stealanegg Instagram",
+      "creator": "",
+      "publisher": "https://www.instagram.com",
+      "id": "6161214a34e1074a769f5df6"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Paid expedited review stuck on “Final review in progress” for 13+ days despite Kids & Select eligibility notification",
+      "url": "https://devforum.roblox.com/t/paid-expedited-review-stuck-on-%E2%80%9Cfinal-review-in-progress%E2%80%9D-for-13-days-despite-kids-select-eligibility-notification/5060557",
+      "published": "2027-01-02",
+      "excerpt": "Hello Roblox Team, Our experience Slap For Eggs has been stuck on “Final review in progress” for over 13 days, despite paying 50,000 robux for expedited review and receiving a notification confirming our eligibility for Kids & Select. Experience information : Name: Slap For Eggs Universe ID: 1079054",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/paid-expedited-review-stuck-on-%E2%80%9Cfinal-review-in-progress%E2%80%9D-for-13-days-despite-kids-select-eligibility-notification/5060557.rss",
+      "id": "415bbcb28b43223cc8285f1d"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "UGC Verified Badge",
+      "url": "https://devforum.roblox.com/t/ugc-verified-badge/5060664",
+      "published": "2027-01-02",
+      "excerpt": "Hey all, i have a question. I have a group where me and my buddy create UGC on Roblox, and i was wondering how the verified badge distributes? Is it like game development where its 10% revshare or is there no way for more than one person to get a UGC per group? 1 post - 1 participant Read full topic",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/ugc-verified-badge/5060664.rss",
+      "id": "3043ec82ab8aeebe36c28429"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
       "title": "Does temporarily losing access to a UGC group permanently affect Marketplace discoverability?",
       "url": "https://devforum.roblox.com/t/does-temporarily-losing-access-to-a-ugc-group-permanently-affect-marketplace-discoverability/5060340",
       "published": "2027-01-02",
@@ -4037,6 +4145,30 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/does-temporarily-losing-access-to-a-ugc-group-permanently-affect-marketplace-discoverability/5060340.rss",
       "id": "1bc4bd0d87285e0bc57d376c"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "\"Open on Roblox\" on the Avatar Look details page opens a non-existent Look due to an invalid ID",
+      "url": "https://devforum.roblox.com/t/open-on-roblox-on-the-avatar-look-details-page-opens-a-non-existent-look-due-to-an-invalid-id/5060712",
+      "published": "2027-01-02",
+      "excerpt": "The Open on Roblox link uses an incorrect ID instead of the selected Avatar Look’s actual one. Strangely, it seems to use a rounded-up version of the last few digits, causing it to open a non-existent Avatar Look and resulting in a 404 error. Steps to Reproduce Navigate to Creator Hub - Avatar Items",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/open-on-roblox-on-the-avatar-look-details-page-opens-a-non-existent-look-due-to-an-invalid-id/5060712.rss",
+      "id": "15c7ac3ca1f380622dc680b2"
+    },
+    {
+      "source": "roblox-devforum-latest",
+      "label": "Roblox Developer Forum latest",
+      "category": "roblox_updates",
+      "title": "Granular Paid Access for Local Currency / USD",
+      "url": "https://devforum.roblox.com/t/granular-paid-access-for-local-currency-usd/5060564",
+      "published": "2027-01-02",
+      "excerpt": "It is currently too hard to sell premium model games to players on Roblox at the current Paid Access local currency price points [$9.99, $29.99, $49.99]. Background On another topic Consider the following: ‘Game A’: single-player, one-time payment model, matching the quality (graphically, game desig",
+      "creator": "",
+      "publisher": "https://devforum.roblox.com/t/granular-paid-access-for-local-currency-usd/5060564.rss",
+      "id": "0a9513f1e8a19d3530bbe763"
     },
     {
       "source": "roblox-devforum-latest",
@@ -4480,18 +4612,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/sinners-grace-nightmare-scene-roblox-studio/5059684.rss",
       "id": "05ee8ca5df86a05931ddbab8"
-    },
-    {
-      "source": "x-ui",
-      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
-      "category": "UI showcases",
-      "title": "Reverse_Polarity - X",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE44VXBTaTZPbWNYVldURURBeGVGQjB2bVZpX25uMEd0VGxNNnRUQ2swazRvODZ1d1lJd2NXZHFB?oc=5",
-      "published": "2027-01-01",
-      "excerpt": "Reverse_Polarity X",
-      "creator": "",
-      "publisher": "https://x.com",
-      "id": "02c2c55c26912b47ebb39000"
     },
     {
       "source": "roblox-devforum-latest",
@@ -5054,6 +5174,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/lean-the-whale-a-co-op-game-where-up-to-6-players-steer-a-flying-whale-by-where-they-stand/5057317.rss",
       "id": "06291235ab8e2cae9424500b"
+    },
+    {
+      "source": "x-ui",
+      "label": "Google News indexed: site:x.com Roblox UI animation shop menu #RobloxDev when:14d",
+      "category": "UI showcases",
+      "title": "Reverse_Polarity - X",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE44VXBTaTZPbWNYVldURURBeGVGQjB2bVZpX25uMEd0VGxNNnRUQ2swazRvODZ1d1lJd2NXZHFB?oc=5",
+      "published": "2026-12-31",
+      "excerpt": "Reverse_Polarity X",
+      "creator": "",
+      "publisher": "https://x.com",
+      "id": "02c2c55c26912b47ebb39000"
     },
     {
       "source": "roblox-devforum-latest",
@@ -7012,6 +7144,18 @@
       "id": "482af83a9e23fcb6cd28bd54"
     },
     {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How I Make Roblox VFX With AI (Full Workflow) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NcnB1VmhiazZpR3J3NFJzZDZDT3FWdEliUUtlUEg3R3NvZVZpTlVCLVVzYW83X2FfYTBRU2VTa3l1M244bFdPRW5BdnBoZWhxNVBfTE9R?oc=5",
+      "published": "2026-12-27",
+      "excerpt": "How I Make Roblox VFX With AI (Full Workflow) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "3d69e06a89c508853750b8e7"
+    },
+    {
       "source": "roblox-devforum-latest",
       "label": "Roblox Developer Forum latest",
       "category": "roblox_updates",
@@ -8208,6 +8352,18 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/faulty-moderation-flaws-with-european-dsa/5047373.rss",
       "id": "7856bdb89ea0ef06193c0880"
+    },
+    {
+      "source": "syphodev-claude",
+      "label": "Google News indexed: site:youtube.com \"SyphoDev\" Roblox Claude game development when:30d",
+      "category": "Roblox creator / AI development",
+      "title": "How to Make a Roblox Game with Claude AI for FREE (Step-by-Step) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjOEpTRWh0Zm5fMWlQT3FEZnRpT2tpS2k4c0ZjWlAzeHJyWUdMdnBDR1RNQlZmRlZ3S2NSWmFSbFIxcTEyUGtxU005b3FBRnN6dHlXaWN3?oc=5",
+      "published": "2026-12-25",
+      "excerpt": "How to Make a Roblox Game with Claude AI for FREE (Step-by-Step) YouTube",
+      "creator": "",
+      "publisher": "https://www.youtube.com",
+      "id": "6effa659c6826ceab58d7d34"
     },
     {
       "source": "roblox-devforum-latest",
@@ -11038,162 +11194,6 @@
       "creator": "",
       "publisher": "https://devforum.roblox.com/t/happy-birthday-me/5041575.rss",
       "id": "82ecd2eeb1d7d08a28f0cf1d"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "[Feedback needed] How to increase retention?",
-      "url": "https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302",
-      "published": "2026-12-20",
-      "excerpt": "**Hello, please consider leaving any and all feedback for my new game inspired by Draw a cart. I need advice on how to improve retention and session time. Thank you! ** Roblox [ABILITIES] Draw Cart Combat Check out [ABILITIES] Draw Cart Combat. It’s one of the millions of unique, user-generated 3D e",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302.rss",
-      "id": "7b9624df3d07c956f4d30be3"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "TATTLETAIL: REMAKE on Roblox",
-      "url": "https://devforum.roblox.com/t/tattletail-remake-on-roblox/5041246",
-      "published": "2026-12-20",
-      "excerpt": "Alright so I’m making my own Tattletail remake on roblox the 2017 classic, I’d like feedback on things you would like to see or want me to change. Thanks in advance 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/tattletail-remake-on-roblox/5041246.rss",
-      "id": "7b4ccf4688a531ba417bbc36"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Perseida Brawl update: starter weapons for new players + PERSEIDA3 code (all weapons forever, redeem by Dec 23)",
-      "url": "https://devforum.roblox.com/t/perseida-brawl-update-starter-weapons-for-new-players-perseida3-code-all-weapons-forever-redeem-by-dec-23/5040740",
-      "published": "2026-12-20",
-      "excerpt": "Hi everyone! Perseida Brawl just got an update based on feedback from this forum: NEW: New players now start with over-the-top weapons right away, so the first launch is spectacular from minute one. Multiplayer up to 10 players, giant bosses, sandbox machines (washing machine, presses, trampolines),",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/perseida-brawl-update-starter-weapons-for-new-players-perseida3-code-all-weapons-forever-redeem-by-dec-23/5040740.rss",
-      "id": "796a66af2c92961e049bd3ff"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Let users hide their friends list, and have GetFriendsAsync respect it",
-      "url": "https://devforum.roblox.com/t/let-users-hide-their-friends-list-and-have-getfriendsasync-respect-it/5040343",
-      "published": "2026-12-20",
-      "excerpt": "It is currently not possible to stop a friends list from being read by any experience through Players:GetFriendsAsync(), including the one’s where people have their friend’s private. The method returns the full friends list for any valid UserId, with no viewer-side permission check and no general us",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/let-users-hide-their-friends-list-and-have-getfriendsasync-respect-it/5040343.rss",
-      "id": "78ea3131ac1d6988e22e2ac8"
-    },
-    {
-      "source": "automation",
-      "label": "Google News indexed: Claude Code Roblox automation workflow game agent when:7d",
-      "category": "workflows",
-      "title": "Roblox buys AI asset creator Customuse and Flowstate technology for game-making tools - Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGhOdW5pNGpCZHRFRG81SVRKalVvUy1aN295cENhalNzUnpKMDFrZlNWYkdGZDFXbVYzVHowVWE3YnUwOVowSEZfOThIU09XWklRNUpPVlMzTjFUU3NwZ0xzWG5oMjNVSXNaVklFNk0zRHRsLW9jV2Ntc0hwbTdQWDNyNzFkZnV4a1VneTFVNnRqeElSMC1JSVgwU2U4cHJOSnBXOWg4M0lMdl9MRENsNUZEeFJLNW5oaHNJ?oc=5",
-      "published": "2026-12-20",
-      "excerpt": "Roblox buys AI asset creator Customuse and Flowstate technology for game-making tools Superpower Daily",
-      "creator": "",
-      "publisher": "https://superpowerdaily.com",
-      "id": "75a7551a043c73febd748d39"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Studio Crashing on launching a place",
-      "url": "https://devforum.roblox.com/t/studio-crashing-on-launching-a-place/5040783",
-      "published": "2026-12-20",
-      "excerpt": "It happens in any experience I try to join in studio. System Information: If that helps. And for the beta features I have every beta feature enabled and I sadly can’t provide a reproduction file as my studio crashes when I open a place and therefore I can’t make a copy of it and send it here. Expect",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/studio-crashing-on-launching-a-place/5040783.rss",
-      "id": "71bef8b130cd454a80d24faf"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "I can't get this to work anymore for some reason",
-      "url": "https://devforum.roblox.com/t/i-cant-get-this-to-work-anymore-for-some-reason/5040383",
-      "published": "2026-12-20",
-      "excerpt": "(topic deleted by author) 1 post - 1 participant Read full topic",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/i-cant-get-this-to-work-anymore-for-some-reason/5040383.rss",
-      "id": "6fb197925b8c12cf2a774ecb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Regi | Roblox Scripter | Contributed to 200M+ Visits",
-      "url": "https://devforum.roblox.com/t/regi-roblox-scripter-contributed-to-200m-visits/5040478",
-      "published": "2026-12-20",
-      "excerpt": "About Me Hi, I’m Regi ( eternallyregi ), a Roblox scripter. I have collaborated on games with a total of 200M+ visits . I work across the full stack, from server architecture to client polish , on shooters, party games, PvP, tycoons and simulators. I’ve shipped my own games from scratch and contribu",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/regi-roblox-scripter-contributed-to-200m-visits/5040478.rss",
-      "id": "6e6750ddc45d50ca7d7bcec2"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Experience removed for Violent Content and Gore, but no violation shows up to appeal",
-      "url": "https://devforum.roblox.com/t/experience-removed-for-violent-content-and-gore-but-no-violation-shows-up-to-appeal/5041442",
-      "published": "2026-12-20",
-      "excerpt": "Our experience C.H.I.M.P (Place ID 118268875817267, Universe ID 10781088792) was removed and locked for Violent Content and Gore around December 13. The problem is that the violation doesn’t show up anywhere, so we have no way to appeal it. I’ve checked the Violations and Appeals page on Scud_d (464",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/experience-removed-for-violent-content-and-gore-but-no-violation-shows-up-to-appeal/5041442.rss",
-      "id": "69d1f3e4489cc07a49d39008"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "I need some help with this uistroke color changing script",
-      "url": "https://devforum.roblox.com/t/i-need-some-help-with-this-uistroke-color-changing-script/5040422",
-      "published": "2026-12-20",
-      "excerpt": "local textLabel = script.Parent local message1 = “This is an example.” local message2 = “Try out a few of them to see what you like.” local message3 = “Of course it’s not bad to just choose normal.” local message4 = “This won’t affect any of the story probably.” local speed = game.ReplicatedStorage.",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/i-need-some-help-with-this-uistroke-color-changing-script/5040422.rss",
-      "id": "62d98c32cc55117f13d55907"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Why is John Player in my private tester only game? And how do I make it not be able to join?",
-      "url": "https://devforum.roblox.com/t/why-is-john-player-in-my-private-tester-only-game-and-how-do-i-make-it-not-be-able-to-join/5040429",
-      "published": "2026-12-20",
-      "excerpt": "Recently my whitelist system of my game(thats currently set to tester only) is notifying me like crazy about the literal founding father of playing games joining my game, and its doing it repeatedly which is kinda flooding my webhook, im assuming its due to my whitelist kicking it from the game, is ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/why-is-john-player-in-my-private-tester-only-game-and-how-do-i-make-it-not-be-able-to-join/5040429.rss",
-      "id": "5f7ec00e0101ab0e89f3b3fb"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Collision Groups for Camera",
-      "url": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300",
-      "published": "2026-12-20",
-      "excerpt": "Please Note: This context, and reasons why this would make game development easier, especially for newer developers getting into creating Roblox experiences. Please scroll to see the “ What I’m Asking For ” section to see what this post is asking for.) Background / Context: I have seen so many ways ",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300.rss",
-      "id": "5ac783eb871b37f8cf33df49"
-    },
-    {
-      "source": "roblox-devforum-latest",
-      "label": "Roblox Developer Forum latest",
-      "category": "roblox_updates",
-      "title": "Clickdetector Through walls",
-      "url": "https://devforum.roblox.com/t/clickdetector-through-walls/5040409",
-      "published": "2026-12-20",
-      "excerpt": "I want to make my clickdetector being able to be clicked through invisible walls I tried both game.Players.LocalPlayer:GetMouse().tar = workspace:WaitForChild(\"Store\"):WaitForChild(\"Walls\") & The canQuery technique, yet none of them actually renders any of the inputs local clickDetect = Instance.new",
-      "creator": "",
-      "publisher": "https://devforum.roblox.com/t/clickdetector-through-walls/5040409.rss",
-      "id": "504494bc7f4c21cdfd3c6eb3"
     }
   ]
 }

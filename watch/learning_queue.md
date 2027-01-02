@@ -10,14 +10,14 @@ Records processed: 600; unique posts: 599; fully reviewed: 0.
 
 ## Saved source coverage
 
-- devforum: 532
-- index-only: 60
+- devforum: 530
+- index-only: 62
 - youtube: 7
 
 ## First-Session And Mobile
 
 - [Server Stats.Network keeps ~273 ServerStatsItems per player after they leave, so InstanceCount grows all day](https://devforum.roblox.com/t/server-statsnetwork-keeps-273-serverstatsitems-per-player-after-they-leave-so-instancecount-grows-all-day/5042369) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [\[Feedback needed\] How to increase retention?](https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [How to make a Main Menu sound](https://devforum.roblox.com/t/how-to-make-a-main-menu-sound/5041403) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Board Game And Turn Flow
 
@@ -36,7 +36,7 @@ Records processed: 600; unique posts: 599; fully reviewed: 0.
 ## Ui And Menus
 
 - [Future's Lighting - one-click high quality lighting presets for Studio](https://devforum.roblox.com/t/futures-lighting-one-click-high-quality-lighting-presets-for-studio/5040293) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
-- [How to make a Main Menu sound](https://devforum.roblox.com/t/how-to-make-a-main-menu-sound/5041403) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [Looking for feedback on the combat in my anime RPG (very early build)](https://devforum.roblox.com/t/looking-for-feedback-on-the-combat-in-my-anime-rpg-very-early-build/5045209) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Animation And Audio
 
@@ -55,8 +55,8 @@ Records processed: 600; unique posts: 599; fully reviewed: 0.
 
 ## Player Feedback And Marketing
 
-- [Looking for feedback on the combat in my anime RPG (very early build)](https://devforum.roblox.com/t/looking-for-feedback-on-the-combat-in-my-anime-rpg-very-early-build/5045209) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 - [Brickyard - Simple building software. Looking for feedback](https://devforum.roblox.com/t/brickyard-simple-building-software-looking-for-feedback/5053639) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
+- [\[Retention Feedback\] Draw Cart Combat](https://devforum.roblox.com/t/retention-feedback-draw-cart-combat/5059022) — devforum; **unviewed metadata**. Proposed test: No active game resolved: do not create game tasks from this lead.
 
 ## Tools And Performance
 
